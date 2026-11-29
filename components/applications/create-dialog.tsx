@@ -12,12 +12,14 @@ import type { Onboarding } from '@/lib/onboarding';
 import { useAction } from './data';
 import { applyProgramChecklist, intakeFor } from './program-start';
 import { PROGRAM_COLS, parseFee, parsePrograms, type Program } from '@/lib/programs';
+import { programForRounds, programRounds, type RoundDate } from '@/lib/results';
 
 type Form = { school_id: string; program: string; intake: string; round: string; priority: string; application_fee: string; fee_currency: string; stage: string; notes: string; deadline_date: string; deadline_time: string; deadline_tz: string };
 const blank = (school = ''): Form => ({ school_id: school, program: '', intake: '', round: '', priority: '3', application_fee: '', fee_currency: 'USD', stage: 'researching', notes: '', deadline_date: '', deadline_time: '23:59', deadline_tz: 'America/New_York' });
 /** Fields that follow the chosen school until the student edits them. */
 type AutoKey = 'program' | 'intake' | 'fee_currency' | 'deadline_tz';
 const OTHER = '__other__';
+const fmtDay = (iso: string) => new Date(`${iso}T00:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
 export function ApplicationDialog({ open, onClose, schools, presetSchoolId, editing, onSaved }: {
   open: boolean; onClose: () => void; schools: School[]; presetSchoolId?: string | null; editing?: Application | null; onSaved: (id: string) => void;
@@ -30,6 +32,9 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
   const [ob, setOb] = useState<Onboarding | null>(null);
   const [location, setLocation] = useState<string | null>(null);
   const [intakeOther, setIntakeOther] = useState(false);
+  const [roundOpts, setRoundOpts] = useState<RoundDate[]>([]);
+  const [roundOther, setRoundOther] = useState(false);
+  const [syncDeadline, setSyncDeadline] = useState(true);
   const touched = useRef<Set<keyof Form>>(new Set());
   const { busy, run } = useAction();
   const set = (k: keyof Form, v: string) => { touched.current.add(k); setF((s) => ({ ...s, [k]: v })); };
@@ -46,7 +51,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
 
   useEffect(() => {
     if (!open) return;
-    setErrs({}); setProgramId(''); setIntakeOther(false); touched.current = new Set();
+    setErrs({}); setProgramId(''); setIntakeOther(false); setRoundOther(false); setSyncDeadline(true); touched.current = new Set();
     if (editing) setF({ ...blank(editing.school_id), program: editing.program, intake: editing.intake, round: editing.round ?? '', priority: String(editing.priority), application_fee: editing.application_fee == null ? '' : String(editing.application_fee), fee_currency: editing.fee_currency, notes: editing.notes ?? '' });
     else setF(blank(presetSchoolId && schools.some((s) => s.id === presetSchoolId) ? presetSchoolId : ''));
   }, [open, editing, presetSchoolId, schools]);
@@ -88,6 +93,30 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
     return () => { live = false; };
   }, [open, editing, f.school_id, schools]);
 
+  // The rounds of the program this application is for: its linked program, else the best match among the school's programs.
+  useEffect(() => {
+    const sch = schools.find((x) => x.id === f.school_id);
+    if (!open || !sch || track === 'undergrad') { setRoundOpts([]); return; }
+    let live = true;
+    const names = [sch.name, sch.short_name].filter((n): n is string => !!n);
+    void supabaseBrowser().from('program_requirements').select('id, school_name, program_name, degree_type, format, decision_dates, deadlines_info:data->deadlines').in('school_name', names)
+      .then(({ data }) => {
+        if (!live) return;
+        const rows = (data ?? []) as unknown as { id: string; program_name: string; degree_type: string | null; format: string | null; decision_dates: unknown; deadlines_info: unknown }[];
+        const linked = editing?.program_requirement_id ?? programId;
+        const hit = (linked ? rows.find((r) => r.id === linked) : null) ?? programForRounds(f.program, rows);
+        setRoundOpts(hit ? programRounds(hit.decision_dates, hit.deadlines_info) : []);
+      });
+    return () => { live = false; };
+  }, [open, editing, programId, f.school_id, f.program, schools, track]);
+
+  function pickRound(v: string) {
+    if (v === OTHER) { setRoundOther(true); return; }
+    set('round', v);
+    const r = roundOpts.find((x) => x.round === v);
+    if (r && !editing && !touched.current.has('deadline_date')) setF((s) => ({ ...s, deadline_date: r.deadline }));
+  }
+
   function pickProgram(id: string) {
     setProgramId(id);
     const p = researched.find((x) => x.id === id);
@@ -103,7 +132,19 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
       const p = ApplicationSchema.safeParse(f);
       if (!p.success) { setErrs(zodFieldErrors(p.error)); return; }
       setErrs({});
-      const ok = await run(async () => { await must(sb.from('applications').update(p.data).eq('id', editing.id)); }, 'Application updated');
+      const chosen = roundOpts.find((x) => x.round === p.data.round);
+      const ok = await run(async () => {
+        await must(sb.from('applications').update(p.data).eq('id', editing.id));
+        // Moving to another round moves the primary deadline too, so essays and the checklist follow it.
+        if (syncDeadline && chosen && p.data.round !== (editing.round ?? null)) {
+          const ds = await must(sb.from('deadlines').select('id,timezone,is_primary,kind').eq('application_id', editing.id)) as { id: string; timezone: string | null; is_primary: boolean; kind: string }[];
+          const primary = ds.find((d) => d.is_primary) ?? ds.find((d) => d.kind === 'submission');
+          const tz = primary?.timezone ?? timezoneForSchool(country, location);
+          const due_at = wallToIso(chosen.deadline, '23:59', tz);
+          if (primary) await must(sb.from('deadlines').update({ due_at }).eq('id', primary.id).select('id'));
+          else await must(sb.from('deadlines').insert({ application_id: editing.id, name: 'Submission deadline', kind: 'submission', is_primary: true, timezone: tz, due_at }).select('id'));
+        }
+      }, 'Application updated');
       if (ok) { onSaved(editing.id); onClose(); }
       return;
     }
@@ -181,7 +222,21 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
               </Select>
             </Field>
           )
-          : <Field label="Round" error={errs.round} hint="For example Round 1. Leave blank if the school has a single deadline."><Input value={f.round} onChange={(e) => set('round', e.target.value)} /></Field>}
+          : roundOpts.length > 0 && !roundOther
+            ? (
+              <Field label="Round" error={errs.round} hint={editing ? undefined : 'Pick the round you are aiming for.'}>
+                <Select value={f.round} onChange={(e) => pickRound(e.target.value)} aria-label="Round">
+                  <option value="">No round / single deadline</option>
+                  {f.round && !roundOpts.some((r) => r.round === f.round) && <option value={f.round}>{f.round}</option>}
+                  {roundOpts.map((r) => <option key={r.round} value={r.round}>{r.round} ({fmtDay(r.deadline)})</option>)}
+                  <option value={OTHER}>Another round...</option>
+                </Select>
+                {editing && roundOpts.some((r) => r.round === f.round) && f.round !== (editing.round ?? '') && (
+                  <label className="mt-1 flex items-center gap-2 text-xs text-secondary"><input type="checkbox" checked={syncDeadline} onChange={(e) => setSyncDeadline(e.target.checked)} /> Also move my submission deadline to {fmtDay(roundOpts.find((r) => r.round === f.round)!.deadline)}</label>
+                )}
+              </Field>
+            )
+            : <Field label="Round" error={errs.round} hint="For example Round 1. Leave blank if the school has a single deadline."><Input value={f.round} onChange={(e) => set('round', e.target.value)} autoFocus={roundOther} /></Field>}
         <Field label="Priority (1 = highest)" error={errs.priority}><Select value={f.priority} onChange={(e) => set('priority', e.target.value)}>{[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>{n}</option>)}</Select></Field>
         <Field label="Application fee" error={errs.application_fee}><Input inputMode="decimal" value={f.application_fee} onChange={(e) => set('application_fee', e.target.value)} placeholder="Leave blank if unknown" /></Field>
         <Field label="Fee currency"><Select value={f.fee_currency} onChange={(e) => set('fee_currency', e.target.value)}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</Select></Field>

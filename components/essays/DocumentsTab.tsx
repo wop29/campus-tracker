@@ -8,12 +8,12 @@ import { must, useQuery } from '@/lib/hooks';
 import { fmtDate } from '@/lib/utils';
 import { fieldErrors } from '@/lib/essays';
 import { ACCEPT_ATTR, DOC_CATEGORIES, DOC_CATEGORY_LABEL, documentMetaSchema, fmtBytes, previewKind, stripExt, validateFile, type DocumentRow, type DocumentVersionRow } from '@/lib/documents';
-import { appLabel, errMsg, useSchoolsApps, type AppLite, type SchoolLite } from './data';
+import { appLabel, errMsg, isOrphaned, schoolProgramText, useRefreshOnFocus, useSchoolsApps, type AppLite, type SchoolLite } from './data';
 import { addDocumentVersion, createDocumentWithFile, signedUrl } from './doc-actions';
 
 export function DocumentsTab() {
   const toast = useToast();
-  const { schools, apps } = useSchoolsApps();
+  const { schools, apps, loaded, reload: reloadRefs } = useSchoolsApps();
   const docs = useQuery<DocumentRow[]>((sb) => sb.from('documents').select('*').is('deleted_at', null).order('updated_at', { ascending: false }), []);
   const vers = useQuery<DocumentVersionRow[]>((sb) => sb.from('document_versions').select('*').order('version_number', { ascending: false }), []);
   const [f, setF] = useState({ q: '', category: '', school: '' });
@@ -23,9 +23,10 @@ export function DocumentsTab() {
   const [preview, setPreview] = useState<{ title: string; url: string; kind: 'pdf' | 'image' } | null>(null);
   const [newVerFor, setNewVerFor] = useState<DocumentRow | null>(null);
   const reload = () => { void docs.reload(); void vers.reload(); };
+  useRefreshOnFocus(() => { reloadRefs(); reload(); });
 
   const byDoc = useMemo(() => { const m = new Map<string, DocumentVersionRow[]>(); for (const v of vers.data ?? []) m.set(v.document_id, [...(m.get(v.document_id) ?? []), v]); return m; }, [vers.data]);
-  const rows = (docs.data ?? []).filter((d) => (!f.category || d.category === f.category) && (!f.school || d.school_id === f.school) && (!f.q || d.name.toLowerCase().includes(f.q.toLowerCase())));
+  const rows = (docs.data ?? []).filter((d) => !isOrphaned(d.application_id, apps, loaded) && (!f.category || d.category === f.category) && (!f.school || d.school_id === f.school) && (!f.q || d.name.toLowerCase().includes(f.q.toLowerCase())));
 
   async function openPreview(v: DocumentVersionRow, title: string) {
     const kind = previewKind(v.file_name);
@@ -38,8 +39,6 @@ export function DocumentsTab() {
   async function remove(d: DocumentRow) {
     try { await must(supabaseBrowser().from('documents').update({ deleted_at: new Date().toISOString() }).eq('id', d.id)); toast('Document deleted. Stored files are kept.'); reload(); } catch (e) { toast(errMsg(e), 'err'); }
   }
-  const sName = (id: string | null) => schools.find((s) => s.id === id)?.short_name || schools.find((s) => s.id === id)?.name;
-  const aText = (id: string | null) => { const a = apps.find((x) => x.id === id); return a ? appLabel(a) : null; };
 
   return (
     <div className="space-y-4">
@@ -54,14 +53,14 @@ export function DocumentsTab() {
       ) : !rows.length ? <EmptyState title="No documents match these filters" /> : (
         <div className="overflow-x-auto rounded-lg border bg-surface">
           <table className="w-full text-sm">
-            <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="w-8 p-2" /><th className="p-2">Name</th><th className="p-2">Category</th><th className="p-2">Linked to</th><th className="p-2">Current file</th><th className="p-2">Updated</th><th className="p-2 text-right">Actions</th></tr></thead>
+            <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="w-8 p-2" /><th className="min-w-[220px] p-2">Name</th><th className="p-2">Category</th><th className="min-w-[200px] p-2">School and program</th><th className="p-2">Current file</th><th className="p-2">Updated</th><th className="p-2 text-right">Actions</th></tr></thead>
             <tbody>{rows.map((d) => {
               const vs = byDoc.get(d.id) ?? []; const cur = vs.find((v) => v.version_number === d.current_version) ?? vs[0]; const isOpen = open.has(d.id);
               return (<FragmentRow key={d.id}>
                 <tr className="border-b">
                   <td className="p-2"><button aria-label={isOpen ? 'Hide versions' : 'Show versions'} aria-expanded={isOpen} onClick={() => setOpen((s) => { const n = new Set(s); if (n.has(d.id)) n.delete(d.id); else n.add(d.id); return n; })}>{isOpen ? <ChevronDown size={14} /> : <ChevronRight size={14} />}</button></td>
-                  <td className="p-2 font-medium">{d.name}</td><td className="p-2"><Badge>{DOC_CATEGORY_LABEL[d.category]}</Badge></td>
-                  <td className="p-2 text-xs">{[sName(d.school_id), aText(d.application_id)].filter(Boolean).join(' / ') || '-'}</td>
+                  <td className="whitespace-normal break-words p-2 font-medium">{d.name}</td><td className="p-2"><Badge>{DOC_CATEGORY_LABEL[d.category]}</Badge></td>
+                  <td className="whitespace-normal break-words p-2 text-xs">{schoolProgramText(d.school_id, d.application_id, schools, apps)}</td>
                   <td className="p-2 text-xs">{cur ? <>v{cur.version_number}: {cur.file_name}<br /><span className="text-secondary">{fmtBytes(cur.size_bytes)}</span></> : 'No file'}</td>
                   <td className="p-2 text-xs">{fmtDate(d.updated_at)}</td>
                   <td className="p-2"><div className="flex flex-wrap justify-end gap-1">

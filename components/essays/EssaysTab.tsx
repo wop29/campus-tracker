@@ -9,21 +9,21 @@ import { must, useQuery } from '@/lib/hooks';
 import { fmtDate } from '@/lib/utils';
 import { countWords, wordLimitState } from '@/lib/logic/text';
 import { ESSAY_STATUSES, ESSAY_STATUS_LABEL, type EssayRow } from '@/lib/essays';
-import { appLabel, errMsg, syncStoryUsage, useSchoolsApps } from './data';
+import { appLabel, errMsg, isOrphaned, schoolProgramText, syncStoryUsage, useRefreshOnFocus, useSchoolsApps } from './data';
 import { EssayFormModal } from './EssayFormModal';
 import { useRouter } from 'next/navigation';
 
 export function EssaysTab() {
   const toast = useToast(); const router = useRouter();
-  const { schools, apps, error: refErr } = useSchoolsApps();
+  const { schools, apps, loaded, error: refErr, reload: reloadRefs } = useSchoolsApps();
   const { data, error, loading, reload } = useQuery<EssayRow[]>((sb) => sb.from('essays').select('*').is('deleted_at', null).order('updated_at', { ascending: false }), []);
   const [f, setF] = useState({ q: '', school: '', app: '', status: '' });
+  // Essays follow the application list: refresh when you come back from another page or tab.
+  useRefreshOnFocus(() => { reloadRefs(); void reload(); });
   const [creating, setCreating] = useState(false);
   const [dup, setDup] = useState<EssayRow | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
-  const rows = useMemo(() => (data ?? []).filter((e) => (!f.school || e.school_id === f.school) && (!f.app || e.application_id === f.app) && (!f.status || e.status === f.status) && (!f.q || e.title.toLowerCase().includes(f.q.toLowerCase()))), [data, f]);
-  const schoolName = (id: string | null) => schools.find((s) => s.id === id)?.name ?? '-';
-  const appText = (id: string | null) => { const a = apps.find((x) => x.id === id); return a ? appLabel(a) : '-'; };
+  const rows = useMemo(() => (data ?? []).filter((e) => !isOrphaned(e.application_id, apps, loaded) && (!f.school || e.school_id === f.school) && (!f.app || e.application_id === f.app) && (!f.status || e.status === f.status) && (!f.q || e.title.toLowerCase().includes(f.q.toLowerCase()))), [data, f, apps, loaded]);
 
   async function remove(e: EssayRow) {
     setBusyId(e.id);
@@ -51,13 +51,13 @@ export function EssaysTab() {
       ) : !rows.length ? <EmptyState title="No essays match these filters" /> : (
         <div className="overflow-x-auto rounded-lg border bg-surface">
           <table className="w-full text-sm">
-            <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="p-2">Essay</th><th className="p-2">School</th><th className="p-2">Application</th><th className="p-2">Status</th><th className="p-2">Words</th><th className="p-2">Deadline</th><th className="p-2 text-right">Actions</th></tr></thead>
+            <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="min-w-[220px] p-2">Essay</th><th className="min-w-[200px] p-2">School and program</th><th className="p-2">Status</th><th className="p-2">Words</th><th className="p-2">Deadline</th><th className="p-2 text-right">Actions</th></tr></thead>
             <tbody>{rows.map((e) => {
               const w = countWords(e.draft); const st = wordLimitState(w, e.word_limit);
               return (
                 <tr key={e.id} className="border-b last:border-0">
-                  <td className="p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{e.duplicated_from && <span className="ml-1 text-xs text-secondary">(duplicate)</span>}</td>
-                  <td className="p-2">{schoolName(e.school_id)}</td><td className="p-2">{appText(e.application_id)}</td>
+                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{e.duplicated_from && <span className="ml-1 text-xs text-secondary">(duplicate)</span>}</td>
+                  <td className="whitespace-normal break-words p-2">{schoolProgramText(e.school_id, e.application_id, schools, apps)}</td>
                   <td className="p-2"><Badge tone={e.status === 'approved' || e.status === 'submitted' ? 'success' : 'neutral'}>{ESSAY_STATUS_LABEL[e.status]}</Badge></td>
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>
                   <td className="p-2">{fmtDate(e.deadline)}</td>

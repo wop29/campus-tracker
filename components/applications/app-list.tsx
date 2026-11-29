@@ -1,17 +1,48 @@
 'use client';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { RESULT_LABEL, dueLabel, readyText, resultLabel } from '@/lib/results';
 import { ArtImg } from '@/components/art';
 import { stampFor, stampSrc } from '@/lib/art';
+import { STAGES } from '@/lib/constants';
 import type { AppView } from './view-model';
 
-/** Left pane: one card per application, nearest deadline first. */
+const SORTS = [
+  { id: 'deadline', label: 'Nearest deadline' },
+  { id: 'school', label: 'School (A to Z)' },
+  { id: 'stage', label: 'Stage' },
+  { id: 'priority', label: 'Priority' },
+  { id: 'added', label: 'Recently added' },
+] as const;
+type SortId = (typeof SORTS)[number]['id'];
+const stageRank = (st: string) => { const i = (STAGES as readonly string[]).indexOf(st); return i < 0 ? 999 : i; };
+function sortViews(views: AppView[], by: SortId): AppView[] {
+  if (by === 'deadline') return views; // already nearest deadline first
+  const cmp: Record<Exclude<SortId, 'deadline'>, (a: AppView, b: AppView) => number> = {
+    school: (a, b) => a.school.localeCompare(b.school) || a.row.program.localeCompare(b.row.program),
+    stage: (a, b) => stageRank(a.row.stage) - stageRank(b.row.stage) || a.school.localeCompare(b.school),
+    priority: (a, b) => a.row.priority - b.row.priority || a.school.localeCompare(b.school),
+    added: (a, b) => String(b.row.created_at ?? '').localeCompare(String(a.row.created_at ?? '')),
+  };
+  return [...views].sort(cmp[by]);
+}
+
+/** Left pane: one card per application. Nearest deadline first unless the student picks another order. */
 export function ApplicationList({ views, selectedId, className }: { views: AppView[]; selectedId: string | null; className?: string }) {
+  const [by, setBy] = useState<SortId>('deadline');
+  const shown = useMemo(() => sortViews(views, by), [views, by]);
   return (
     <nav aria-label="My applications" className={cn('w-full shrink-0 flex-col gap-3 lg:w-[300px]', className)}>
       <h2 className="mb-1 text-sm font-extrabold uppercase tracking-wider text-secondary">My applications</h2>
-      {views.map((v) => {
+      {views.length > 1 && (
+        <label className="flex items-center gap-2 text-[13px] font-bold text-secondary">Sort by
+          <select value={by} onChange={(e) => setBy(e.target.value as SortId)} aria-label="Sort applications" className="min-h-9 flex-1 rounded-lg border-2 border-line bg-surface px-2 text-[13px] font-bold text-ink">
+            {SORTS.map((o) => <option key={o.id} value={o.id}>{o.label}</option>)}
+          </select>
+        </label>
+      )}
+      {shown.map((v) => {
         const active = v.row.id === selectedId;
         const left = v.phase === 'prepare' ? readyText(v.progress) : v.phase === 'submitted' ? 'Submitted' : RESULT_LABEL[v.row.stage] ?? 'Result';
         const right = v.phase === 'prepare' ? dueLabel(v.due?.due_at) : v.phase === 'submitted' ? resultLabel(v.result.date) : '';
