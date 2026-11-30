@@ -23,7 +23,10 @@ export function EssaysTab() {
   const [creating, setCreating] = useState(false);
   const [dup, setDup] = useState<EssayRow | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
-  const rows = useMemo(() => (data ?? []).filter((e) => !isOrphaned(e.application_id, apps, loaded) && (!f.school || e.school_id === f.school) && (!f.app || e.application_id === f.app) && (!f.status || e.status === f.status) && (!f.q || e.title.toLowerCase().includes(f.q.toLowerCase()))), [data, f, apps, loaded]);
+  // Grouped by school and application, then in essay order (Essay 1, 2, 3), so each application reads top to bottom.
+  const rows = useMemo(() => (data ?? []).filter((e) => !isOrphaned(e.application_id, apps, loaded) && (!f.school || e.school_id === f.school) && (!f.app || e.application_id === f.app) && (!f.status || e.status === f.status) && (!f.q || e.title.toLowerCase().includes(f.q.toLowerCase())))
+    .sort((a, b) => schoolProgramText(a.school_id, a.application_id, schools, apps).localeCompare(schoolProgramText(b.school_id, b.application_id, schools, apps))
+      || (Number(a.title.match(/^Essay\s+(\d+)/i)?.[1] ?? 99) - Number(b.title.match(/^Essay\s+(\d+)/i)?.[1] ?? 99)) || a.title.localeCompare(b.title)), [data, f, apps, loaded, schools]);
 
   async function remove(e: EssayRow) {
     setBusyId(e.id);

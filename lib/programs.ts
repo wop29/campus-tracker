@@ -369,11 +369,16 @@ export function clearlyOptional(v: string): boolean {
 const noneish = (v: string) => /^(none\b|no\b|n\/a\b|not\s+(required|stated|specified|found|published|part|mentioned|listed))/i.test(v.trim())
   || /^[^.]{0,40}\b(does\s+not\s+mention|not\s+mentioned)\b/i.test(v.trim());
 
-/** "Essay 1: What matters most to..." from the prompt's first words. */
+/** "Essay 1: What matters most to you, and why?" The whole first sentence of the prompt, never cut mid-thought unless it runs past 140 characters. */
 export function essayTitle(index: number, prompt: string): string {
-  const words = prompt.replace(/\s+/g, ' ').trim().split(' ');
-  if (words.length <= 7) return `Essay ${index}: ${words.join(' ')}`;
-  return `Essay ${index}: ${words.slice(0, 7).join(' ').replace(/[\s,.;:!?-]+$/, '')}...`;
+  let t = prompt.replace(/\s+/g, ' ').trim();
+  // Prompts that carry their own numbering ("Essay 2: ...") or a label we add back ("Optional essay: ...") would double up.
+  t = t.replace(/^(?:essay\s*\d+\s*[:.)-]\s*)+/i, '');
+  const sentence = t.match(/^.+?[.?!](?=\s|$)/);
+  if (sentence && sentence[0].length >= 12) t = sentence[0];
+  t = t.replace(/[\s,;:-]+$/, '');
+  if (t.length > 140) t = `${t.slice(0, 140).replace(/\s+\S*$/, '').replace(/[\s,.;:!?-]+$/, '')}...`;
+  return `Essay ${index}: ${t}`;
 }
 /** Whole-number word limit from text like "500 words" or "up to 1,000 words"; null for characters, pages or minutes. */
 export function parseWordLimit(limit: string | null | undefined): number | null {

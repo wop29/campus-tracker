@@ -432,6 +432,18 @@ await test('031: Oxford MBA has six dated stages and its text deadlines read the
   ok(rounds.every((x) => x.decision_date > x.deadline), 'a decision comes before its deadline');
   ok(/Stage 4: Jan 6, 2027/.test(r.txt), 'text missing stage 4');
 });
+await test('032: cut-off essay titles are rebuilt from the saved prompt, others untouched', async () => {
+  const mk = async (title, prompt) => (await as(A, `insert into public.essays(title,prompt) values ($1,$2) returning id`, [title, prompt])).rows[0].id;
+  const a = await mk('Essay 4: Essay 3: why Columbia Business School is...', 'Essay 3: why Columbia Business School is right for you. Be specific.\n\nLimit: 250 words');
+  const b = await mk('Essay 1: What matters most to...', 'What matters most to you, and why?\n\nLimit: up to 650 words');
+  const c = await mk('My own title', 'Some prompt text here.');
+  await db.query(readFileSync(new URL('../supabase/migrations/032_full_essay_titles.sql', import.meta.url), 'utf8'));
+  const t = async (id) => (await db.query(`select title from public.essays where id=$1`, [id])).rows[0].title;
+  ok((await t(a)) === 'Essay 4: why Columbia Business School is right for you.', 'a: ' + (await t(a)));
+  ok((await t(b)) === 'Essay 1: What matters most to you, and why?', 'b: ' + (await t(b)));
+  ok((await t(c)) === 'My own title', 'c changed');
+});
+
 console.table(results.map(([n, s, e]) => ({ test: n, result: s, detail: e || '' })));
 const failed = results.filter((r) => r[1] === 'FAIL').length;
 console.log(`${results.length - failed}/${results.length} passed`);

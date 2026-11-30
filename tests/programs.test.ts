@@ -144,7 +144,9 @@ test('requirementRows add the form and submission items the app relies on, essay
 });
 
 test('small parsers', () => {
-  assert.equal(essayTitle(3, 'Tell us about the pivotal experiences and decisions that brought you here.'), 'Essay 3: Tell us about the pivotal experiences and...');
+  assert.equal(essayTitle(3, 'Tell us about the pivotal experiences and decisions that brought you here.'), 'Essay 3: Tell us about the pivotal experiences and decisions that brought you here.');
+  assert.equal(essayTitle(4, 'Essay 3: why Columbia Business School is right for you. Be specific.'), 'Essay 4: why Columbia Business School is right for you.');
+  assert.ok(essayTitle(1, 'word '.repeat(60)).endsWith('...') && essayTitle(1, 'word '.repeat(60)).length < 160);
   assert.equal(parseWordLimit('up to 1,000 words'), 1000); assert.equal(parseWordLimit('500-word essay'), 500); assert.equal(parseWordLimit('300 characters'), null);
   assert.equal(parseWordLimit('one page'), null); assert.equal(parseWordLimit(null), null);
   assert.equal(parseIntake('Fall 2027 (September)'), 'Fall 2027'); assert.equal(parseIntake('august 2027 entry'), 'August 2027'); assert.equal(parseIntake('January intake 2028'), 'January 2028');
