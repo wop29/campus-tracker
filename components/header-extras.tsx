@@ -36,12 +36,11 @@ function Bell_() {
 
   const refresh = useCallback(async () => {
     const sb = supabaseBrowser();
-    const [c, l] = await Promise.all([
-      sb.from('notifications').select('id', { count: 'exact', head: true }).is('read_at', null),
-      sb.from('notifications').select('id,title,body,link,read_at,created_at').order('created_at', { ascending: false }).limit(8),
-    ]);
-    if (c.error || l.error) { setError((c.error ?? l.error)!.message); return; }
-    setError(null); setUnread(c.count ?? 0); setItems((l.data ?? []) as N[]);
+    // One request: the latest 50, with the unread ones counted here (the badge shows 50+ beyond that).
+    const l = await sb.from('notifications').select('id,title,body,link,read_at,created_at').order('created_at', { ascending: false }).limit(50);
+    if (l.error) { setError(l.error.message); return; }
+    const all = (l.data ?? []) as N[];
+    setError(null); setUnread(all.filter((n) => !n.read_at).length); setItems(all.slice(0, 8));
   }, []);
   useEffect(() => { void refresh(); }, [refresh, pathname]);
   useEffect(() => { window.addEventListener(NOTIFICATIONS_CHANGED, refresh); return () => window.removeEventListener(NOTIFICATIONS_CHANGED, refresh); }, [refresh]);

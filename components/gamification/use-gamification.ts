@@ -42,6 +42,7 @@ export function useGamification(celebrate: boolean): GamificationState {
   const busy = useRef(false);
   /** True while the data on screen came from a live refetch (after an action), not from opening the page. */
   const live = useRef(false);
+  const lastAt = useRef(Date.now());
 
   const load = useCallback(async (isLive: boolean) => {
     if (!isLive) setLoading(true);
@@ -57,10 +58,11 @@ export function useGamification(celebrate: boolean): GamificationState {
   useEffect(() => { void reload(); }, [reload]);
   // Refetch right after an action (xp:changed) and when the tab gets focus again.
   useEffect(() => {
-    const onChange = () => { void load(true); };
-    const onVisible = () => { if (document.visibilityState === 'visible') onChange(); };
-    window.addEventListener(XP_CHANGED_EVENT, onChange); window.addEventListener('focus', onChange); document.addEventListener('visibilitychange', onVisible);
-    return () => { window.removeEventListener(XP_CHANGED_EVENT, onChange); window.removeEventListener('focus', onChange); document.removeEventListener('visibilitychange', onVisible); };
+    const onChange = () => { lastAt.current = Date.now(); void load(true); };
+    // Coming back to the tab fires both focus and visibilitychange: refetch once, and not at all within 5 seconds of the last fetch.
+    const onBack = () => { if (document.visibilityState === 'visible' && Date.now() - lastAt.current > 5000) onChange(); };
+    window.addEventListener(XP_CHANGED_EVENT, onChange); window.addEventListener('focus', onBack); document.addEventListener('visibilitychange', onBack);
+    return () => { window.removeEventListener(XP_CHANGED_EVENT, onChange); window.removeEventListener('focus', onBack); document.removeEventListener('visibilitychange', onBack); };
   }, [load]);
 
   const now = useMemo(() => new Date(), [events]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -112,11 +114,13 @@ export function useXpSummary(refreshKey: string, onGain?: (points: number) => vo
   const last = useRef<number | null>(null);
   const gain = useRef(onGain); gain.current = onGain;
   const seq = useRef(0);
+  const doneAt = useRef(Date.now());
   const refresh = useCallback(async () => {
     const my = ++seq.current;
     try {
       const ev = await fetchXpEvents(supabaseBrowser());
       if (my !== seq.current) return; // a newer refetch already started
+      doneAt.current = Date.now();
       const xp = totalXp(ev);
       if (last.current != null && xp > last.current) gain.current?.(xp - last.current);
       last.current = xp;
@@ -126,9 +130,9 @@ export function useXpSummary(refreshKey: string, onGain?: (points: number) => vo
   useEffect(() => { void refresh(); }, [refresh, refreshKey]);
   useEffect(() => {
     const on = () => { void refresh(); };
-    const onVisible = () => { if (document.visibilityState === 'visible') on(); };
-    window.addEventListener(XP_CHANGED_EVENT, on); window.addEventListener('focus', on); document.addEventListener('visibilitychange', onVisible);
-    return () => { window.removeEventListener(XP_CHANGED_EVENT, on); window.removeEventListener('focus', on); document.removeEventListener('visibilitychange', onVisible); };
+    const onBack = () => { if (document.visibilityState === 'visible' && Date.now() - doneAt.current > 5000) on(); };
+    window.addEventListener(XP_CHANGED_EVENT, on); window.addEventListener('focus', onBack); document.addEventListener('visibilitychange', onBack);
+    return () => { window.removeEventListener(XP_CHANGED_EVENT, on); window.removeEventListener('focus', onBack); document.removeEventListener('visibilitychange', onBack); };
   }, [refresh]);
   return state;
 }

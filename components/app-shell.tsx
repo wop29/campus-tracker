@@ -1,4 +1,5 @@
 'use client';
+import { readSettingsRow } from '@/lib/settings-read';
 import { useEffect, useState, type ReactNode } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { Sidebar } from '@/components/sidebar';
@@ -31,8 +32,8 @@ export function AppShell({ children }: { children: ReactNode }) {
       if (!count) await sb.rpc('seed_my_schools');
       // First run: send new users to the short welcome. A failed read never locks anyone out.
       try {
-        const { data: row, error } = await sb.from('applicant_profiles').select('settings').eq('user_id', data.user.id).maybeSingle();
-        setNeedsOnboarding(error ? false : !parseOnboarding(row?.settings).done);
+        const { settings, error } = await readSettingsRow(sb);
+        setNeedsOnboarding(error ? false : !parseOnboarding(settings).done);
       } catch { setNeedsOnboarding(false); }
     });
   }, [configured, router]);

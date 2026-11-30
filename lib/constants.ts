@@ -36,7 +36,7 @@ export const REQ_STATUS = ['not_started', 'in_progress', 'complete', 'waived'] a
 export const NAV_GROUPS = [
   { id: 'home', label: null, items: [
     { href: '/journey', label: 'Journey', icon: 'Map' },
-    { href: '/', label: 'Overview', icon: 'LayoutDashboard' },
+    { href: '/', label: 'To-do and deadlines', icon: 'LayoutDashboard' },
   ] },
   { id: 'apply', label: 'Apply', items: [
     { href: '/applications', label: 'Applications', icon: 'Kanban' },

@@ -1,4 +1,5 @@
 'use client';
+import { readSettingsRow } from '@/lib/settings-read';
 import { useEffect, useLayoutEffect } from 'react';
 import { supabaseBrowser, supabaseConfigured } from '@/lib/supabase/client';
 import { DEFAULT_THEME, applyTheme, isThemeId, readThemeCookie, writeThemeCookie } from './themes';
@@ -17,11 +18,9 @@ export function ThemeLoader({ fromDb = true }: { fromDb?: boolean }) {
     const sb = supabaseBrowser();
     void (async () => {
       try {
-        const { data: u } = await sb.auth.getUser();
-        if (!u.user) return;
-        const { data, error } = await sb.from('applicant_profiles').select('settings').eq('user_id', u.user.id).maybeSingle();
+        const { settings, error } = await readSettingsRow(sb);
         if (error || cancelled) return;
-        const t = (data?.settings as Record<string, unknown> | null)?.theme;
+        const t = (settings as Record<string, unknown> | null)?.theme;
         if (isThemeId(t)) { applyTheme(t); writeThemeCookie(t); }
       } catch { /* keep current theme */ }
     })();

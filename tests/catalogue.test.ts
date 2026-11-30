@@ -135,3 +135,15 @@ test('planAdd reuses, restores or creates school rows by name', () => {
   assert.deepEqual(plan.restore, [{ id: 's2', name: 'Oxford Saïd' }]);
   assert.deepEqual(plan.create, [{ name: 'NUS', country: 'Singapore', location: 'Singapore' }]);
 });
+
+test('sorting, flagship order and tidy intake', async () => {
+  const { sortUniversities, tidyIntake } = await import('../lib/catalogue.ts');
+  assert.equal(tidyIntake('2026-27 cycle (term not named on page; tests page references Fall 2027)'), '2026-27 cycle');
+  assert.equal(tidyIntake('Fall 2027 (September)'), 'Fall 2027 (September)');
+  assert.equal(tidyIntake(null), null);
+  const u = (name: string, ranking: number | null, dl: string | null) => ({ name, fullName: null, country: null, city: null, ranking, programs: [{ program: { deadlines: dl ? { value: dl } : null }, level: 'grad' }] }) as never;
+  const list = [u('Zed', 5, null), u('Abe', null, 'Round 1: 1 Dec 2030'), u('Mid', 2, 'Round 1: 1 Dec 2029')];
+  assert.deepEqual(sortUniversities(list, 'name', new Date('2026-11-29')).map((x: { name: string }) => x.name), ['Abe', 'Mid', 'Zed']);
+  assert.deepEqual(sortUniversities(list, 'ranking', new Date('2026-11-29')).map((x: { name: string }) => x.name), ['Mid', 'Zed', 'Abe']);
+  assert.deepEqual(sortUniversities(list, 'deadline', new Date('2026-11-29')).map((x: { name: string }) => x.name), ['Mid', 'Abe', 'Zed']);
+});

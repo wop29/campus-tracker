@@ -63,7 +63,7 @@ export default function OverviewPage() {
   const top = suggestions.slice(0, 2), rest = suggestions.slice(2);
   return (
     <div>
-      <PageHeader title="Overview" subtitle="Where you are and what to do next." />
+      <PageHeader title="To-do and deadlines" subtitle="What is due soon and what to do next. Your learning path is on Journey." />
       <OverviewStrip g={g} />
       <KpiCards k={kpis} />
       <Section title="Do these next">

@@ -1,3 +1,4 @@
+import { invalidateSettingsRead } from './settings-read.ts';
 import { z } from 'zod';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { DEFAULT_WEIGHTS, type Weights } from './logic/readiness.ts';
@@ -46,6 +47,7 @@ export async function saveSettingsPatch(sb: SupabaseClient, patch: Record<string
   if (error) throw new Error(error.message);
   const settings = { ...((row?.settings as Record<string, unknown>) ?? {}), ...patch };
   const { error: we } = await sb.from('applicant_profiles').upsert({ user_id: u.user.id, settings, ...extra }, { onConflict: 'user_id' });
+  invalidateSettingsRead();
   if (we) throw new Error(we.message);
   return settings;
 }

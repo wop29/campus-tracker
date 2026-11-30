@@ -1,4 +1,5 @@
 'use client';
+import { readSettingsRow } from '@/lib/settings-read';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { saveSettingsPatch } from '@/lib/settings';
 import { parseOnboarding, toStoredOnboarding, type Onboarding } from '@/lib/onboarding';
@@ -8,11 +9,9 @@ export const ONBOARDING_DONE_EVENT = 'onboarding:done';
 
 /** Reads the whole settings jsonb for the signed-in user (null when there is no profile row yet). */
 export async function loadSettings(sb: SupabaseClient): Promise<Record<string, unknown> | null> {
-  const { data: u } = await sb.auth.getUser();
-  if (!u.user) return null;
-  const { data, error } = await sb.from('applicant_profiles').select('settings').eq('user_id', u.user.id).maybeSingle();
-  if (error) throw new Error(error.message);
-  return (data?.settings as Record<string, unknown> | null) ?? null;
+  const { settings, error } = await readSettingsRow(sb);
+  if (error) throw new Error(error);
+  return (settings as Record<string, unknown> | null) ?? null;
 }
 
 export async function loadOnboarding(sb: SupabaseClient): Promise<Onboarding> {

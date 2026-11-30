@@ -9,8 +9,8 @@ import { loadSettings } from '@/components/onboarding/data';
 import { parseOnboarding, type Onboarding } from '@/lib/onboarding';
 import { DEGREE_LABEL, PROGRAM_COLS } from '@/lib/programs';
 import {
-  FIELDS, buildCatalogue, catalogueCountries, chipsFor, countriesFromDestinations, fieldsFromOnboarding, filterCatalogue, schoolKey,
-  type CatalogueProgram, type ExistingSchool, type FieldKey, type Level, type University,
+  FIELDS, buildCatalogue, catalogueCountries, chipsFor, countriesFromDestinations, fieldsFromOnboarding, filterCatalogue, schoolKey, SORT_LABEL, sortUniversities, tidyIntake,
+  type CatalogueProgram, type SortBy, type ExistingSchool, type FieldKey, type Level, type University,
 } from '@/lib/catalogue';
 import { cn } from '@/lib/utils';
 import { CatalogueNav } from './catalogue-nav';
@@ -35,6 +35,7 @@ export function CatalogueView() {
   const [st, setSt] = useState<Loaded | null>(null); const [error, setError] = useState<string | null>(null);
   const [track, setTrack] = useState<Level>('grad'); const [countries, setCountries] = useState<string[]>([]); const [fields, setFields] = useState<FieldKey[]>([]);
   const [q, setQ] = useState(''); const [limit, setLimit] = useState(PAGE); const [sel, setSel] = useState<Set<string>>(new Set());
+  const [sortBy, setSortBy] = useState<SortBy>('name');
   const [confirming, setConfirming] = useState(false); const [adding, setAdding] = useState(false);
 
   const load = useCallback(async (first: boolean) => {
@@ -58,14 +59,18 @@ export function CatalogueView() {
   }, []);
   useEffect(() => { void load(true); }, [load]);
 
-  const filtered = useMemo(() => (st ? filterCatalogue(st.unis, { track, countries, fields, q, preferred: st.ob.program }) : []), [st, track, countries, fields, q]);
+  const filtered = useMemo(() => {
+    if (!st) return [];
+    const f = filterCatalogue(st.unis, { track, countries, fields, q, preferred: st.ob.program });
+    return sortBy === 'name' && track === 'undergrad' ? f : sortUniversities(f, sortBy, new Date());
+  }, [st, track, countries, fields, q, sortBy]);
   const countryOptions = useMemo(() => (st ? catalogueCountries(st.unis.filter((u) => u.programs.some((p) => p.level === track)), countriesFromDestinations(st.ob.destinations)) : []), [st, track]);
   const onList = useMemo(() => new Map((st?.mine ?? []).filter((s) => !s.deleted_at).map((s) => [schoolKey(s.name), s.id])), [st]);
   const byId = useMemo(() => new Map((st?.unis ?? []).flatMap((u) => u.programs.map((p) => [p.program.id, p] as const))), [st]);
   const picks = useMemo(() => [...sel].map((id) => byId.get(id)).filter((p): p is CatalogueProgram => !!p), [sel, byId]);
   const today = useMemo(() => new Date(), []);
 
-  useEffect(() => { setLimit(PAGE); }, [track, countries, fields, q]);
+  useEffect(() => { setLimit(PAGE); }, [track, countries, fields, q, sortBy]);
   const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   const flip = (ids: string[], on: boolean) => setSel((s) => { const n = new Set(s); ids.forEach((id) => (on ? n.add(id) : n.delete(id))); return n; });
   const filtersOn = countries.length > 0 || fields.length > 0 || q.trim() !== '';
@@ -111,7 +116,14 @@ export function CatalogueView() {
           </div>} />
       ) : (
         <>
-          <p className="mb-2 text-sm text-secondary" role="status">{filtered.length} {filtered.length === 1 ? 'university' : 'universities'} match. Tick the programs you like, then add them to your list in one go.</p>
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+            <p className="text-sm text-secondary" role="status">{filtered.length} {filtered.length === 1 ? 'university' : 'universities'} match. Tick the programs you like, then add them to your list in one go.</p>
+            <label className="flex items-center gap-2 text-sm font-bold text-secondary">Sort by
+              <select value={sortBy} onChange={(e) => setSortBy(e.target.value as SortBy)} aria-label="Sort universities" className="min-h-11 rounded-lg border-2 border-line bg-surface px-2 text-sm font-bold text-ink">
+                {(Object.keys(SORT_LABEL) as SortBy[]).map((k) => <option key={k} value={k}>{SORT_LABEL[k]}</option>)}
+              </select>
+            </label>
+          </div>
           <ul className="grid gap-3 lg:grid-cols-2">
             {shown.map((u, ui) => {
               const ids = u.programs.map((p) => p.program.id); const count = ids.filter((id) => sel.has(id)).length;
@@ -140,7 +152,7 @@ export function CatalogueView() {
                               <span className="min-w-0 flex-1">
                                 <span className="block text-sm font-bold text-ink">{p.program.program_name}</span>
                                 <span className="block text-xs text-secondary">
-                                  {[p.level === 'undergrad' ? 'Undergraduate' : DEGREE_LABEL[p.program.degree_type], p.program.duration, p.program.intake].filter(Boolean).join(' · ')}
+                                  {[p.level === 'undergrad' ? 'Undergraduate' : DEGREE_LABEL[p.program.degree_type], p.program.duration, tidyIntake(p.program.intake)].filter(Boolean).join(' · ')}
                                   {st.started.has(id) && ' · Application started'}
                                 </span>
                               </span>

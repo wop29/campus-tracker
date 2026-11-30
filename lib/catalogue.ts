@@ -169,9 +169,12 @@ const PREF_DEGREE: Record<ProgramChoice, string> = { mba: 'mba', masters: 'maste
  */
 export function filterCatalogue(unis: University[], f: CatalogueFilter): University[] {
   const countries = new Set(f.countries.map((c) => c.toLowerCase()));
+  // Within a degree type the regular full-time program comes before joint, part-time, executive and other variants.
+  const VARIANT = /\b(joint|dual|jd|md|mpp|mpa|part-time|evening|weekend|online|executive|emba|deferred|scholars|accelerated|january|j-term)\b|\//i;
   const rank = (p: CatalogueProgram) => {
     const d = p.program.degree_type;
-    return f.preferred && d === PREF_DEGREE[f.preferred] ? 0 : d === 'mba' ? 1 : d === 'masters' ? 2 : 3;
+    const base = f.preferred && d === PREF_DEGREE[f.preferred] ? 0 : d === 'mba' ? 1 : d === 'masters' ? 2 : 3;
+    return base * 10 + (VARIANT.test(p.program.program_name) || (p.program.format != null && p.program.format !== 'full-time') ? 1 : 0);
   };
   const out: University[] = [];
   for (const u of unis) {
@@ -183,6 +186,24 @@ export function filterCatalogue(unis: University[], f: CatalogueFilter): Univers
   }
   if (f.track === 'undergrad') out.sort((a, b) => (a.ranking ?? 9999) - (b.ranking ?? 9999) || a.name.localeCompare(b.name));
   return out;
+}
+
+export type SortBy = 'name' | 'deadline' | 'ranking';
+export const SORT_LABEL: Record<SortBy, string> = { name: 'Name (A to Z)', deadline: 'Next deadline', ranking: 'Ranking' };
+/** Universities in the chosen order. Deadline: the nearest open deadline among a university's programs first, those without one last. Ranking: ranked first. */
+export function sortUniversities(unis: University[], by: SortBy, today: Date): University[] {
+  const nameOrder = (a: University, b: University) => a.name.localeCompare(b.name);
+  if (by === 'name') return [...unis].sort(nameOrder);
+  if (by === 'ranking') return [...unis].sort((a, b) => (a.ranking ?? 9999) - (b.ranking ?? 9999) || nameOrder(a, b));
+  const soon = (u: University) => Math.min(...u.programs.map((p) => { const d = nextDeadline(p.program.deadlines?.value, today); return d?.kind === 'next' ? d.daysLeft : 99999; }));
+  return [...unis].sort((a, b) => soon(a) - soon(b) || nameOrder(a, b));
+}
+
+/** Program intake text without the research notes in brackets ("2026-27 cycle (term not named on page...)" becomes "2026-27 cycle"). */
+export function tidyIntake(intake: string | null | undefined): string | null {
+  if (!intake) return null;
+  const t = intake.replace(/\s*\([^)]*(?:page|not named|not stated|source|verify)[^)]*\)/gi, '').trim();
+  return t || null;
 }
 
 /* ------------------------------------------------------------------ chips */

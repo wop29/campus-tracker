@@ -68,12 +68,12 @@ export default function JourneyPage() {
 
       <section aria-label="Do this next" className="mb-6">
         {current ? (
-          <Link href={current.href} className="group block rounded-3xl border-2 border-b-[6px] border-fun-green-dark bg-fun-green p-5 text-on-fun transition hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:p-6">
-            <p className="text-xs font-extrabold uppercase tracking-wide opacity-80">Do this next · Step {current.step} of {current.total}{current.unitTitle ? ` · ${current.unitTitle}` : ''}</p>
-            <p className="mt-1 text-2xl font-extrabold sm:text-3xl">{current.title}</p>
+          <Link href={current.href} className="group block rounded-3xl border-2 border-b-[6px] border-fun-green-dark bg-fun-green p-4 text-on-fun transition sm:flex sm:items-center sm:justify-between sm:gap-4 hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:p-6">
+            <div className="min-w-0"><p className="text-xs font-extrabold uppercase tracking-wide opacity-80">Do this next · Step {current.step} of {current.total}{current.unitTitle ? ` · ${current.unitTitle}` : ''}</p>
+            <p className="mt-1 text-xl font-extrabold sm:text-2xl">{current.title}</p>
             <p className="mt-1 text-sm font-bold opacity-90">{current.hint}</p>
-            {current.target > 1 && <p className="mt-1 text-xs font-bold">{current.current} of {current.target} so far</p>}
-            <span className="mt-4 inline-flex items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-yellow-dark bg-fun-yellow px-4 py-2 text-sm font-extrabold transition group-hover:-translate-y-0.5">{current.current > 0 ? 'Keep going' : 'Start'}<ArrowRight size={16} aria-hidden /></span>
+            {current.target > 1 && <p className="mt-1 text-xs font-bold">{current.current} of {current.target} so far</p>}</div>
+            <span className="mt-3 inline-flex shrink-0 sm:mt-0 items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-yellow-dark bg-fun-yellow px-4 py-2 text-sm font-extrabold transition group-hover:-translate-y-0.5">{current.current > 0 ? 'Keep going' : 'Start'}<ArrowRight size={16} aria-hidden /></span>
           </Link>
         ) : (
           <div className="rounded-3xl border-2 border-b-[6px] border-fun-purple-dark bg-fun-purple p-5 text-on-fun sm:p-6" role="status">

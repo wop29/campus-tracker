@@ -1,7 +1,7 @@
 'use client';
-import { useMemo, useState } from 'react';
+import { Fragment, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Copy, Plus, Trash2 } from 'lucide-react';
+import { ChevronDown, ChevronRight, Copy, Plus, Trash2 } from 'lucide-react';
 import { Badge, Button, EmptyState, ErrorBox, Input, Loading, Select } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -20,6 +20,7 @@ export function EssaysTab() {
   const [f, setF] = useState({ q: '', school: '', app: '', status: '' });
   // Essays follow the application list: refresh when you come back from another page or tab.
   useRefreshOnFocus(() => { reloadRefs(); void reload(); });
+  const [collapsed, setCollapsed] = useState<Set<string>>(new Set());
   const [creating, setCreating] = useState(false);
   const [dup, setDup] = useState<EssayRow | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
@@ -55,12 +56,31 @@ export function EssaysTab() {
         <div className="overflow-x-auto rounded-lg border bg-surface">
           <table className="w-full text-sm">
             <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="min-w-[220px] p-2">Essay</th><th className="min-w-[200px] p-2">School and program</th><th className="p-2">Status</th><th className="p-2">Words</th><th className="p-2">Deadline</th><th className="p-2 text-right">Actions</th></tr></thead>
-            <tbody>{rows.map((e) => {
+            <tbody>{rows.map((e, i) => {
               const w = countWords(e.draft); const st = wordLimitState(w, e.word_limit);
+              const group = schoolProgramText(e.school_id, e.application_id, schools, apps);
+              const first = i === 0 || schoolProgramText(rows[i - 1].school_id, rows[i - 1].application_id, schools, apps) !== group;
+              const inGroup = rows.filter((x) => schoolProgramText(x.school_id, x.application_id, schools, apps) === group);
+              const done = inGroup.filter((x) => x.status === 'approved' || x.status === 'submitted').length;
+              const shut = collapsed.has(group);
               return (
-                <tr key={e.id} className="border-b last:border-0">
+                <Fragment key={e.id}>
+                {first && (
+                  <tr className="border-b bg-bg">
+                    <td colSpan={7} className="p-0">
+                      <button type="button" aria-expanded={!shut} onClick={() => setCollapsed((c) => { const n = new Set(c); if (n.has(group)) n.delete(group); else n.add(group); return n; })}
+                        className="flex w-full items-center gap-2 p-2 text-left text-sm font-bold text-ink">
+                        {shut ? <ChevronRight size={14} /> : <ChevronDown size={14} />}
+                        <span className="min-w-0 flex-1">{group}</span>
+                        <span className="text-xs font-medium text-secondary">{inGroup.length} {inGroup.length === 1 ? 'essay' : 'essays'}, {done} done{inGroup[0].deadline ? `, due ${fmtDate(inGroup[0].deadline)}` : ''}</span>
+                      </button>
+                    </td>
+                  </tr>
+                )}
+                {!shut && (
+                <tr className="border-b last:border-0">
                   <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{e.duplicated_from && <span className="ml-1 text-xs text-secondary">(duplicate)</span>}</td>
-                  <td className="whitespace-normal break-words p-2">{schoolProgramText(e.school_id, e.application_id, schools, apps)}</td>
+                  <td className="whitespace-normal break-words p-2">{group}</td>
                   <td className="p-2"><Badge tone={e.status === 'approved' || e.status === 'submitted' ? 'success' : 'neutral'}>{ESSAY_STATUS_LABEL[e.status]}</Badge></td>
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>
                   <td className="p-2">{fmtDate(e.deadline)}</td>
@@ -69,6 +89,8 @@ export function EssaysTab() {
                     <Button size="sm" variant="ghost" disabled={busyId === e.id} aria-label={`Delete ${e.title}`} onClick={() => { if (window.confirm(`Delete "${e.title}"? It is hidden but its versions are kept.`)) void remove(e); }}><Trash2 size={12} /></Button>
                   </div></td>
                 </tr>
+                )}
+                </Fragment>
               );
             })}</tbody>
           </table>

@@ -1,5 +1,6 @@
 // Client-side data access for gamification. Everything is read through the Supabase browser client (RLS applies).
 // Nothing here writes XP: xp_events is written only by database triggers.
+import { readSettingsRow, invalidateSettingsRead } from './settings-read.ts';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { IN_PROGRESS, SUBMITTED_OR_LATER } from './constants.ts';
 import { parseGamificationSettings, type GamificationSettings, type QuestContext, type XpEvent } from './gamification.ts';
@@ -112,15 +113,16 @@ export async function fetchJourneyBundle(sb: SupabaseClient): Promise<{ journey:
 }
 
 export async function fetchGamificationSettings(sb: SupabaseClient): Promise<GamificationSettings> {
-  const { data, error } = await sb.from('applicant_profiles').select('settings').maybeSingle();
-  if (error) throw new Error(error.message);
-  return parseGamificationSettings((data as { settings?: unknown } | null)?.settings);
+  const { settings, error } = await readSettingsRow(sb);
+  if (error) throw new Error(error);
+  return parseGamificationSettings(settings);
 }
 
 export type GamificationPatch = { daily_goal_xp?: number; last_seen_xp?: number; last_seen_level?: number; last_seen_badges?: string[] };
 /** Atomic merge on the server (rpc update_gamification_settings): never clobbers other settings keys, creates the profile row if missing. */
 export async function saveGamificationSettings(sb: SupabaseClient, patch: GamificationPatch): Promise<GamificationSettings> {
   const { data, error } = await sb.rpc('update_gamification_settings', { p: patch });
+  invalidateSettingsRead();
   if (error) throw new Error(error.message);
   return parseGamificationSettings({ gamification: data });
 }
