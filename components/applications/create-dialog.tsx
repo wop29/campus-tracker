@@ -238,8 +238,6 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
             )
             : <Field label="Round" error={errs.round} hint="For example Round 1. Leave blank if the school has a single deadline."><Input value={f.round} onChange={(e) => set('round', e.target.value)} autoFocus={roundOther} /></Field>}
         <Field label="Priority (1 = highest)" error={errs.priority}><Select value={f.priority} onChange={(e) => set('priority', e.target.value)}>{[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>{n}</option>)}</Select></Field>
-        <Field label="Application fee" error={errs.application_fee}><Input inputMode="decimal" value={f.application_fee} onChange={(e) => set('application_fee', e.target.value)} placeholder="Leave blank if unknown" /></Field>
-        <Field label="Fee currency"><Select value={f.fee_currency} onChange={(e) => set('fee_currency', e.target.value)}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</Select></Field>
         {!editing && (
           <>
             <Field label="Submission deadline date" error={errs.deadline_date} hint="Optional. Creates the primary deadline."><Input type="date" value={f.deadline_date} onChange={(e) => set('deadline_date', e.target.value)} /></Field>
@@ -249,7 +247,14 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
             </div>
           </>
         )}
-        <Field label="Notes" error={errs.notes} className="sm:col-span-2"><Textarea value={f.notes} onChange={(e) => set('notes', e.target.value)} /></Field>
+        <details className="rounded-xl border-2 px-3 py-1 sm:col-span-2" open={!!(errs.application_fee || errs.notes || f.application_fee || f.notes)}>
+          <summary className="min-h-11 cursor-pointer py-2.5 text-sm font-bold text-ink">More details (fee and notes)</summary>
+          <div className="grid gap-3 pb-2 sm:grid-cols-2">
+          <Field label="Application fee" error={errs.application_fee}><Input inputMode="decimal" value={f.application_fee} onChange={(e) => set('application_fee', e.target.value)} placeholder="Leave blank if unknown" /></Field>
+          <Field label="Fee currency"><Select value={f.fee_currency} onChange={(e) => set('fee_currency', e.target.value)}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</Select></Field>
+          <Field label="Notes" error={errs.notes} className="sm:col-span-2"><Textarea value={f.notes} onChange={(e) => set('notes', e.target.value)} /></Field>
+          </div>
+        </details>
         <div className="flex justify-end gap-2 sm:col-span-2">
           <Button type="button" variant="secondary" onClick={onClose}>Cancel</Button>
           <Button type="submit" disabled={busy}>{busy ? 'Saving...' : editing ? 'Save changes' : 'Create application'}</Button>

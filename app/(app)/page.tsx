@@ -16,6 +16,7 @@ import { KpiCards } from '@/components/overview/kpi-cards';
 import { DeadlineTimeline } from '@/components/overview/deadline-timeline';
 import { NbaPanel } from '@/components/overview/nba-panel';
 import { NextStepCard } from '@/components/overview/next-step-card';
+import { ThisWeek } from '@/components/overview/this-week';
 import { OverviewStrip } from '@/components/gamification/overview-strip';
 import { useGamification } from '@/components/gamification/use-gamification';
 
@@ -65,6 +66,7 @@ export default function OverviewPage() {
     <div>
       <PageHeader title="To-do and deadlines" subtitle="What is due soon and what to do next. Your learning path is on Journey." />
       <OverviewStrip g={g} />
+      <ThisWeek data={data} now={now} />
       <KpiCards k={kpis} />
       <Section title="Do these next">
         {g.loading && !g.events.length ? <p className="text-sm text-secondary" role="status">Finding your next step...</p> : <NextStepCard step={step} total={g.journey.total} />}

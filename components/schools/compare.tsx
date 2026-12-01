@@ -10,11 +10,14 @@ import { cn, fmtDate } from '@/lib/utils';
 import { applicantMetrics, buildComparison, comparisonToCsv, MAX_COMPARE, MIN_COMPARE, type DataRow, type DeadlineInput } from '@/lib/schools';
 import type { EducationRow, GoalsRow, TestRow } from '@/lib/profile';
 import { currentUserId } from '@/components/profile/data';
+import { PROGRAM_COLS } from '@/lib/programs';
+import { extraRows } from '@/lib/compare-extra';
+import { myGmat, type MyGmat } from '@/lib/fit';
 import { SourceLink, type SchoolRow } from './shared';
 import { CatalogueNav } from './catalogue-nav';
 
 interface Saved { id: string; name: string; school_ids: string[]; created_at: string }
-interface Extra { data: DataRow[]; programs: { school_id: string; duration_months: number | null; format: string | null }[]; deadlines: DeadlineInput[]; goals: GoalsRow | null; tests: TestRow[]; education: EducationRow[] }
+interface Extra { catalogue: unknown; me: MyGmat | null; data: DataRow[]; programs: { school_id: string; duration_months: number | null; format: string | null }[]; deadlines: DeadlineInput[]; goals: GoalsRow | null; tests: TestRow[]; education: EducationRow[] }
 type AppRow = { school_id: string; round: string | null; deadlines: { due_at: string; name: string }[] };
 
 export function CompareView() {
@@ -29,18 +32,20 @@ export function CompareView() {
     setLoading(true);
     try {
       const sb = supabaseBrowser();
-      const [data, programs, apps, goals, tests, education] = await Promise.all([
+      const names = (schools.data ?? []).filter((x) => ids.includes(x.id)).flatMap((x) => [x.name, x.short_name].filter((n): n is string => !!n));
+      const [data, programs, apps, goals, tests, education, catalogue] = await Promise.all([
         must(sb.from('school_admissions_data').select('*').in('school_id', ids)) as Promise<DataRow[]>,
         must(sb.from('school_programs').select('school_id, duration_months, format').in('school_id', ids)) as Promise<Extra['programs']>,
         must(sb.from('applications').select('school_id, round, deadlines(due_at, name)').in('school_id', ids).is('deleted_at', null)) as Promise<AppRow[]>,
         must(sb.from('career_goals').select('*').maybeSingle()) as Promise<GoalsRow | null>,
         must(sb.from('test_scores').select('*').is('deleted_at', null)) as Promise<TestRow[]>,
         must(sb.from('education_records').select('*').is('deleted_at', null)) as Promise<EducationRow[]>,
+        must(sb.from('program_requirements').select(PROGRAM_COLS).in('school_name', names)) as Promise<unknown>,
       ]);
       const deadlines = apps.flatMap((a) => (a.deadlines ?? []).map((d) => ({ school_id: a.school_id, due_at: d.due_at, name: `${a.round ? `${a.round}, ` : ''}${d.name}` })));
-      setExtra({ data, programs, deadlines, goals, tests, education }); setLoadErr(null);
+      setExtra({ catalogue, me: myGmat(tests as never), data, programs, deadlines, goals, tests, education }); setLoadErr(null);
     } catch (e) { setLoadErr((e as Error).message); } finally { setLoading(false); }
-  }, []);
+  }, [schools.data]);
   useEffect(() => { void loadExtra(sel); }, [sel, loadExtra]);
 
   function toggle(id: string) {
@@ -49,7 +54,8 @@ export function CompareView() {
   const chosen = useMemo(() => sel.map((id) => schools.data?.find((s) => s.id === id)).filter(Boolean) as SchoolRow[], [sel, schools.data]);
   const rows = useMemo(() => {
     if (!extra || chosen.length < MIN_COMPARE) return null;
-    return buildComparison({ schools: chosen.map((s) => ({ id: s.id, name: s.name, country: s.country, location: s.location, program: extra.programs.find((p) => p.school_id === s.id) ?? null })), data: extra.data, goals: extra.goals, deadlines: extra.deadlines, applicant: applicantMetrics(extra.tests, extra.education) });
+    const base = buildComparison({ schools: chosen.map((s) => ({ id: s.id, name: s.name, country: s.country, location: s.location, program: extra.programs.find((p) => p.school_id === s.id) ?? null })), data: extra.data, goals: extra.goals, deadlines: extra.deadlines, applicant: applicantMetrics(extra.tests, extra.education) });
+    return [...base, ...extraRows(chosen, extra.catalogue, extra.me, 'IDR', new Date())];
   }, [extra, chosen]);
 
   async function save() {

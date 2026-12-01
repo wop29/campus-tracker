@@ -1,4 +1,7 @@
 'use client';
+import { visaFor } from '@/lib/visa';
+import { RecommendersPanel } from './recommenders-panel';
+import { documentsFor, startBy } from '@/lib/doc-readiness';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { Check, Pencil, Trash2 } from 'lucide-react';
@@ -9,7 +12,7 @@ import { Confetti } from '@/components/confetti';
 import { ArtImg } from '@/components/art';
 import { Mascot, type MascotPose } from '@/components/mascot';
 import { EMPTY_ART, reqIconFor, reqIconSrc } from '@/lib/art';
-import { cn } from '@/lib/utils';
+import { cn, fmtDate } from '@/lib/utils';
 import { isoToWall, stageForDecision, todayStr, wallToIso, type DecisionStatus, type Requirement } from '@/lib/applications';
 import {
   PHASES, PHASE_LABEL, RESULT_LABEL, ROUND_ITEM, SUBMIT_ITEM, bestProgramMatch, daysUntil, finishText, fmtDay, isDone, isInterviewStage, nextOpenRound, nextRoundText,
@@ -233,6 +236,8 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
             </div>
           : <div className={cn(panel, 'border-fun-green-dark p-5 text-[15px] font-bold text-ink')}>There is nothing on this checklist yet.</div>}
       {doneRows.length > 0 && <Group title={`Done · ${p.done.length}`}>{doneRows.map((r) => <Row key={r.id} r={r} v={v} busy={busy} onToggle={toggle} />)}</Group>}
+      <RecommendersPanel v={v} />
+      <DocsReady v={v} />
       <div className={cn(panel, 'flex flex-wrap items-center justify-between gap-4 px-5 py-4')}>
         <p className="text-[15px] text-secondary">{finishText(p)}</p>
         <Button className="min-h-12 px-6 text-base font-black" disabled={busy} onClick={() => (p.mandatoryOpen.length ? setConfirm(true) : void submit())}>I have submitted</Button>
@@ -247,6 +252,32 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
         </div>
       </Modal>
     </>
+  );
+}
+
+/* ------------------------------------------------------------------ documents to get ready */
+/** Documents most programs ask for with how long each takes and the date to start by, counted back from this application's deadline. */
+function DocsReady({ v }: { v: AppView }) {
+  const level = /bachelor|undergrad|\bB\.?(?:A|S|Sc|Eng|Com|Bus)\b|first[- ]year/i.test(v.row.program) ? 'undergrad' : 'grad';
+  const list = documentsFor(level, v.row.school?.country);
+  const due = v.due ? new Date(v.due.due_at) : null;
+  return (
+    <details className={cn(panel, 'px-5 py-3')}>
+      <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink">Documents to get ready</summary>
+      <p className="mb-2 text-sm text-secondary">A general guide. Your school&apos;s own list comes first.{due ? ' Start dates are counted back from your deadline.' : ''}</p>
+      <ul className="divide-y divide-line">
+        {list.map((d) => {
+          const start = due ? startBy(due, d.weeks) : null;
+          const late = start != null && start.getTime() < Date.now();
+          return (
+            <li key={d.id} className="py-2 text-sm">
+              <p className="font-bold text-ink">{d.name}</p>
+              <p className="text-xs text-secondary">About {d.weeks} {d.weeks === 1 ? 'week' : 'weeks'}.{start ? <> <span className={late ? 'font-bold text-danger' : 'font-bold'}>{late ? 'Start now.' : `Start by ${fmtDate(start.toISOString())}.`}</span></> : null} {d.note}</p>
+            </li>
+          );
+        })}
+      </ul>
+    </details>
   );
 }
 
@@ -390,11 +421,15 @@ function ResultCard({ v, reload, onAdmitted }: { v: AppView; reload: () => void;
   const { busy, record } = useOutcome(v, reload, onAdmitted);
   const s = v.row.stage;
   const copy = {
-    admitted: { title: 'You got in. Congratulations!', body: 'All that work paid off. Take a moment to enjoy it.', tone: 'border-fun-green-dark bg-fun-green/15' },
-    waitlisted: { title: 'You are on the waitlist', body: 'This is still open. Update it here when the school gets back to you.', tone: 'border-fun-yellow-dark bg-fun-yellow/20' },
-    rejected: { title: 'Not admitted this time', body: 'That is tough news, and it says nothing about your worth. Your other applications are still moving.', tone: 'border-line bg-surface' },
-    withdrawn: { title: 'You withdrew this application', body: 'It stays here for your records.', tone: 'border-line bg-surface' },
-  }[s as 'admitted' | 'waitlisted' | 'rejected' | 'withdrawn'] ?? { title: 'Result recorded', body: '', tone: 'border-line bg-surface' };
+    admitted: { title: 'You got in. Congratulations!', body: 'All that work paid off. Take a moment to enjoy it.', tone: 'border-fun-green-dark bg-fun-green/15',
+      next: ['Note the deposit deadline and any scholarship offer in the offers comparison.', 'Read the offer letter for conditions, such as final transcripts or a test score.', 'Start the visa and proof of funds early, since both take weeks.', 'Thank your recommenders and tell them the news.'] },
+    waitlisted: { title: 'You are on the waitlist', body: 'This is still open. Update it here when the school gets back to you.', tone: 'border-fun-yellow-dark bg-fun-yellow/20',
+      next: ['Confirm you still want a place. Most schools ask for a short reply.', 'Send a brief update if something new has happened, such as a promotion or a better test score.', 'Keep your other applications moving, and do not skip a deposit elsewhere.'] },
+    rejected: { title: 'Not admitted this time', body: 'That is tough news, and it says nothing about your worth. Your other applications are still moving.', tone: 'border-line bg-surface',
+      next: ['Ask the school whether it gives feedback. Some do, and it is worth one polite email.', 'Check whether a later round or next year makes sense, and what you would change.', 'Put your energy into the applications that are still open.'] },
+    withdrawn: { title: 'You withdrew this application', body: 'It stays here for your records.', tone: 'border-line bg-surface', next: [] as string[] },
+  }[s as 'admitted' | 'waitlisted' | 'rejected' | 'withdrawn'] ?? { title: 'Result recorded', body: '', tone: 'border-line bg-surface', next: [] as string[] };
+  const visa = s === 'admitted' ? visaFor(v.row.school?.country) : null;
   const pose = ({ admitted: 'admitted', waitlisted: 'waitlisted', rejected: 'not-admitted' } as Record<string, MascotPose>)[s];
   return (
     <section className={cn('flex flex-wrap items-center gap-5 rounded-2xl border-2 p-6', copy.tone)}>
@@ -402,6 +437,13 @@ function ResultCard({ v, reload, onAdmitted }: { v: AppView; reload: () => void;
       <div className="flex min-w-[240px] flex-1 flex-col gap-3">
       <h2 className="text-[22px] font-black leading-tight text-ink">{copy.title}</h2>
       {copy.body && <p className="text-[15px] text-secondary">{copy.body}</p>}
+      {copy.next.length > 0 && (
+        <div>
+          <p className="text-[13px] font-black uppercase tracking-wider text-secondary">What to do next</p>
+          <ul className="mt-1 list-disc space-y-1 pl-5 text-[15px] text-ink">{copy.next.map((t) => <li key={t}>{t}</li>)}</ul>
+          {visa?.link && <p className="mt-2 text-sm text-secondary">Visa basics for {visa.country}: <a href={visa.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{visa.linkLabel}</a></p>}
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2.5">
         {s === 'waitlisted' && <>
           <button type="button" disabled={busy} onClick={() => void record('admitted', 'Result saved')} className={outlineBtn}>Admitted</button>

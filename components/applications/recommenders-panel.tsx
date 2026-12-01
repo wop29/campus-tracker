@@ -1,0 +1,78 @@
+'use client';
+import { useState } from 'react';
+import { Plus, Trash2 } from 'lucide-react';
+import { Button, Input, Select } from '@/components/ui';
+import { useToast } from '@/components/toast';
+import { supabaseBrowser } from '@/lib/supabase/client';
+import { must, useQuery } from '@/lib/hooks';
+import { cn, fmtDate } from '@/lib/utils';
+import { recRisk, type RecStatus } from '@/lib/recommendations';
+import type { AppView } from './view-model';
+
+type Row = { id: string; status: RecStatus; deadline: string | null; last_contact_at: string | null; recommender: { id: string; name: string } | { id: string; name: string }[] | null };
+const SIMPLE: { value: RecStatus; label: string }[] = [
+  { value: 'not_contacted', label: 'Not asked yet' }, { value: 'contacted', label: 'Asked' }, { value: 'agreed', label: 'Agreed' }, { value: 'submitted', label: 'Letter sent' },
+];
+const ASK_WEEKS = 6;
+const today = () => new Date().toISOString().slice(0, 10);
+
+/** A small tracker for this application's recommendation letters: who, how far along, and when to ask by. */
+export function RecommendersPanel({ v }: { v: AppView }) {
+  const toast = useToast();
+  const q = useQuery<Row[]>((sb) => sb.from('recommendations').select('id,status,deadline,last_contact_at,recommender:recommenders(id,name)').eq('application_id', v.row.id).order('created_at'), [v.row.id]);
+  const [name, setName] = useState(''); const [busy, setBusy] = useState(false);
+  const due = v.due ? new Date(v.due.due_at) : null;
+  const rows = q.data ?? [];
+  const nameOf = (r: Row) => (Array.isArray(r.recommender) ? r.recommender[0]?.name : r.recommender?.name) ?? 'Recommender';
+  const open = rows.filter((r) => r.status !== 'submitted').length;
+
+  async function add() {
+    const n = name.trim(); if (!n || busy) return;
+    setBusy(true);
+    try {
+      const sb = supabaseBrowser();
+      const rec = (await must(sb.from('recommenders').insert({ name: n }).select('id'))) as { id: string }[];
+      await must(sb.from('recommendations').insert({ recommender_id: rec[0].id, application_id: v.row.id, deadline: due ? due.toISOString() : null }).select('id'));
+      setName(''); await q.reload();
+    } catch (e) { toast((e as Error).message, 'err'); } finally { setBusy(false); }
+  }
+  async function setStatus(r: Row, status: RecStatus) {
+    setBusy(true);
+    try {
+      await must(supabaseBrowser().from('recommendations').update({ status, last_contact_at: today(), submitted_at: status === 'submitted' ? new Date().toISOString() : null }).eq('id', r.id).select('id'));
+      await q.reload();
+    } catch (e) { toast((e as Error).message, 'err'); } finally { setBusy(false); }
+  }
+  async function remove(r: Row) {
+    setBusy(true);
+    try { await must(supabaseBrowser().from('recommendations').delete().eq('id', r.id).select('id')); await q.reload(); }
+    catch (e) { toast((e as Error).message, 'err'); } finally { setBusy(false); }
+  }
+
+  const askBy = due ? new Date(due.getTime() - ASK_WEEKS * 7 * 86_400_000) : null;
+  return (
+    <details className="rounded-2xl border-2 bg-surface px-5 py-3">
+      <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink">Recommenders{rows.length ? ` · ${rows.length - open} of ${rows.length} sent` : ''}</summary>
+      <p className="mb-2 text-sm text-secondary">Ask about {ASK_WEEKS} weeks before the deadline{askBy ? <>, so by <b>{fmtDate(askBy)}</b></> : ''}. Give them the deadline and a short brief about you.</p>
+      {q.error && <p className="text-sm text-danger">{q.error}</p>}
+      <ul className="divide-y divide-line">
+        {rows.map((r) => {
+          const risk = recRisk({ status: r.status, deadline: r.deadline });
+          return (
+            <li key={r.id} className="flex flex-wrap items-center gap-2 py-2">
+              <span className="min-w-0 flex-1 text-sm font-bold text-ink">{nameOf(r)}{risk === 'overdue' && <span className="ml-2 text-xs font-bold text-danger">Overdue</span>}{risk === 'at_risk' && <span className="ml-2 text-xs font-bold text-warning-ink">Due soon</span>}</span>
+              <Select aria-label={`Status for ${nameOf(r)}`} value={SIMPLE.some((s) => s.value === r.status) ? r.status : 'contacted'} disabled={busy} onChange={(e) => void setStatus(r, e.target.value as RecStatus)} className={cn('w-40')}>
+                {SIMPLE.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
+              </Select>
+              <Button size="sm" variant="ghost" aria-label={`Remove ${nameOf(r)}`} disabled={busy} onClick={() => void remove(r)}><Trash2 size={14} /></Button>
+            </li>
+          );
+        })}
+      </ul>
+      <form className="mt-2 flex gap-2" onSubmit={(e) => { e.preventDefault(); void add(); }}>
+        <Input aria-label="Recommender name" placeholder="Add a recommender, for example Pak Budi, my manager" value={name} onChange={(e) => setName(e.target.value)} maxLength={200} />
+        <Button type="submit" disabled={busy || !name.trim()}><Plus size={14} /> Add</Button>
+      </form>
+    </details>
+  );
+}

@@ -71,7 +71,7 @@ export function fieldsFromOnboarding(settings: unknown): FieldKey[] {
 export type Money = { amount: number; currency: string; basis: string | null; year: string | null };
 export type CatalogueProgram = {
   program: Program; level: Level; school: string; fullName: string | null; country: string | null; city: string | null;
-  tuition: Money | null; lpdpOnList: boolean; noVisa: boolean; fields: FieldKey[]; ranking: number | null;
+  tuition: Money | null; living: Money | null; lpdpOnList: boolean; noVisa: boolean; fields: FieldKey[]; ranking: number | null;
 };
 export type University = { name: string; fullName: string | null; country: string | null; city: string | null; ranking: number | null; programs: CatalogueProgram[] };
 
@@ -90,9 +90,9 @@ export function isUndergradRow(row: ProgramRow): boolean {
   return t === 'undergrad' || t === 'undergraduate' || t === 'bachelor' || t === 'bachelors';
 }
 
-function tuitionOf(cost: unknown): Money | null {
-  if (!isObj(cost) || !isObj(cost.tuition)) return null;
-  const t = cost.tuition;
+function moneyOf(cost: unknown, key: 'tuition' | 'living'): Money | null {
+  if (!isObj(cost) || !isObj(cost[key])) return null;
+  const t = cost[key] as Record<string, unknown>;
   const amount = num(t.amount);
   const currency = text(t.currency, 8)?.toUpperCase() ?? null;
   if (amount == null || amount <= 0 || !currency || !/^[A-Z]{3}$/.test(currency)) return null;
@@ -110,7 +110,7 @@ export function toCatalogueProgram(row: ProgramRow): CatalogueProgram | null {
   return {
     program, level, school: program.school, fullName: text(d.full_name),
     country: text(d.country, 80) ?? place?.country ?? null, city: text(d.city, 80) ?? place?.city ?? null,
-    tuition: tuitionOf(d.cost), lpdpOnList: isObj(d.lpdp) && d.lpdp.on_list === true, noVisa: noStudentVisa(program.notes),
+    tuition: moneyOf(d.cost, 'tuition'), living: moneyOf(d.cost, 'living'), lpdpOnList: isObj(d.lpdp) && d.lpdp.on_list === true, noVisa: noStudentVisa(program.notes),
     fields: fieldsFor(program.program_name), ranking: ranking != null && ranking > 0 ? ranking : null,
   };
 }

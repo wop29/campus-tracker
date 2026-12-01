@@ -8,6 +8,10 @@ import { supabaseBrowser } from '@/lib/supabase/client';
 import { loadSettings } from '@/components/onboarding/data';
 import { parseOnboarding, type Onboarding } from '@/lib/onboarding';
 import { DEGREE_LABEL, PROGRAM_COLS } from '@/lib/programs';
+import { COST_CURRENCIES, costLine, costOf } from '@/lib/cost';
+import { parseSettings } from '@/lib/settings';
+import { fitFor, myGmat, type MyGmat } from '@/lib/fit';
+import { visaFor, VISA_REVIEWED } from '@/lib/visa';
 import {
   FIELDS, buildCatalogue, catalogueCountries, chipsFor, countriesFromDestinations, fieldsFromOnboarding, filterCatalogue, schoolKey, SORT_LABEL, sortUniversities, tidyIntake,
   type CatalogueProgram, type SortBy, type ExistingSchool, type FieldKey, type Level, type University,
@@ -18,7 +22,7 @@ import { CatalogueAddModal } from './catalogue-add';
 import { SchoolFormModal } from './school-form';
 
 const PAGE = 24;
-type Loaded = { unis: University[]; ob: Onboarding; fields: FieldKey[]; mine: ExistingSchool[]; started: Set<string> };
+type Loaded = { me: MyGmat | null; unis: University[]; ob: Onboarding; fields: FieldKey[]; mine: ExistingSchool[]; started: Set<string> };
 
 /** A toggle chip (real button with aria-pressed) for the country and field filters. */
 function Toggle({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
@@ -36,25 +40,27 @@ export function CatalogueView() {
   const [track, setTrack] = useState<Level>('grad'); const [countries, setCountries] = useState<string[]>([]); const [fields, setFields] = useState<FieldKey[]>([]);
   const [q, setQ] = useState(''); const [limit, setLimit] = useState(PAGE); const [sel, setSel] = useState<Set<string>>(new Set());
   const [sortBy, setSortBy] = useState<SortBy>('name');
+  const [home, setHome] = useState('IDR');
   const [confirming, setConfirming] = useState(false); const [adding, setAdding] = useState(false);
 
   const load = useCallback(async (first: boolean) => {
     try {
       const sb = supabaseBrowser();
-      const [settings, rows, mine, apps] = await Promise.all([
+      const [settings, rows, mine, apps, tests] = await Promise.all([
         loadSettings(sb),
         sb.from('program_requirements').select(PROGRAM_COLS).order('school_name'),
         sb.from('schools').select('id, name, deleted_at'),
         sb.from('applications').select('program_requirement_id').is('deleted_at', null).not('program_requirement_id', 'is', null),
+        sb.from('test_scores').select('test_type, exam_version, overall, status').is('deleted_at', null),
       ]);
       for (const r of [rows, mine, apps]) if (r.error) throw new Error(r.error.message);
       const ob = parseOnboarding(settings);
       const loaded: Loaded = {
-        unis: buildCatalogue(rows.data), ob, fields: fieldsFromOnboarding(settings), mine: (mine.data ?? []) as ExistingSchool[],
+        me: tests.error ? null : myGmat((tests.data ?? []) as never), unis: buildCatalogue(rows.data), ob, fields: fieldsFromOnboarding(settings), mine: (mine.data ?? []) as ExistingSchool[],
         started: new Set(((apps.data ?? []) as { program_requirement_id: string }[]).map((a) => a.program_requirement_id)),
       };
       setSt(loaded); setError(null);
-      if (first) { setTrack(ob.track); setCountries(countriesFromDestinations(ob.destinations)); setFields(loaded.fields); }
+      if (first) { const bc = (settings as Record<string, unknown> | null)?.base_currency; if (typeof bc === 'string') setHome(parseSettings({ base_currency: bc }).baseCurrency); setTrack(ob.track); setCountries(countriesFromDestinations(ob.destinations)); setFields(loaded.fields); }
     } catch (e) { setError(e instanceof Error ? e.message : String(e)); }
   }, []);
   useEffect(() => { void load(true); }, [load]);
@@ -118,6 +124,11 @@ export function CatalogueView() {
         <>
           <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm text-secondary" role="status">{filtered.length} {filtered.length === 1 ? 'university' : 'universities'} match. Tick the programs you like, then add them to your list in one go.</p>
+            <label className="flex items-center gap-2 text-sm font-bold text-secondary">Show costs in
+              <select value={home} onChange={(e) => setHome(e.target.value)} aria-label="Currency for cost estimates" className="min-h-11 rounded-lg border-2 border-line bg-surface px-2 text-sm font-bold text-ink">
+                {[...new Set([home, ...COST_CURRENCIES])].map((c) => <option key={c} value={c}>{c}</option>)}
+              </select>
+            </label>
             <label className="flex items-center gap-2 text-sm font-bold text-secondary">Sort by
               <select value={sortBy} onChange={(e) => setSortBy(e.target.value as SortBy)} aria-label="Sort universities" className="min-h-11 rounded-lg border-2 border-line bg-surface px-2 text-sm font-bold text-ink">
                 {(Object.keys(SORT_LABEL) as SortBy[]).map((k) => <option key={k} value={k}>{SORT_LABEL[k]}</option>)}
@@ -142,6 +153,13 @@ export function CatalogueView() {
                       </div>
                       {listed && <Link href={`/schools/${listed}`} className="inline-flex min-h-11 shrink-0 items-center text-xs font-bold text-accent hover:underline">On your list</Link>}
                     </div>
+                    {(() => { const v = visaFor(u.country); return v ? (
+                      <details className="rounded-xl border-2 bg-bg/60 px-2 py-1 text-xs text-secondary">
+                        <summary className="min-h-9 cursor-pointer py-1.5 font-bold text-ink">Visa and working after study</summary>
+                        <p className="mt-1"><b>Visa:</b> {v.visa}</p>
+                        <p className="mt-1"><b>After study:</b> {v.work}</p>
+                        <p className="mt-1">Rules change. Last reviewed {VISA_REVIEWED}.{v.link && <> <a href={v.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{v.linkLabel}</a></>}</p>
+                      </details>) : null; })()}
                     <ul className="space-y-2">
                       {u.programs.map((p) => {
                         const id = p.program.id; const chips = chipsFor(p, today);
@@ -157,7 +175,8 @@ export function CatalogueView() {
                                 </span>
                               </span>
                             </label>
-                            {chips.length > 0 && <div className="mt-2 flex flex-wrap gap-1.5">{chips.map((c) => <Pill key={c.key} tone={c.tone}>{c.text}</Pill>)}</div>}
+                            {(() => { const line = costLine(costOf(p.tuition, p.living, p.program.duration), home); return line ? <p className="mt-2 text-xs text-secondary">{line}. Estimate: rates are rough and living costs are the school&apos;s own figure.</p> : null; })()}
+                            {chips.length > 0 && <div className="mt-2 flex flex-wrap gap-1.5">{(() => { const f = fitFor(st.me, p.program.class_profile); return f ? <span title={`${f.basis}. A rough guide from the class profile, not a prediction.`}><Pill tone={f.tag === 'reach' ? 'orange' : f.tag === 'safe' ? 'green' : 'blue'}>{f.text}</Pill></span> : null; })()}{chips.map((c) => <Pill key={c.key} tone={c.tone}>{c.text}</Pill>)}</div>}
                             {p.noVisa && <p className="mt-2 flex items-start gap-1.5 text-xs font-bold text-warning-ink"><AlertTriangle size={14} className="mt-px shrink-0" aria-hidden /> No student visa: this program does not sponsor a student visa, so check before you apply from Indonesia.</p>}
                             {p.program.program_url && <a href={p.program.program_url} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-11 items-center gap-1 text-xs font-bold text-accent hover:underline">Official page <ExternalLink size={11} aria-hidden /><span className="sr-only">(opens in a new tab)</span></a>}
                           </li>
