@@ -444,6 +444,33 @@ await test('032: cut-off essay titles are rebuilt from the saved prompt, others 
   ok((await t(c)) === 'My own title', 'c changed');
 });
 
+await test('033: HBS essays added to linked applications once, titles and checklist names repaired', async () => {
+  const hbsProg = (await db.query(`select id from public.program_requirements where school_name='Harvard Business School' and program_name='MBA (Class of 2029)'`)).rows[0].id;
+  const sch = (await as(A, `insert into public.schools(name) values ('Harvard Business School') returning id`)).rows[0].id;
+  const app = (await as(A, `insert into public.applications(school_id, round, program_requirement_id) values ($1,'Round 2',$2) returning id`, [sch, hbsProg])).rows[0].id;
+  await as(A, `delete from public.application_requirements where application_id=$1`, [app]); // like a program checklist, which replaces the starter one
+  await as(A, `insert into public.application_requirements(application_id,name,category,sort_order) values ($1,'GMAT/GRE','tests',1),($1,'English proficiency','tests',2),($1,'Resume','other',3)`, [app]);
+  const ms = (await as(A, `insert into public.essays(title,prompt) values ('Essay 3: How will you enhance the MSx community?', 'How will you enhance the MSx community? (joint MBA/MSx applicants only)\n\nLimit: 350 words') returning id`)).rows[0].id;
+  const cut = (await as(A, `insert into public.essays(title,prompt) values ('Essay 2: Essay 1: career goals over the next...', 'Essay 1: career goals over the next three to five years.\n\nLimit: 500 words') returning id`)).rows[0].id;
+  const appB = (await as(A, `insert into public.applications(school_id, round) values ($1,'Round 1') returning id`, [sch])).rows[0].id;
+  await as(A, `insert into public.application_requirements(application_id,name,category,essay_id) values ($1,'Essay 2: Essay 1: career goals over the next...','essays',$2)`, [appB, cut]);
+  const sql = readFileSync(new URL('../supabase/migrations/033_hbs_essays_and_titles.sql', import.meta.url), 'utf8');
+  await db.exec(sql); await db.exec(sql); // twice: must not duplicate
+  const reqs = (await db.query(`select name, category, sort_order, essay_id, mandatory from public.application_requirements where application_id=$1 order by sort_order`, [app])).rows;
+  const es = reqs.filter((r) => r.category === 'essays');
+  ok(es.length === 4, 'essay items: ' + es.length + ' ' + JSON.stringify(reqs.map((r) => [r.name, r.category])));
+  ok(es.every((r) => r.essay_id) && es[0].name.startsWith('Essay 1: Business-minded'), 'names: ' + es.map((r) => r.name).join(' / '));
+  ok(reqs.map((r) => r.name).join('|').startsWith('GMAT/GRE|English proficiency|Essay 1') && reqs[reqs.length - 1].name === 'Resume', 'order: ' + reqs.map((r) => r.name).join('|'));
+  const words = (await db.query(`select word_limit, user_id, deadline from public.essays where application_id=$1 order by title`, [app])).rows;
+  ok(words.length === 4 && words.every((w) => w.user_id === A), 'essays owned by the student');
+  ok(words.map((w) => w.word_limit).join(',') === '300,250,250,', 'limits: ' + words.map((w) => w.word_limit).join(','));
+  const t = async (id) => (await db.query(`select title from public.essays where id=$1`, [id])).rows[0].title;
+  ok((await t(ms)) === 'Essay 3: How will you enhance the MSx community? (joint MBA/MSx applicants only)', 'msx: ' + (await t(ms)));
+  ok((await t(cut)) === 'Essay 2: career goals over the next three to five years.', 'cut: ' + (await t(cut)));
+  const rn = (await db.query(`select name from public.application_requirements where essay_id=$1`, [cut])).rows[0].name;
+  ok(rn === 'Essay 2: career goals over the next three to five years.', 'req name: ' + rn);
+});
+
 console.table(results.map(([n, s, e]) => ({ test: n, result: s, detail: e || '' })));
 const failed = results.filter((r) => r[1] === 'FAIL').length;
 console.log(`${results.length - failed}/${results.length} passed`);

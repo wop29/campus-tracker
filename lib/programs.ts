@@ -375,7 +375,11 @@ export function essayTitle(index: number, prompt: string): string {
   // Prompts that carry their own numbering ("Essay 2: ...") or a label we add back ("Optional essay: ...") would double up.
   t = t.replace(/^(?:essay\s*\d+\s*[:.)-]\s*)+/i, '');
   const sentence = t.match(/^.+?[.?!](?=\s|$)/);
-  if (sentence && sentence[0].length >= 12) t = sentence[0];
+  if (sentence && sentence[0].length >= 12) {
+    // Keep a short note in brackets right after the sentence, such as "(joint MBA/MSx applicants only)", so the title says who it is for.
+    const note = t.slice(sentence[0].length).trim().match(/^\((?!essay\b)[^()]{1,60}\)/i);
+    t = note ? `${sentence[0]} ${note[0]}` : sentence[0];
+  }
   t = t.replace(/[\s,;:-]+$/, '');
   if (t.length > 140) t = `${t.slice(0, 140).replace(/\s+\S*$/, '').replace(/[\s,.;:!?-]+$/, '')}...`;
   return `Essay ${index}: ${t}`;

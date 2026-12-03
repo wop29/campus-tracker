@@ -146,6 +146,9 @@ test('requirementRows add the form and submission items the app relies on, essay
 test('small parsers', () => {
   assert.equal(essayTitle(3, 'Tell us about the pivotal experiences and decisions that brought you here.'), 'Essay 3: Tell us about the pivotal experiences and decisions that brought you here.');
   assert.equal(essayTitle(4, 'Essay 3: why Columbia Business School is right for you. Be specific.'), 'Essay 4: why Columbia Business School is right for you.');
+  assert.equal(essayTitle(3, 'How will you enhance the MSx community? (joint MBA/MSx applicants only)'), 'Essay 3: How will you enhance the MSx community? (joint MBA/MSx applicants only)');
+  assert.equal(essayTitle(2, 'Create a table of contents for your life story. (Essay 2; slides/media/portfolio alternatives allowed, multimedia under 3 minutes, files up to 25 MB)'), 'Essay 2: Create a table of contents for your life story.');
+  assert.equal(essayTitle(1, 'How do you intend to make a meaningful impact on the Johnson community? (Essay 1: Impact)'), 'Essay 1: How do you intend to make a meaningful impact on the Johnson community?');
   assert.ok(essayTitle(1, 'word '.repeat(60)).endsWith('...') && essayTitle(1, 'word '.repeat(60)).length < 160);
   assert.equal(parseWordLimit('up to 1,000 words'), 1000); assert.equal(parseWordLimit('500-word essay'), 500); assert.equal(parseWordLimit('300 characters'), null);
   assert.equal(parseWordLimit('one page'), null); assert.equal(parseWordLimit(null), null);
