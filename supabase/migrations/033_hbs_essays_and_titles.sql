@@ -80,3 +80,9 @@ update public.application_requirements r
 set name = left(e.title, 200)
 from public.essays e
 where r.essay_id = e.id and r.category = 'essays' and r.name ~ '^Essay\s+\d+: ' and r.name <> left(e.title, 200);
+
+-- 5) HBS essay 3 opens with a scene-setting sentence, so the generated title missed the question. Give it a clear one.
+update public.essays set title = 'Essay 3: Growth-oriented: an example of your curiosity and how it influenced your growth'
+where title = 'Essay 3: Growth-oriented: Curiosity can be seen in many ways.';
+update public.application_requirements set name = 'Essay 3: Growth-oriented: an example of your curiosity and how it influenced your growth'
+where name = 'Essay 3: Growth-oriented: Curiosity can be seen in many ways.';
