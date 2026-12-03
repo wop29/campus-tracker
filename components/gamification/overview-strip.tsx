@@ -1,6 +1,6 @@
 'use client';
+import { PokeMochi } from '@/components/mochi';
 import { Flame } from 'lucide-react';
-import { Mascot } from '@/components/mascot';
 import { Confetti } from '@/components/confetti';
 import type { GamificationState } from './use-gamification';
 import { QuestsCard } from './quests-card';
@@ -17,7 +17,7 @@ export function OverviewStrip({ g }: { g: GamificationState }) {
   return (
     <section aria-label="Today's quests and streak" className="mb-5 flex flex-wrap items-center gap-4 rounded-2xl border bg-surface p-4">
       <Confetti fire={g.fire} intense={g.celebration?.intensity === 'big'} />
-      <Mascot pose={g.celebration ? 'cheer' : g.streak.atRisk ? 'thinking' : empty ? 'wave' : 'happy'} size={64} priority />
+      <PokeMochi pose={g.celebration ? 'cheer' : g.streak.atRisk ? 'thinking' : empty ? 'wave' : 'happy'} size={64} side="below" />
       <div className="min-w-[180px] flex-1">
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-extrabold">
           <span className="inline-flex items-center gap-1"><Flame size={16} className={g.streak.current ? 'text-fun-orange-dark' : 'text-secondary'} aria-hidden />{g.streak.current} day streak</span>

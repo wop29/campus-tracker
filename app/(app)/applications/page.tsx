@@ -94,7 +94,7 @@ function ApplicationsPage() {
   if (!views.length) {
     return (
       <div>
-        <EmptyState art="no-applications" title="No applications yet" hint="Find a university you like, then add it here. We will build the checklist for you."
+        <EmptyState art="no-applications" title="A blank page. Exciting!" hint="Pick one university you like and I will build its whole checklist for you. One school is plenty to start."
           action={<Link href="/schools" className={findLink}>Find universities</Link>} />
         {dialogEl}{deleteEls}
       </div>

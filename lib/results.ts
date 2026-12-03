@@ -156,6 +156,29 @@ export function shortDetail(r: CheckReq, essay?: EssayLite | null): string {
   if (!first) return '';
   return first.length > 140 ? `${first.slice(0, 137).replace(/[\s,.;:]+\S*$/, '')}...` : first;
 }
+/**
+ * Everything we know about a checklist item, for the "Show details" view: the full notes split into readable points
+ * (on semicolons outside brackets) and the official source link. `more` is true when the short line left something out.
+ */
+export function fullDetail(r: CheckReq): { points: string[]; source: string | null; more: boolean } {
+  const lines = (r.notes ?? '').split('\n').map((l) => l.trim()).filter(Boolean);
+  const src = lines.find((l) => /^source:/i.test(l))?.replace(/^source:\s*/i, '') ?? null;
+  const source = src && /^https?:\/\//i.test(src) ? src : null;
+  const points: string[] = [];
+  for (const line of lines.filter((l) => !/^source:/i.test(l))) {
+    let depth = 0, cur = '';
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (ch === '(' || ch === '[') depth++;
+      else if (ch === ')' || ch === ']') depth = Math.max(0, depth - 1);
+      if (ch === ';' && depth === 0) { if (cur.trim()) points.push(cur.trim()); cur = ''; } else cur += ch;
+    }
+    if (cur.trim()) points.push(cur.trim());
+  }
+  const tidy = points.map((t) => t.charAt(0).toUpperCase() + t.slice(1));
+  const first = lines.find((l) => !/^source:/i.test(l)) ?? '';
+  return { points: tidy, source, more: r.status !== 'waived' && (first.length > 140 || tidy.length > 1 || lines.filter((l) => !/^source:/i.test(l)).length > 1 || !!source) };
+}
 export type ReqAction = { kind: 'link'; label: string; href: string } | { kind: 'done'; label: string };
 /** The one button on a "still to do" row. */
 export function reqAction(r: CheckReq, essay?: EssayLite | null): ReqAction {

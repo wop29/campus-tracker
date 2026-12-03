@@ -46,7 +46,7 @@ export function PortfolioList({ portfolioOnly }: { portfolioOnly: boolean }) {
       <PageHeader title="My list" subtitle="The universities you picked. Mark your dream and target schools and set priorities." actions={<Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
       <CatalogueNav active="mine" />
       {schools.loading && !schools.data ? <Loading /> : schools.error ? <ErrorBox message={schools.error} onRetry={() => void schools.reload()} /> : total === 0 ? (
-        <EmptyState pose="search" title="Your list is empty" hint="Pick universities we have already researched, or add one you like yourself." action={<div className="flex flex-wrap justify-center gap-2"><Link href="/schools?view=find" className="btn-3d inline-flex min-h-11 items-center rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-bold text-on-fun">Find universities</Link><Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11">Add a university yourself</Button></div>} />
+        <EmptyState pose="search" title="Your list is empty. Dream a little." hint="Pick from the universities we have already researched, or add one you have your eye on." action={<div className="flex flex-wrap justify-center gap-2"><Link href="/schools?view=find" className="btn-3d inline-flex min-h-11 items-center rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-bold text-on-fun">Find universities</Link><Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11">Add a university yourself</Button></div>} />
       ) : (
         <>
           <Card className="mb-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-6">

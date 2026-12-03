@@ -1,8 +1,8 @@
 'use client';
+import { MochiSays, PokeMochi } from '@/components/mochi';
 import Link from 'next/link';
 import { ArrowRight, Flame, PartyPopper, Zap } from 'lucide-react';
 import { Card, ErrorBox, Loading } from '@/components/ui';
-import { Mascot } from '@/components/mascot';
 import { Confetti } from '@/components/confetti';
 import { useGamification } from '@/components/gamification/use-gamification';
 import { JourneyPath } from '@/components/gamification/journey-path';
@@ -41,7 +41,7 @@ export default function JourneyPage() {
       <Confetti fire={g.fire} intense={g.celebration?.intensity === 'big'} />
       <header className="mb-6 rounded-3xl border bg-surface p-4 sm:p-5">
         <div className="flex flex-wrap items-center gap-4">
-          <Mascot pose={headerPose} size={88} priority />
+          <PokeMochi pose={headerPose} size={88} side="below" />
           <div className="min-w-[200px] flex-1">
             <h1 className="text-2xl font-extrabold">Your journey</h1>
             <p className="text-sm text-secondary">
@@ -86,6 +86,8 @@ export default function JourneyPage() {
         </div>
         <p className="mt-1 text-xs font-bold text-secondary">{journey.doneCount} of {journey.total} steps done ({journey.overallPct}%){journey.skipped ? `. ${journey.skipped} early step${journey.skipped > 1 ? 's' : ''} skipped, optional.` : ''}</p>
       </section>
+
+      <MochiSays className="mb-6" />
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <section aria-label="Your path">

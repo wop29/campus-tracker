@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   phaseOf, isInterviewStage, isoDay, daysUntil, dueLabel, resultLabel, fmtDay, parseDecisionDates, pickRound, expectedResult, checklistProgress, readyText,
-  todoStatus, shortDetail, reqAction, sortForList, type CheckReq,
+  todoStatus, shortDetail, fullDetail, reqAction, sortForList, type CheckReq,
 } from '../lib/results.ts';
 import { STAGES } from '../lib/constants.ts';
 import { submissionDeadline, type Deadline } from '../lib/applications.ts';
@@ -246,4 +246,14 @@ test('older application matched to a researched program', () => {
   assert.equal(bestProgramMatch('Full-time MBA', progs)?.id, '1');
   assert.equal(bestProgramMatch('duke mms', progs)?.id, '3');
   assert.equal(bestProgramMatch('PhD', progs), null);
+});
+
+test('full detail keeps everything, splits on semicolons outside brackets, and pulls out the source', () => {
+  const r = { name: 'GMAT/GRE', category: 'tests', status: 'not_started', essay_id: null, notes: 'GMAT, GRE or Executive Assessment (also LSAT; MCAT); required unless waiver granted case by case (request deadline Apr 1, 2027; needs a written case); scores valid five years\nSource: https://school.edu/tests' } as never;
+  const d = fullDetail(r);
+  assert.deepEqual(d.points, ['GMAT, GRE or Executive Assessment (also LSAT; MCAT)', 'Required unless waiver granted case by case (request deadline Apr 1, 2027; needs a written case)', 'Scores valid five years']);
+  assert.equal(d.source, 'https://school.edu/tests'); assert.equal(d.more, true);
+  const plain = fullDetail({ name: 'Resume', category: 'documents', status: 'not_started', essay_id: null, notes: 'One page.' } as never);
+  assert.deepEqual(plain.points, ['One page.']); assert.equal(plain.more, false);
+  assert.equal(fullDetail({ name: 'X', category: 'documents', status: 'not_started', essay_id: null, notes: 'Source: javascript:alert(1)' } as never).source, null);
 });

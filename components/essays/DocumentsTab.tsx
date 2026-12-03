@@ -49,7 +49,7 @@ export function DocumentsTab() {
         <Button className="ml-auto" onClick={() => setUpload(true)}><Upload size={14} /> Upload document</Button>
       </div>
       {docs.loading || vers.loading ? <Loading /> : docs.error ? <ErrorBox message={docs.error} onRetry={reload} /> : vers.error ? <ErrorBox message={vers.error} onRetry={reload} /> : !docs.data?.length ? (
-        <EmptyState title="No documents yet" hint="Upload PDF, DOCX, XLSX, PPTX, JPG or PNG files up to 25 MB. Each upload is stored privately and versioned." action={<Button onClick={() => setUpload(true)}>Upload a document</Button>} />
+        <EmptyState title="Nothing in the folder yet" hint="Keep your CV, transcripts and certificates here so they stop hiding in your downloads. PDF, DOCX, XLSX, PPTX, JPG or PNG, up to 25 MB, stored privately." action={<Button onClick={() => setUpload(true)}>Upload a document</Button>} />
       ) : !rows.length ? <EmptyState title="No documents match these filters" /> : (
         <div className="overflow-x-auto rounded-lg border bg-surface">
           <table className="w-full text-sm">

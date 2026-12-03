@@ -54,7 +54,7 @@ export default function NotificationsPage() {
         <Field label="Show" className="w-44"><Select value={status} onChange={(e) => setStatus(e.target.value as 'all' | 'unread')}><option value="all">All</option><option value="unread">Unread only ({unread})</option></Select></Field>
       </div>
       {q.loading ? <Loading /> : q.error ? <ErrorBox message={q.error} onRetry={() => void q.reload()} /> : all.length === 0 ? (
-        <EmptyState title="No notifications yet" hint="Reminders appear here when deadlines, tasks or interviews need attention. They are generated when you open the Overview." action={<Link href="/" className="text-sm text-accent underline">Go to Overview</Link>} />
+        <EmptyState title="All quiet. Enjoy it." hint="Reminders show up here when a deadline, task or interview needs you. They refresh when you open To-do and deadlines." action={<Link href="/" className="text-sm text-accent underline">Go to To-do and deadlines</Link>} />
       ) : list.length === 0 ? <EmptyState title="Nothing matches these filters" /> : (
         <div className="space-y-5">
           {grouped.map(([cat, items]) => (

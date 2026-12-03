@@ -34,7 +34,7 @@ export function DeadlineTimeline({ rows, now, onChanged, totalDeadlines }: { row
     setSaving(false);
   };
 
-  if (!rows.length) return <EmptyState title={totalDeadlines ? 'No deadlines in the next 30 days' : 'No deadlines yet'} hint={totalDeadlines ? 'Deadlines for unsubmitted applications appear here when they are within 30 days.' : 'Add deadlines to your applications to track them here.'} action={<Link href="/applications" className="text-sm text-accent underline">Open Applications</Link>} />;
+  if (!rows.length) return <EmptyState title={totalDeadlines ? 'No deadlines in the next 30 days. Breathe.' : 'No deadlines yet'} hint={totalDeadlines ? 'Deadlines for unsubmitted applications appear here when they are within 30 days.' : 'Add deadlines to your applications to track them here.'} action={<Link href="/applications" className="text-sm text-accent underline">Open Applications</Link>} />;
   return (
     <Card className="overflow-x-auto p-0">
       <table className="w-full min-w-[56rem] text-left text-sm">

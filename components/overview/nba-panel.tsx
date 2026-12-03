@@ -36,7 +36,7 @@ export function NbaPanel({ recs, schools, now, onChanged, error, note = true, em
     <div>
       {note && <p className="mb-2 text-xs text-secondary">Picked from your own lists by simple rules. Times are rough estimates.</p>}
       {error && <p className="mb-2 text-xs text-danger" role="alert">Could not refresh recommendations: {error}</p>}
-      {visible.length === 0 ? (emptyHint ? <p className="text-sm text-secondary">{emptyHint}</p> : <EmptyState title="Nothing else right now" hint="This updates each time you open the Overview." />) : (
+      {visible.length === 0 ? (emptyHint ? <p className="text-sm text-secondary">{emptyHint}</p> : <EmptyState title="Nothing else right now. Go stretch." hint="This list refreshes each time you open this page." />) : (
         <ul className="space-y-2">
           {visible.map((r) => {
             const expanded = open === r.id, disabled = busy === r.id;

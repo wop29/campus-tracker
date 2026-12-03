@@ -1,4 +1,6 @@
 'use client';
+import { PokeMochi } from '@/components/mochi';
+import { progressLine, tickCheer } from '@/lib/pep';
 import { visaFor } from '@/lib/visa';
 import { RecommendersPanel } from './recommenders-panel';
 import { documentsFor, startBy } from '@/lib/doc-readiness';
@@ -16,7 +18,7 @@ import { cn, fmtDate } from '@/lib/utils';
 import { isoToWall, stageForDecision, todayStr, wallToIso, type DecisionStatus, type Requirement } from '@/lib/applications';
 import {
   PHASES, PHASE_LABEL, RESULT_LABEL, ROUND_ITEM, SUBMIT_ITEM, bestProgramMatch, daysUntil, finishText, fmtDay, isDone, isInterviewStage, nextOpenRound, nextRoundText,
-  readyText, reqAction, resultNote, shortDetail, todoStatus, type Phase, type RoundStatus,
+  readyText, reqAction, resultNote, shortDetail, fullDetail, todoStatus, type Phase, type RoundStatus,
 } from '@/lib/results';
 import { PROGRAM_COLS, parsePrograms, type Program } from '@/lib/programs';
 import { useToast } from '@/components/toast';
@@ -134,10 +136,13 @@ function DeadlineDialog({ v, open, onClose, onSaved }: { v: AppView; open: boole
 
 /* ------------------------------------------------------------------ checklist rows */
 function Tick({ checked, label, disabled, onChange }: { checked: boolean; label: string; disabled?: boolean; onChange: (next: boolean) => void }) {
+  // The button is 44px so it is easy to tap; the visible box inside stays small and pops when ticked.
   return (
     <button type="button" role="checkbox" aria-checked={checked} aria-label={label} disabled={disabled} onClick={() => onChange(!checked)}
-      className={cn('flex h-[26px] w-[26px] shrink-0 items-center justify-center rounded-lg border-2 transition disabled:opacity-60', checked ? 'border-fun-green-dark bg-fun-green-dark text-white' : 'border-line bg-surface hover:border-fun-green-dark')}>
-      {checked && <Check size={16} strokeWidth={4} aria-hidden />}
+      className="group -m-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl disabled:opacity-60">
+      <span className={cn('flex h-[26px] w-[26px] items-center justify-center rounded-lg border-2 transition', checked ? 'tick-pop border-fun-green-dark bg-fun-green-dark text-white' : 'border-line bg-surface group-hover:border-fun-green-dark')}>
+        {checked && <Check size={16} strokeWidth={4} aria-hidden />}
+      </span>
     </button>
   );
 }
@@ -157,6 +162,8 @@ function Row({ r, v, busy, onToggle, readOnly, struck, onPickRound }: {
   const essay = r.essay_id ? v.essays.get(r.essay_id) ?? null : null;
   const done = isDone(r) || !!struck;
   const detail = shortDetail(r, essay);
+  const full = fullDetail(r);
+  const [open, setOpen] = useState(false);
   const status = todoStatus(r, essay);
   const action = reqAction(r, essay);
   const icon = reqIconFor(r.name, r.category);
@@ -168,7 +175,20 @@ function Row({ r, v, busy, onToggle, readOnly, struck, onPickRound }: {
       {icon ? <ArtImg src={reqIconSrc(icon)} alt="" size={36} className={cn(done && 'opacity-60')} /> : <span aria-hidden className="w-9 shrink-0" />}
       <span className="flex min-w-[220px] flex-1 flex-col gap-0.5">
         <span className={cn('flex flex-wrap items-center gap-2 text-base font-extrabold text-ink', struck && 'text-secondary line-through')}>{r.name}{!r.mandatory && <span className="rounded-full border-2 px-2 py-px text-[11px] font-extrabold uppercase tracking-wide text-secondary">Optional</span>}</span>
-        {detail && <span className="text-sm text-secondary">{detail}</span>}
+        {detail && !open && <span className="text-sm text-secondary">{detail}</span>}
+        {open && (
+          <span className="flex flex-col gap-1 text-sm text-secondary">
+            {full.points.length > 1
+              ? <ul className="list-disc space-y-1 pl-5">{full.points.map((t) => <li key={t}>{t}</li>)}</ul>
+              : <span>{full.points[0] ?? detail}</span>}
+            {full.source && <a href={full.source} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">See it on the school&apos;s official page</a>}
+          </span>
+        )}
+        {full.more && (
+          <button type="button" aria-expanded={open} onClick={() => setOpen((o) => !o)} className="min-h-9 self-start text-sm font-bold text-accent underline">
+            {open ? 'Hide details' : 'Show full details'}
+          </button>
+        )}
       </span>
       <Badge tone={done ? 'success' : status === 'in_progress' ? 'accent' : 'warning'} className="whitespace-nowrap px-2.5 py-1 font-extrabold">{done ? (r.status === 'waived' ? 'Not needed' : 'Done') : status === 'in_progress' ? 'In progress' : 'Not started'}</Badge>
       {!done && !readOnly && (r.name === ROUND_ITEM && onPickRound
@@ -201,7 +221,7 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
   }
   async function toggle(r: Requirement, done: boolean) {
     if (done) settle(r.id);
-    const ok = await run(async () => { await must(sb.from('application_requirements').update({ status: done ? 'complete' : 'not_started' }).eq('id', r.id)); });
+    const ok = await run(async () => { await must(sb.from('application_requirements').update({ status: done ? 'complete' : 'not_started' }).eq('id', r.id)); }, done ? tickCheer(p.done.length + 1) : undefined);
     if (ok) reload();
     else if (done) setStruck((s) => { const n = new Set(s); n.delete(r.id); return n; });
   }
@@ -210,7 +230,7 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
       await must(sb.from('applications').update({ stage: 'submitted', submission_confirmed_at: new Date().toISOString(), submitted_at: todayStr() }).eq('id', v.row.id));
       await must(sb.from('application_requirements').update({ status: 'complete' }).eq('application_id', v.row.id).eq('name', SUBMIT_ITEM));
       await must(sb.from('admissions_decisions').upsert({ application_id: v.row.id, decision: 'awaiting' }, { onConflict: 'application_id', ignoreDuplicates: true }));
-    }, 'Marked as submitted. Well done!');
+    }, 'Submitted! That took real work. Go celebrate a little.');
     setConfirm(false);
     if (ok) { onSubmitted(); reload(); }
   }
@@ -224,9 +244,10 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
   return (
     <>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 text-xl font-black text-ink">{left > 0 && <Mascot pose="checklist" size={44} decorative priority />}What you still need</h2>
+        <h2 className="flex items-center gap-2 text-xl font-black text-ink">{left > 0 && <PokeMochi pose="checklist" size={44} side="below" />}What you still need</h2>
         <span className="text-sm font-bold text-secondary">{readyText(p)}</span>
       </div>
+      <p className="-mt-1 text-sm font-bold text-accent-ink">{progressLine(p.done.length, p.done.length + p.todo.length)}</p>
       {left > 0
         ? <Group title={`Still to do · ${p.todo.length}`}>{todoRows.map((r) => <Row key={r.id} r={r} v={v} busy={busy} onToggle={toggle} struck={struck.has(r.id)} onPickRound={onPickRound} />)}</Group>
         : p.total

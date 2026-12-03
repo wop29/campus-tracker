@@ -195,6 +195,8 @@ body { background: var(--color-bg); color: var(--color-ink); font-family: var(--
 @keyframes mascot-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 @keyframes mascot-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
 @keyframes stripe-move { from { background-position: 0 0; } to { background-position: 28px 0; } }
+@keyframes mochi-wiggle { 0% { transform: rotate(0) scale(1); } 20% { transform: rotate(-9deg) scale(1.08); } 45% { transform: rotate(8deg) scale(1.08); } 70% { transform: rotate(-4deg) scale(1.03); } 100% { transform: rotate(0) scale(1); } }
+@keyframes tick-pop { 0% { transform: scale(1); } 45% { transform: scale(1.25); } 100% { transform: scale(1); } }
 @keyframes pop-in { 0% { transform: scale(0.92); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
 @keyframes toast-in { 0% { transform: translateY(12px); opacity: 0; } 100% { transform: translateY(0); opacity: 1; } }
 
@@ -206,9 +208,11 @@ body { background: var(--color-bg); color: var(--color-ink); font-family: var(--
   animation: stripe-move 1.2s linear infinite;
 }
 .pop-in { animation: pop-in 0.18s ease-out; }
+.mochi-wiggle { animation: mochi-wiggle 0.55s ease-in-out; transform-origin: center bottom; }
+.tick-pop { animation: tick-pop 0.3s ease-out; }
 .toast-in { animation: toast-in 0.22s ease-out; }
 
 @media (prefers-reduced-motion: reduce) {
-  .mascot-bounce, .mascot-breathe, .progress-stripes, .pop-in, .toast-in { animation: none; }
+  .mascot-bounce, .mascot-breathe, .progress-stripes, .pop-in, .toast-in, .mochi-wiggle, .tick-pop { animation: none; }
   .btn-3d, .btn-3d:active { transition: none; translate: none; }
 }

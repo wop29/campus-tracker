@@ -52,7 +52,7 @@ export function StoryBankTab() {
       </div>
       <p className="text-xs text-secondary">A story used in {OVERUSE_THRESHOLD} or more essays is flagged as overused. Usage is counted from the essays it is linked to.</p>
       {stories.loading || links.loading ? <Loading /> : stories.error ? <ErrorBox message={stories.error} onRetry={stories.reload} /> : links.error ? <ErrorBox message={links.error} onRetry={links.reload} /> : !all.length ? (
-        <EmptyState title="Your story bank is empty" hint="Capture the experiences you may reuse across essays in STAR form: situation, task, action, result." action={<Button onClick={() => setEdit('new')}>Add a story</Button>} />
+        <EmptyState title="Your story bank is empty (for now)" hint="Save the moments you are proud of once, then reuse them across essays. A simple shape works: the situation, what you had to do, what you did, and what happened." action={<Button onClick={() => setEdit('new')}>Add a story</Button>} />
       ) : !rows.length ? <EmptyState title="No stories match these filters" /> : (
         <div className="grid gap-3 lg:grid-cols-2">{rows.map((s) => {
           const n = counts.get(s.id) ?? 0; const u = usageState(n);
