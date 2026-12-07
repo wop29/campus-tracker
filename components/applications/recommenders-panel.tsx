@@ -59,7 +59,9 @@ export function RecommendersPanel({ v }: { v: AppView }) {
   return (
     <details open className="rounded-2xl border-2 bg-surface px-5 py-3">
       <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink">Recommenders{rows.length ? ` · ${rows.length - open} of ${rows.length} letters in` : ''}</summary>
-      <p className="mb-2 text-sm text-secondary">Ask about {ASK_WEEKS} weeks before the deadline{askBy ? <>, so by <b>{fmtDate(askBy)}</b></> : ''}. Give them the deadline and a short brief about you.</p>
+      <p className="mb-2 text-sm text-secondary">{askBy && askBy.getTime() < Date.now()
+        ? <>It is less than {ASK_WEEKS} weeks to the deadline, so ask anyone you still need <b>this week</b>. Give them the deadline and a short brief about you.</>
+        : <>Ask about {ASK_WEEKS} weeks before the deadline{askBy ? <>, so by <b>{fmtDate(askBy)}</b></> : ''}. Give them the deadline and a short brief about you.</>}</p>
       {q.error && <p className="text-sm text-danger">{q.error}</p>}
       <ul className="divide-y divide-line">
         {rows.map((r) => {
