@@ -4,6 +4,20 @@
 // those lessons are shown as optional and are not counted against progress.
 import type { Program, Stage, Track } from './onboarding.ts';
 
+/**
+ * Where the student is, worked out from what they have added: no schools is exploring, schools but no applications is
+ * shortlisting, open applications is applying, and every application submitted is submitted. The later of this and
+ * what they picked wins, so the app never sends them back to steps they are past.
+ */
+export function inferStage(d: Pick<JourneyData, 'schools' | 'applications' | 'decide'>): 'exploring' | 'shortlisting' | 'applying' | 'submitted' {
+  if (d.applications.total > 0 && d.decide.submitted >= d.applications.total) return 'submitted';
+  if (d.applications.total > 0) return 'applying';
+  if (d.schools.inPortfolio > 0) return 'shortlisting';
+  return 'exploring';
+}
+const STAGE_ORDER = ['exploring', 'shortlisting', 'applying', 'submitted'] as const;
+export function laterStage<T extends (typeof STAGE_ORDER)[number]>(a: T, b: T): T { return STAGE_ORDER.indexOf(a) >= STAGE_ORDER.indexOf(b) ? a : b; }
+
 export type JourneyData = {
   profile: { education: number; work: number; leadership: number; achievements: number; tests: number; careerGoalsComplete: boolean; stories: number };
   schools: { inPortfolio: number; withTier: number; sourcedPoints: number; comparisons: number };

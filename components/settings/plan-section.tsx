@@ -141,7 +141,7 @@ export function PlanSection() {
         {[...intakeChoices, NOT_SURE].map((i) => <Chip key={i} on={(ob.intake ?? NOT_SURE) === i} onClick={() => set({ intake: i === NOT_SURE ? undefined : i })}>{i}</Chip>)}
       </Row>
 
-      <Row label="Where are you right now?">
+      <Row label="Where are you right now?" hint="The app also works this out from your schools and applications, so you rarely need to change it.">
         {STAGES.map((s) => <Chip key={s} on={ob.stage === s} onClick={() => set({ stage: s })}>{STAGE_LABEL[s]}</Chip>)}
       </Row>
 

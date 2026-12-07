@@ -6,7 +6,7 @@ import { supabaseBrowser } from '@/lib/supabase/client';
 import { must } from '@/lib/hooks';
 import { friendlyDbError } from '@/lib/applications';
 import { startProgramApplication } from '@/components/applications/program-start';
-import { planAdd, type CatalogueProgram, type ExistingSchool, type University } from '@/lib/catalogue';
+import { fmtDay, planAdd, programNextDeadline, type CatalogueProgram, type ExistingSchool, type University } from '@/lib/catalogue';
 
 type Props = {
   open: boolean; onClose: () => void; picks: CatalogueProgram[]; unis: University[]; mine: ExistingSchool[];
@@ -23,6 +23,8 @@ export function CatalogueAddModal({ open, onClose, picks, unis, mine, started, i
   const names = [...new Set(picks.map((p) => p.school))];
   const toStart = picks.filter((p) => !started.has(p.program.id));
   const already = picks.length - toStart.length;
+  // The next open round for each program, picked for the student. They can change it later in Edit.
+  const nextRound = (p: CatalogueProgram) => { const d = programNextDeadline(p, new Date()); if (d?.kind !== 'next') return null; const r = p.rounds.find((x) => { const [y, m, dd] = x.deadline.split('-').map(Number); return new Date(y, m - 1, dd).getTime() === d.date.getTime(); }); return r ? { name: r.round, deadline: r.deadline } : null; };
 
   async function run(start: boolean) {
     if (busy) return; setBusy(start ? 'start' : 'add');
@@ -44,7 +46,7 @@ export function CatalogueAddModal({ open, onClose, picks, unis, mine, started, i
         for (const p of toStart) {
           const schoolId = ids.get(p.school);
           if (!schoolId) { failed.push(p.program.program_name); continue; }
-          try { await startProgramApplication(sb, { schoolId, program: p.program, fallbackIntake: intake }); made++; } catch (e) { failed.push(`${p.school} ${p.program.program_name}: ${errText(e)}`); }
+          try { await startProgramApplication(sb, { schoolId, program: p.program, fallbackIntake: intake, round: nextRound(p) }); made++; } catch (e) { failed.push(`${p.school} ${p.program.program_name}: ${errText(e)}`); }
         }
       }
       const added = plan.create.length + plan.restore.length;
@@ -64,12 +66,12 @@ export function CatalogueAddModal({ open, onClose, picks, unis, mine, started, i
         {names.map((n) => (
           <li key={n} className="rounded-xl border-2 p-2">
             <p className="font-bold text-ink">{n}</p>
-            <ul className="text-secondary">{picks.filter((p) => p.school === n).map((p) => <li key={p.program.id}>{p.program.program_name}{started.has(p.program.id) && <span className="ml-1 text-xs">(already started)</span>}</li>)}</ul>
+            <ul className="text-secondary">{picks.filter((p) => p.school === n).map((p) => <li key={p.program.id}>{p.program.program_name}{started.has(p.program.id) ? <span className="ml-1 text-xs">(already started)</span> : (() => { const r = nextRound(p); return r ? <span className="ml-1 text-xs">· {r.name}, due {fmtDay(new Date(`${r.deadline}T00:00:00`))}</span> : null; })()}</li>)}</ul>
           </li>
         ))}
       </ul>
       <p className="mb-4 text-sm text-secondary">
-        Starting an application makes a checklist from the school&apos;s own requirements, with its essay prompts ready to write.
+        Starting an application makes a checklist from the school&apos;s own requirements, with its essay prompts ready to write. I pick the next open round for you; you can change it any time in Edit.
         {already > 0 && ` ${plural(already, 'program')} you already started will be skipped.`}
       </p>
       <div className="flex flex-col gap-2 sm:flex-row sm:justify-end">

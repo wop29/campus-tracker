@@ -22,19 +22,22 @@ export function RecommendersPanel({ v }: { v: AppView }) {
   const toast = useToast();
   const q = useQuery<Row[]>((sb) => sb.from('recommendations').select('id,status,deadline,last_contact_at,created_at,recommender:recommenders(id,name)').eq('application_id', v.row.id).order('created_at'), [v.row.id]);
   const [name, setName] = useState(''); const [busy, setBusy] = useState(false);
+  // Everyone the student has added before, on any application, so a recommender is typed once and reused.
+  const people = useQuery<{ id: string; name: string }[]>((sb) => sb.from('recommenders').select('id,name').order('name'), [v.row.id]);
   const due = v.due ? new Date(v.due.due_at) : null;
   const rows = q.data ?? [];
   const nameOf = (r: Row) => (Array.isArray(r.recommender) ? r.recommender[0]?.name : r.recommender?.name) ?? 'Recommender';
   const open = rows.filter((r) => r.status !== 'submitted').length;
 
-  async function add() {
-    const n = name.trim(); if (!n || busy) return;
+  async function add(existingId?: string) {
+    const n = name.trim(); if ((!n && !existingId) || busy) return;
     setBusy(true);
     try {
       const sb = supabaseBrowser();
-      const rec = (await must(sb.from('recommenders').insert({ name: n }).select('id'))) as { id: string }[];
-      await must(sb.from('recommendations').insert({ recommender_id: rec[0].id, application_id: v.row.id, deadline: due ? due.toISOString() : null }).select('id'));
-      setName(''); await q.reload();
+      const known = existingId ?? people.data?.find((p) => p.name.trim().toLowerCase() === n.toLowerCase())?.id;
+      const recId = known ?? ((await must(sb.from('recommenders').insert({ name: n }).select('id'))) as { id: string }[])[0].id;
+      await must(sb.from('recommendations').insert({ recommender_id: recId, application_id: v.row.id, deadline: due ? due.toISOString() : null }).select('id'));
+      setName(''); await Promise.all([q.reload(), people.reload()]);
     } catch (e) { toast((e as Error).message, 'err'); } finally { setBusy(false); }
   }
   async function setStatus(r: Row, status: RecStatus) {
@@ -85,6 +88,16 @@ export function RecommendersPanel({ v }: { v: AppView }) {
           );
         })}
       </ul>
+      {(() => {
+        const here = new Set(rows.map((r) => (Array.isArray(r.recommender) ? r.recommender[0]?.id : r.recommender?.id)));
+        const reuse = (people.data ?? []).filter((p) => !here.has(p.id));
+        return reuse.length ? (
+          <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
+            <span className="text-secondary">Already asked for another school:</span>
+            {reuse.map((p) => <button key={p.id} type="button" disabled={busy} onClick={() => void add(p.id)} className="min-h-9 rounded-full border-2 px-3 font-bold text-ink hover:border-accent">+ {p.name}</button>)}
+          </div>
+        ) : null;
+      })()}
       <form className="mt-2 flex gap-2" onSubmit={(e) => { e.preventDefault(); void add(); }}>
         <Input aria-label="Recommender name" placeholder="Add a recommender, for example Pak Budi, my manager" value={name} onChange={(e) => setName(e.target.value)} maxLength={200} />
         <Button type="submit" disabled={busy || !name.trim()}><Plus size={14} /> Add</Button>

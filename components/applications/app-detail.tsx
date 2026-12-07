@@ -18,7 +18,7 @@ import { cn, fmtDate } from '@/lib/utils';
 import { isoToWall, stageForDecision, todayStr, wallToIso, type DecisionStatus, type Requirement } from '@/lib/applications';
 import {
   PHASES, PHASE_LABEL, RESULT_LABEL, ROUND_ITEM, SUBMIT_ITEM, bestProgramMatch, daysUntil, finishText, fmtDay, isDone, isInterviewStage, nextOpenRound, nextRoundText,
-  readyText, reqAction, resultNote, shortDetail, fullDetail, todoStatus, type Phase, type RoundStatus,
+  readyText, reqAction, resultNote, shortDetail, fullDetail, isSharedItem, sharedSiblings, estimateMinutes, estimateLabel, todoStatus, type Phase, type RoundStatus,
 } from '@/lib/results';
 import { PROGRAM_COLS, parsePrograms, type Program } from '@/lib/programs';
 import { useToast } from '@/components/toast';
@@ -176,6 +176,7 @@ function Row({ r, v, busy, onToggle, readOnly, struck, onPickRound }: {
       <span className="flex min-w-[220px] flex-1 flex-col gap-0.5">
         <span className={cn('flex flex-wrap items-center gap-2 text-base font-extrabold text-ink', struck && 'text-secondary line-through')}>{r.name}{!r.mandatory && <span className="rounded-full border-2 px-2 py-px text-[11px] font-extrabold uppercase tracking-wide text-secondary">Optional</span>}</span>
         {detail && !open && <span className="text-sm text-secondary">{detail}</span>}
+        {!done && (() => { const t = estimateLabel(estimateMinutes(r, essay)); return t ? <span className="text-xs font-bold text-secondary">{t} (rough estimate)</span> : null; })()}
         {open && (
           <span className="flex flex-col gap-1 text-sm text-secondary">
             {full.points.length > 1
@@ -219,9 +220,21 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => { setFrozen(null); setStruck(new Set()); timer.current = null; }, 1500);
   }
+  // Shared items (GMAT, English test, transcripts, CV) are the same for every school: ticking one ticks the others too, with an undo.
+  const [shared, setShared] = useState<{ name: string; ids: string[] } | null>(null);
   async function toggle(r: Requirement, done: boolean) {
     if (done) settle(r.id);
-    const ok = await run(async () => { await must(sb.from('application_requirements').update({ status: done ? 'complete' : 'not_started' }).eq('id', r.id)); }, done ? tickCheer(p.done.length + 1) : undefined);
+    let others: string[] = [];
+    const ok = await run(async () => {
+      await must(sb.from('application_requirements').update({ status: done ? 'complete' : 'not_started' }).eq('id', r.id));
+      if (done && isSharedItem(r)) {
+        const rows = await must(sb.from('application_requirements').select('id,application_id,status,app:applications!inner(stage,deleted_at,submission_confirmed_at)').eq('name', r.name).eq('category', r.category));
+        others = sharedSiblings(rows as never, v.row.id);
+        if (others.length) await must(sb.from('application_requirements').update({ status: 'complete' }).in('id', others).select('id'));
+      }
+    }, done ? (others.length ? undefined : tickCheer(p.done.length + 1)) : undefined);
+    if (ok && done && others.length) setShared({ name: r.name, ids: others });
+    if (ok && !done) setShared(null);
     if (ok) reload();
     else if (done) setStruck((s) => { const n = new Set(s); n.delete(r.id); return n; });
   }
@@ -248,6 +261,17 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
         <span className="text-sm font-bold text-secondary">{readyText(p)}</span>
       </div>
       <p className="-mt-1 text-sm font-bold text-accent-ink">{progressLine(p.done.length, p.done.length + p.todo.length)}</p>
+      {shared && (
+        <div role="status" className="flex flex-wrap items-center gap-3 rounded-xl border-2 border-fun-green-dark bg-fun-green/15 px-4 py-2 text-sm">
+          <span className="min-w-0 flex-1"><b>{shared.name}</b> is the same for every school, so I ticked it on your {shared.ids.length} other open {shared.ids.length === 1 ? 'application' : 'applications'} too.</span>
+          <button type="button" disabled={busy} className="min-h-11 font-bold text-accent underline" onClick={async () => {
+            const ids = shared.ids;
+            const ok = await run(async () => { await must(sb.from('application_requirements').update({ status: 'not_started' }).in('id', ids).select('id')); }, 'Undone for the other schools.');
+            if (ok) { setShared(null); reload(); }
+          }}>Undo for the others</button>
+          <button type="button" className="min-h-11 text-secondary underline" onClick={() => setShared(null)}>OK</button>
+        </div>
+      )}
       {left > 0
         ? <Group title={`Still to do · ${p.todo.length}`}>{todoRows.map((r) => <Row key={r.id} r={r} v={v} busy={busy} onToggle={toggle} struck={struck.has(r.id)} onPickRound={onPickRound} />)}</Group>
         : p.total

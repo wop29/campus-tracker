@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   phaseOf, isInterviewStage, isoDay, daysUntil, dueLabel, resultLabel, fmtDay, parseDecisionDates, pickRound, expectedResult, checklistProgress, readyText,
-  todoStatus, shortDetail, fullDetail, reqAction, sortForList, type CheckReq,
+  todoStatus, shortDetail, fullDetail, sharedSiblings, isSharedItem, reqAction, sortForList, type CheckReq,
 } from '../lib/results.ts';
 import { STAGES } from '../lib/constants.ts';
 import { submissionDeadline, type Deadline } from '../lib/applications.ts';
@@ -256,4 +256,29 @@ test('full detail keeps everything, splits on semicolons outside brackets, and p
   const plain = fullDetail({ name: 'Resume', category: 'documents', status: 'not_started', essay_id: null, notes: 'One page.' } as never);
   assert.deepEqual(plain.points, ['One page.']); assert.equal(plain.more, false);
   assert.equal(fullDetail({ name: 'X', category: 'documents', status: 'not_started', essay_id: null, notes: 'Source: javascript:alert(1)' } as never).source, null);
+});
+
+test('shared items tick on other open applications only', () => {
+  const app = (stage: string, extra: Record<string, unknown> = {}) => ({ stage, deleted_at: null, submission_confirmed_at: null, ...extra });
+  const rows = [
+    { id: 'a', application_id: 'cur', status: 'not_started', app: app('preparing') },
+    { id: 'b', application_id: 'x', status: 'not_started', app: app('preparing') },
+    { id: 'c', application_id: 'y', status: 'complete', app: app('preparing') },
+    { id: 'd', application_id: 'z', status: 'in_progress', app: app('submitted') },
+    { id: 'e', application_id: 'w', status: 'not_started', app: app('researching', { deleted_at: '2026-01-01' }) },
+    { id: 'f', application_id: 'v', status: 'waived', app: app('preparing') },
+  ];
+  assert.deepEqual(sharedSiblings(rows as never, 'cur'), ['b']);
+  assert.equal(isSharedItem({ name: 'GMAT/GRE', category: 'tests' }), true);
+  assert.equal(isSharedItem({ name: 'Essay 1: x', category: 'essays' }), false);
+});
+
+test('time estimates by item type and word limit', async () => {
+  const { estimateMinutes, estimateLabel } = await import('../lib/results.ts');
+  const essay = { id: 'r', name: 'Essay 1', category: 'essays', status: 'not_started', mandatory: true, essay_id: 'e' };
+  assert.equal(estimateLabel(estimateMinutes(essay, { id: 'e', words: 0, word_limit: 500 })), 'About 5 hours');
+  assert.equal(estimateLabel(estimateMinutes(essay, { id: 'e', words: 500, word_limit: 500 })), 'About 1.5 hours');
+  assert.equal(estimateLabel(estimateMinutes({ ...essay, name: 'Essay 4: Career goals (short answer)' }, { id: 'e', words: 0, word_limit: null })), 'About 45 minutes');
+  assert.equal(estimateMinutes({ id: 'g', name: 'GMAT/GRE', category: 'tests', status: 'not_started', mandatory: true }), null);
+  assert.equal(estimateLabel(estimateMinutes({ id: 'f', name: 'Application fee', category: 'other', status: 'not_started', mandatory: true })), 'About 10 minutes');
 });

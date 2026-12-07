@@ -6,7 +6,7 @@ import {
   buildQuests, computeBadges, computeStreak, detectCelebration, levelProgress, nextBadges, safeTz, totalXp, weeklySummary,
   DAILY_GOAL_DEFAULT, type Badge, type Celebration, type GamificationSettings, type QuestBoard, type Streak, type XpEvent, type LevelProgress, type WeeklySummary,
 } from '@/lib/gamification';
-import { computeJourney, DEFAULT_JOURNEY_PROFILE, EMPTY_JOURNEY_DATA, type Journey, type JourneyProfile } from '@/lib/journey';
+import { computeJourney, DEFAULT_JOURNEY_PROFILE, inferStage, laterStage, EMPTY_JOURNEY_DATA, type Journey, type JourneyProfile } from '@/lib/journey';
 import { fetchGamificationSettings, fetchJourneyBundle, fetchXpEvents, saveGamificationSettings, XP_CHANGED_EVENT } from '@/lib/gamification-data';
 import type { QuestContext } from '@/lib/gamification';
 
@@ -74,7 +74,12 @@ export function useGamification(celebrate: boolean): GamificationState {
   const badges = useMemo(() => computeBadges(events, now, tz, submittedApps == null ? undefined : { submittedApps }), [events, now, tz, submittedApps]);
   const nextUp = useMemo(() => nextBadges(badges, 3), [badges]);
   const weekly = useMemo(() => weeklySummary(events, now, tz), [events, now, tz]);
-  const journey = useMemo(() => computeJourney(journeyData, profile ?? DEFAULT_JOURNEY_PROFILE), [journeyData, profile]);
+  // The stage the student picked once can go stale; their own data says where they are now (never earlier than they picked).
+  const effectiveProfile = useMemo(() => {
+    const base = profile ?? DEFAULT_JOURNEY_PROFILE;
+    return journeyData.apps ? { ...base, stage: laterStage(base.stage, inferStage(journeyData)) } : base;
+  }, [profile, journeyData]);
+  const journey = useMemo(() => computeJourney(journeyData, effectiveProfile), [journeyData, effectiveProfile]);
 
   // Celebrate only real gains since the last time the user saw them, then persist what they have now seen.
   useEffect(() => {

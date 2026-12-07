@@ -1,13 +1,13 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
-import { Check, ChevronDown, ChevronRight, ClipboardPlus, Clock, X } from 'lucide-react';
+import { Check, ChevronDown, ChevronRight, Clock } from 'lucide-react';
 import { Badge, Button, Card, EmptyState } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { fmtDate } from '@/lib/utils';
 import { SNOOZE_OPTIONS, isVisibleRec } from '@/lib/nba';
-import { convertRecToTask, setRecStatus, snoozeRec } from '@/lib/nba-store';
+import { setRecStatus, snoozeRec } from '@/lib/nba-store';
 import { notifyXpChanged } from '@/lib/gamification-data';
 import type { SchoolRow, StoredRecommendation } from '@/lib/overview-data';
 
@@ -59,24 +59,22 @@ export function NbaPanel({ recs, schools, now, onChanged, error, note = true, em
                   </div>
                 </div>
                 <div className="mt-2 flex flex-wrap items-center gap-1.5">
-                  {r.status !== 'accepted' && <Button size="sm" variant="secondary" disabled={disabled} onClick={() => run(r.id, 'Accepted', () => setRecStatus(sb, r.id, 'accepted'))}><Check size={12} /> Accept</Button>}
-                  <Button size="sm" variant="secondary" disabled={disabled} onClick={() => run(r.id, 'Dismissed', () => setRecStatus(sb, r.id, 'dismissed'))}><X size={12} /> Dismiss</Button>
+                  <Button size="sm" disabled={disabled} onClick={() => run(r.id, 'Done. Nice.', () => setRecStatus(sb, r.id, 'completed'))}><Check size={12} /> Done</Button>
                   <span className="relative">
-                    <Button size="sm" variant="secondary" disabled={disabled} aria-expanded={snoozeFor === r.id} onClick={() => setSnoozeFor(snoozeFor === r.id ? null : r.id)}><Clock size={12} /> Snooze</Button>
+                    <Button size="sm" variant="secondary" disabled={disabled} aria-expanded={snoozeFor === r.id} onClick={() => setSnoozeFor(snoozeFor === r.id ? null : r.id)}><Clock size={12} /> Later</Button>
                     {snoozeFor === r.id && (
                       <span role="menu" className="absolute left-0 top-full z-10 mt-1 w-28 rounded-md border bg-white p-1 shadow-lg">
                         {SNOOZE_OPTIONS.map((o) => <button key={o.days} role="menuitem" className="block w-full rounded px-2 py-1 text-left text-xs hover:bg-bg" onClick={() => run(r.id, `Snoozed for ${o.label}`, () => snoozeRec(sb, r.id, o.days, new Date()))}>{o.label}</button>)}
                       </span>
                     )}
                   </span>
-                  {r.source !== 'rules: overdue_task' && <Button size="sm" variant="secondary" disabled={disabled} onClick={() => run(r.id, 'Task created', () => convertRecToTask(sb, r))}><ClipboardPlus size={12} /> Convert to task</Button>}
-                  <Button size="sm" variant="secondary" disabled={disabled} onClick={() => run(r.id, 'Marked complete', () => setRecStatus(sb, r.id, 'completed'))}><Check size={12} /> Mark complete</Button>
                   <Button size="sm" variant="ghost" aria-expanded={expanded} onClick={() => setOpen(expanded ? null : r.id)}>{expanded ? <ChevronDown size={12} /> : <ChevronRight size={12} />} Why this?</Button>
                 </div>
                 {expanded && (
                   <div className="mt-2 rounded-md bg-bg p-3 text-xs">
                     <p><span className="font-medium">Reason:</span> {r.reason ?? 'Not recorded'}</p>
                     <p className="mt-1 text-secondary">Picked by simple rules from your own data, not AI.</p>
+                    <button type="button" className="mt-2 min-h-9 text-xs font-bold text-secondary underline" disabled={disabled} onClick={() => run(r.id, 'Hidden. It will not come back.', () => setRecStatus(sb, r.id, 'dismissed'))}>Not for me, hide it</button>
                     <p className="mt-1 font-medium">Score {Number(r.score)} out of 100</p>
                     {r.score_breakdown && Object.keys(r.score_breakdown).length > 0 ? (
                       <ul className="mt-0.5 grid grid-cols-1 gap-x-4 sm:grid-cols-2">{Object.entries(r.score_breakdown).map(([k, v]) => <li key={k} className="flex justify-between"><span>{BREAKDOWN_LABEL[k] ?? k}</span><span>+{v}</span></li>)}</ul>

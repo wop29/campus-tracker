@@ -1,4 +1,5 @@
 'use client';
+import { ReuseDraftPanel } from './ReuseDraftPanel';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Save } from 'lucide-react';
@@ -98,6 +99,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
       <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <div className="space-y-3">
           <Card className="space-y-3">
+            {!text.trim() && <div className="mb-3"><ReuseDraftPanel essay={{ id: essay.id, title: essay.title, prompt: essay.prompt }} onUse={(t) => setDraft(t)} /></div>}
             <label htmlFor="draft" className="sr-only">Essay draft</label>
             <Textarea id="draft" className="min-h-[360px] leading-relaxed" value={text} onChange={(e) => setDraft(e.target.value)} placeholder="Start writing your draft here." />
             <div className="flex flex-wrap items-center gap-2 text-sm" aria-live="polite">

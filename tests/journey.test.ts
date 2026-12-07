@@ -55,3 +55,11 @@ test('personal statement Done counts only essays on the active track (MBA essays
   // The grad view keeps the MBA essays.
   assert.equal(trackScope(apps, mbaEssays, 'grad').essays.total, 2);
 });
+
+test('stage is inferred from the student data and never moves backwards', async () => {
+  const { inferStage, laterStage } = await import('../lib/journey.ts');
+  const d = (inPortfolio: number, total: number, submitted: number) => ({ schools: { inPortfolio, withTier: 0, sourcedPoints: 0, comparisons: 0 }, applications: { total, withDeadline: 0, requirementsComplete: 0 }, decide: { checklistStarted: 0, submitted, decisionsRecorded: 0, offersCompared: 0 } });
+  assert.equal(inferStage(d(0, 0, 0)), 'exploring'); assert.equal(inferStage(d(3, 0, 0)), 'shortlisting');
+  assert.equal(inferStage(d(18, 7, 0)), 'applying'); assert.equal(inferStage(d(7, 7, 7)), 'submitted');
+  assert.equal(laterStage('exploring', 'applying'), 'applying'); assert.equal(laterStage('submitted', 'applying'), 'submitted');
+});

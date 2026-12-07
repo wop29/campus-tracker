@@ -491,6 +491,32 @@ await test('034: HBS fee, noon deadlines and split resume/transcript notes', asy
   ok(d === '2027-01-05 12:00', 'deadline: ' + d);
 });
 
+await test('036: essay progress moves its checklist item', async () => {
+  const sch = (await as(A, `insert into public.schools(name) values ('Sync 036') returning id`)).rows[0].id;
+  const app = (await as(A, `insert into public.applications(school_id, round) values ($1,'R 036') returning id`, [sch])).rows[0].id;
+  const e = (await as(A, `insert into public.essays(title, application_id) values ('Essay 1: x', $1) returning id`, [app])).rows[0].id;
+  const r = (await as(A, `insert into public.application_requirements(application_id,name,category,essay_id) values ($1,'Essay 1: x','essays',$2) returning id`, [app, e])).rows[0].id;
+  const st = async () => (await db.query(`select status from public.application_requirements where id=$1`, [r])).rows[0].status;
+  ok((await st()) === 'not_started', 'start: ' + (await st()));
+  await as(A, `update public.essays set draft='Some words' where id=$1`, [e]); ok((await st()) === 'in_progress', 'draft: ' + (await st()));
+  await as(A, `update public.essays set status='approved' where id=$1`, [e]); ok((await st()) === 'complete', 'approved: ' + (await st()));
+  await as(A, `update public.essays set status='revision' where id=$1`, [e]); ok((await st()) === 'in_progress', 'back: ' + (await st()));
+  await as(A, `update public.application_requirements set status='waived' where id=$1`, [r]);
+  await as(A, `update public.essays set status='submitted' where id=$1`, [e]); ok((await st()) === 'waived', 'waived kept: ' + (await st()));
+});
+
+await test('037: fee waiver added once to the fee item', async () => {
+  const hbsProg = (await db.query(`select id from public.program_requirements where school_name='Harvard Business School' and program_name='MBA (Class of 2029)'`)).rows[0].id;
+  const sch = (await as(A, `insert into public.schools(name) values ('HBS 037') returning id`)).rows[0].id;
+  const app = (await as(A, `insert into public.applications(school_id, round, program_requirement_id) values ($1,'R 037',$2) returning id`, [sch, hbsProg])).rows[0].id;
+  await as(A, `delete from public.application_requirements where application_id=$1`, [app]);
+  await as(A, `insert into public.application_requirements(application_id,name,category,notes) values ($1,'Application fee','other','USD 250')`, [app]);
+  const sql = readFileSync(new URL('../supabase/migrations/037_fee_waiver_on_fee_item.sql', import.meta.url), 'utf8');
+  await db.exec(sql); await db.exec(sql);
+  const n = (await db.query(`select notes from public.application_requirements where application_id=$1`, [app])).rows[0].notes;
+  ok(/^USD 250\nFee waiver: Need-based/.test(n) && (n.match(/Fee waiver:/g) || []).length === 1, 'notes: ' + n);
+});
+
 console.table(results.map(([n, s, e]) => ({ test: n, result: s, detail: e || '' })));
 const failed = results.filter((r) => r[1] === 'FAIL').length;
 console.log(`${results.length - failed}/${results.length} passed`);

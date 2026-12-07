@@ -396,3 +396,51 @@ export function unlinkedRoundInfo(
   const hit = mine.length ? programForRounds(row.program, mine) : null;
   return hit ? { decision_dates: hit.decision_dates, program_url: null, deadlines_info: hit.deadlines_info } : null;
 }
+
+// ---------- shared checklist items ----------
+/** Items that are the same for every school (one GMAT score, one transcript set, one CV), so ticking one ticks them all. */
+export const SHARED_ITEMS: readonly { name: string; category: string }[] = [
+  { name: 'GMAT/GRE', category: 'tests' }, { name: 'English proficiency', category: 'tests' },
+  { name: 'Academic transcripts', category: 'academics' }, { name: 'Resume', category: 'resume' },
+];
+export const isSharedItem = (r: { name: string; category: string }) => SHARED_ITEMS.some((s) => s.name === r.name && s.category === r.category);
+
+type SiblingRow = { id: string; application_id: string; status: string; app: { stage: string; deleted_at: string | null; submission_confirmed_at: string | null } | null };
+/** The same item on the student's other open applications that is not done yet. Submitted, deleted and closed applications are left alone. */
+export function sharedSiblings(rows: SiblingRow[], currentAppId: string): string[] {
+  const closed = ['submitted', 'interview_invited', 'interview_scheduled', 'interview_completed', 'waitlisted', 'admitted', 'rejected', 'withdrawn'];
+  return rows.filter((r) => r.application_id !== currentAppId && r.app && !r.app.deleted_at && !r.app.submission_confirmed_at && !closed.includes(r.app.stage)
+    && r.status !== 'complete' && r.status !== 'waived').map((r) => r.id);
+}
+
+// ---------- time estimates ----------
+/**
+ * A rough guide to the work left on a checklist item, in minutes, from its type and the essay word limit.
+ * Essays: about an hour per 100 words for a first full draft and revision (a 500-word essay is about 5 hours), at least 1 hour;
+ * a short answer counted in characters about 45 minutes. Null for things that are not desk work (a test, an interview).
+ */
+export function estimateMinutes(r: CheckReq, essay?: EssayLite | null): number | null {
+  const n = r.name.toLowerCase();
+  if (r.essay_id || r.category === 'essays') {
+    if (/characters?\b|short answer/.test(n) && !essay?.word_limit) return 45;
+    const limit = essay?.word_limit ?? 500;
+    const total = Math.max(60, Math.round((limit / 100) * 60));
+    // Words already written count toward the work, but revising still takes about a third of the time.
+    const done = essay && essay.word_limit ? Math.min(1, essay.words / essay.word_limit) : 0;
+    return Math.max(30, Math.round(total * (1 - done * 0.66)));
+  }
+  if (r.category === 'tests' || /interview|video/.test(n)) return null;
+  if (r.category === 'recommendations') return 30;
+  if (r.category === 'resume') return 90;
+  if (r.category === 'academics') return 20;
+  if (r.category === 'form' || n === 'application form') return 120;
+  if (/fee/.test(n)) return 10;
+  return null;
+}
+/** "About 5 hours", "About 45 minutes", "About 1 hour". */
+export function estimateLabel(min: number | null): string | null {
+  if (min == null) return null;
+  if (min < 60) return `About ${Math.max(5, Math.round(min / 5) * 5)} minutes`;
+  const h = Math.round((min / 60) * 2) / 2;
+  return `About ${h} ${h === 1 ? 'hour' : 'hours'}`;
+}
