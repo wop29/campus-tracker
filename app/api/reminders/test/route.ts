@@ -19,9 +19,9 @@ export async function POST() {
   lastSent.set(user.id, Date.now());
   const r = await sendEmail({
     to: user.email,
-    subject: 'Campus Tracker test email',
-    text: 'Hi! This is a test from Campus Tracker. If you can read this, reminder emails are working. Mochi says hello.',
-    html: '<div style="font-family:system-ui,sans-serif;font-size:16px;line-height:1.5;color:#1b2533"><p>Hi! This is a test from <b>Campus Tracker</b>.</p><p>If you can read this, reminder emails are working. Mochi says hello.</p></div>',
+    subject: 'Campus Quest test email',
+    text: 'Hi! This is a test from Campus Quest. If you can read this, reminder emails are working. Mochi says hello.',
+    html: '<div style="font-family:system-ui,sans-serif;font-size:16px;line-height:1.5;color:#1b2533"><p>Hi! This is a test from <b>Campus Quest</b>.</p><p>If you can read this, reminder emails are working. Mochi says hello.</p></div>',
   });
   if (!r.ok) { lastSent.delete(user.id); return NextResponse.json({ ok: false, error: r.error ?? 'Sending failed.' }, { status: 502 }); }
   return NextResponse.json({ ok: true, to: user.email.replace(/^(.)[^@]*(@.*)$/, '$1***$2') });
