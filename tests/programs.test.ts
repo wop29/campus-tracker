@@ -149,6 +149,7 @@ test('small parsers', () => {
   assert.equal(essayTitle(3, 'How will you enhance the MSx community? (joint MBA/MSx applicants only)'), 'Essay 3: How will you enhance the MSx community? (joint MBA/MSx applicants only)');
   assert.equal(essayTitle(2, 'Create a table of contents for your life story. (Essay 2; slides/media/portfolio alternatives allowed, multimedia under 3 minutes, files up to 25 MB)'), 'Essay 2: Create a table of contents for your life story.');
   assert.equal(essayTitle(1, 'How do you intend to make a meaningful impact on the Johnson community? (Essay 1: Impact)'), 'Essay 1: How do you intend to make a meaningful impact on the Johnson community?');
+  assert.equal(essayTitle(1, 'Choose one: (1) Describe the biggest commitment you have ever made. (2) Describe the community.'), 'Essay 1: Choose one: (1) Describe the biggest commitment you have ever made.');
   assert.ok(essayTitle(1, 'word '.repeat(60)).endsWith('...') && essayTitle(1, 'word '.repeat(60)).length < 160);
   assert.equal(parseWordLimit('up to 1,000 words'), 1000); assert.equal(parseWordLimit('500-word essay'), 500); assert.equal(parseWordLimit('300 characters'), null);
   assert.equal(parseWordLimit('one page'), null); assert.equal(parseWordLimit(null), null);

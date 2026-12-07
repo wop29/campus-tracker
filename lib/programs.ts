@@ -60,7 +60,7 @@ const RESEARCH_NOISE: RegExp[] = [
   /\bnot\s+(?:present|found|visible|captured|included|shown)\s+in\s+the\s+(?:retrievable\s+|fetched\s+|extracted\s+)?page/i,
   /\bretrievable\b/i, /\bpage\s+labels?\s+(?:conflict|differ)/i, /\bfetched\b/i, /\bsnippets?\b/i, /\bpage\s+text\b/i,
   /\bpage\s+extraction\b/i, /\bextraction\b/i, /\bnot\s+captured\b/i, /\bscrap(?:e|ed|er|ing)\b/i, /\bpage\s+body\b/i,
-  /\bsearch\s+results?\b/i, /\binternal\s+notes?\b/i, /\bcached\b/i, /\bolder\s+(?:version|copy)\s+of\s+the\s+page\b/i,
+  /\bsearch\s+results?\b/i, /\binternal\s+notes?\b/i, /\bcached\b/i, /\bon\s+(?:the\s+)?pages?\s+(?:we\s+)?read\b/i, /\bolder\s+(?:version|copy)\s+of\s+the\s+page\b/i,
 ];
 const noisy = (s: string) => RESEARCH_NOISE.some((re) => re.test(s));
 /**
@@ -377,7 +377,7 @@ export function essayTitle(index: number, prompt: string): string {
   const sentence = t.match(/^.+?[.?!](?=\s|$)/);
   if (sentence && sentence[0].length >= 12) {
     // Keep a short note in brackets right after the sentence, such as "(joint MBA/MSx applicants only)", so the title says who it is for.
-    const note = t.slice(sentence[0].length).trim().match(/^\((?!essay\b)[^()]{1,60}\)/i);
+    const note = t.slice(sentence[0].length).trim().match(/^\((?!essay\b)(?=[^()]*[a-z]{3})[^()]{1,60}\)/i);
     t = note ? `${sentence[0]} ${note[0]}` : sentence[0];
   }
   t = t.replace(/[\s,;:-]+$/, '');
