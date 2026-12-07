@@ -22,6 +22,9 @@ test('resume card finds the last real edit and an in-progress next step on the s
   const c = resumeCard(d, now);
   assert.equal(c.last?.title, 'Essay 1: Business-minded'); assert.equal(c.last?.school, 'HBS'); assert.equal(c.awayDays, 8);
   assert.equal(c.next?.title, 'Recommendations'); assert.equal(c.next?.school, 'HBS');
+  // r1's updated_at is newer than nothing here, but without an action event it is not "something you did"
+  const withAction = resumeCard(d, now, [{ kind: 'requirement_complete', occurred_at: '2026-12-05T10:00:00Z', source_table: 'application_requirements', source_id: 'r1' }]);
+  assert.equal(withAction.last?.title, 'Resume'); assert.equal(withAction.awayDays, 2);
 });
 test('welcome back is gentle, and notes are validated', () => {
   assert.match(welcomeBack(8), /normal in application season/); assert.match(welcomeBack(0), /recently/);

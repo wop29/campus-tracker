@@ -6,13 +6,14 @@ import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { readSettingsRow } from '@/lib/settings-read';
 import { saveSettingsPatch } from '@/lib/settings';
-import { parseResumeNote, resumeCard, welcomeBack, type ResumeNote } from '@/lib/resume';
+import { parseResumeNote, resumeCard, welcomeBack, type ActionEvent, type ResumeNote } from '@/lib/resume';
 import type { OverviewData } from '@/lib/overview-data';
 import { fmtDate } from '@/lib/utils';
 
 /** "Pick up where you left off": last thing done, the student's own note to themselves, and one small next step. */
 export function ResumeCardPanel({ data, now }: { data: OverviewData; now: Date }) {
-  const c = resumeCard(data, now);
+  const [actions, setActions] = useState<ActionEvent[]>([]);
+  const c = resumeCard(data, now, actions);
   const toast = useToast();
   const [note, setNote] = useState<ResumeNote | null>(null);
   const [draft, setDraft] = useState('');
@@ -20,7 +21,10 @@ export function ResumeCardPanel({ data, now }: { data: OverviewData; now: Date }
   const [busy, setBusy] = useState(false);
   useEffect(() => {
     let live = true;
-    void readSettingsRow(supabaseBrowser()).then(({ settings }) => { if (live) setNote(parseResumeNote((settings as Record<string, unknown> | null)?.resume_note)); });
+    const sb = supabaseBrowser();
+    void readSettingsRow(sb).then(({ settings }) => { if (live) setNote(parseResumeNote((settings as Record<string, unknown> | null)?.resume_note)); });
+    void sb.from('xp_events').select('kind,occurred_at,source_table,source_id').eq('source_table', 'application_requirements').order('occurred_at', { ascending: false }).limit(20)
+      .then(({ data: rows }) => { if (live && rows) setActions(rows as ActionEvent[]); });
     return () => { live = false; };
   }, []);
   async function save(text: string) {

@@ -19,7 +19,10 @@ export function parseResumeNote(v: unknown): ResumeNote | null {
 }
 
 /** The newest edit across essays and checklist items of live applications, and the next undone required step for that application. */
-export function resumeCard(d: OverviewData, now: Date): ResumeCard {
+/** Real actions from the XP log (completing an item, saving an essay draft). Database repairs never create these. */
+export type ActionEvent = { kind: string; occurred_at: string; source_table: string | null; source_id: string | null };
+
+export function resumeCard(d: OverviewData, now: Date, actions: ActionEvent[] = []): ResumeCard {
   const live = new Set(d.applications.filter(isActiveApp).map((a) => a.id));
   const schoolOf = (appId: string | null, schoolId?: string | null) => {
     const app = appId ? d.applications.find((a) => a.id === appId) : undefined;
@@ -33,7 +36,12 @@ export function resumeCard(d: OverviewData, now: Date): ResumeCard {
     // A fresh essay that was only created by the checklist is not "something you did".
     if (at && (e.draft.trim() || e.status !== 'not_started') && (!e.application_id || live.has(e.application_id))) cands.push({ kind: 'essay', title: e.title, appId: e.application_id, schoolId: e.school_id, at, href: `/essays/${e.id}` });
   }
-  for (const r of d.requirements) if (r.updated_at && r.status !== 'not_started' && live.has(r.application_id)) cands.push({ kind: 'item', title: r.name, appId: r.application_id, schoolId: null, at: r.updated_at, href: '/applications' });
+  // Checklist items count only when the student completed them (an XP event), so a data repair never shows up as "you did this".
+  for (const a of actions) {
+    if (a.source_table !== 'application_requirements' || !a.source_id) continue;
+    const r = d.requirements.find((x) => x.id === a.source_id);
+    if (r && live.has(r.application_id)) cands.push({ kind: 'item', title: r.name, appId: r.application_id, schoolId: null, at: a.occurred_at, href: '/applications' });
+  }
   const last = cands.sort((a, b) => b.at.localeCompare(a.at))[0] ?? null;
 
   // The next step: on the same application as the last thing touched, else the application with the nearest deadline.
