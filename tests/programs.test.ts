@@ -109,7 +109,8 @@ test('requirementChecklist is honest about missing sections', () => {
   const items = requirementChecklist(kellogg);
   assert.deepEqual(items.map((i) => i.key), ['deadline', 'tests', 'english', 'essay-1', 'video', 'recommendations', 'resume', 'transcripts', 'fee']);
   const video = items.find((i) => i.key === 'video')!; assert.equal(video.mandatory, true); assert.equal(video.group, 'interview');
-  for (const k of ['recommendations', 'resume', 'fee', 'deadline']) assert.match(items.find((i) => i.key === k)!.detail, /could not find this/);
+  for (const k of ['recommendations', 'resume', 'deadline']) assert.match(items.find((i) => i.key === k)!.detail, /could not find this/);
+  assert.match(items.find((i) => i.key === 'fee')!.detail, /^Fee not published yet\. Check the application portal/);
   assert.equal(items.find((i) => i.key === 'recommendations')?.mandatory, false);
   assert.equal(items.find((i) => i.key === 'resume')?.source_url, kellogg.program_url);
   const optional = parseProgram(row({ ...kelloggData, tests: { value: 'GMAT/GRE optional for this program', source_url: null }, essays: { items: [{ prompt: 'Anything else?', limit: '250 words', required: false }], source_url: null } }))!;

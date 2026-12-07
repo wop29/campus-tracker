@@ -51,6 +51,7 @@ type Preview = { today: boolean; label: string; note: string; subject: string; h
 
 /** Email reminders: on/off, preferred time, time zone, last sent, and a preview built from the user's own data. */
 export function RemindersSection() {
+  const [testing, setTesting] = useState(false);
   const toast = useToast();
   const emailReady = useEmailConfigured();
   const [prefs, setPrefs] = useState<ReminderPrefs | null>(null);
@@ -185,6 +186,19 @@ export function RemindersSection() {
           <p className="flex items-center gap-1.5 text-xs text-secondary"><Mail size={14} aria-hidden />
             {lastSent === undefined ? 'Checking...' : lastSent ? `Last email sent ${new Date(lastSent).toLocaleString()}` : 'No email sent yet.'}
           </p>
+
+          {emailReady && (
+            <div>
+              <Button variant="secondary" className="min-h-11" disabled={testing} onClick={async () => {
+                setTesting(true);
+                try {
+                  const res = await fetch('/api/reminders/test', { method: 'POST' });
+                  const j = (await res.json().catch(() => ({}))) as { ok?: boolean; to?: string; error?: string };
+                  toast(j.ok ? `Test email sent to ${j.to}. Check your inbox (and spam).` : j.error ?? 'Could not send the test email.', j.ok ? 'ok' : 'err');
+                } finally { setTesting(false); }
+              }}>{testing ? 'Sending...' : 'Send me a test email'}</Button>
+            </div>
+          )}
 
           <div>
             <Button variant="secondary" className="min-h-11" onClick={() => void showPreview()} disabled={previewing}>{previewing ? 'Building preview...' : preview ? 'Refresh preview' : 'Preview my next email'}</Button>

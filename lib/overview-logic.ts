@@ -39,7 +39,7 @@ export const budgetTotals = (ex: ExpenseRow[], base: string) => sumMoney(ex.map(
 export const spendingTotals = (ex: ExpenseRow[], base: string) => sumMoney(ex.filter((e) => e.payment_status === 'paid').map((e) => ({ amount: e.actual_cost, currency: e.currency, rate: e.fx_rate_to_base })), base);
 
 export type Kpis = {
-  targetSchools: number; inProgress: number; submitted: number; interviews: number; admitted: number; outstandingTasks: number; overdueTasks: number;
+  targetSchools: number; applyingTo: number; inProgress: number; submitted: number; interviews: number; admitted: number; outstandingTasks: number; overdueTasks: number;
   upcomingDeadlines: number; overdueDeadlines: number; budget: MoneyTotals; spending: MoneyTotals; scholarships: number; scholarshipsIdentified: number; scholarshipsApplied: number;
 };
 export function computeKpis(d: OverviewData, base: string, now: Date): Kpis {
@@ -52,6 +52,7 @@ export function computeKpis(d: OverviewData, base: string, now: Date): Kpis {
   const ident = d.scholarships.filter((s) => s.status === 'identified').length, applied = d.scholarships.filter((s) => s.status === 'applied').length;
   return {
     targetSchools: d.schools.filter((s) => s.in_portfolio).length,
+    applyingTo: new Set(d.applications.filter((a) => a.stage !== 'withdrawn').map((a) => a.school_id)).size,
     inProgress: d.applications.filter((a) => (IN_PROGRESS as readonly string[]).includes(a.stage)).length,
     submitted: d.applications.filter(isSubmitted).length,
     interviews: d.applications.filter((a) => a.stage.startsWith('interview_')).length,

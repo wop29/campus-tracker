@@ -24,6 +24,9 @@ export function EssayEditor({ essayId }: { essayId: string }) {
   const versionsQ = useQuery<EssayVersionRow[]>((sb) => sb.from('essay_versions').select('*').eq('essay_id', essayId).order('version_number', { ascending: false }), [essayId]);
   const essay = essayQ.data;
   const [draft, setDraft] = useState<string | null>(null);
+  // Arriving from "Link to an application" opens the details with the application picker.
+  const [linkMode, setLinkMode] = useState(false);
+  useEffect(() => { setLinkMode(new URLSearchParams(window.location.search).get('link') === '1'); }, []);
   const [notes, setNotes] = useState('');
   const [saving, setSaving] = useState(false);
   const [details, setDetails] = useState<{ title: string; school_id: string; application_id: string; prompt: string; word_limit: string; deadline: string } | null>(null);
@@ -113,7 +116,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
               {dirty && <Button variant="ghost" onClick={() => { if (window.confirm('Discard your unsaved edits?')) setDraft(essay.draft); }}>Discard edits</Button>}
             </div>
           </Card>
-          <details className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold">Essay details</summary>
+          <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold">Essay details{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent">Not linked to an application yet: pick one below</span>}</summary>
             <form onSubmit={saveDetails} className="mt-3 space-y-3" noValidate>
               <Field label="Title" error={detailErrors.title}><Input value={details.title} onChange={(e) => setDetails({ ...details, title: e.target.value })} /></Field>
               <div className="grid gap-3 sm:grid-cols-2">

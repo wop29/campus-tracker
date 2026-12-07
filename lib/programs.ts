@@ -358,6 +358,7 @@ export type ChecklistItem = {
   essay?: { prompt: string; limit: string | null; word_limit: number | null; index: number };
 };
 
+const FEE_NOT_PUBLISHED = 'Fee not published yet. Check the application portal, where the fee shows before you pay.';
 const NOT_FOUND = 'We could not find this on the school\'s official pages yet. Check the program page before you submit.';
 /** True only when the text clearly says the item is optional or not required, and never says it is required. */
 export function clearlyOptional(v: string): boolean {
@@ -495,7 +496,7 @@ export function requirementChecklist(p: Program): ChecklistItem[] {
   items.push({ key: 'transcripts', name: ug ? 'School transcripts (rapor)' : 'Academic transcripts', category: 'academics', group: 'other', detail: p.notes ? `${transcriptDetail}\nGood to know: ${p.notes}` : transcriptDetail, source_url: other?.source_url ?? fallbackUrl, mandatory: true });
   // Fee and deadline
   const waiver = sanitizeText(p.fee_waiver?.value);
-  items.push({ key: 'fee', name: 'Application fee', category: 'other', group: 'deadlines', detail: `${p.application_fee?.value ?? NOT_FOUND}${waiver ? `\nFee waiver: ${waiver}` : ''}`, source_url: p.application_fee?.source_url ?? fallbackUrl, mandatory: true });
+  items.push({ key: 'fee', name: 'Application fee', category: 'other', group: 'deadlines', detail: `${p.application_fee?.value ?? FEE_NOT_PUBLISHED}${waiver ? `\nFee waiver: ${waiver}` : ''}`, source_url: p.application_fee?.source_url ?? fallbackUrl, mandatory: true });
   items.unshift({ key: 'deadline', name: ug ? 'Pick your deadline' : 'Pick your round and deadline', category: 'other', group: 'deadlines', detail: p.deadlines?.value ?? NOT_FOUND, source_url: p.deadlines?.source_url ?? fallbackUrl, mandatory: true });
   return items;
 }

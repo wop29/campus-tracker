@@ -6,12 +6,12 @@ import { supabaseBrowser } from '@/lib/supabase/client';
 import { must } from '@/lib/hooks';
 import { essayFormSchema, fieldErrors, type EssayRow } from '@/lib/essays';
 import { appDeadline, appLabel, errMsg, type AppLite, type SchoolLite } from './data';
-import { essayDeadlineNote } from '@/lib/essays';
+import { copyTitle, essayDeadlineNote } from '@/lib/essays';
 
 /** Creates an essay, or (when `source` is given) duplicates one for another school: draft and prompt are copied and duplicated_from is set. */
 export function EssayFormModal({ open, onClose, schools, apps, source, onDone }: { open: boolean; onClose: () => void; schools: SchoolLite[]; apps: AppLite[]; source?: EssayRow | null; onDone: (id: string) => void }) {
   const toast = useToast();
-  const [v, setV] = useState({ title: source ? `${source.title} (copy)` : '', school_id: '', application_id: '', prompt: source?.prompt ?? '', word_limit: source?.word_limit?.toString() ?? '', deadline: '' });
+  const [v, setV] = useState({ title: source ? copyTitle(source.title) : '', school_id: '', application_id: '', prompt: source?.prompt ?? '', word_limit: source?.word_limit?.toString() ?? '', deadline: '' });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const set = (k: keyof typeof v, val: string) => setV((s) => ({ ...s, [k]: val }));

@@ -166,3 +166,9 @@ export function essayDeadlineNote(appDue: string | null | undefined, now: Date =
   const date = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   return days < 0 ? `Due with your application on ${date} (passed).` : `Due with your application on ${date} (${days} day${days === 1 ? '' : 's'} left).`;
 }
+
+/** Name for a copy: "Copy of X" once, never "Copy of Copy of X" or "X (copy) (copy)". */
+export function copyTitle(title: string): string {
+  const base = title.replace(/^(?:copy of\s+)+/i, '').replace(/(?:\s*\((?:copy|duplicate)\))+\s*$/i, '').trim();
+  return `Copy of ${base}`;
+}

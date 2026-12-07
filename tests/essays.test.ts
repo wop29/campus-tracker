@@ -144,3 +144,10 @@ test('recommender copy follows the track', () => {
   assert.equal(g.orgLabel, 'Company'); assert.match(g.relationshipHint, /Direct manager/); assert.deepEqual(d, g);
   for (const c of [u, g]) for (const v of Object.values(c)) assert.ok(!/—|actually/i.test(v));
 });
+
+test('copy titles never stack', async () => {
+  const { copyTitle } = await import('../lib/essays.ts');
+  assert.equal(copyTitle('Essay 1: Goals'), 'Copy of Essay 1: Goals');
+  assert.equal(copyTitle('Copy of Essay 1: Goals'), 'Copy of Essay 1: Goals');
+  assert.equal(copyTitle('Careers objectives statement (copy) (duplicate)'), 'Copy of Careers objectives statement');
+});

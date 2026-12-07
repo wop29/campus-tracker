@@ -24,9 +24,12 @@ export function EssaysTab() {
   const [creating, setCreating] = useState(false);
   const [dup, setDup] = useState<EssayRow | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
+  // Essays with no application get their own group at the bottom, with a way to link them.
+  const NOT_LINKED = 'Not linked to an application';
+  const groupOf = (e: { school_id: string | null; application_id: string | null }) => (e.application_id && apps.some((a) => a.id === e.application_id) ? schoolProgramText(e.school_id, e.application_id, schools, apps) : NOT_LINKED);
   // Grouped by school and application, then in essay order (Essay 1, 2, 3), so each application reads top to bottom.
   const rows = useMemo(() => (data ?? []).filter((e) => !isOrphaned(e.application_id, apps, loaded) && (!f.school || e.school_id === f.school) && (!f.app || e.application_id === f.app) && (!f.status || e.status === f.status) && (!f.q || e.title.toLowerCase().includes(f.q.toLowerCase())))
-    .sort((a, b) => schoolProgramText(a.school_id, a.application_id, schools, apps).localeCompare(schoolProgramText(b.school_id, b.application_id, schools, apps))
+    .sort((a, b) => (groupOf(a) === NOT_LINKED ? 1 : 0) - (groupOf(b) === NOT_LINKED ? 1 : 0) || groupOf(a).localeCompare(groupOf(b))
       || (Number(a.title.match(/^Essay\s+(\d+)/i)?.[1] ?? 99) - Number(b.title.match(/^Essay\s+(\d+)/i)?.[1] ?? 99)) || a.title.localeCompare(b.title)), [data, f, apps, loaded, schools]);
 
   async function remove(e: EssayRow) {
@@ -58,9 +61,9 @@ export function EssaysTab() {
             <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="min-w-[220px] p-2">Essay</th><th className="min-w-[200px] p-2">School and program</th><th className="p-2">Status</th><th className="p-2">Words</th><th className="p-2">Deadline</th><th className="p-2 text-right">Actions</th></tr></thead>
             <tbody>{rows.map((e, i) => {
               const w = countWords(e.draft); const st = wordLimitState(w, e.word_limit);
-              const group = schoolProgramText(e.school_id, e.application_id, schools, apps);
-              const first = i === 0 || schoolProgramText(rows[i - 1].school_id, rows[i - 1].application_id, schools, apps) !== group;
-              const inGroup = rows.filter((x) => schoolProgramText(x.school_id, x.application_id, schools, apps) === group);
+              const group = groupOf(e);
+              const first = i === 0 || groupOf(rows[i - 1]) !== group;
+              const inGroup = rows.filter((x) => groupOf(x) === group);
               const done = inGroup.filter((x) => x.status === 'approved' || x.status === 'submitted').length;
               const shut = collapsed.has(group);
               return (
@@ -79,7 +82,7 @@ export function EssaysTab() {
                 )}
                 {!shut && (
                 <tr className="border-b last:border-0">
-                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{e.duplicated_from && !/\(copy\)$/i.test(e.title) && <span className="ml-1 text-xs text-secondary">(copy)</span>}{!e.application_id && <span className="ml-1 text-xs text-secondary">(not linked to an application)</span>}</td>
+                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{group === NOT_LINKED && <Link href={`/essays/${e.id}?link=1`} className="ml-2 text-xs font-bold text-accent underline">Link to an application</Link>}</td>
                   <td className="whitespace-normal break-words p-2">{group}</td>
                   <td className="p-2"><Badge tone={e.status === 'approved' || e.status === 'submitted' ? 'success' : 'neutral'}>{ESSAY_STATUS_LABEL[e.status]}</Badge></td>
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>
