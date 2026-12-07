@@ -16,10 +16,26 @@ export function onGroupKeyDown(e: KeyboardEvent<HTMLElement>, selectOnMove: bool
   if (selectOnMove) items[next].click();
 }
 
-type Props = { selected: boolean; onSelect: () => void; title: string; subtitle?: string; icon?: ReactNode; multi?: boolean; tabbable?: boolean; size?: 'lg' | 'chip'; className?: string };
+type Props = { selected: boolean; onSelect: () => void; title: string; subtitle?: string; icon?: ReactNode; multi?: boolean; tabbable?: boolean; size?: 'lg' | 'chip' | 'row'; className?: string };
 
 /** Big friendly tap target. Radio semantics by default, checkbox semantics with `multi`. */
 export function OptionCard({ selected, onSelect, title, subtitle, icon, multi, tabbable = true, size = 'lg', className }: Props) {
+  if (size === 'row') {
+    // One tidy column of answers: full width, text on the left, the tick or radio dot on the right.
+    return (
+      <button type="button" data-option role={multi ? 'checkbox' : 'radio'} aria-checked={selected} tabIndex={tabbable ? 0 : -1} onClick={onSelect}
+        className={cn('btn-3d flex min-h-12 w-full items-center gap-3 rounded-xl border-2 border-b-4 px-4 py-2.5 text-left transition active:translate-y-[2px] active:border-b-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+          selected ? 'border-fun-green-dark bg-fun-green/15' : 'border-border bg-surface hover:bg-bg', className)}>
+        <span className="min-w-0 flex-1">
+          <span className="block text-sm font-extrabold text-ink">{title}</span>
+          {subtitle && <span className="block text-xs text-secondary">{subtitle}</span>}
+        </span>
+        <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center border-2', multi ? 'rounded-md' : 'rounded-full', selected ? 'border-fun-green-dark bg-fun-green text-on-fun' : 'border-line bg-surface')} aria-hidden>
+          {selected && <Check size={14} strokeWidth={3} />}
+        </span>
+      </button>
+    );
+  }
   if (size === 'chip') {
     return (
       <button type="button" data-option role={multi ? 'checkbox' : 'radio'} aria-checked={selected} tabIndex={tabbable ? 0 : -1} onClick={onSelect}

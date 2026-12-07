@@ -6,10 +6,12 @@ import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { loadOnboarding, saveOnboarding } from '@/components/onboarding/data';
 import { COMING_SOON_DESTINATIONS,
-  STATUS_FOR_TRACK, STATUS_LABEL, parseAbout, FUNDINGS, FUNDING_LABEL, LPDP_STATUSES, LPDP_LABEL, ENGLISH_STATUSES, ENGLISH_LABEL, WORRIES, WORRY_LABEL, DESTINATIONS, DESTINATION_LABEL, FIELDS, FIELD_LABEL, PROGRAMS, PROGRAM_LABEL, STAGES,
+  STATUS_FOR_TRACK, STATUS_LABEL, parseAbout, FUNDINGS_ORDER, FUNDING_LABEL, FUNDING_QUESTION, FUNDING_HINT, ENGLISH_QUESTION, ENGLISH_TESTS, ENGLISH_TEST_LABEL, intakeLabel, INTAKE_HINT, LPDP_STATUSES, LPDP_LABEL, ENGLISH_STATUSES, ENGLISH_LABEL, WORRIES, WORRY_LABEL, DESTINATIONS, DESTINATION_LABEL, FIELDS, FIELD_LABEL, PROGRAMS, PROGRAM_LABEL, STAGES,
   intakeOptions, type About, type Destination, type Field, type Onboarding, type Program, type Stage, type Track,
 } from '@/lib/onboarding';
 import { cn } from '@/lib/utils';
+import { Combobox } from '@/components/onboarding/combobox';
+import { citiesFor, countryNames, INDONESIAN_HIGH_SCHOOLS, INDONESIAN_UNIVERSITIES, splitLegacyCity, type Choice } from '@/lib/places';
 
 const STAGE_LABEL: Record<Stage, string> = {
   exploring: 'Just exploring', shortlisting: 'Picking schools', applying: 'Applying now', submitted: 'Waiting for results',
@@ -44,10 +46,18 @@ export function PlanSection() {
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
-    loadOnboarding(supabaseBrowser()).then((o) => { setSaved(o); setOb(o); }).catch(() => toast('Could not load your plan', 'err'));
+    loadOnboarding(supabaseBrowser()).then((o) => {
+      // Older answers were one free-text line like "Jakarta, Indonesia": show them as country and city.
+      const loc = o.about ? splitLegacyCity(o.about.city, o.about.country) : null;
+      const shown = loc && loc.country !== o.about?.country ? { ...o, about: { ...o.about, ...loc } } : o;
+      setSaved(o); setOb(shown);
+    }).catch(() => toast('Could not load your plan', 'err'));
   }, [toast]);
 
   const intakes = useMemo(() => (ob ? intakeOptions(ob.destinations, new Date()) : []), [ob]);
+  const countryChoices = useMemo<Choice[]>(() => countryNames().map((c) => ({ value: c, label: c })), []);
+  const country = ob?.about?.country;
+  const cityChoices = useMemo<Choice[]>(() => citiesFor(country).map((c) => ({ value: c, label: c })), [country]);
   if (!ob || !saved) return <Card className="mb-4"><h2 className="text-base font-semibold">Your plan</h2><p className="mt-2 text-sm text-secondary">Loading...</p></Card>;
 
   const set = (patch: Partial<Onboarding>) => setOb({ ...ob, ...patch });
@@ -94,29 +104,38 @@ export function PlanSection() {
       <Row label="What are you doing now?">
         {STATUS_FOR_TRACK[ob.track].map((st) => <Chip key={st} on={ob.about?.status === st} onClick={() => setAbout({ status: ob.about?.status === st ? undefined : st })}>{STATUS_LABEL[st]}</Chip>)}
       </Row>
-      <div className="mt-4 grid gap-3 sm:grid-cols-2">
-        <label className="text-sm font-semibold">{ob.track === 'undergrad' ? 'Your school' : 'Your university (current or most recent)'}
-          <input value={ob.about?.school ?? ''} onChange={(e) => setAbout({ school: e.target.value })} maxLength={120} placeholder={ob.track === 'undergrad' ? 'e.g. SMAN 3 Bandung' : 'e.g. Institut Teknologi Bandung'}
-            className="mt-1 block min-h-11 w-full rounded-xl border-2 bg-bg px-3 text-sm font-normal" />
-        </label>
-        <label className="text-sm font-semibold">Where do you live now?
-          <input value={ob.about?.city ?? ''} onChange={(e) => setAbout({ city: e.target.value })} maxLength={120} placeholder="e.g. Jakarta, Indonesia"
-            className="mt-1 block min-h-11 w-full rounded-xl border-2 bg-bg px-3 text-sm font-normal" />
-        </label>
+      <div className="mt-4">
+        <Combobox label={ob.track === 'undergrad' ? 'Your school' : 'Your university (current or most recent)'} labelClassName="font-semibold"
+          value={ob.about?.school ?? ''} onChange={(v) => setAbout({ school: v })} allowCustom choices={ob.track === 'undergrad' ? INDONESIAN_HIGH_SCHOOLS : INDONESIAN_UNIVERSITIES}
+          placeholder="Start typing to search. Not listed? Type the name." />
       </div>
+      <fieldset className="mt-4">
+        <legend className="text-sm font-semibold">Where do you live now?</legend>
+        <div className="mt-1 grid gap-3 sm:grid-cols-2">
+          <Combobox label="Country" labelClassName="text-xs" value={ob.about?.country ?? ''} choices={countryChoices} placeholder="Search a country"
+            onChange={(v) => setAbout(v !== ob.about?.country ? { country: v, city: '' } : { country: v })} />
+          <Combobox label="City" labelClassName="text-xs" value={ob.about?.city ?? ''} onChange={(v) => setAbout({ city: v })} allowCustom disabled={!ob.about?.country}
+            choices={cityChoices} placeholder={ob.about?.country ? 'Search or type your city' : 'Pick a country first'} emptyText="Type your city and pick it from the list." />
+        </div>
+      </fieldset>
 
-      <Row label="How will you pay for your studies?">
-        {FUNDINGS.map((f) => <Chip key={f} on={ob.about?.funding === f} onClick={() => setAbout({ funding: ob.about?.funding === f ? undefined : f })}>{FUNDING_LABEL[f]}</Chip>)}
+      <Row label={FUNDING_QUESTION} hint={FUNDING_HINT}>
+        {FUNDINGS_ORDER.map((f) => <Chip key={f} on={ob.about?.funding === f} onClick={() => setAbout({ funding: ob.about?.funding === f ? undefined : f })}>{FUNDING_LABEL[f]}</Chip>)}
       </Row>
       {ob.about?.funding === 'lpdp' && (
         <Row label="Where are you with LPDP?">
           {LPDP_STATUSES.map((l) => <Chip key={l} on={ob.about?.lpdp === l} onClick={() => setAbout({ lpdp: ob.about?.lpdp === l ? undefined : l })}>{LPDP_LABEL[l]}</Chip>)}
         </Row>
       )}
-      <Row label="Have you taken an English test?">
+      <Row label={ENGLISH_QUESTION}>
         {ENGLISH_STATUSES.map((x) => <Chip key={x} on={ob.about?.english === x} onClick={() => setAbout({ english: ob.about?.english === x ? undefined : x })}>{ENGLISH_LABEL[x]}</Chip>)}
       </Row>
-      <Row label="What worries you most?">
+      {ob.about?.english && ob.about.english !== 'not_yet' && (
+        <Row label="Which test?">
+          {ENGLISH_TESTS.map((t) => <Chip key={t} on={ob.about?.englishTest === t} onClick={() => setAbout({ englishTest: ob.about?.englishTest === t ? undefined : t })}>{ENGLISH_TEST_LABEL[t]}</Chip>)}
+        </Row>
+      )}
+      <Row label="What worries you most right now?">
         {WORRIES.map((w) => <Chip key={w} on={ob.about?.worry === w} onClick={() => setAbout({ worry: ob.about?.worry === w ? undefined : w })}>{WORRY_LABEL[w]}</Chip>)}
       </Row>
 
@@ -137,8 +156,8 @@ export function PlanSection() {
         })}
       </Row>
 
-      <Row label="When do you want to start?">
-        {[...intakeChoices, NOT_SURE].map((i) => <Chip key={i} on={(ob.intake ?? NOT_SURE) === i} onClick={() => set({ intake: i === NOT_SURE ? undefined : i })}>{i}</Chip>)}
+      <Row label="When do you want to start?" hint={INTAKE_HINT}>
+        {[...intakeChoices, NOT_SURE].map((i) => <Chip key={i} on={(ob.intake ?? NOT_SURE) === i} onClick={() => set({ intake: i === NOT_SURE ? undefined : i })}>{i === NOT_SURE ? i : intakeLabel(i)}</Chip>)}
       </Row>
 
       <Row label="Where are you right now?" hint="The app also works this out from your schools and applications, so you rarely need to change it.">

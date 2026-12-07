@@ -37,7 +37,7 @@ export function firstName(...names: (string | null | undefined)[]): string | nul
 
 // ---------------------------------------------------------------------------------------------------------------
 // Preferences
-export type ReminderPrefs = { enabled: boolean; onboarded: boolean; hourLocal: number; timezone: string; intake: string | null; track: Onboarding['track'] };
+export type ReminderPrefs = { enabled: boolean; onboarded: boolean; hourLocal: number; timezone: string; intake: string | null; track: Onboarding['track']; importantOnly: boolean };
 
 /**
  * Reads settings.onboarding defensively. Missing values default to email ON at 19:00 Asia/Jakarta, but nobody is
@@ -52,6 +52,7 @@ export function readReminderPrefs(settings: unknown): ReminderPrefs {
     timezone: o.timezone || DEFAULT_TIMEZONE,
     intake: o.intake ?? null,
     track: o.track,
+    importantOnly: o.reminders.frequency === 'important',
   };
 }
 
@@ -63,7 +64,7 @@ export function withTimezonePatch(settings: Record<string, unknown> | null | und
 }
 
 /** Returns the settings object with onboarding.reminders patched, keeping every other key. */
-export function withReminderPatch(settings: Record<string, unknown> | null | undefined, patch: { email?: boolean; hourLocal?: number }): Record<string, unknown> {
+export function withReminderPatch(settings: Record<string, unknown> | null | undefined, patch: { email?: boolean; hourLocal?: number; frequency?: 'helpful' | 'important' }): Record<string, unknown> {
   const s = settings ?? {};
   const ob = s.onboarding && typeof s.onboarding === 'object' && !Array.isArray(s.onboarding) ? (s.onboarding as Record<string, unknown>) : {};
   const rem = ob.reminders && typeof ob.reminders === 'object' && !Array.isArray(ob.reminders) ? (ob.reminders as Record<string, unknown>) : {};
@@ -322,7 +323,7 @@ export function nudgeStatus(f: ReminderFacts): { send: false; reason: string } |
  * The whole policy in one pure function. Returns at most one email kind for today, highest priority first:
  * deadline_week, result_soon, nudge, celebration. `reason` always says why, including when nothing is sent.
  */
-export function decideReminder(f: ReminderFacts): Decision {
+export function decideReminder(f: ReminderFacts, opts: { importantOnly?: boolean } = {}): Decision {
   // 1. A deadline exactly 7, 3 or 1 local day(s) away, for an application that is not submitted yet.
   const dl = f.apps.filter((a) => a.state === 'active' && a.deadlineOn && (DEADLINE_DAYS as readonly number[]).includes(dayDiff(f.today, a.deadlineOn)))
     .sort(byDeadline(f.today))[0];
@@ -337,6 +338,8 @@ export function decideReminder(f: ReminderFacts): Decision {
     .filter((x) => x.n === 1 || (x.n === 0 && !wroteYesterday))
     .sort((x, y) => x.n - y.n || byDeadline(f.today)(x.a, y.a))[0];
   if (res) return { kind: 'result_soon', logKind: 'result_soon', app: res.a, when: res.n === 0 ? 'today' : 'tomorrow', reason: `${res.a.label} result is expected ${res.n === 0 ? 'today' : 'tomorrow'} (${res.a.resultOn})` };
+  // Students who asked for only the important ones get deadlines and results, never a nudge or a cheer.
+  if (opts.importantOnly) return NONE('only deadlines and results are on for this student');
   // 3. A gentle nudge after silence.
   const n = nudgeStatus(f);
   if (n.send) {

@@ -8,20 +8,22 @@ import { Confetti } from '@/components/confetti';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { THEMES, DEFAULT_THEME, applyTheme, isThemeId, readThemeCookie, writeThemeCookie, type ThemeId } from '@/components/theme/themes';
 import { COMING_SOON_DESTINATIONS,
-  DEFAULT_ONBOARDING, STATUS_FOR_TRACK, STATUS_LABEL, parseAbout, FUNDINGS, FUNDING_LABEL, LPDP_STATUSES, LPDP_LABEL, ENGLISH_STATUSES, ENGLISH_LABEL, WORRIES, WORRY_LABEL, DESTINATIONS, DESTINATION_LABEL, FIELDS, FIELD_LABEL, REMINDER_HOURS, browserTimeZone, intakeOptions, parseOnboarding, timeZoneOptions,
-  type CurrentStatus, type EnglishStatus, type Funding, type LpdpStatus, type Worry, type Destination, type Field, type Onboarding, type Program, type Stage, type Track,
+  DEFAULT_ONBOARDING, STATUS_FOR_TRACK, STATUS_LABEL, parseAbout, FUNDINGS_ORDER, FUNDING_LABEL, FUNDING_QUESTION, FUNDING_HINT, ENGLISH_QUESTION, ENGLISH_TESTS, ENGLISH_TEST_LABEL, REMINDER_FREQUENCY_LABEL, intakeLabel, INTAKE_HINT, LPDP_STATUSES, LPDP_LABEL, ENGLISH_STATUSES, ENGLISH_LABEL, WORRIES, WORRY_LABEL, DESTINATIONS, DESTINATION_LABEL, FIELDS, FIELD_LABEL, REMINDER_HOURS, browserTimeZone, intakeOptions, parseOnboarding, timeZoneOptions,
+  type CurrentStatus, type EnglishStatus, type EnglishTest, type ReminderFrequency, type Funding, type LpdpStatus, type Worry, type Destination, type Field, type Onboarding, type Program, type Stage, type Track,
 } from '@/lib/onboarding';
 import { cn } from '@/lib/utils';
 import { OptionCard, onGroupKeyDown } from './option-card';
+import { Combobox } from './combobox';
+import { citiesFor, countryNames, INDONESIAN_HIGH_SCHOOLS, INDONESIAN_UNIVERSITIES, splitLegacyCity, type Choice } from '@/lib/places';
 import { loadSettings, saveOnboarding } from './data';
 import { OnboardingSkeleton } from './skeleton';
 
 const STEPS = 5;
 const MASCOT_LINES: { pose: MascotPose; line: string }[] = [
   { pose: 'wave', line: 'Hi, I am Mochi! Five quick steps and you are set. No essays today, promise.' },
-  { pose: 'wave', line: 'Nice to meet you! A few quick questions about you. All optional.' },
+  { pose: 'wave', line: 'Nice to meet you! A few quick questions about you. Skip any you like.' },
   { pose: 'search', line: 'Dream big. You can pick more than one country.' },
-  { pose: 'thinking', line: 'No wrong answers here. Pick the one closest to today.' },
+  { pose: 'thinking', line: 'No wrong answers here. Pick the ones closest to how you feel today.' },
   { pose: 'cheer', line: 'Last one! Make this space feel like yours.' },
 ];
 const PROGRAM_OPTIONS: { id: Program; label: string }[] = [{ id: 'mba', label: 'MBA' }, { id: 'masters', label: "Master's" }, { id: 'phd', label: 'PhD' }];
@@ -56,14 +58,17 @@ export function OnboardingWizard() {
   const [stage, setStage] = useState<Stage | null>(null);
   const [status, setStatus] = useState<CurrentStatus | null>(null);
   const [school, setSchool] = useState('');
+  const [country, setCountry] = useState('');
   const [city, setCity] = useState('');
   const [funding, setFunding] = useState<Funding | null>(null);
   const [lpdp, setLpdp] = useState<LpdpStatus | null>(null);
   const [english, setEnglish] = useState<EnglishStatus | null>(null);
+  const [englishTest, setEnglishTest] = useState<EnglishTest | null>(null);
   const [worry, setWorry] = useState<Worry | null>(null);
   const [theme, setTheme] = useState<ThemeId>(DEFAULT_THEME);
   const [email, setEmail] = useState(true);
   const [hour, setHour] = useState<number>(DEFAULT_ONBOARDING.reminders.hourLocal);
+  const [frequency, setFrequency] = useState<ReminderFrequency>('helpful');
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [fire, setFire] = useState(0);
@@ -73,6 +78,8 @@ export function OnboardingWizard() {
   const firstRender = useRef(true);
   const intakes = useMemo(() => intakeOptions(destinations, new Date()), [destinations]);
   const tzList = useMemo(() => (tzOpen ? timeZoneOptions() : []), [tzOpen]);
+  const countryChoices = useMemo<Choice[]>(() => countryNames().map((c) => ({ value: c, label: c })), []);
+  const cityChoices = useMemo<Choice[]>(() => citiesFor(country).map((c) => ({ value: c, label: c })), [country]);
 
   // Prefill from anything saved before (for example when the user comes back to /welcome).
   useEffect(() => {
@@ -90,8 +97,8 @@ export function OnboardingWizard() {
         setTrack(ob.track); setPrograms(ob.programs ?? (ob.program ? [ob.program] : [])); setFields(ob.fields ?? []);
         setDestinations(ob.destinations); setStage(ob.stage);
         if (ob.intake) setIntake(ob.intake);
-        if (ob.about) { const a = ob.about; setStatus(a.status ?? null); setSchool(a.school ?? ''); setCity(a.city ?? ''); setFunding(a.funding ?? null); setLpdp(a.lpdp ?? null); setEnglish(a.english ?? null); setWorry(a.worry ?? null); }
-        setEmail(ob.reminders.email); setHour(ob.reminders.hourLocal);
+        if (ob.about) { const a = ob.about; setStatus(a.status ?? null); setSchool(a.school ?? ''); const loc = splitLegacyCity(a.city, a.country); setCountry(loc.country ?? ''); setCity(loc.city ?? ''); setFunding(a.funding ?? null); setLpdp(a.lpdp ?? null); setEnglish(a.english ?? null); setEnglishTest(a.englishTest ?? null); setWorry(a.worry ?? null); }
+        setEmail(ob.reminders.email); setHour(ob.reminders.hourLocal); setFrequency(ob.reminders.frequency ?? 'helpful');
         if (ob.done) setTimezone(ob.timezone);
       } catch { /* start fresh */ } finally { if (!cancelled) setLoading(false); }
     })();
@@ -108,7 +115,7 @@ export function OnboardingWizard() {
     track === 'undergrad' || (track === 'grad' && programs.length > 0),
     true,
     destinations.length > 0,
-    stage !== null,
+    stage !== null && worry !== null,
     true,
   ][step];
 
@@ -128,14 +135,14 @@ export function OnboardingWizard() {
     } finally { setSaving(false); }
   }
 
-  const about = parseAbout({ status: status && track && STATUS_FOR_TRACK[track].includes(status) ? status : undefined, school, city, funding, lpdp, english, worry });
+  const about = parseAbout({ status: status && track && STATUS_FOR_TRACK[track].includes(status) ? status : undefined, school, country, city, funding, lpdp, english, englishTest: english && english !== 'not_yet' ? englishTest ?? undefined : undefined, worry });
 
   async function finish() {
     const ob: Onboarding = {
       done: true, track: track ?? 'grad', ...(track === 'grad' && programs.length ? { program: programs[0], programs } : {}),
       ...(fields.length ? { fields } : {}), destinations,
       ...(intake !== NOT_SURE ? { intake } : {}), stage: stage ?? 'exploring',
-      reminders: { email, hourLocal: hour }, timezone,
+      reminders: { email, hourLocal: hour, ...(frequency === 'important' ? { frequency } : {}) }, timezone,
       ...(about ? { about } : {}),
     };
     if (!(await save(ob, { theme }))) return;
@@ -200,9 +207,9 @@ export function OnboardingWizard() {
               <div className="mt-5">
                 <p id="program-label" className="text-sm font-extrabold">Which programs?</p>
                 <p id="program-hint" className="mb-2 text-xs text-secondary">Pick all you are thinking about. Your first pick is your main one.</p>
-                <div role="group" aria-labelledby="program-label" aria-describedby="program-hint" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, false)}>
+                <div role="group" aria-labelledby="program-label" aria-describedby="program-hint" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, false)}>
                   {PROGRAM_OPTIONS.map((p) => (
-                    <OptionCard key={p.id} size="chip" multi selected={programs.includes(p.id)} onSelect={() => setPrograms(toggle(p.id))} title={programs[0] === p.id && programs.length > 1 ? `${p.label} (main)` : p.label} />
+                    <OptionCard key={p.id} size="row" multi selected={programs.includes(p.id)} onSelect={() => setPrograms(toggle(p.id))} title={programs[0] === p.id && programs.length > 1 ? `${p.label} (main)` : p.label} />
                   ))}
                 </div>
               </div>
@@ -211,9 +218,9 @@ export function OnboardingWizard() {
               <div className="mt-5">
                 <p id="fields-label" className="text-sm font-extrabold">What do you want to study? <span className="font-bold text-secondary">(optional)</span></p>
                 <p id="fields-hint" className="mb-2 text-xs text-secondary">Tap any that fit, or skip it.</p>
-                <div role="group" aria-labelledby="fields-label" aria-describedby="fields-hint" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, false)}>
+                <div role="group" aria-labelledby="fields-label" aria-describedby="fields-hint" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, false)}>
                   {FIELDS.map((f) => (
-                    <OptionCard key={f} size="chip" multi selected={fields.includes(f)} onSelect={() => setFields(toggle(f))} title={FIELD_LABEL[f]} />
+                    <OptionCard key={f} size="row" multi selected={fields.includes(f)} onSelect={() => setFields(toggle(f))} title={FIELD_LABEL[f]} />
                   ))}
                 </div>
               </div>
@@ -227,43 +234,53 @@ export function OnboardingWizard() {
             <h1 ref={heading} tabIndex={-1} className="mb-1 text-2xl font-extrabold outline-none sm:text-3xl">A little about you</h1>
             <p className="mb-4 text-sm text-secondary">All optional. It helps us suggest the right next steps.</p>
             <p id="status-label" className="mb-2 text-sm font-extrabold">What are you doing now?</p>
-            <div role="radiogroup" aria-labelledby="status-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+            <div role="radiogroup" aria-labelledby="status-label" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
               {STATUS_FOR_TRACK[track ?? 'grad'].map((st, i) => (
-                <OptionCard key={st} size="chip" selected={status === st} tabbable={status === st || (status === null && i === 0)} onSelect={() => setStatus(status === st ? null : st)} title={STATUS_LABEL[st]} />
+                <OptionCard key={st} size="row" selected={status === st} tabbable={status === st || (status === null && i === 0)} onSelect={() => setStatus(status === st ? null : st)} title={STATUS_LABEL[st]} />
               ))}
             </div>
-            <label className="mt-5 block text-sm font-extrabold">
-              {track === 'undergrad' ? 'Your school' : 'Your university (current or most recent)'}
-              <input value={school} onChange={(e) => setSchool(e.target.value)} maxLength={120} autoComplete="organization"
-                placeholder={track === 'undergrad' ? 'e.g. SMAN 3 Bandung' : 'e.g. Institut Teknologi Bandung'}
-                className="mt-1 block min-h-11 w-full rounded-xl border-2 bg-bg px-3 text-sm font-bold text-ink placeholder:font-normal placeholder:text-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent" />
-            </label>
-            <label className="mt-4 block text-sm font-extrabold">
-              Where do you live now?
-              <input value={city} onChange={(e) => setCity(e.target.value)} maxLength={120} autoComplete="address-level2"
-                placeholder="e.g. Jakarta, Indonesia"
-                className="mt-1 block min-h-11 w-full rounded-xl border-2 bg-bg px-3 text-sm font-bold text-ink placeholder:font-normal placeholder:text-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent" />
-            </label>
-            <p id="funding-label" className="mb-2 mt-5 text-sm font-extrabold">How will you pay for your studies?</p>
-            <div role="radiogroup" aria-labelledby="funding-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
-              {FUNDINGS.map((x, i) => (
-                <OptionCard key={x} size="chip" selected={funding === x} tabbable={funding === x || (funding === null && i === 0)} onSelect={() => setFunding(funding === x ? null : x)} title={FUNDING_LABEL[x]} />
+            <div className="mt-5">
+              <Combobox label={track === 'undergrad' ? 'Your school' : 'Your university (current or most recent)'}
+                hint={track === 'undergrad' ? 'Start typing to search. If your school is not listed, just type its name.' : 'Start typing to search, for example ITB or Gadjah Mada. Not listed? Type the name.'}
+                value={school} onChange={setSchool} allowCustom choices={track === 'undergrad' ? INDONESIAN_HIGH_SCHOOLS : INDONESIAN_UNIVERSITIES}
+                placeholder={track === 'undergrad' ? 'Search, e.g. SMAN 3 Bandung' : 'Search, e.g. Institut Teknologi Bandung'} />
+            </div>
+            <p className="mb-2 mt-5 text-sm font-extrabold">Where do you live now?</p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <Combobox label="Country" labelClassName="text-xs" value={country} choices={countryChoices} placeholder="Search a country"
+                onChange={(v) => { if (v !== country) setCity(''); setCountry(v); }} />
+              <Combobox label="City" labelClassName="text-xs" value={city} onChange={setCity} allowCustom disabled={!country} choices={cityChoices}
+                placeholder={country ? 'Search or type your city' : 'Pick a country first'} emptyText="Type your city and pick it from the list." />
+            </div>
+            <p id="funding-label" className="mt-5 text-sm font-extrabold">{FUNDING_QUESTION}</p>
+            <p id="funding-hint" className="mb-2 text-xs text-secondary">{FUNDING_HINT}</p>
+            <div role="radiogroup" aria-labelledby="funding-label" aria-describedby="funding-hint" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+              {FUNDINGS_ORDER.map((x, i) => (
+                <OptionCard key={x} size="row" selected={funding === x} tabbable={funding === x || (funding === null && i === 0)} onSelect={() => setFunding(funding === x ? null : x)} title={FUNDING_LABEL[x]} />
               ))}
             </div>
             {funding === 'lpdp' && (<>
             <p id="lpdp-label" className="mb-2 mt-5 text-sm font-extrabold">Where are you with LPDP?</p>
-            <div role="radiogroup" aria-labelledby="lpdp-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+            <div role="radiogroup" aria-labelledby="lpdp-label" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
               {LPDP_STATUSES.map((x, i) => (
-                <OptionCard key={x} size="chip" selected={lpdp === x} tabbable={lpdp === x || (lpdp === null && i === 0)} onSelect={() => setLpdp(lpdp === x ? null : x)} title={LPDP_LABEL[x]} />
+                <OptionCard key={x} size="row" selected={lpdp === x} tabbable={lpdp === x || (lpdp === null && i === 0)} onSelect={() => setLpdp(lpdp === x ? null : x)} title={LPDP_LABEL[x]} />
               ))}
             </div>
             </>)}
-            <p id="english-label" className="mb-2 mt-5 text-sm font-extrabold">Have you taken an English test?</p>
-            <div role="radiogroup" aria-labelledby="english-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+            <p id="english-label" className="mb-2 mt-5 text-sm font-extrabold">{ENGLISH_QUESTION}</p>
+            <div role="radiogroup" aria-labelledby="english-label" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
               {ENGLISH_STATUSES.map((x, i) => (
-                <OptionCard key={x} size="chip" selected={english === x} tabbable={english === x || (english === null && i === 0)} onSelect={() => setEnglish(english === x ? null : x)} title={ENGLISH_LABEL[x]} />
+                <OptionCard key={x} size="row" selected={english === x} tabbable={english === x || (english === null && i === 0)} onSelect={() => setEnglish(english === x ? null : x)} title={ENGLISH_LABEL[x]} />
               ))}
             </div>
+            {english && english !== 'not_yet' && (<>
+            <p id="english-test-label" className="mb-2 mt-4 text-sm font-extrabold">Which test?</p>
+            <div role="radiogroup" aria-labelledby="english-test-label" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+              {ENGLISH_TESTS.map((x, i) => (
+                <OptionCard key={x} size="row" selected={englishTest === x} tabbable={englishTest === x || (englishTest === null && i === 0)} onSelect={() => setEnglishTest(englishTest === x ? null : x)} title={ENGLISH_TEST_LABEL[x]} />
+              ))}
+            </div>
+            </>)}
           </fieldset>
         )}
 
@@ -274,17 +291,18 @@ export function OnboardingWizard() {
             <p className="mb-4 text-sm text-secondary">Pick all that apply.</p>
             <div role="group" aria-label="Countries" className="grid gap-3 sm:grid-cols-2" onKeyDown={(e) => onGroupKeyDown(e, false)}>
               {DESTINATIONS.map((d) => (
-                <OptionCard key={d} multi selected={destinations.includes(d)} onSelect={() => toggleDest(d)} title={DESTINATION_LABEL[d]} subtitle={COMING_SOON_DESTINATIONS.includes(d) ? 'Schools coming soon' : undefined} icon={<span className="text-sm font-extrabold">{DEST_SHORT[d]}</span>} />
+                <OptionCard key={d} multi selected={destinations.includes(d)} onSelect={() => toggleDest(d)} title={DESTINATION_LABEL[d]} subtitle={COMING_SOON_DESTINATIONS.includes(d) ? 'Schools coming soon. You can still plan and add your own' : undefined} icon={<span className="text-sm font-extrabold">{DEST_SHORT[d]}</span>} />
               ))}
             </div>
-            <p id="intake-label" className="mb-2 mt-5 text-sm font-extrabold">When do you want to start?</p>
-            <div role="radiogroup" aria-labelledby="intake-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
-              {[...intakes, NOT_SURE].map((i) => (
-                <OptionCard key={i} size="chip" selected={intake === i} tabbable={intake === i} onSelect={() => setIntake(i)} title={i === NOT_SURE ? 'Not sure yet' : i} />
-              ))}
+            <p id="intake-label" className="mt-5 text-sm font-extrabold">When do you want to start?</p>
+            <p id="intake-hint" className="mb-2 text-xs text-secondary">{INTAKE_HINT}</p>
+            <div role="radiogroup" aria-labelledby="intake-label" aria-describedby="intake-hint" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
               {intake !== NOT_SURE && !intakes.includes(intake) && (
-                <OptionCard size="chip" selected tabbable onSelect={() => undefined} title={intake} />
+                <OptionCard size="row" selected tabbable onSelect={() => undefined} title={intakeLabel(intake)} />
               )}
+              {[...intakes, NOT_SURE].map((i) => (
+                <OptionCard key={i} size="row" selected={intake === i} tabbable={intake === i} onSelect={() => setIntake(i)} title={i === NOT_SURE ? 'Not sure yet' : intakeLabel(i)} />
+              ))}
             </div>
           </fieldset>
         )}
@@ -299,10 +317,11 @@ export function OnboardingWizard() {
                 <OptionCard key={s.id} selected={stage === s.id} tabbable={radioTab<Stage>(s.id, stage, 'exploring')} onSelect={() => setStage(s.id)} title={s.title} subtitle={s.subtitle} icon={s.icon} />
               ))}
             </div>
-            <p id="worry-label" className="mb-2 mt-5 text-sm font-extrabold">What worries you most? (optional)</p>
-            <div role="radiogroup" aria-labelledby="worry-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+            <p id="worry-label" className="mt-5 text-sm font-extrabold">What worries you most right now?</p>
+            <p id="worry-hint" className="mb-2 text-xs text-secondary">Pick one. We will help with that part first.</p>
+            <div role="radiogroup" aria-labelledby="worry-label" aria-describedby="worry-hint" aria-required="true" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
               {WORRIES.map((x, i) => (
-                <OptionCard key={x} size="chip" selected={worry === x} tabbable={worry === x || (worry === null && i === 0)} onSelect={() => setWorry(worry === x ? null : x)} title={WORRY_LABEL[x]} />
+                <OptionCard key={x} size="row" selected={worry === x} tabbable={worry === x || (worry === null && i === 0)} onSelect={() => setWorry(x)} title={WORRY_LABEL[x]} />
               ))}
             </div>
           </fieldset>
@@ -343,13 +362,19 @@ export function OnboardingWizard() {
                   <span className={cn('absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-all', email ? 'left-7' : 'left-1')} aria-hidden />
                 </button>
               </div>
-              <p className="mt-1 text-xs text-secondary">A short note when a deadline is close or you have been away for a while. Turn it off anytime in Settings.</p>
+              <p className="mt-1 text-xs text-secondary">A short note when a deadline is close or you have been away for a while. You can change this anytime in Settings: turn it on or off, choose how often, and pick the time.</p>
               {email && (
                 <>
+                  <p id="freq-label" className="mb-2 mt-3 text-xs font-extrabold">How often</p>
+                  <div role="radiogroup" aria-labelledby="freq-label" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+                    {(['helpful', 'important'] as const).map((f) => (
+                      <OptionCard key={f} size="row" selected={frequency === f} tabbable={frequency === f} onSelect={() => setFrequency(f)} title={REMINDER_FREQUENCY_LABEL[f]} />
+                    ))}
+                  </div>
                   <p id="time-label" className="mb-2 mt-3 text-xs font-extrabold">Best time for you</p>
-                  <div role="radiogroup" aria-labelledby="time-label" className="flex flex-wrap gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
+                  <div role="radiogroup" aria-labelledby="time-label" className="grid gap-2" onKeyDown={(e) => onGroupKeyDown(e, true)}>
                     {HOUR_OPTIONS.map((h) => (
-                      <OptionCard key={h.hour} size="chip" selected={hour === h.hour} tabbable={hour === h.hour || (!HOUR_OPTIONS.some((x) => x.hour === hour) && h.hour === 19)} onSelect={() => setHour(h.hour)} title={h.label} />
+                      <OptionCard key={h.hour} size="row" selected={hour === h.hour} tabbable={hour === h.hour || (!HOUR_OPTIONS.some((x) => x.hour === hour) && h.hour === 19)} onSelect={() => setHour(h.hour)} title={h.label} />
                     ))}
                   </div>
                   <div className="mt-2 flex flex-wrap items-center gap-x-2 text-xs text-secondary">

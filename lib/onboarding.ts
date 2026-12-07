@@ -11,10 +11,12 @@ export type CurrentStatus = 'sma_10_11' | 'sma_12' | 'gap_year' | 'uni_student' 
 export type Funding = 'lpdp' | 'gov' | 'family' | 'savings' | 'need' | 'unsure';
 export type LpdpStatus = 'planning' | 'applied' | 'awarded';
 export type EnglishStatus = 'taken' | 'booked' | 'not_yet';
+export type EnglishTest = 'ielts' | 'toefl' | 'duolingo' | 'pte' | 'other';
+export type ReminderFrequency = 'helpful' | 'important';
 export type Worry = 'schools' | 'essays' | 'tests' | 'money' | 'deadlines' | 'none';
 export type About = {
-  status?: CurrentStatus; school?: string; city?: string;
-  funding?: Funding; lpdp?: LpdpStatus; english?: EnglishStatus; worry?: Worry;
+  status?: CurrentStatus; school?: string; country?: string; city?: string;
+  funding?: Funding; lpdp?: LpdpStatus; english?: EnglishStatus; englishTest?: EnglishTest; worry?: Worry;
 };
 
 export type Onboarding = {
@@ -26,7 +28,8 @@ export type Onboarding = {
   destinations: Destination[];
   intake?: string; // e.g. 'Fall 2027' or 'Semester 1 2027 (Feb)'; undefined means "not sure yet"
   stage: Stage;
-  reminders: { email: boolean; hourLocal: number };
+  /** frequency: 'helpful' = every kind of reminder (default), 'important' = only deadlines and results. */
+  reminders: { email: boolean; hourLocal: number; frequency?: ReminderFrequency };
   timezone: string;
   about?: About; // optional, absent when skipped
 };
@@ -50,16 +53,27 @@ export const STATUS_FOR_TRACK: Record<Track, readonly CurrentStatus[]> = {
   grad: ['uni_final', 'working', 'masters', 'other'],
 };
 export const FUNDINGS: readonly Funding[] = ['lpdp', 'gov', 'family', 'savings', 'need', 'unsure'];
+export const FUNDINGS_ORDER: readonly Funding[] = ['lpdp', 'gov', 'need', 'family', 'savings', 'unsure'];
 export const FUNDING_LABEL: Record<Funding, string> = {
-  lpdp: 'LPDP', gov: 'Another government scholarship', family: 'Parents or family', savings: 'My own savings', need: 'I need a scholarship', unsure: 'Not sure yet',
+  lpdp: 'LPDP scholarship', gov: 'Another government scholarship (for example Chevening, Fulbright or AAS)', need: 'A scholarship from the university or another sponsor',
+  family: 'Support from my family', savings: 'My own savings', unsure: 'Still figuring it out',
 };
+export const FUNDING_QUESTION = 'How are you planning to fund your studies?';
+export const FUNDING_HINT = 'This only helps us show the right scholarships. We never ask about amounts.';
 export const LPDP_STATUSES: readonly LpdpStatus[] = ['planning', 'applied', 'awarded'];
 export const LPDP_LABEL: Record<LpdpStatus, string> = { planning: 'Planning to apply', applied: 'Applied, waiting', awarded: 'Already awarded' };
 export const ENGLISH_STATUSES: readonly EnglishStatus[] = ['taken', 'booked', 'not_yet'];
-export const ENGLISH_LABEL: Record<EnglishStatus, string> = { taken: 'Yes, I have a score', booked: 'Booked a test date', not_yet: 'Not yet' };
+export const ENGLISH_LABEL: Record<EnglishStatus, string> = { taken: 'Yes, I have a score', booked: 'I have booked a test date', not_yet: 'Not yet' };
+export const ENGLISH_QUESTION = 'Have you taken an English test (IELTS, TOEFL, Duolingo or PTE)?';
+export const ENGLISH_TESTS: readonly EnglishTest[] = ['ielts', 'toefl', 'duolingo', 'pte', 'other'];
+export const ENGLISH_TEST_LABEL: Record<EnglishTest, string> = { ielts: 'IELTS', toefl: 'TOEFL iBT', duolingo: 'Duolingo English Test', pte: 'PTE Academic', other: 'Something else' };
+export const REMINDER_FREQUENCY_LABEL: Record<ReminderFrequency, string> = {
+  helpful: 'Whenever it helps: deadlines, results, and a nudge if you have been away',
+  important: 'Only the important ones: deadlines and results',
+};
 export const WORRIES: readonly Worry[] = ['schools', 'essays', 'tests', 'money', 'deadlines', 'none'];
 export const WORRY_LABEL: Record<Worry, string> = {
-  schools: 'Choosing schools', essays: 'Essays', tests: 'Tests', money: 'Money', deadlines: 'Deadlines', none: 'Nothing yet',
+  schools: 'Choosing the right schools', essays: 'Writing my essays', tests: 'Test scores (GMAT, GRE, SAT, IELTS and others)', money: 'Paying for it: costs and scholarships', deadlines: 'Keeping up with deadlines', none: 'Nothing yet, I am feeling good',
 };
 const ABOUT_MAX = 120;
 /** Cleans the optional About answers; returns undefined when nothing useful is left. */
@@ -72,9 +86,10 @@ export function parseAbout(v: unknown): About | undefined {
   const funding = pick(FUNDINGS, r.funding);
   const lpdp = funding === 'lpdp' ? pick(LPDP_STATUSES, r.lpdp) : undefined; // only meaningful with LPDP funding
   const english = pick(ENGLISH_STATUSES, r.english), worry = pick(WORRIES, r.worry);
+  const englishTest = english && english !== 'not_yet' ? pick(ENGLISH_TESTS, r.englishTest) : undefined;
   const out: About = {
-    ...(status ? { status } : {}), ...(text(r.school) ? { school: text(r.school) } : {}), ...(text(r.city) ? { city: text(r.city) } : {}),
-    ...(funding ? { funding } : {}), ...(lpdp ? { lpdp } : {}), ...(english ? { english } : {}), ...(worry ? { worry } : {}),
+    ...(status ? { status } : {}), ...(text(r.school) ? { school: text(r.school) } : {}), ...(text(r.country) ? { country: text(r.country) } : {}), ...(text(r.city) ? { city: text(r.city) } : {}),
+    ...(funding ? { funding } : {}), ...(lpdp ? { lpdp } : {}), ...(english ? { english } : {}), ...(englishTest ? { englishTest } : {}), ...(worry ? { worry } : {}),
   };
   return Object.keys(out).length ? out : undefined;
 }
@@ -131,7 +146,7 @@ export function parseOnboarding(settings: unknown): Onboarding {
   const about = parseAbout(raw.about);
   return {
     done: raw.done === true, track, ...(program ? { program, programs } : {}), ...(fields.length ? { fields } : {}), destinations, ...(intake ? { intake } : {}), stage,
-    reminders: { email, hourLocal: hour }, timezone: isValidTimeZone(raw.timezone) ? raw.timezone : DEFAULT_TIMEZONE,
+    reminders: { email, hourLocal: hour, ...(r.frequency === 'important' ? { frequency: 'important' as const } : {}) }, timezone: isValidTimeZone(raw.timezone) ? raw.timezone : DEFAULT_TIMEZONE,
     ...(about ? { about } : {}),
   };
 }
@@ -172,7 +187,7 @@ const SEMESTER_DESTINATIONS: readonly Destination[] = ['australia'];
  * With no country picked yet it falls back to the US style Fall/Spring list.
  * `count` applies per style, so picking Australia and the UK shows both sets.
  */
-export function intakeOptions(destinations: readonly Destination[], today: Date, count = 3): string[] {
+export function intakeOptions(destinations: readonly Destination[], today: Date, count = 5): string[] {
   const semester = destinations.some((d) => SEMESTER_DESTINATIONS.includes(d));
   const northern = destinations.length === 0 || destinations.some((d) => !SEMESTER_DESTINATIONS.includes(d));
   const january = destinations.length === 0 || destinations.includes('us') ? 'Spring' : 'January';
@@ -185,10 +200,19 @@ export function intakeOptions(destinations: readonly Destination[], today: Date,
     return out;
   };
   return [
-    ...(northern ? pick((y) => [[`${january} ${y}`, 0], [`Fall ${y}`, 8]]) : []),
+    ...(northern ? pick((y) => [[`${january} ${y}`, 0], [`Summer ${y}`, 5], [`Fall ${y}`, 8]]) : []),
     ...(semester ? pick((y) => [[`Semester 1 ${y} (Feb)`, 1], [`Semester 2 ${y} (Jul)`, 6]]) : []),
   ];
 }
+
+/** The start months next to an intake, so students know what Fall or Spring means: "Fall 2027 (Aug to Sep)". */
+export function intakeLabel(v: string): string {
+  if (/^Fall \d{4}$/.test(v)) return `${v} (Aug to Sep)`;
+  if (/^Spring \d{4}$/.test(v)) return `${v} (Jan)`;
+  if (/^Summer \d{4}$/.test(v)) return `${v} (May to Jun)`;
+  return v;
+}
+export const INTAKE_HINT = 'Most programs start in Fall (Aug to Sep). Some also start in Spring or Summer. Pick the one you are aiming for; you can change it later.';
 
 /** Every IANA time zone the runtime knows, with a short fallback list for older runtimes. */
 export function timeZoneOptions(): string[] {

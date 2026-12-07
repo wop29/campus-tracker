@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { DEFAULT_ONBOARDING, DESTINATION_LABEL, DESTINATIONS, FIELD_LABEL, FIELDS, intakeOptions, nextIntakes, parseOnboarding, timeZoneOptions, toStoredOnboarding, isValidTimeZone } from '../lib/onboarding.ts';
+import { DEFAULT_ONBOARDING, DESTINATION_LABEL, DESTINATIONS, FIELD_LABEL, FIELDS, intakeOptions, intakeLabel, nextIntakes, parseOnboarding, timeZoneOptions, toStoredOnboarding, isValidTimeZone } from '../lib/onboarding.ts';
 import { buildUnits, computeJourney, EMPTY_JOURNEY_DATA, skippedUnitCount, type JourneyData } from '../lib/journey.ts';
 
 // ---------- parse ----------
@@ -59,17 +59,33 @@ test('onboarding: Singapore and Hong Kong are destinations', () => {
 });
 test('intake options follow the chosen countries', () => {
   const nov = new Date(2026, 10, 16);
-  assert.deepEqual(intakeOptions([], nov), ['Fall 2027', 'Spring 2028', 'Fall 2028']);
-  assert.deepEqual(intakeOptions(['us', 'canada'], nov), ['Fall 2027', 'Spring 2028', 'Fall 2028']);
-  assert.deepEqual(intakeOptions(['uk'], nov), ['Fall 2027', 'January 2028', 'Fall 2028']);
-  assert.deepEqual(intakeOptions(['singapore', 'hongkong'], new Date(2026, 6, 1)), ['January 2027', 'Fall 2027', 'January 2028']);
-  assert.deepEqual(intakeOptions(['australia'], nov), ['Semester 1 2027 (Feb)', 'Semester 2 2027 (Jul)', 'Semester 1 2028 (Feb)']);
-  assert.deepEqual(intakeOptions(['australia'], new Date(2026, 11, 1)), ['Semester 2 2027 (Jul)', 'Semester 1 2028 (Feb)', 'Semester 2 2028 (Jul)']);
-  const both = intakeOptions(['australia', 'us'], nov);
+  assert.deepEqual(intakeOptions([], nov), ['Summer 2027', 'Fall 2027', 'Spring 2028', 'Summer 2028', 'Fall 2028']);
+  assert.deepEqual(intakeOptions(['us', 'canada'], nov), ['Summer 2027', 'Fall 2027', 'Spring 2028', 'Summer 2028', 'Fall 2028']);
+  assert.deepEqual(intakeOptions(['uk'], nov), ['Summer 2027', 'Fall 2027', 'January 2028', 'Summer 2028', 'Fall 2028']);
+  assert.deepEqual(intakeOptions(['singapore', 'hongkong'], new Date(2026, 6, 1)), ['January 2027', 'Summer 2027', 'Fall 2027', 'January 2028', 'Summer 2028']);
+  assert.deepEqual(intakeOptions(['australia'], nov, 3), ['Semester 1 2027 (Feb)', 'Semester 2 2027 (Jul)', 'Semester 1 2028 (Feb)']);
+  assert.deepEqual(intakeOptions(['australia'], new Date(2026, 11, 1), 3), ['Semester 2 2027 (Jul)', 'Semester 1 2028 (Feb)', 'Semester 2 2028 (Jul)']);
+  const both = intakeOptions(['australia', 'us'], nov, 3);
   assert.equal(both.length, 6); assert.ok(both.includes('Fall 2027') && both.includes('Semester 1 2027 (Feb)'));
   for (const label of both) assert.ok(label.length <= 40, 'fits the stored intake limit');
   // a semester label survives parsing
   assert.equal(parseOnboarding({ onboarding: { intake: 'Semester 1 2027 (Feb)' } }).intake, 'Semester 1 2027 (Feb)');
+});
+test('intake labels show the start months, for every degree', () => {
+  assert.equal(intakeLabel('Fall 2027'), 'Fall 2027 (Aug to Sep)');
+  assert.equal(intakeLabel('Summer 2027'), 'Summer 2027 (May to Jun)');
+  assert.equal(intakeLabel('Spring 2028'), 'Spring 2028 (Jan)');
+  assert.equal(intakeLabel('Semester 1 2027 (Feb)'), 'Semester 1 2027 (Feb)');
+  assert.equal(parseOnboarding({ onboarding: { intake: 'Summer 2027' } }).intake, 'Summer 2027');
+});
+test('about keeps country and English test, drops the test when none taken', () => {
+  const a = parseOnboarding({ onboarding: { about: { country: 'Indonesia', city: 'Bandung', english: 'taken', englishTest: 'duolingo' } } }).about!;
+  assert.equal(a.country, 'Indonesia'); assert.equal(a.englishTest, 'duolingo');
+  assert.equal(parseOnboarding({ onboarding: { about: { english: 'not_yet', englishTest: 'ielts' } } }).about?.englishTest, undefined);
+});
+test('reminder frequency defaults to helpful', () => {
+  assert.equal(parseOnboarding({ onboarding: {} }).reminders.frequency, undefined);
+  assert.equal(parseOnboarding({ onboarding: { reminders: { email: true, hourLocal: 9, frequency: 'important' } } }).reminders.frequency, 'important');
 });
 test('time zone options include Jakarta first and are all valid', () => {
   const tz = timeZoneOptions();

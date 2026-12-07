@@ -5,7 +5,7 @@ import { Button, Card, ErrorBox, Field, Select } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { saveSettingsPatch } from '@/lib/settings';
-import { REMINDER_HOURS, browserTimeZone, timeZoneOptions } from '@/lib/onboarding';
+import { REMINDER_FREQUENCY_LABEL, REMINDER_HOURS, browserTimeZone, timeZoneOptions } from '@/lib/onboarding';
 import {
   EMAIL_NOT_CONNECTED, EMAIL_PROMISE, buildReminderFacts, composeReminder, decideReminder, firstName, pickTinyStep, readReminderPrefs,
   withReminderPatch, withTimezonePatch, type Decision, type ReminderPrefs,
@@ -86,7 +86,7 @@ export function RemindersSection() {
     return () => { cancelled = true; };
   }, []);
 
-  async function save(patch: { email?: boolean; hourLocal?: number; timezone?: string }) {
+  async function save(patch: { email?: boolean; hourLocal?: number; frequency?: 'helpful' | 'important'; timezone?: string }) {
     if (saving || !prefs) return;
     setSaving(true); setError(null);
     try {
@@ -103,7 +103,7 @@ export function RemindersSection() {
       setPrefs(readReminderPrefs(saved));
       if (patch.email !== undefined) setRawEmail(patch.email);
       setPreview(null);
-      toast(patch.email === false ? 'Email reminders turned off' : patch.email === true ? 'Email reminders turned on' : timezone ? 'Time zone saved' : 'Reminder time saved');
+      toast(patch.email === false ? 'Email reminders turned off' : patch.email === true ? 'Email reminders turned on' : timezone ? 'Time zone saved' : patch.frequency ? 'Reminder frequency saved' : 'Reminder time saved');
     } catch (e) {
       setError(`That did not save. ${(e as Error).message}`); toast('Not saved. Please try again.', 'err');
     } finally { setSaving(false); }
@@ -127,7 +127,7 @@ export function RemindersSection() {
       const facts = buildReminderFacts({ ...mine, activityAt: [...mine.activityAt, p?.created_at] }, { userId: uid, name, timezone: prefs.timezone }, now);
       const origin = window.location.origin;
       const opts = { appUrl: origin, unsubscribeUrl: `${origin}/settings` };
-      const decision = decideReminder(facts);
+      const decision = decideReminder(facts, { importantOnly: prefs.importantOnly });
       const todays = composeReminder(decision, facts, opts);
       if (todays && decision.kind) {
         setPreview({ today: true, label: KIND_LABEL[decision.kind], note: 'This is the email planned for you today.', subject: todays.subject, html: todays.html });
@@ -163,6 +163,21 @@ export function RemindersSection() {
             </button>
           </div>
           {!prefs.onboarded && on && <p className="text-xs text-secondary">Emails start once you finish the quick setup.</p>}
+
+          <div>
+            <p className="mb-1.5 text-sm font-semibold" id="reminder-freq-label">How often</p>
+            <div role="radiogroup" aria-labelledby="reminder-freq-label" className="grid max-w-xl gap-2">
+              {(['helpful', 'important'] as const).map((f) => {
+                const sel = (prefs.importantOnly ? 'important' : 'helpful') === f;
+                return (
+                  <button key={f} type="button" role="radio" aria-checked={sel} disabled={saving || !on} onClick={() => void save({ frequency: f })}
+                    className={`min-h-11 rounded-xl border-2 border-b-4 px-3 py-2 text-left text-sm font-bold transition disabled:opacity-50 ${sel ? 'border-fun-green-dark bg-fun-green/15' : 'border-border bg-bg hover:border-line'}`}>
+                    {REMINDER_FREQUENCY_LABEL[f]}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
 
           <div>
             <p className="mb-1.5 text-sm font-semibold" id="reminder-hour-label">Preferred time</p>

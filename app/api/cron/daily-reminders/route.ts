@@ -55,13 +55,13 @@ export async function GET(req: NextRequest) {
     const skipped: Record<DueReason | 'no_email' | 'nothing_today' | 'over_cap', number> = { due: 0, off: 0, not_onboarded: 0, already_sent: 0, too_early: 0, no_email: 0, nothing_today: 0, over_cap: 0 };
 
     // Who may get an email at all right now (reminders on, onboarded, nothing sent yet on their local date).
-    const due: { p: (typeof profiles)[number]; tz: string; localDate: string }[] = [];
+    const due: { p: (typeof profiles)[number]; tz: string; localDate: string; importantOnly: boolean }[] = [];
     for (const p of profiles) {
       const prefs = readReminderPrefs(p.settings);
       const r = isReminderDue(prefs, now, (history.get(p.user_id) ?? []).map((h) => h.sentOn), { respectHour });
       if (!r.due) { skipped[r.reason]++; continue; }
       if (due.length >= MAX_USERS) { skipped.over_cap++; continue; }
-      due.push({ p, tz: safeTimeZone(prefs.timezone), localDate: r.localDate });
+      due.push({ p, tz: safeTimeZone(prefs.timezone), localDate: r.localDate, importantOnly: prefs.importantOnly });
     }
 
     const dueIds = due.map((d) => d.p.user_id);
@@ -78,7 +78,7 @@ export async function GET(req: NextRequest) {
       if (!mine) continue;
       // Signing up counts as the first sign of life, so a brand new account is not treated as "silent forever".
       const facts = buildReminderFacts({ ...mine, activityAt: [...mine.activityAt, d.p.created_at] }, { userId: d.p.user_id, name: firstName(d.p.preferred_name, d.p.full_name), timezone: d.tz }, now);
-      const decision = decideReminder(facts);
+      const decision = decideReminder(facts, { importantOnly: d.importantOnly });
       const unsub = secret ? unsubscribeUrl(base, d.p.user_id, secret) : `${base}/settings`;
       const email = composeReminder(decision, facts, { appUrl: base, unsubscribeUrl: unsub, seed: `${d.p.user_id}:${d.localDate}` });
       if (!email || decision.kind === null) { skipped.nothing_today++; if (quiet.length < 20) quiet.push({ to: mask(to), reason: decision.reason }); continue; }
