@@ -7,7 +7,7 @@ import { Mascot, type MascotPose } from '@/components/mascot';
 import { Confetti } from '@/components/confetti';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { THEMES, DEFAULT_THEME, applyTheme, isThemeId, readThemeCookie, writeThemeCookie, type ThemeId } from '@/components/theme/themes';
-import {
+import { COMING_SOON_DESTINATIONS,
   DEFAULT_ONBOARDING, STATUS_FOR_TRACK, STATUS_LABEL, parseAbout, FUNDINGS, FUNDING_LABEL, LPDP_STATUSES, LPDP_LABEL, ENGLISH_STATUSES, ENGLISH_LABEL, WORRIES, WORRY_LABEL, DESTINATIONS, DESTINATION_LABEL, FIELDS, FIELD_LABEL, REMINDER_HOURS, browserTimeZone, intakeOptions, parseOnboarding, timeZoneOptions,
   type CurrentStatus, type EnglishStatus, type Funding, type LpdpStatus, type Worry, type Destination, type Field, type Onboarding, type Program, type Stage, type Track,
 } from '@/lib/onboarding';
@@ -194,7 +194,7 @@ export function OnboardingWizard() {
             <h1 ref={heading} tabIndex={-1} className="mb-4 text-2xl font-extrabold outline-none sm:text-3xl">What are you applying for?</h1>
             <div role="radiogroup" aria-label="Level of study" className="grid gap-3" onKeyDown={(e) => onGroupKeyDown(e, true)}>
               <OptionCard selected={track === 'grad'} tabbable={radioTab<Track>('grad', track, 'grad')} onSelect={() => setTrack('grad')} title="Grad school" subtitle="MBA, Master's or PhD" icon={<GraduationCap size={24} />} />
-              <OptionCard selected={track === 'undergrad'} tabbable={radioTab<Track>('undergrad', track, 'grad')} onSelect={() => setTrack('undergrad')} title="Undergraduate" subtitle="A bachelor's degree" icon={<School size={24} />} />
+              <OptionCard selected={track === 'undergrad'} tabbable={radioTab<Track>('undergrad', track, 'grad')} onSelect={() => setTrack('undergrad')} title="Undergraduate" subtitle="A bachelor's degree. School data coming soon" icon={<School size={24} />} />
             </div>
             {track === 'grad' && (
               <div className="mt-5">
@@ -274,7 +274,7 @@ export function OnboardingWizard() {
             <p className="mb-4 text-sm text-secondary">Pick all that apply.</p>
             <div role="group" aria-label="Countries" className="grid gap-3 sm:grid-cols-2" onKeyDown={(e) => onGroupKeyDown(e, false)}>
               {DESTINATIONS.map((d) => (
-                <OptionCard key={d} multi selected={destinations.includes(d)} onSelect={() => toggleDest(d)} title={DESTINATION_LABEL[d]} icon={<span className="text-sm font-extrabold">{DEST_SHORT[d]}</span>} />
+                <OptionCard key={d} multi selected={destinations.includes(d)} onSelect={() => toggleDest(d)} title={DESTINATION_LABEL[d]} subtitle={COMING_SOON_DESTINATIONS.includes(d) ? 'Schools coming soon' : undefined} icon={<span className="text-sm font-extrabold">{DEST_SHORT[d]}</span>} />
               ))}
             </div>
             <p id="intake-label" className="mb-2 mt-5 text-sm font-extrabold">When do you want to start?</p>

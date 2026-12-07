@@ -5,7 +5,7 @@ import { Button, Card } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { loadOnboarding, saveOnboarding } from '@/components/onboarding/data';
-import {
+import { COMING_SOON_DESTINATIONS,
   STATUS_FOR_TRACK, STATUS_LABEL, parseAbout, FUNDINGS, FUNDING_LABEL, LPDP_STATUSES, LPDP_LABEL, ENGLISH_STATUSES, ENGLISH_LABEL, WORRIES, WORRY_LABEL, DESTINATIONS, DESTINATION_LABEL, FIELDS, FIELD_LABEL, PROGRAMS, PROGRAM_LABEL, STAGES,
   intakeOptions, type About, type Destination, type Field, type Onboarding, type Program, type Stage, type Track,
 } from '@/lib/onboarding';
@@ -127,7 +127,7 @@ export function PlanSection() {
       )}
 
       <Row label="Where do you want to study?">
-        {DESTINATIONS.map((d) => <Chip key={d} on={ob.destinations.includes(d)} onClick={() => set({ destinations: toggle<Destination>(ob.destinations, d) })}>{DESTINATION_LABEL[d]}</Chip>)}
+        {DESTINATIONS.map((d) => <Chip key={d} on={ob.destinations.includes(d)} onClick={() => set({ destinations: toggle<Destination>(ob.destinations, d) })}>{DESTINATION_LABEL[d]}{COMING_SOON_DESTINATIONS.includes(d) ? ' (coming soon)' : ''}</Chip>)}
       </Row>
 
       <Row label="What do you want to study?" hint="Optional. Used to filter Find universities.">

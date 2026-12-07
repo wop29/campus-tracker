@@ -52,3 +52,19 @@ test('aidProfile reads the plan', () => {
   const p = aidProfile({ ...DEFAULT_ONBOARDING, track: 'grad', destinations: ['hongkong'], about: { funding: 'lpdp' } }, ['HKUST']);
   assert.deepEqual(p.countries, ['Hong Kong']); assert.equal(p.funding, 'lpdp'); assert.ok(p.onList.has('hkust'));
 });
+
+test('nationality-only awards and awards for other programs do not count as likely fits', async () => {
+  const { fitFor, aidProfile, otherNationalityOnly } = await import('../lib/aid.ts');
+  assert.equal(otherNationalityOnly('Awarded to two Spanish nationals each year'), true);
+  assert.equal(otherNationalityOnly('Open to international students, including Indonesian citizens'), false);
+  assert.equal(otherNationalityOnly('Citizens of Mexico only'), true);
+  assert.equal(otherNationalityOnly('Merit-based; all admitted students are considered'), false);
+  const ob = { track: 'grad', destinations: ['us'], about: {} } as never;
+  const p = aidProfile(ob, ['Cornell Johnson'], [{ school: 'Cornell Johnson', program: 'Cornell MBA (two-year, Ithaca)' }]);
+  const base = { key: 'k', kind: 'scholarship', school: 'Cornell Johnson', country: 'United States', level: 'grad', amount: null, internationalOk: true, sourceUrl: null } as const;
+  assert.equal(fitFor({ ...base, name: 'Fundacion X', programs: ['MBA'], eligibility: 'For two Spanish nationals' } as never, p).fit, 'no');
+  const other = fitFor({ ...base, name: 'MPS Fellowship', programs: ['MPS in Management'], eligibility: 'Open to international students' } as never, p);
+  assert.equal(other.fit, 'check'); assert.match(other.reasons[0], /not the program you are applying to/);
+  const mine = fitFor({ ...base, name: 'Park Fellowship', programs: ['Cornell MBA (two-year, Ithaca)'], eligibility: 'Open to international students' } as never, p);
+  assert.equal(mine.fit, 'good'); assert.ok(mine.reasons.includes('For the program you are applying to'));
+});

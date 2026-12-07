@@ -79,7 +79,7 @@ export function EssaysTab() {
                 )}
                 {!shut && (
                 <tr className="border-b last:border-0">
-                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{e.duplicated_from && <span className="ml-1 text-xs text-secondary">(duplicate)</span>}</td>
+                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{e.duplicated_from && !/\(copy\)$/i.test(e.title) && <span className="ml-1 text-xs text-secondary">(copy)</span>}{!e.application_id && <span className="ml-1 text-xs text-secondary">(not linked to an application)</span>}</td>
                   <td className="whitespace-normal break-words p-2">{group}</td>
                   <td className="p-2"><Badge tone={e.status === 'approved' || e.status === 'submitted' ? 'success' : 'neutral'}>{ESSAY_STATUS_LABEL[e.status]}</Badge></td>
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>

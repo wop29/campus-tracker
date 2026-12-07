@@ -33,6 +33,9 @@ export type Onboarding = {
 
 export const TRACKS: readonly Track[] = ['grad', 'undergrad'];
 export const PROGRAMS: readonly Program[] = ['mba', 'masters', 'phd'];
+/** Destinations with no researched schools yet. Shown as "coming soon" so a student does not finish setup into an empty list. */
+export const COMING_SOON_DESTINATIONS: readonly Destination[] = ['canada', 'australia'];
+export const UNDERGRAD_COMING_SOON = 'Undergraduate school research is still being added. You can already track any university you add yourself.';
 export const DESTINATIONS: readonly Destination[] = ['us', 'canada', 'australia', 'uk', 'singapore', 'hongkong'];
 export const FIELDS: readonly Field[] = ['business', 'cs', 'engineering', 'econ-finance', 'data-science', 'design', 'health', 'social-sciences', 'other'];
 export const STAGES: readonly Stage[] = ['exploring', 'shortlisting', 'applying', 'submitted'];

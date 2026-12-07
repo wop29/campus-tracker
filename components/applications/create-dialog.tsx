@@ -11,7 +11,7 @@ import { loadOnboarding } from '@/components/onboarding/data';
 import type { Onboarding } from '@/lib/onboarding';
 import { useAction } from './data';
 import { applyProgramChecklist, intakeFor } from './program-start';
-import { PROGRAM_COLS, parseFee, parsePrograms, type Program } from '@/lib/programs';
+import { PROGRAM_COLS, deadlineTimeFrom, parseFee, parsePrograms, type Program } from '@/lib/programs';
 import { programForRounds, programRounds, type RoundDate } from '@/lib/results';
 
 type Form = { school_id: string; program: string; intake: string; round: string; priority: string; application_fee: string; fee_currency: string; stage: string; notes: string; deadline_date: string; deadline_time: string; deadline_tz: string };
@@ -33,6 +33,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
   const [location, setLocation] = useState<string | null>(null);
   const [intakeOther, setIntakeOther] = useState(false);
   const [roundOpts, setRoundOpts] = useState<RoundDate[]>([]);
+  const [roundTime, setRoundTime] = useState<string | null>(null);
   const [roundOther, setRoundOther] = useState(false);
   const [syncDeadline, setSyncDeadline] = useState(true);
   const touched = useRef<Set<keyof Form>>(new Set());
@@ -106,6 +107,8 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
         const linked = editing?.program_requirement_id ?? programId;
         const hit = (linked ? rows.find((r) => r.id === linked) : null) ?? programForRounds(f.program, rows);
         setRoundOpts(hit ? programRounds(hit.decision_dates, hit.deadlines_info) : []);
+        const info = hit?.deadlines_info as { value?: unknown } | string | null | undefined;
+        setRoundTime(deadlineTimeFrom(typeof info === 'string' ? info : typeof info?.value === 'string' ? info.value : null));
       });
     return () => { live = false; };
   }, [open, editing, programId, f.school_id, f.program, schools, track]);
@@ -114,7 +117,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
     if (v === OTHER) { setRoundOther(true); return; }
     set('round', v);
     const r = roundOpts.find((x) => x.round === v);
-    if (r && !editing && !touched.current.has('deadline_date')) setF((s) => ({ ...s, deadline_date: r.deadline }));
+    if (r && !editing && !touched.current.has('deadline_date')) setF((s) => ({ ...s, deadline_date: r.deadline, ...(roundTime && !touched.current.has('deadline_time') ? { deadline_time: roundTime } : {}) }));
   }
 
   function pickProgram(id: string) {
@@ -140,7 +143,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
           const ds = await must(sb.from('deadlines').select('id,timezone,is_primary,kind').eq('application_id', editing.id)) as { id: string; timezone: string | null; is_primary: boolean; kind: string }[];
           const primary = ds.find((d) => d.is_primary) ?? ds.find((d) => d.kind === 'submission');
           const tz = primary?.timezone ?? timezoneForSchool(country, location);
-          const due_at = wallToIso(chosen.deadline, '23:59', tz);
+          const due_at = wallToIso(chosen.deadline, roundTime ?? '23:59', tz);
           if (primary) await must(sb.from('deadlines').update({ due_at }).eq('id', primary.id).select('id'));
           else await must(sb.from('deadlines').insert({ application_id: editing.id, name: 'Submission deadline', kind: 'submission', is_primary: true, timezone: tz, due_at }).select('id'));
         }

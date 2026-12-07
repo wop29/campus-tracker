@@ -11,7 +11,13 @@ export type AidEntry = {
   amount: string | null; eligibility: string | null; internationalOk: boolean | null; sourceUrl: string | null;
 };
 export type FitResult = { fit: Fit; reasons: string[] };
-export type AidProfile = { level: Level; countries: string[]; funding?: string; status?: string; onList: Set<string> };
+export type AidProfile = {
+  level: Level; countries: string[]; funding?: string; status?: string; onList: Set<string>;
+  /** Programs the student has an application for, by school (normalised names). A school with no entry is on the list only. */
+  applyingTo?: Map<string, Set<string>>;
+  /** The kind of program the student said they want (Settings > Your plan). */
+  degree?: 'mba' | 'masters' | 'phd';
+};
 
 /** LPDP is the main Indonesian government scholarship for master's and doctoral study abroad. Always check the official list. */
 export const LPDP_ENTRY: AidEntry = {
@@ -75,6 +81,15 @@ const REGION = /\b(south ?east asia|asean|indonesia|asia(n)?|asia[- ]pacific|dev
 const ALL_ADMITTED = /\b(all (admitted|applicants|candidates|students)|automatically considered|every admitted|no separate application)\b/i;
 const NEED = /\b(need[- ]based|financial need|financial circumstances|demonstrated need|hardship)\b/i;
 const WOMEN = /\b(women|female)\b/i;
+// "for two Spanish nationals", "citizens of Spain", "Mexican citizens": tied to one nationality that is not the student's.
+const OK_NATIONALITY = /^(indonesian?|asian?|southeast|asean|international|foreign|all|eligible|non|overseas|global|any|developing|emerging|both|other)$/i;
+const ADJ_NATIONALITY = /\b([a-z]+)\s+(?:nationals?|citizens?|citizenship)\b/gi;
+const OF_NATIONALITY = /\b(?:nationals?|citizens?|residents?)\s+of\s+(?:the\s+)?([a-z]+)/gi;
+export function otherNationalityOnly(text: string): boolean {
+  if (REGION.test(text) || /\binternational\b/i.test(text)) return false;
+  const words = [...text.matchAll(ADJ_NATIONALITY), ...text.matchAll(OF_NATIONALITY)].map((m) => m[1]);
+  return words.some((w) => /^[A-Z]/.test(w) && !OK_NATIONALITY.test(w));
+}
 const MILITARY = /\b(military|veterans?|armed forces|service members?)\b/i;
 
 /** How well an entry fits the student's plan, with plain reasons. Text matching is a hint, never a promise. */
@@ -87,7 +102,15 @@ export function fitFor(e: AidEntry, p: AidProfile): FitResult {
     return { fit: 'good', reasons: ['For Indonesian citizens'] };
   }
   if (e.internationalOk === false) return { fit: 'no', reasons: ['Not open to international students'] };
-  if (RESTRICTED.test(text) && !REGION.test(text)) return { fit: 'no', reasons: ['Only for citizens or residents of another country'] };
+  if ((RESTRICTED.test(text) && !REGION.test(text)) || otherNationalityOnly(text)) return { fit: 'no', reasons: ['Only for citizens or residents of another country'] };
+  // Applying to this school: an award tied to other programs does not fit, and one for your program says so.
+  const mine = e.school ? p.applyingTo?.get(norm(e.school)) : undefined;
+  const programFit = !mine || e.programs.length === 0 ? null : e.programs.some((pr) => mine.has(norm(pr)));
+  const isMba = (name: string) => /\bm\.?b\.?a\b|\bexecutive mba\b/i.test(name);
+  if (programFit === null && p.degree === 'mba' && e.programs.length > 0 && !e.programs.some(isMba)) {
+    return { fit: 'check', reasons: [`For ${e.programs.slice(0, 2).join(' and ')}, not an MBA`] };
+  }
+  if (programFit === false) return { fit: 'check', reasons: [`For ${e.programs.slice(0, 2).join(' and ')}${e.programs.length > 2 ? ' and others' : ''}, not the program you are applying to`] };
   if (MILITARY.test(text) && !NEED.test(text) && !REGION.test(text)) return { fit: 'check', reasons: ['Seems to be for military or veterans'] };
 
   let fit: Fit = 'check';
@@ -100,13 +123,17 @@ export function fitFor(e: AidEntry, p: AidProfile): FitResult {
   if (e.kind === 'scholarship' && e.internationalOk === true && fit !== 'good') { fit = 'good'; reasons.push('Open to international students'); }
   if (WOMEN.test(text)) { if (fit === 'good') fit = 'check'; reasons.push('For women applicants'); }
   if (e.country && p.countries.includes(e.country)) reasons.push(`In ${e.country}, a country you picked`);
-  if (e.school && p.onList.has(norm(e.school))) reasons.push('School is on your list');
+  if (programFit) reasons.push('For the program you are applying to');
+  else if (e.school && p.onList.has(norm(e.school))) reasons.push('School is on your list');
   if (fit === 'check' && !reasons.some((r) => r.startsWith('For') || r.startsWith('Seems'))) reasons.unshift('Eligibility is not clearly stated');
   return { fit, reasons };
 }
 
-export function aidProfile(ob: Onboarding, onListNames: string[]): AidProfile {
+export function aidProfile(ob: Onboarding, onListNames: string[], applications: { school: string; program: string }[] = []): AidProfile {
+  const applyingTo = new Map<string, Set<string>>();
+  for (const a of applications) { const k = norm(a.school); applyingTo.set(k, (applyingTo.get(k) ?? new Set()).add(norm(a.program))); }
   return {
+    applyingTo, ...(ob.program ? { degree: ob.program } : {}),
     level: ob.track, countries: ob.destinations.map((d) => DESTINATION_LABEL[d]),
     ...(ob.about?.funding ? { funding: ob.about.funding } : {}), ...(ob.about?.status ? { status: ob.about.status } : {}),
     onList: new Set(onListNames.map(norm)),
@@ -127,6 +154,6 @@ export function rankAid(entries: AidEntry[], profile: AidProfile, f: AidFilter):
     .filter((e) => !q || norm(`${e.name} ${e.school ?? ''} ${e.programs.join(' ')} ${e.eligibility ?? ''}`).includes(q))
     .map((e) => ({ ...e, ...fitFor(e, profile) }))
     .filter((e) => !f.fitsOnly || e.fit !== 'no');
-  const score = (e: RankedAid) => FIT_ORDER[e.fit] * 10 - (e.reasons.includes('School is on your list') ? 2 : 0) - (e.reasons.some((r) => r.includes('a country you picked')) ? 1 : 0) - (e.kind === 'government' ? 5 : 0);
+  const score = (e: RankedAid) => FIT_ORDER[e.fit] * 10 - (e.reasons.includes('For the program you are applying to') ? 3 : e.reasons.includes('School is on your list') ? 2 : 0) - (e.reasons.some((r) => r.includes('a country you picked')) ? 1 : 0) - (e.kind === 'government' ? 5 : 0);
   return all.sort((a, b) => score(a) - score(b) || (a.school ?? '').localeCompare(b.school ?? '') || a.name.localeCompare(b.name));
 }

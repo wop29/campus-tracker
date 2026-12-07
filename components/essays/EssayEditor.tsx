@@ -139,7 +139,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
 
       <section aria-labelledby="vh"><h2 id="vh" className="mb-2 text-base font-semibold">Version history</h2>
         {versionsQ.loading && !versionsQ.data ? <Loading /> : versionsQ.error ? <ErrorBox message={versionsQ.error} onRetry={versionsQ.reload} /> :
-          <VersionHistory versions={versions} currentDraft={text} canRestore={!dirty} onRestore={restore} onChanged={() => void versionsQ.reload()} />}
+          <VersionHistory versions={versions} currentDraft={text} canRestore={!dirty} onRestore={restore} onChanged={() => { void versionsQ.reload(); void essayQ.reload(); }} essayId={essay.id} schoolLabel={linkedApp ? appLabel(linkedApp) : schools.find((x) => x.id === essay.school_id)?.short_name ?? schools.find((x) => x.id === essay.school_id)?.name} />}
       </section>
     </div>
   );

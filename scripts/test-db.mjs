@@ -471,6 +471,26 @@ await test('033: HBS essays added to linked applications once, titles and checkl
   ok(rn === 'Essay 2: career goals over the next three to five years.', 'req name: ' + rn);
 });
 
+await test('034: HBS fee, noon deadlines and split resume/transcript notes', async () => {
+  const hbsProg = (await db.query(`select id from public.program_requirements where school_name='Harvard Business School' and program_name='MBA (Class of 2029)'`)).rows[0].id;
+  const sch = (await as(A, `insert into public.schools(name) values ('HBS 034') returning id`)).rows[0].id;
+  const app = (await as(A, `insert into public.applications(school_id, round, program_requirement_id) values ($1,'Round 2 034',$2) returning id`, [sch, hbsProg])).rows[0].id;
+  await as(A, `delete from public.application_requirements where application_id=$1`, [app]);
+  const full = "Resume/CV in simple business format; transcripts from every institution (unofficial accepted at application); describe three most recent jobs; up to 3 awards and 3 activities. Interview by invitation.";
+  await as(A, `insert into public.application_requirements(application_id,name,category,notes) values ($1,'Resume','resume',$2),($1,'Academic transcripts','academics',$3),($1,'Application fee','other','We could not find this on the school''s official pages yet.')`, [app, full + '\nSource: https://x.test', full + '\nGood to know: hi\nSource: https://x.test']);
+  await as(A, `insert into public.deadlines(application_id,name,kind,is_primary,timezone,due_at) values ($1,'Submission deadline','submission',true,'America/New_York','2027-01-06 04:59:00+00')`, [app]);
+  const sql = readFileSync(new URL('../supabase/migrations/034_trust_fixes.sql', import.meta.url), 'utf8');
+  await db.exec(sql); await db.exec(sql);
+  const r = Object.fromEntries((await db.query(`select name, notes from public.application_requirements where application_id=$1`, [app])).rows.map((x) => [x.name, x.notes]));
+  ok(r['Resume'] === 'Resume/CV in simple business format; describe three most recent jobs; up to 3 awards and 3 activities\nSource: https://x.test', 'resume: ' + r['Resume']);
+  ok(r['Academic transcripts'] === 'transcripts from every institution (unofficial accepted at application)\nGood to know: hi\nSource: https://x.test', 'transcripts: ' + r['Academic transcripts']);
+  ok(/^USD 250/.test(r['Application fee']), 'fee note: ' + r['Application fee']);
+  const a = (await db.query(`select application_fee, fee_currency from public.applications where id=$1`, [app])).rows[0];
+  ok(Number(a.application_fee) === 250 && a.fee_currency === 'USD', 'fee: ' + JSON.stringify(a));
+  const d = (await db.query(`select to_char(due_at at time zone 'America/New_York','YYYY-MM-DD HH24:MI') as t from public.deadlines where application_id=$1`, [app])).rows[0].t;
+  ok(d === '2027-01-05 12:00', 'deadline: ' + d);
+});
+
 console.table(results.map(([n, s, e]) => ({ test: n, result: s, detail: e || '' })));
 const failed = results.filter((r) => r[1] === 'FAIL').length;
 console.log(`${results.length - failed}/${results.length} passed`);

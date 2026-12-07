@@ -218,14 +218,16 @@ const BADGES: BadgeDef[] = [
 ];
 export const BADGE_IDS = BADGES.map((b) => b.id);
 
-export function computeBadges(events: XpEvent[], now: Date, tz: string): Badge[] {
+/** `live` is today's real state. A milestone that was undone (an application moved back from submitted) is not shown as earned. */
+export function computeBadges(events: XpEvent[], now: Date, tz: string, live?: { submittedApps?: number }): Badge[] {
   const sorted = [...events].sort((a, b) => a.occurred_at.localeCompare(b.occurred_at));
   const dayFirst = new Map<string, string>();
   for (const e of sorted) { const k = dayKey(e.occurred_at, tz); if (k && !dayFirst.has(k)) dayFirst.set(k, e.occurred_at); }
   const days = [...dayFirst.keys()].sort();
   const ctx: BadgeCtx = { sorted, streak: streakFromDays(days, dayKey(now, tz)), dayFirst, days };
   return BADGES.map((b) => {
-    const current = Math.min(b.measure(ctx), b.target), at = current >= b.target ? b.unlockedAt(ctx) : null;
+    const measured = b.id === 'submitted' && live?.submittedApps != null ? Math.min(b.measure(ctx), live.submittedApps) : b.measure(ctx);
+    const current = Math.min(measured, b.target), at = current >= b.target ? b.unlockedAt(ctx) : null;
     return { id: b.id, title: b.title, description: b.description, color: b.color, icon: b.icon, art: badgeArt(b.id), target: b.target, current, unlocked: current >= b.target && at !== null, unlockedAt: at, hint: b.hint };
   });
 }

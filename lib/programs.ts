@@ -21,7 +21,7 @@ export type ProgramData = {
 export type ProgramRow = {
   id: string; school_name: string; program_name: string; degree_type: string | null; format: string | null; duration: string | null;
   intake: string | null; program_url: string | null; data: unknown; collected_on: string;
-  class_profile?: unknown; employment?: unknown;
+  class_profile?: unknown; employment?: unknown; decision_dates?: unknown;
 };
 export type ClassProfile = {
   class_label: string | null;
@@ -50,7 +50,7 @@ export type ProgramExtras = {
 };
 export type Program = ProgramData & ProgramExtras & { id: string; collected_on: string; class_profile: ClassProfile | null; employment: Employment | null };
 
-export const PROGRAM_COLS = 'id, school_name, program_name, degree_type, format, duration, intake, program_url, data, collected_on, class_profile, employment';
+export const PROGRAM_COLS = 'id, school_name, program_name, degree_type, format, duration, intake, program_url, data, collected_on, class_profile, employment, decision_dates';
 export const COLLECTED_ON_LABEL = '16 Nov 2026';
 export const DEGREE_LABEL: Record<DegreeType, string> = { mba: 'MBA', masters: "Master's", other: 'Other degree', undergrad: "Bachelor's" };
 
@@ -60,7 +60,7 @@ const RESEARCH_NOISE: RegExp[] = [
   /\bnot\s+(?:present|found|visible|captured|included|shown)\s+in\s+the\s+(?:retrievable\s+|fetched\s+|extracted\s+)?page/i,
   /\bretrievable\b/i, /\bpage\s+labels?\s+(?:conflict|differ)/i, /\bfetched\b/i, /\bsnippets?\b/i, /\bpage\s+text\b/i,
   /\bpage\s+extraction\b/i, /\bextraction\b/i, /\bnot\s+captured\b/i, /\bscrap(?:e|ed|er|ing)\b/i, /\bpage\s+body\b/i,
-  /\bsearch\s+results?\b/i, /\binternal\s+notes?\b/i,
+  /\bsearch\s+results?\b/i, /\binternal\s+notes?\b/i, /\bcached\b/i, /\bolder\s+(?:version|copy)\s+of\s+the\s+page\b/i,
 ];
 const noisy = (s: string) => RESEARCH_NOISE.some((re) => re.test(s));
 /**
@@ -384,6 +384,39 @@ export function essayTitle(index: number, prompt: string): string {
   if (t.length > 140) t = `${t.slice(0, 140).replace(/\s+\S*$/, '').replace(/[\s,.;:!?-]+$/, '')}...`;
   return `Essay ${index}: ${t}`;
 }
+/**
+ * The time of day a school's deadline falls at, from its deadline text: "12:00 PM ET" gives "12:00", "noon" gives "12:00",
+ * "5 p.m." gives "17:00", "11:59 PM" gives "23:59". Null when the text names no time (the app then uses 23:59).
+ */
+export function deadlineTimeFrom(text: string | null | undefined): string | null {
+  if (!text) return null;
+  if (/\bnoon\b/i.test(text)) return '12:00';
+  if (/\bmidnight\b/i.test(text)) return '23:59';
+  const m = text.match(/\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\.?(?![a-z])/i);
+  if (!m) return null;
+  let h = Number(m[1]); const min = m[2] ? Number(m[2]) : 0;
+  if (h < 1 || h > 12 || min > 59) return null;
+  const pm = m[3].toLowerCase() === 'p';
+  if (pm && h !== 12) h += 12; if (!pm && h === 12) h = 0;
+  return `${String(h).padStart(2, '0')}:${String(min).padStart(2, '0')}`;
+}
+
+const RESUME_POINT = /\b(resume|résumé|cv|curriculum vitae|jobs?|employ\w*|work (?:experience|history)|activit\w*|awards?|extracurricular\w*|leadership)\b/i;
+const TRANSCRIPT_POINT = /\b(transcripts?|degrees?|bachelor\w*|diploma|gpa|grades?|academic record|credential\w*|marksheets?|wes|ielts|toefl)\b/i;
+/** The points of a "; " or ". " separated text that match `re`, joined back with "; ". Null when none match. Brackets stay whole. */
+export function pickPoints(text: string, re: RegExp): string | null {
+  const parts: string[] = []; let depth = 0, cur = '';
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === '(') depth++; else if (ch === ')') depth = Math.max(0, depth - 1);
+    const sentenceEnd = ch === '.' && depth === 0 && /\s/.test(text[i + 1] ?? '') && /[A-Z]/.test(text[i + 2] ?? '');
+    if ((ch === ';' && depth === 0) || sentenceEnd) { if (cur.trim()) parts.push(cur.trim()); cur = ''; } else cur += ch;
+  }
+  if (cur.trim()) parts.push(cur.trim().replace(/\.$/, ''));
+  const hit = parts.filter((p) => re.test(p));
+  return hit.length ? hit.join('; ') : null;
+}
+
 /** Whole-number word limit from text like "500 words" or "up to 1,000 words"; null for characters, pages or minutes. */
 export function parseWordLimit(limit: string | null | undefined): number | null {
   if (!limit) return null;
@@ -454,10 +487,12 @@ export function requirementChecklist(p: Program): ChecklistItem[] {
   } else {
     items.push({ key: 'recommendations', name: 'Recommendations', category: 'recommendations', group: 'recommendations', detail: NOT_FOUND, source_url: fallbackUrl, mandatory: false });
   }
-  // Resume and transcripts (both come from other_requirements)
+  // Resume and transcripts both come from other_requirements: each gets only the points about it, or the whole text when none match.
   const otherDetail = other ? other.value : NOT_FOUND;
-  items.push({ key: 'resume', name: ug ? 'Activities and achievements' : 'Resume', category: 'resume', group: 'other', detail: otherDetail, source_url: other?.source_url ?? fallbackUrl, mandatory: true });
-  items.push({ key: 'transcripts', name: ug ? 'School transcripts (rapor)' : 'Academic transcripts', category: 'academics', group: 'other', detail: p.notes ? `${otherDetail}\nGood to know: ${p.notes}` : otherDetail, source_url: other?.source_url ?? fallbackUrl, mandatory: true });
+  const resumeDetail = other ? pickPoints(other.value, RESUME_POINT) ?? otherDetail : NOT_FOUND;
+  const transcriptDetail = other ? pickPoints(other.value, TRANSCRIPT_POINT) ?? otherDetail : NOT_FOUND;
+  items.push({ key: 'resume', name: ug ? 'Activities and achievements' : 'Resume', category: 'resume', group: 'other', detail: resumeDetail, source_url: other?.source_url ?? fallbackUrl, mandatory: true });
+  items.push({ key: 'transcripts', name: ug ? 'School transcripts (rapor)' : 'Academic transcripts', category: 'academics', group: 'other', detail: p.notes ? `${transcriptDetail}\nGood to know: ${p.notes}` : transcriptDetail, source_url: other?.source_url ?? fallbackUrl, mandatory: true });
   // Fee and deadline
   items.push({ key: 'fee', name: 'Application fee', category: 'other', group: 'deadlines', detail: p.application_fee?.value ?? NOT_FOUND, source_url: p.application_fee?.source_url ?? fallbackUrl, mandatory: true });
   items.unshift({ key: 'deadline', name: ug ? 'Pick your deadline' : 'Pick your round and deadline', category: 'other', group: 'deadlines', detail: p.deadlines?.value ?? NOT_FOUND, source_url: p.deadlines?.source_url ?? fallbackUrl, mandatory: true });

@@ -16,6 +16,7 @@ export type EssayRow = {
 export type EssayVersionRow = {
   id: string; essay_id: string; version_number: number; text: string; word_count: number; change_notes: string | null;
   ai_review: StoredReview | null; user_comments: string | null; created_at: string;
+  submitted_at?: string | null;
 };
 
 /** Flattens a zod error to { field: first message }. */

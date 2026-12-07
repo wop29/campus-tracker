@@ -70,7 +70,8 @@ export function useGamification(celebrate: boolean): GamificationState {
   const level = useMemo(() => levelProgress(xp), [xp]);
   const streak = useMemo(() => computeStreak(events.map((e) => e.occurred_at), now, tz), [events, now, tz]);
   const quests = useMemo(() => buildQuests(events, ctx, now, tz, settings.dailyGoalXp), [events, ctx, now, tz, settings.dailyGoalXp]);
-  const badges = useMemo(() => computeBadges(events, now, tz), [events, now, tz]);
+  const submittedApps = journeyData.apps ? journeyData.decide.submitted : undefined;
+  const badges = useMemo(() => computeBadges(events, now, tz, submittedApps == null ? undefined : { submittedApps }), [events, now, tz, submittedApps]);
   const nextUp = useMemo(() => nextBadges(badges, 3), [badges]);
   const weekly = useMemo(() => weeklySummary(events, now, tz), [events, now, tz]);
   const journey = useMemo(() => computeJourney(journeyData, profile ?? DEFAULT_JOURNEY_PROFILE), [journeyData, profile]);

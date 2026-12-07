@@ -175,3 +175,11 @@ test('badges: every badge has art (Source Hunter and Funding Push included) and 
   const w = weeklySummary([{ kind: 'interview_completed', points: 20, occurred_at: '2026-11-16T10:00:00Z' }], new Date('2026-11-16T12:00:00Z'), 'UTC');
   assert.equal(w.totalXp, 20); assert.equal(w.top.length, 0);
 });
+
+test('the Submitted badge is not earned when no application is submitted now', () => {
+  const ev = [{ id: '1', kind: 'application_submitted', points: 100, occurred_at: '2026-11-23T10:00:00Z', source_table: 'applications', source_id: 'a' }] as never;
+  const now = new Date('2026-12-07T10:00:00Z');
+  assert.equal(computeBadges(ev, now, 'UTC').find((b) => b.id === 'submitted')!.unlocked, true);
+  assert.equal(computeBadges(ev, now, 'UTC', { submittedApps: 0 }).find((b) => b.id === 'submitted')!.unlocked, false);
+  assert.equal(computeBadges(ev, now, 'UTC', { submittedApps: 1 }).find((b) => b.id === 'submitted')!.unlocked, true);
+});

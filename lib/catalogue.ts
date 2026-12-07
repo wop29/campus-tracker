@@ -1,5 +1,6 @@
 // "Find universities": the researched catalogue (public.program_requirements) grouped by university, plus the
 // filters and summary chips the Find view shows. Pure logic only: no React, no Supabase. Tested in tests/catalogue.test.ts.
+import { programRounds, type RoundDate } from './results.ts';
 import { englishSummary, noStudentVisa, parseProgram, type Program, type ProgramRow } from './programs.ts';
 import { DESTINATION_LABEL, type Destination, type Program as ProgramChoice } from './onboarding.ts';
 
@@ -71,7 +72,7 @@ export function fieldsFromOnboarding(settings: unknown): FieldKey[] {
 export type Money = { amount: number; currency: string; basis: string | null; year: string | null };
 export type CatalogueProgram = {
   program: Program; level: Level; school: string; fullName: string | null; country: string | null; city: string | null;
-  tuition: Money | null; living: Money | null; lpdpOnList: boolean; noVisa: boolean; fields: FieldKey[]; ranking: number | null;
+  rounds: RoundDate[]; tuition: Money | null; living: Money | null; lpdpOnList: boolean; noVisa: boolean; fields: FieldKey[]; ranking: number | null;
 };
 export type University = { name: string; fullName: string | null; country: string | null; city: string | null; ranking: number | null; programs: CatalogueProgram[] };
 
@@ -110,7 +111,7 @@ export function toCatalogueProgram(row: ProgramRow): CatalogueProgram | null {
   return {
     program, level, school: program.school, fullName: text(d.full_name),
     country: text(d.country, 80) ?? place?.country ?? null, city: text(d.city, 80) ?? place?.city ?? null,
-    tuition: moneyOf(d.cost, 'tuition'), living: moneyOf(d.cost, 'living'), lpdpOnList: isObj(d.lpdp) && d.lpdp.on_list === true, noVisa: noStudentVisa(program.notes),
+    rounds: programRounds(row.decision_dates, d.deadlines), tuition: moneyOf(d.cost, 'tuition'), living: moneyOf(d.cost, 'living'), lpdpOnList: isObj(d.lpdp) && d.lpdp.on_list === true, noVisa: noStudentVisa(program.notes),
     fields: fieldsFor(program.program_name), ranking: ranking != null && ranking > 0 ? ranking : null,
   };
 }
@@ -195,7 +196,7 @@ export function sortUniversities(unis: University[], by: SortBy, today: Date): U
   const nameOrder = (a: University, b: University) => a.name.localeCompare(b.name);
   if (by === 'name') return [...unis].sort(nameOrder);
   if (by === 'ranking') return [...unis].sort((a, b) => (a.ranking ?? 9999) - (b.ranking ?? 9999) || nameOrder(a, b));
-  const soon = (u: University) => Math.min(...u.programs.map((p) => { const d = nextDeadline(p.program.deadlines?.value, today); return d?.kind === 'next' ? d.daysLeft : 99999; }));
+  const soon = (u: University) => Math.min(...u.programs.map((p) => { const d = programNextDeadline(p, today); return d?.kind === 'next' ? d.daysLeft : 99999; }));
   return [...unis].sort((a, b) => soon(a) - soon(b) || nameOrder(a, b));
 }
 
@@ -237,6 +238,22 @@ export function nextDeadline(value: string | null | undefined, today: Date): Dea
   return found.length ? { kind: 'passed' } : null;
 }
 
+/**
+ * The next deadline for a program, from the same researched rounds the Applications page uses, so the two screens never
+ * disagree. Falls back to reading dates out of the deadlines text only when there are no dated rounds.
+ */
+export function programNextDeadline(cp: Pick<CatalogueProgram, 'rounds' | 'program'>, today: Date): DeadlineInfo | null {
+  const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const rounds = cp.rounds ?? [];
+  if (rounds.length) {
+    const next = rounds.map((r) => { const [y, m, d] = r.deadline.split('-').map(Number); return { r, date: new Date(y, m - 1, d) }; })
+      .filter((x) => x.date >= start).sort((a, b) => a.date.getTime() - b.date.getTime())[0];
+    if (next) return { kind: 'next', date: next.date, label: `${next.r.round}, ${fmtDay(next.date)}`, daysLeft: Math.round((next.date.getTime() - start.getTime()) / 86400000) };
+    return { kind: 'passed' };
+  }
+  return nextDeadline(cp.program.deadlines?.value, today);
+}
+
 /** A short test policy from the tests text: "Tests optional", "Test blind", "No test needed", "GMAT or GRE", "SAT or ACT required". */
 export function testPolicy(value: string | null | undefined): string | null {
   if (!value) return null;
@@ -272,7 +289,7 @@ export function chipsFor(cp: CatalogueProgram, today: Date): Chip[] {
   const out: Chip[] = [];
   const eng = englishMinimum(cp.program); if (eng) out.push({ key: 'english', text: eng, tone: 'blue' });
   const tp = testPolicy(cp.program.tests?.value); if (tp) out.push({ key: 'tests', text: tp, tone: 'purple' });
-  const dl = nextDeadline(cp.program.deadlines?.value, today);
+  const dl = programNextDeadline(cp, today);
   if (dl?.kind === 'next') out.push({ key: 'deadline', text: `Next deadline ${dl.label}`, tone: dl.daysLeft <= 14 ? 'orange' : 'yellow' });
   else if (dl?.kind === 'rolling') out.push({ key: 'deadline', text: 'Rolling deadlines', tone: 'yellow' });
   else if (dl?.kind === 'passed') out.push({ key: 'deadline', text: 'This year\'s deadlines have passed', tone: 'neutral' });

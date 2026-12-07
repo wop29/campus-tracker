@@ -7,14 +7,14 @@ export type AppRow = {
   stage: string; submission_confirmed_at: string | null; submitted_at: string | null; created_at: string;
 };
 export type DeadlineRow = { id: string; application_id: string; name: string; due_at: string; timezone: string; kind: string; is_primary: boolean };
-export type ReqRow = { id: string; application_id: string; name: string; category: string; status: string; mandatory: boolean; due_date: string | null; essay_id: string | null; recommendation_id: string | null };
+export type ReqRow = { id: string; application_id: string; name: string; category: string; status: string; mandatory: boolean; due_date: string | null; essay_id: string | null; recommendation_id: string | null; sort_order?: number; updated_at?: string };
 export type TaskRow = {
   id: string; application_id: string | null; title: string; status: string; due_date: string | null; estimated_minutes: number | null; priority: number;
   completed_at: string | null; created_at: string; source: string;
 };
 export type RecommendationRow = { id: string; recommender_id: string; application_id: string; status: string; deadline: string | null; submitted_at: string | null };
 export type RecommenderRow = { id: string; name: string };
-export type EssayRow = { id: string; application_id: string | null; school_id: string | null; title: string; word_limit: number | null; draft: string; status: string; deadline: string | null; created_at: string };
+export type EssayRow = { id: string; application_id: string | null; school_id: string | null; title: string; word_limit: number | null; draft: string; status: string; deadline: string | null; created_at: string; updated_at?: string };
 export type ExpenseRow = {
   id: string; school_id: string | null; application_id: string | null; category: string; description: string | null; estimated_cost: number | null; actual_cost: number | null;
   currency: string; fx_rate_to_base: number | null; payment_status: string; payment_date: string | null;
@@ -58,11 +58,11 @@ export async function loadOverviewData(sb: SupabaseClient): Promise<OverviewData
     sb.from('schools').select('id,name,short_name,country,location,tier,in_portfolio,priority').is('deleted_at', null),
     sb.from('applications').select('id,school_id,program,intake,round,priority,application_fee,fee_currency,stage,submission_confirmed_at,submitted_at,created_at').is('deleted_at', null),
     sb.from('deadlines').select('id,application_id,name,due_at,timezone,kind,is_primary'),
-    sb.from('application_requirements').select('id,application_id,name,category,status,mandatory,due_date,essay_id,recommendation_id'),
+    sb.from('application_requirements').select('id,application_id,name,category,status,mandatory,due_date,essay_id,recommendation_id,sort_order,updated_at'),
     sb.from('application_tasks').select('id,application_id,title,status,due_date,estimated_minutes,priority,completed_at,created_at,source'),
     sb.from('recommendations').select('id,recommender_id,application_id,status,deadline,submitted_at'),
     sb.from('recommenders').select('id,name').is('deleted_at', null),
-    sb.from('essays').select('id,application_id,school_id,title,word_limit,draft,status,deadline,created_at').is('deleted_at', null),
+    sb.from('essays').select('id,application_id,school_id,title,word_limit,draft,status,deadline,created_at,updated_at').is('deleted_at', null),
     sb.from('expenses').select('id,school_id,application_id,category,description,estimated_cost,actual_cost,currency,fx_rate_to_base,payment_status,payment_date').is('deleted_at', null),
     sb.from('scholarships').select('id,name,school_id,amount,currency,deadline,status').is('deleted_at', null),
     sb.from('interview_sessions').select('id,application_id,school_id,kind,scheduled_at,status'),

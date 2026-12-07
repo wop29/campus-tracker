@@ -10,7 +10,7 @@ import { aidProfile, buildAid, rankAid, type AidEntry, type AidKind, type AidPro
 import { DESTINATION_LABEL, FUNDING_LABEL, type Onboarding } from '@/lib/onboarding';
 import { cn } from '@/lib/utils';
 
-type Loaded = { aid: AidEntry[]; ob: Onboarding; onList: string[] };
+type Loaded = { aid: AidEntry[]; ob: Onboarding; onList: string[]; applying: { school: string; program: string }[] };
 const FIT_UI: Record<Fit, { label: string; icon: React.ReactNode; cls: string }> = {
   good: { label: 'Likely fits you', icon: <BadgeCheck size={14} aria-hidden />, cls: 'border-fun-green-dark bg-fun-green/15 text-ink' },
   check: { label: 'Check if you qualify', icon: <CircleHelp size={14} aria-hidden />, cls: 'border-fun-yellow-dark bg-fun-yellow/20 text-ink' },
@@ -40,19 +40,25 @@ export default function ScholarshipsPage() {
     setError(null);
     try {
       const sb = supabaseBrowser();
-      const [ob, rows, schools] = await Promise.all([
+      const [ob, rows, schools, apps] = await Promise.all([
         loadOnboarding(sb),
         sb.from('program_requirements').select(PROGRAM_COLS),
         sb.from('schools').select('name, short_name, in_portfolio').is('deleted_at', null),
+        sb.from('applications').select('program, schools(name, short_name), program_info:program_requirements(school_name, program_name)').is('deleted_at', null),
       ]);
       if (rows.error) throw new Error(rows.error.message);
       const onList = (schools.data ?? []).filter((s) => s.in_portfolio).flatMap((s) => [s.name, s.short_name].filter((n): n is string => !!n));
-      setData({ aid: buildAid(rows.data), ob, onList });
+      type AppRow = { program: string; schools: { name: string; short_name: string | null } | null; program_info: { school_name: string; program_name: string } | null };
+      const applying = ((apps.data ?? []) as unknown as AppRow[]).flatMap((a) => {
+        const school = a.program_info?.school_name ?? a.schools?.name; const program = a.program_info?.program_name ?? a.program;
+        return school ? [{ school, program }, ...(a.schools?.short_name ? [{ school: a.schools.short_name, program }] : [])] : [];
+      });
+      setData({ aid: buildAid(rows.data), ob, onList, applying });
     } catch (e) { setError(e instanceof Error ? e.message : 'Could not load scholarships'); }
   }
   useEffect(() => { void load(); }, []);
 
-  const profile: AidProfile | null = useMemo(() => (data ? aidProfile(data.ob, data.onList) : null), [data]);
+  const profile: AidProfile | null = useMemo(() => (data ? aidProfile(data.ob, data.onList, data.applying) : null), [data]);
   const picked = countries ?? profile?.countries ?? [];
   const allCountries = useMemo(() => [...new Set([...(data?.aid ?? []).map((a) => a.country).filter((c): c is string => !!c), ...(profile?.countries ?? [])])].sort(), [data, profile]);
   const list: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: picked, q, fitsOnly, kinds }) : []), [data, profile, picked, q, fitsOnly, kinds]);

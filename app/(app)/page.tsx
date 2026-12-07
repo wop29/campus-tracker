@@ -16,6 +16,7 @@ import { KpiCards } from '@/components/overview/kpi-cards';
 import { DeadlineTimeline } from '@/components/overview/deadline-timeline';
 import { NbaPanel } from '@/components/overview/nba-panel';
 import { NextStepCard } from '@/components/overview/next-step-card';
+import { ResumeCardPanel } from '@/components/overview/resume-card';
 import { ThisWeek } from '@/components/overview/this-week';
 import { OverviewStrip } from '@/components/gamification/overview-strip';
 import { useGamification } from '@/components/gamification/use-gamification';
@@ -65,9 +66,8 @@ export default function OverviewPage() {
   return (
     <div>
       <PageHeader title="To-do and deadlines" subtitle="What is due soon and what to do next. Your learning path is on Journey." />
-      <OverviewStrip g={g} />
+      <ResumeCardPanel data={data} now={now} />
       <ThisWeek data={data} now={now} />
-      <KpiCards k={kpis} />
       <Section title="Do these next">
         {g.loading && !g.events.length ? <p className="text-sm text-secondary" role="status">Finding your next step...</p> : <NextStepCard step={step} total={g.journey.total} />}
         <div className="mt-4">
@@ -90,6 +90,8 @@ export default function OverviewPage() {
       <Section title="Deadlines in the next 30 days" hint="Overdue deadlines on unsubmitted applications are included. Edit a date to update it.">
         <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
       </Section>
+      <div className="mt-6"><KpiCards k={kpis} /></div>
+      <OverviewStrip g={g} slim />
     </div>
   );
 }

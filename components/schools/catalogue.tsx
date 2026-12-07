@@ -6,7 +6,7 @@ import { AlertTriangle, ExternalLink, Plus, Search } from 'lucide-react';
 import { Button, Card, EmptyState, ErrorBox, Input, Loading, PageHeader, Pill } from '@/components/ui';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { loadSettings } from '@/components/onboarding/data';
-import { parseOnboarding, type Onboarding } from '@/lib/onboarding';
+import { UNDERGRAD_COMING_SOON, parseOnboarding, type Onboarding } from '@/lib/onboarding';
 import { DEGREE_LABEL, PROGRAM_COLS } from '@/lib/programs';
 import { COST_CURRENCIES, costLine, costOf } from '@/lib/cost';
 import { parseSettings } from '@/lib/settings';
@@ -114,8 +114,8 @@ export function CatalogueView() {
       </Card>
 
       {filtered.length === 0 ? (
-        <EmptyState pose="search" title="We haven't researched universities for this filter yet"
-          hint={filtersOn ? 'Try another country or field, or add a university you like. You can still track it here.' : 'More universities are on the way. You can add a university you like in the meantime.'}
+        <EmptyState pose="search" title={track === 'undergrad' ? 'Undergraduate universities are coming soon' : "We haven't researched universities for this filter yet"}
+          hint={track === 'undergrad' ? UNDERGRAD_COMING_SOON : filtersOn ? 'Try another country or field, or add a university you like. You can still track it here.' : 'More universities are on the way. You can add a university you like in the meantime.'}
           action={<div className="flex flex-wrap justify-center gap-2">
             <Button onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add a university yourself</Button>
             {filtersOn && <Button variant="secondary" onClick={() => { setCountries([]); setFields([]); setQ(''); }} className="min-h-11">Clear filters</Button>}

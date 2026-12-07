@@ -366,3 +366,22 @@ test('undergrad programs: own track, no GMAT wording', () => {
   assert.doesNotMatch(names, /GMAT|GRE|Resume|round/i);
   assert.match(names, /rapor/);
 });
+
+test('deadline time from text', async () => {
+  const { deadlineTimeFrom } = await import('../lib/programs.ts');
+  assert.equal(deadlineTimeFrom('Round Two submit by Jan 5, 2027 12:00 PM ET'), '12:00');
+  assert.equal(deadlineTimeFrom('due at noon Eastern'), '12:00');
+  assert.equal(deadlineTimeFrom('by 5 p.m. local time'), '17:00');
+  assert.equal(deadlineTimeFrom('11:59 PM PT'), '23:59');
+  assert.equal(deadlineTimeFrom('Round 1 Sept 9, 2026'), null);
+  assert.equal(deadlineTimeFrom('12:00 AM'), '00:00');
+  assert.equal(deadlineTimeFrom(null), null);
+});
+
+test('resume and transcripts each get their own points', async () => {
+  const { pickPoints } = await import('../lib/programs.ts');
+  const t = "Resume/CV in simple business format; transcripts from every institution where a degree was earned (unofficial accepted at application); US bachelor's equivalent required (3-year international bachelor's qualifies); describe three most recent jobs; up to 3 awards and 3 activities; Post-MBA Goals section; three short essays. Interview invitation requires a reflection.";
+  assert.equal(pickPoints(t, /\b(resume|cv|jobs?|awards?|activit\w*)\b/i), 'Resume/CV in simple business format; describe three most recent jobs; up to 3 awards and 3 activities');
+  assert.equal(pickPoints(t, /\b(transcripts?|degrees?|bachelor\w*)\b/i), "transcripts from every institution where a degree was earned (unofficial accepted at application); US bachelor's equivalent required (3-year international bachelor's qualifies)");
+  assert.equal(pickPoints('Nothing relevant here', /resume/i), null);
+});

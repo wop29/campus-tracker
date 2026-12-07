@@ -47,7 +47,7 @@ export function VerifyToggle({ k, ver }: { k: string; ver: Verification }) {
   return (
     <label className="inline-flex items-center gap-1.5 text-xs text-secondary">
       <input type="checkbox" disabled={busy} checked={!!ver.map[k]} onChange={async (e) => { setBusy(true); try { await ver.toggle(k, e.target.checked); } catch (er) { toast((er as Error).message, 'err'); } finally { setBusy(false); } }} />
-      Needs verification
+      Double-check later
     </label>
   );
 }

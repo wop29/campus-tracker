@@ -135,3 +135,22 @@ export function recommenderCopy(track: 'grad' | 'undergrad' | null | undefined):
       emptyHint: 'Add the people you plan to ask, then assign them to each school separately.',
       backgroundHint: 'Projects you worked on together, facts you want them to be aware of.' };
 }
+
+// ---------- recommender strip on each application ----------
+/** Whole days since a date (YYYY-MM-DD or ISO), never negative. Null when there is no date. */
+export function daysSince(when: string | null | undefined, now: Date = new Date()): number | null {
+  if (!when) return null;
+  const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(when) ? `${when}T12:00:00` : when);
+  if (Number.isNaN(d.getTime())) return null;
+  return Math.max(0, Math.floor((now.getTime() - d.getTime()) / 86_400_000));
+}
+
+/** A short, polite reminder the student can copy into an email or chat. Plain and warm, never pushy. */
+export function reminderText(o: { recommender: string; school: string; deadline: Date | null; status: RecStatus }): string {
+  const first = o.recommender.trim().split(/\s+/)[0] || 'there';
+  const when = o.deadline ? o.deadline.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) : null;
+  const ask = o.status === 'not_contacted'
+    ? `Would you be willing to write a recommendation for my application to ${o.school}?${when ? ` The deadline is ${when}.` : ''} I can send a short summary of my goals and the points that might help.`
+    : `I wanted to check in on the recommendation for ${o.school}.${when ? ` The deadline is ${when}.` : ''} Please let me know if anything from me would make it easier, such as my resume or a short summary of my goals.`;
+  return `Hi ${first},\n\nI hope you are doing well. ${ask}\n\nThank you so much for your support.`;
+}

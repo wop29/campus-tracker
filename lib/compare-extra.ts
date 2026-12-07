@@ -1,6 +1,6 @@
 // Extra rows for the Compare table, taken from the researched program catalogue: cost, test policy, LPDP, fit and visa.
 // Pure logic. Tested in tests/compare-extra.test.ts.
-import { buildCatalogue, nextDeadline, testPolicy, type CatalogueProgram } from './catalogue.ts';
+import { buildCatalogue, programNextDeadline, testPolicy, type CatalogueProgram } from './catalogue.ts';
 import { costLine, costOf } from './cost.ts';
 import { fitFor, type MyGmat } from './fit.ts';
 import { visaFor } from './visa.ts';
@@ -31,7 +31,7 @@ export function extraRows(schools: ExtraSchool[], catalogueRows: unknown, me: My
     row('x_program', 'Program compared', (_s, p) => (p ? p.program.program_name : null)),
     row('x_cost', 'Estimated cost (tuition and living)', (_s, p) => (p ? costLine(costOf(p.tuition, p.living, p.program.duration), home) : null)),
     row('x_tests', 'Test policy', (_s, p) => (p ? testPolicy(p.program.tests?.value) : null)),
-    row('x_deadline', 'Next application deadline', (_s, p) => { const d = p ? nextDeadline(p.program.deadlines?.value, today) : null; return d?.kind === 'next' ? d.label : d?.kind === 'rolling' ? 'Rolling' : d?.kind === 'passed' ? 'This year\'s deadlines have passed' : null; }),
+    row('x_deadline', 'Next application deadline', (_s, p) => { const d = p ? programNextDeadline(p, today) : null; return d?.kind === 'next' ? d.label : d?.kind === 'rolling' ? 'Rolling' : d?.kind === 'passed' ? 'This year\'s deadlines have passed' : null; }),
     row('x_fit', 'Fit for your GMAT', (_s, p) => { const f = p ? fitFor(me, p.program.class_profile) : null; return f ? `${f.text}. ${f.basis}` : null; }),
     row('x_lpdp', 'On the LPDP list', (_s, p) => (p ? (p.lpdpOnList ? 'Yes' : 'Not on the list') : null)),
     row('x_visa', 'Student visa', (s, p) => visaFor(p?.country ?? s.country)?.visa.split('. ')[0] ?? null),

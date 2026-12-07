@@ -11,7 +11,7 @@ import { assess, DISCLAIMER, type Dimension } from '@/lib/competitiveness';
 import { currentUserId, type ProfileData } from './data';
 
 const STATUS_TONE: Record<SectionStatus, 'neutral' | 'warning' | 'accent' | 'success'> = { missing: 'neutral', incomplete: 'warning', needs_verification: 'accent', complete: 'success' };
-const STATUS_LABEL: Record<SectionStatus, string> = { missing: 'Missing', incomplete: 'Incomplete', needs_verification: 'Needs verification', complete: 'Complete' };
+const STATUS_LABEL: Record<SectionStatus, string> = { missing: 'Not added yet (optional)', incomplete: 'Incomplete', needs_verification: 'Marked to double-check', complete: 'Complete' };
 
 export function CompletenessPanel({ data, onOpen }: { data: ProfileData; onOpen: (k: SectionKey) => void }) {
   const res = useMemo(() => profileCompleteness({ ...data, verification: data.profile?.field_verification, track: data.track, program: data.program }), [data]);

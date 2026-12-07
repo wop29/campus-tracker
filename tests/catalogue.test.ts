@@ -111,7 +111,7 @@ test('testPolicy summarises the tests text', () => {
 test('chips: English minimum, test policy, deadline, LPDP, tuition; no internal notes', () => {
   const gsb = CAT.find((u) => u.name === 'Stanford GSB')!.programs.find((p) => p.program.program_name === 'Stanford MBA')!;
   assert.equal(englishMinimum(gsb.program), 'IELTS 7.0');
-  assert.deepEqual(chipsFor(gsb, new Date(2026, 10, 24)).map((c) => c.text), ['IELTS 7.0', 'GMAT or GRE required', 'Next deadline 6 Jan 2027']);
+  assert.deepEqual(chipsFor(gsb, new Date(2026, 10, 24)).map((c) => c.text), ['IELTS 7.0', 'GMAT or GRE required', 'Next deadline Round 2, 6 Jan 2027']);
   const mel = CAT.find((u) => u.name === 'University of Melbourne')!.programs[0];
   const texts = chipsFor(mel, new Date()).map((c) => c.text);
   assert.ok(texts.includes('On LPDP list'));
@@ -146,4 +146,12 @@ test('sorting, flagship order and tidy intake', async () => {
   assert.deepEqual(sortUniversities(list, 'name', new Date('2026-11-29')).map((x: { name: string }) => x.name), ['Abe', 'Mid', 'Zed']);
   assert.deepEqual(sortUniversities(list, 'ranking', new Date('2026-11-29')).map((x: { name: string }) => x.name), ['Mid', 'Zed', 'Abe']);
   assert.deepEqual(sortUniversities(list, 'deadline', new Date('2026-11-29')).map((x: { name: string }) => x.name), ['Mid', 'Abe', 'Zed']);
+});
+
+test('next deadline comes from the researched rounds, not decision dates in the text', async () => {
+  const { programNextDeadline } = await import('../lib/catalogue.ts');
+  const cbs = { rounds: [{ round: 'Round 1', deadline: '2026-09-09' }, { round: 'Round 2', deadline: '2027-01-05' }], program: { deadlines: { value: 'Round 1 Sept 9, 2026 (final Dec 14, 2026); Round 2 Jan 5, 2027' } } } as never;
+  const d = programNextDeadline(cbs, new Date(2026, 11, 7));
+  assert.equal(d?.kind, 'next'); assert.equal((d as { label: string }).label, 'Round 2, 5 Jan 2027');
+  assert.equal(programNextDeadline({ rounds: [{ round: 'Round 1', deadline: '2026-01-01' }], program: { deadlines: null } } as never, new Date(2026, 11, 7))?.kind, 'passed');
 });

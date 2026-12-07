@@ -1,6 +1,6 @@
 'use client';
 import { useMemo, useState } from 'react';
-import { Eye, GitCompare, RotateCcw } from 'lucide-react';
+import { Eye, GitCompare, RotateCcw, Send } from 'lucide-react';
 import { AiLabel, Badge, Button, Card, EmptyState, Modal, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -10,7 +10,7 @@ import { diffStats, diffWords, type EssayVersionRow } from '@/lib/essays';
 import { errMsg } from './data';
 
 const CURRENT = 'current';
-export function VersionHistory({ versions, currentDraft, canRestore, onRestore, onChanged }: { versions: EssayVersionRow[]; currentDraft: string; canRestore: boolean; onRestore: (v: EssayVersionRow) => Promise<void>; onChanged: () => void }) {
+export function VersionHistory({ versions, currentDraft, canRestore, onRestore, onChanged, essayId, schoolLabel }: { versions: EssayVersionRow[]; currentDraft: string; canRestore: boolean; onRestore: (v: EssayVersionRow) => Promise<void>; onChanged: () => void; essayId?: string; schoolLabel?: string }) {
   const toast = useToast();
   const [view, setView] = useState<EssayVersionRow | null>(null);
   const [cmp, setCmp] = useState<{ a: string; b: string } | null>(null);
@@ -29,6 +29,22 @@ export function VersionHistory({ versions, currentDraft, canRestore, onRestore, 
     try { await must(supabaseBrowser().from('essay_versions').update({ user_comments: val.trim() || null }).eq('id', v.id)); toast('Comment saved'); setComments((c) => { const n = { ...c }; delete n[v.id]; return n; }); onChanged(); }
     catch (e) { toast(errMsg(e), 'err'); } finally { setSavingId(null); }
   }
+  const [marking, setMarking] = useState<string | null>(null);
+  // One version per essay is "the one I submitted". Marking it also sets the essay to Submitted; unmarking leaves the status alone.
+  async function markSubmitted(v: EssayVersionRow, on: boolean) {
+    if (!essayId || marking) return;
+    setMarking(v.id);
+    try {
+      const sb = supabaseBrowser();
+      await must(sb.from('essay_versions').update({ submitted_at: null }).eq('essay_id', essayId).not('submitted_at', 'is', null).select('id'));
+      if (on) {
+        await must(sb.from('essay_versions').update({ submitted_at: new Date().toISOString() }).eq('id', v.id).select('id'));
+        await must(sb.from('essays').update({ status: 'submitted' }).eq('id', essayId).select('id'));
+      }
+      toast(on ? `Version ${v.version_number} is marked as the one you submitted${schoolLabel ? ` to ${schoolLabel}` : ''}.` : 'Unmarked.');
+      onChanged();
+    } catch (e) { toast(errMsg(e), 'err'); } finally { setMarking(null); }
+  }
   if (!versions.length) return <EmptyState title="No versions yet" hint="Each time you save a changed draft, a version is recorded here." />;
   return (
     <div className="space-y-3">
@@ -39,11 +55,12 @@ export function VersionHistory({ versions, currentDraft, canRestore, onRestore, 
       <ul className="space-y-2">{versions.map((v, i) => (
         <li key={v.id}><Card className="space-y-2 p-3">
           <div className="flex flex-wrap items-center gap-2 text-sm">
-            <span className="font-semibold">Version {v.version_number}</span>{i === 0 && <Badge tone="success">Latest</Badge>}
+            <span className="font-semibold">Version {v.version_number}</span>{i === 0 && <Badge tone="success">Latest</Badge>}{v.submitted_at && <Badge tone="accent">Submitted{schoolLabel ? ` to ${schoolLabel}` : ''} on {fmtDateTime(v.submitted_at)}</Badge>}
             <span className="text-xs text-secondary">{fmtDateTime(v.created_at)} - {v.word_count} words</span>
             {v.ai_review && <Badge tone="accent">AI review stored</Badge>}
             <div className="ml-auto flex gap-1">
               <Button size="sm" variant="secondary" onClick={() => setView(v)}><Eye size={12} /> View</Button>
+              {essayId && <Button size="sm" variant="secondary" disabled={marking === v.id} onClick={() => void markSubmitted(v, !v.submitted_at)}><Send size={12} /> {v.submitted_at ? 'Unmark' : 'This is the one I submitted'}</Button>}
               {i > 0 && <Button size="sm" variant="secondary" disabled={!canRestore || restoring === v.id} title={canRestore ? undefined : 'Save or discard your unsaved edits first'} onClick={async () => { if (!window.confirm(`Restore version ${v.version_number}? It will be saved as a new version. Nothing is deleted.`)) return; setRestoring(v.id); try { await onRestore(v); } finally { setRestoring(null); } }}><RotateCcw size={12} /> Restore</Button>}
             </div>
           </div>

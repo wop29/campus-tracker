@@ -226,7 +226,7 @@ export function generateRecommendations(input: NbaInput): Recommendation[] {
     if (!feeDue || paid) continue;
     const sn = schoolName(app.school_id);
     add('fee_unpaid', { key: `fee-unpaid:${app.id}`, title: `Pay the application fee for ${sn}`, appId: app.id, due: dueDate(dl.get(app.id)?.due_at), daysLeft: days, mandatory: true,
-      description: 'No paid application fee is recorded. Record the payment in Finance once you have paid it yourself.', reason: `Fee not marked paid and the deadline is ${timeRemaining(dl.get(app.id)!.due_at, now)}.`,
+      description: 'The fee is not marked as paid yet. Once you have paid it on the school portal, tick "Application fee" on this application\'s checklist.', reason: `Fee not marked paid and the deadline is ${timeRemaining(dl.get(app.id)!.due_at, now)}.`,
       effort: EFFORT_MIN.fee, benefit: 'Most portals will not accept a submission without the fee.' });
   }
   // Rule: interview_no_mock. Upcoming real interview and no completed mock session for that school/application.

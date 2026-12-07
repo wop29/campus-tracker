@@ -7,7 +7,7 @@ import { CURRENCIES, NewApplicationSchema, wallToIso, zodFieldErrors } from '@/l
 
 /** Time zone used for a deadline picked from a school's round list (the same default as the deadline form). */
 const DEFAULT_DEADLINE_TZ = 'America/New_York';
-import { essayRows, parseFee, parseIntake, requirementRows, type Program, type RequirementInsert } from '@/lib/programs';
+import { deadlineTimeFrom, essayRows, parseFee, parseIntake, requirementRows, type Program, type RequirementInsert } from '@/lib/programs';
 import { ROUND_ITEM, planChecklistUpdate, roundItemFirst, visibleItemCount, type ExistingReq } from '@/lib/results';
 
 /** The program checklist as it is saved: "Pick your round and deadline" first and required. */
@@ -69,7 +69,7 @@ export async function startProgramApplication(sb: SupabaseClient, input: {
   try {
     essayIds = await applyProgramChecklist(sb, created.id, schoolId, program);
     if (input.round?.deadline) {
-      await must(sb.from('deadlines').insert({ application_id: created.id, name: 'Submission deadline', kind: 'submission', is_primary: true, timezone: DEFAULT_DEADLINE_TZ, due_at: wallToIso(input.round.deadline, '23:59', DEFAULT_DEADLINE_TZ) }).select('id'));
+      await must(sb.from('deadlines').insert({ application_id: created.id, name: 'Submission deadline', kind: 'submission', is_primary: true, timezone: DEFAULT_DEADLINE_TZ, due_at: wallToIso(input.round.deadline, deadlineTimeFrom(program.deadlines?.value) ?? '23:59', DEFAULT_DEADLINE_TZ) }).select('id'));
       await must(sb.from('application_requirements').update({ status: 'complete' }).eq('application_id', created.id).eq('name', ROUND_ITEM).select('id'));
     }
   } catch (e) {
