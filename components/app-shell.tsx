@@ -74,10 +74,16 @@ export function AppShell({ children }: { children: ReactNode }) {
     if (needsOnboarding && pathname !== WELCOME) router.replace(WELCOME);
   }, [needsOnboarding, pathname, router]);
   // Each page gets its own tab title, so students with many tabs open can find the right one.
+  const navItem = [...NAV].sort((a, b) => b.href.length - a.href.length).find((n) => (n.href === '/' ? pathname === '/' : pathname.startsWith(n.href)));
+  const pageTitle = navItem ? `${navItem.label} · ${APP_NAME}` : APP_NAME;
+  // The framework re-applies the site title after navigation, so keep ours in place whenever <head> changes.
   useEffect(() => {
-    const item = [...NAV].sort((a, b) => b.href.length - a.href.length).find((n) => (n.href === '/' ? pathname === '/' : pathname.startsWith(n.href)));
-    document.title = item ? `${item.label} · ${APP_NAME}` : APP_NAME;
-  }, [pathname]);
+    const apply = () => { if (document.title !== pageTitle) document.title = pageTitle; };
+    apply();
+    const obs = new MutationObserver(apply);
+    obs.observe(document.head, { childList: true, subtree: true, characterData: true });
+    return () => obs.disconnect();
+  }, [pageTitle]);
   const onWelcome = pathname === WELCOME;
   if (!configured) {
     return (
