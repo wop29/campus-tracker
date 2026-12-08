@@ -8,24 +8,24 @@ export const MASCOT_POSES = {
   thinking: { src: '/art/mascot/thinking.webp', alt: 'Mochi thinking with a pencil' },
   cheer: { src: '/art/mascot/cheer.webp', alt: 'Mochi cheering' },
   sleepy: { src: '/art/mascot/sleepy.webp', alt: 'Mochi napping' },
-  checklist: { src: '/art/mascot/checklist.webp', alt: 'Mochi holding a checklist' },
+  checklist: { src: '/art/mascot/checklist.webp', alt: 'Mochi looking determined' },
   party: { src: '/art/mascot/party.webp', alt: 'Mochi celebrating with a party popper' },
-  search: { src: '/art/mascot/search.webp', alt: 'Mochi looking through a magnifying glass' },
+  search: { src: '/art/mascot/search.webp', alt: 'Mochi looking around, curious' },
   reading: { src: '/art/mascot/reading.webp', alt: 'Mochi reading a book' },
   happy: { src: '/art/character/face-happy.webp', alt: 'Mochi smiling' },
   surprised: { src: '/art/character/face-surprised.webp', alt: 'Mochi looking surprised' },
-  admitted: { src: '/art/result/admitted.webp', alt: 'Mochi cheering with an acceptance letter' },
-  waitlisted: { src: '/art/result/waitlisted.webp', alt: 'Mochi waiting patiently beside a clock' },
-  'not-admitted': { src: '/art/result/not-admitted.webp', alt: 'Mochi holding a warm cup of tea' },
-  interview: { src: '/art/result/interview.webp', alt: 'Mochi in a bow tie with an interview invitation' },
+  admitted: { src: '/art/result/admitted.webp', alt: 'Mochi opening an acceptance letter, eyes sparkling' },
+  waitlisted: { src: '/art/result/waitlisted.webp', alt: 'Mochi waiting patiently with a coffee' },
+  'not-admitted': { src: '/art/result/not-admitted.webp', alt: 'Mochi wrapped in a blanket with a warm drink' },
+  interview: { src: '/art/result/interview.webp', alt: 'Mochi dressed up in a batik shirt' },
 } as const;
 export type MascotPose = keyof typeof MASCOT_POSES;
 export const isMascotPose = (x: unknown): x is MascotPose => typeof x === 'string' && Object.hasOwn(MASCOT_POSES, x);
 
 export const EMPTY_ART = {
-  'no-applications': { src: '/art/empty/no-applications.webp', alt: 'Mochi with a backpack, ready to start' },
-  'no-essays': { src: '/art/empty/no-essays.webp', alt: 'Mochi with a pencil and a blank notepad' },
-  'all-done': { src: '/art/empty/all-done.webp', alt: 'Mochi relaxing in a deck chair' },
+  'no-applications': { src: '/art/empty/no-applications.webp', alt: 'Mochi with a suitcase and passport, ready to start' },
+  'no-essays': { src: '/art/empty/no-essays.webp', alt: 'Mochi thinking' },
+  'all-done': { src: '/art/empty/all-done.webp', alt: 'Mochi in a graduation gown holding a diploma' },
 } as const;
 export type EmptyArt = keyof typeof EMPTY_ART;
 
@@ -77,11 +77,37 @@ export function stampFor(country?: string | null): Stamp | null {
 }
 export const stampSrc = (s: Stamp) => `/art/stamp/${s}.webp`;
 
+// ------------------------------------------------------------------ city stamps (passport)
+/** Cities with their own ink stamp in public/art/stamp/city. Everything else gets the compass stamp. */
+export const CITY_STAMPS = ['adelaide', 'amsterdam', 'ann-arbor', 'atlanta', 'auckland', 'austin', 'berkeley', 'berlin', 'boston', 'brisbane', 'calgary', 'cambridge-ma', 'cambridge-uk',
+  'canberra', 'charlottesville', 'chicago', 'dubai', 'durham', 'edinburgh', 'edmonton', 'evanston', 'hamilton', 'hanover', 'ithaca', 'jakarta', 'kingston', 'kuala-lumpur', 'london',
+  'london-on', 'los-angeles', 'manchester', 'melbourne', 'montreal', 'munich', 'new-haven', 'new-york', 'ottawa', 'oxford', 'perth', 'philadelphia', 'pittsburgh', 'san-francisco',
+  'seattle', 'seoul', 'shanghai', 'stanford', 'sydney', 'tokyo', 'toronto', 'vancouver', 'washington-dc', 'waterloo', 'zurich'] as const;
+export type CityStamp = (typeof CITY_STAMPS)[number] | 'generic';
+const CITY_ALIAS: Record<string, CityStamp> = {
+  'palo alto': 'stanford', 'new york city': 'new-york', nyc: 'new-york', manhattan: 'new-york', brooklyn: 'new-york', 'washington': 'washington-dc', 'washington, d.c.': 'washington-dc',
+  'los angeles': 'los-angeles', 'san francisco': 'san-francisco', 'kuala lumpur': 'kuala-lumpur', 'ann arbor': 'ann-arbor', 'new haven': 'new-haven',
+};
+/** Passport stamp for a school, from its city ("Boston, MA") and country. Falls back to the compass stamp. */
+export function cityStampFor(location?: string | null, country?: string | null): CityStamp {
+  const city = (location ?? '').split(',')[0].trim().toLowerCase();
+  const c = (country ?? '').toLowerCase();
+  if (!city) return 'generic';
+  if (city === 'cambridge') return /kingdom|uk|england|britain/.test(c) ? 'cambridge-uk' : 'cambridge-ma';
+  if (city === 'london') return /canada/.test(c) ? 'london-on' : 'london';
+  if (CITY_ALIAS[city]) return CITY_ALIAS[city];
+  const slug = city.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return (CITY_STAMPS as readonly string[]).includes(slug) ? (slug as CityStamp) : 'generic';
+}
+export const cityStampSrc = (s: CityStamp) => `/art/stamp/city/${s}.webp`;
+/** Shown under a stamp: "Boston" from "Boston, MA". */
+export const cityName = (location?: string | null) => (location ?? '').split(',')[0].trim();
+
 // ------------------------------------------------------------------ badges and emails
 /** Badge id (lib/gamification.ts) to ribbon art. Badges without art keep their icon. */
 export const BADGE_ART: Record<string, string> = {
   'first-step': 'first-step', 'profile-pro': 'profile-complete', wordsmith: 'essay-wizard', 'streak-3': 'streak-7', 'streak-7': 'streak-7', 'streak-30': 'streak-7',
-  'back-up-crew': 'recommender', submitted: 'submitted', admitted: 'admitted',
+  'back-up-crew': 'recommender', submitted: 'submitted', admitted: 'admitted', 'all-ready': 'all-ready',
 };
 export const badgeArtSrc = (id: string): string | null => (BADGE_ART[id] ? `/art/badge/${BADGE_ART[id]}.webp` : null);
 

@@ -12,6 +12,7 @@ import { WeeklySummaryCard } from '@/components/gamification/weekly-summary';
 import { DailyGoalControl } from '@/components/gamification/daily-goal';
 import { ProgressRing } from '@/components/gamification/progress-ring';
 import { nextStep, type Journey } from '@/lib/journey';
+import { Passport } from '@/components/journey/passport';
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="mb-3 text-base font-extrabold">{children}</h2>;
 
@@ -86,6 +87,8 @@ export default function JourneyPage() {
         </div>
         <p className="mt-1 text-xs font-bold text-secondary">{journey.doneCount} of {journey.total} steps done ({journey.overallPct}%){journey.skipped ? `. ${journey.skipped} early step${journey.skipped > 1 ? 's' : ''} skipped, optional.` : ''}</p>
       </section>
+
+      <Passport />
 
       <MochiSays className="mb-6" />
 

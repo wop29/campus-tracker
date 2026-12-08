@@ -216,3 +216,19 @@ body { background: var(--color-bg); color: var(--color-ink); font-family: var(--
   .mascot-bounce, .mascot-breathe, .progress-stripes, .pop-in, .toast-in, .mochi-wiggle, .tick-pop { animation: none; }
   .btn-3d, .btn-3d:active { transition: none; translate: none; }
 }
+
+/* Passport stamps press down once when they first appear. Still for anyone who turns off motion. */
+@keyframes stamp-press {
+  0% { transform: scale(1.6) rotate(var(--r, 0deg)); opacity: 0; }
+  55% { transform: scale(0.94) rotate(var(--r, 0deg)); opacity: 1; }
+  100% { transform: scale(1) rotate(var(--r, 0deg)); opacity: 1; }
+}
+.stamp-press { animation: stamp-press 520ms cubic-bezier(.2,.9,.3,1.2) both; }
+@keyframes plane-glide {
+  0%, 100% { transform: translate(0, 0) rotate(-2deg); }
+  50% { transform: translate(10px, -6px) rotate(2deg); }
+}
+.plane-glide { animation: plane-glide 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .stamp-press, .plane-glide { animation: none; }
+}

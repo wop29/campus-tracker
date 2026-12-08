@@ -46,3 +46,15 @@ test('every referenced art file exists', () => {
   for (const s of srcs) assert.ok(existsSync(pub(s)), s);
   assert.equal(badgeArtSrc('source-hunter'), null);
 });
+
+import { cityStampFor } from '../lib/art.ts';
+test('city stamps come from the school city, with sensible fallbacks', () => {
+  assert.equal(cityStampFor('Boston, MA', 'United States'), 'boston');
+  assert.equal(cityStampFor('Cambridge, MA', 'United States'), 'cambridge-ma');
+  assert.equal(cityStampFor('Cambridge', 'United Kingdom'), 'cambridge-uk');
+  assert.equal(cityStampFor('London', 'Canada'), 'london-on');
+  assert.equal(cityStampFor('New York, NY', 'United States'), 'new-york');
+  assert.equal(cityStampFor('Ann Arbor, MI', 'United States'), 'ann-arbor');
+  assert.equal(cityStampFor('Jouy-en-Josas', 'France'), 'generic');
+  assert.equal(cityStampFor(null, null), 'generic');
+});
