@@ -299,7 +299,7 @@ export function chipsFor(cp: CatalogueProgram, today: Date): Chip[] {
 }
 
 /* ------------------------------------------------------------------ adding to the student's list */
-export type ExistingSchool = { id: string; name: string; deleted_at: string | null };
+export type ExistingSchool = { id: string; name: string; deleted_at: string | null; in_portfolio?: boolean };
 export type AddPlan = {
   /** University name to the id of the student's existing school row. */
   existing: Map<string, string>;

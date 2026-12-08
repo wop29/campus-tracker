@@ -22,14 +22,16 @@ export function PortfolioList({ portfolioOnly }: { portfolioOnly: boolean }) {
   const [q, setQ] = useState(''); const [country, setCountry] = useState(''); const [tier, setTier] = useState(''); const [pf, setPf] = useState(''); const [prio, setPrio] = useState(''); const [sort, setSort] = useState<SortKey>('name');
   const [adding, setAdding] = useState(false); const [busy, setBusy] = useState<Set<string>>(new Set());
 
+  // My list holds only the schools the student picked. The researched catalogue lives in Find universities.
+  const mine = useMemo(() => (schools.data ?? []).filter((x) => !portfolioOnly || x.in_portfolio), [schools.data, portfolioOnly]);
   const counts = useMemo(() => { const m = new Map<string, number>(); (points.data ?? []).forEach((p) => m.set(p.school_id, (m.get(p.school_id) ?? 0) + 1)); return m; }, [points.data]);
-  const countries = useMemo(() => [...new Set((schools.data ?? []).map((s) => s.country).filter(Boolean) as string[])].sort(), [schools.data]);
+  const countries = useMemo(() => [...new Set(mine.map((s) => s.country).filter(Boolean) as string[])].sort(), [mine]);
   const shown = useMemo(() => {
-    let r = (schools.data ?? []).filter((s) => (!portfolioOnly || s.in_portfolio) && (!q || `${s.name} ${s.short_name ?? ''} ${s.location ?? ''}`.toLowerCase().includes(q.toLowerCase())) && (!country || s.country === country)
+    let r = mine.filter((s) => (!q || `${s.name} ${s.short_name ?? ''} ${s.location ?? ''}`.toLowerCase().includes(q.toLowerCase())) && (!country || s.country === country)
       && (!tier || (tier === 'none' ? !s.tier : s.tier === tier)) && (!pf || (pf === 'in' ? s.in_portfolio : !s.in_portfolio)) && (!prio || s.priority === Number(prio)));
     r = [...r].sort((a, b) => sort === 'priority' ? a.priority - b.priority || a.name.localeCompare(b.name) : sort === 'tier' ? (TIER_ORDER[a.tier ?? ''] ?? 99) - (TIER_ORDER[b.tier ?? ''] ?? 99) || a.name.localeCompare(b.name) : sort === 'researched' ? (counts.get(b.id) ?? 0) - (counts.get(a.id) ?? 0) : a.name.localeCompare(b.name));
     return r;
-  }, [schools.data, portfolioOnly, q, country, tier, pf, prio, sort, counts]);
+  }, [mine, q, country, tier, pf, prio, sort, counts]);
 
   async function patch(id: string, p: Partial<SchoolRow>) {
     if (busy.has(id)) return; setBusy((s) => new Set(s).add(id));
@@ -40,7 +42,7 @@ export function PortfolioList({ portfolioOnly }: { portfolioOnly: boolean }) {
     try { await must(supabaseBrowser().from('schools').update({ deleted_at: new Date().toISOString() }).eq('id', s.id).select('id')); toast(`${s.name} removed`); await schools.reload(); } catch (e) { toast((e as Error).message, 'err'); }
   }
 
-  const total = schools.data?.length ?? 0;
+  const total = mine.length;
   return (
     <div>
       <PageHeader title="My list" subtitle="The universities you picked. Mark your dream and target schools and set priorities." actions={<Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
@@ -57,8 +59,8 @@ export function PortfolioList({ portfolioOnly }: { portfolioOnly: boolean }) {
             <Select aria-label="Priority" value={prio} onChange={(e) => setPrio(e.target.value)}><option value="">Any priority</option>{[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>Priority {n}</option>)}</Select>
             <Select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}><option value="name">Sort: name</option><option value="priority">Sort: priority</option><option value="tier">Sort: tier</option><option value="researched">Sort: most researched</option></Select>
           </Card>
-          <p className="mb-2 text-xs text-secondary">{TIER_NOTE} Priority 1 is highest. Showing {shown.length} of {portfolioOnly ? (schools.data ?? []).filter((s) => s.in_portfolio).length : total}.</p>
-          {shown.length === 0 ? <EmptyState title={portfolioOnly && !(schools.data ?? []).some((s) => s.in_portfolio) ? 'No schools in your portfolio yet' : 'No schools match these filters'} hint={portfolioOnly ? 'Tick "In portfolio" on a school in My list to shortlist it.' : 'Clear a filter, or find more universities.'} action={<Link href={portfolioOnly ? '/schools?view=mine' : '/schools?view=find'} className="text-sm font-bold text-accent underline">{portfolioOnly ? 'Go to My list' : 'Find universities'}</Link>} /> : (
+          <p className="mb-2 text-xs text-secondary">{TIER_NOTE} Priority 1 is highest. Showing {shown.length} of {total}.</p>
+          {shown.length === 0 ? <EmptyState title="No schools match these filters" hint="Clear a filter, or find more universities." action={<Link href="/schools?view=find" className="text-sm font-bold text-accent underline">Find universities</Link>} /> : (
             <div className="overflow-x-auto rounded-lg border bg-surface">
               <table className="w-full text-sm">
                 <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="p-2">School</th><th className="p-2">Tier</th><th className="p-2">Priority</th><th className="p-2">In portfolio</th><th className="p-2">Researched</th><th className="p-2"><span className="sr-only">Actions</span></th></tr></thead>

@@ -49,7 +49,7 @@ export function CatalogueView() {
       const [settings, rows, mine, apps, tests] = await Promise.all([
         loadSettings(sb),
         sb.from('program_requirements').select(PROGRAM_COLS).order('school_name'),
-        sb.from('schools').select('id, name, deleted_at'),
+        sb.from('schools').select('id, name, deleted_at, in_portfolio'),
         sb.from('applications').select('program_requirement_id').is('deleted_at', null).not('program_requirement_id', 'is', null),
         sb.from('test_scores').select('test_type, exam_version, overall, status').is('deleted_at', null),
       ]);
@@ -71,7 +71,7 @@ export function CatalogueView() {
     return sortBy === 'name' && track === 'undergrad' ? f : sortUniversities(f, sortBy, new Date());
   }, [st, track, countries, fields, q, sortBy]);
   const countryOptions = useMemo(() => (st ? catalogueCountries(st.unis.filter((u) => u.programs.some((p) => p.level === track)), countriesFromDestinations(st.ob.destinations)) : []), [st, track]);
-  const onList = useMemo(() => new Map((st?.mine ?? []).filter((s) => !s.deleted_at).map((s) => [schoolKey(s.name), s.id])), [st]);
+  const onList = useMemo(() => new Map((st?.mine ?? []).filter((s) => !s.deleted_at && s.in_portfolio).map((s) => [schoolKey(s.name), s.id])), [st]);
   const byId = useMemo(() => new Map((st?.unis ?? []).flatMap((u) => u.programs.map((p) => [p.program.id, p] as const))), [st]);
   const picks = useMemo(() => [...sel].map((id) => byId.get(id)).filter((p): p is CatalogueProgram => !!p), [sel, byId]);
   const today = useMemo(() => new Date(), []);
@@ -94,13 +94,7 @@ export function CatalogueView() {
           <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
           <Input type="search" aria-label="Search universities, cities or programs" placeholder="Search a university, city or program" value={q} onChange={(e) => setQ(e.target.value)} className="min-h-11 pl-9" />
         </div>
-        <fieldset>
-          <legend className="mb-1 text-xs font-bold text-secondary">Level</legend>
-          <div className="flex flex-wrap gap-2">
-            <Toggle on={track === 'grad'} onClick={() => setTrack('grad')}>Graduate (MBA, master&apos;s)</Toggle>
-            <Toggle on={track === 'undergrad'} onClick={() => setTrack('undergrad')}>Undergraduate</Toggle>
-          </div>
-        </fieldset>
+        <p className="text-xs text-secondary">Showing <span className="font-bold text-ink">{track === 'undergrad' ? 'undergraduate' : 'graduate'}</span> universities, from your plan. <Link href="/settings" className="font-bold text-accent underline">Change your plan</Link></p>
         <fieldset>
           <legend className="mb-1 text-xs font-bold text-secondary">Countries {countries.length === 0 && <span className="font-medium">(all)</span>}</legend>
           <div className="flex flex-wrap gap-2">{countryOptions.map((c) => <Toggle key={c} on={countries.includes(c)} onClick={() => setCountries((l) => toggle(l, c))}>{c}</Toggle>)}</div>

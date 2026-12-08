@@ -25,7 +25,7 @@ export function CompareView() {
   const schools = useQuery<SchoolRow[]>((sb) => sb.from('schools').select('id, name, short_name, country, location, website_url, admissions_url, tier, in_portfolio, priority, notes, ranking').is('deleted_at', null).order('name'), []);
   const saved = useQuery<Saved[]>((sb) => sb.from('saved_comparisons').select('id, name, school_ids, created_at').order('created_at', { ascending: false }), []);
   const [sel, setSel] = useState<string[]>([]); const [extra, setExtra] = useState<Extra | null>(null); const [loadErr, setLoadErr] = useState<string | null>(null); const [loading, setLoading] = useState(false);
-  const [name, setName] = useState(''); const [nameErr, setNameErr] = useState<string | null>(null); const [saving, setSaving] = useState(false); const [onlyPf, setOnlyPf] = useState(false);
+  const [name, setName] = useState(''); const [nameErr, setNameErr] = useState<string | null>(null); const [saving, setSaving] = useState(false);
 
   const loadExtra = useCallback(async (ids: string[]) => {
     if (ids.length < MIN_COMPARE) { setExtra(null); return; }
@@ -76,7 +76,7 @@ export function CompareView() {
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `school-comparison-${new Date().toISOString().slice(0, 10)}.csv`; a.click(); URL.revokeObjectURL(a.href);
   }
 
-  const list = (schools.data ?? []).filter((s) => !onlyPf || s.in_portfolio || sel.includes(s.id));
+  const list = (schools.data ?? []).filter((s) => s.in_portfolio || sel.includes(s.id));
   return (
     <div>
       <PageHeader title="Compare universities" subtitle="Compare 2 to 5 schools on your list side by side. Only sourced data is shown." />
@@ -86,7 +86,7 @@ export function CompareView() {
           <div className="space-y-3">
             <Card className="space-y-2">
               <div className="flex items-center justify-between"><h2 className="text-sm font-semibold">Pick schools</h2><Badge tone={sel.length >= MIN_COMPARE ? 'success' : 'neutral'}>{sel.length} of {MAX_COMPARE}</Badge></div>
-              <label className="flex items-center gap-2 text-xs text-secondary"><input type="checkbox" checked={onlyPf} onChange={(e) => setOnlyPf(e.target.checked)} /> Portfolio schools only</label>
+              {list.length === 0 && <p className="text-xs text-secondary">Your list is empty. <Link href="/schools?view=find" className="font-bold text-accent underline">Find universities</Link> to add some.</p>}
               <ul className="max-h-80 space-y-1 overflow-auto">
                 {list.map((s) => { const on = sel.includes(s.id); const full = !on && sel.length >= MAX_COMPARE; return (
                   <li key={s.id}><label className={cn('flex items-center gap-2 rounded px-1 py-1 text-sm', full ? 'opacity-50' : 'hover:bg-bg')}><input type="checkbox" checked={on} disabled={full} onChange={() => toggle(s.id)} />{s.name}</label></li>); })}

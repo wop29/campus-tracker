@@ -47,7 +47,7 @@ export function EssaysTab() {
     <div className="space-y-4">
       <div className="flex flex-wrap items-end gap-2">
         <Input className="max-w-[220px]" placeholder="Search title" aria-label="Search essays" value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} />
-        <Select className="max-w-[200px]" aria-label="Filter by school" value={f.school} onChange={(e) => setF({ ...f, school: e.target.value, app: '' })}><option value="">All schools</option>{schools.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select>
+        <Select className="max-w-[200px]" aria-label="Filter by school" value={f.school} onChange={(e) => setF({ ...f, school: e.target.value, app: '' })}><option value="">All schools</option>{schools.filter((s) => apps.some((a) => a.school_id === s.id) || (data ?? []).some((e) => e.school_id === s.id)).map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select>
         <Select className="max-w-[240px]" aria-label="Filter by application" value={f.app} onChange={(e) => setF({ ...f, app: e.target.value })}><option value="">All applications</option>{apps.filter((a) => !f.school || a.school_id === f.school).map((a) => <option key={a.id} value={a.id}>{appLabel(a)}</option>)}</Select>
         <Select className="max-w-[170px]" aria-label="Filter by status" value={f.status} onChange={(e) => setF({ ...f, status: e.target.value })}><option value="">All statuses</option>{ESSAY_STATUSES.map((s) => <option key={s} value={s}>{ESSAY_STATUS_LABEL[s]}</option>)}</Select>
         <Button className="ml-auto" onClick={() => setCreating(true)}><Plus size={14} /> New essay</Button>
