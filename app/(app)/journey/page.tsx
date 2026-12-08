@@ -18,7 +18,7 @@ const H = ({ children }: { children: React.ReactNode }) => <h2 className="mb-3 t
 /** A short, warm line that fits where the user is on the path. */
 function encouragement(j: Journey): string {
   if (!j.currentLessonId) return 'You finished the whole path. That is a big deal. Be proud of yourself!';
-  if (j.doneCount === 0 && j.skipped > 0) return 'We skipped the early setup for you. Jump straight in from here.';
+  if (j.doneCount === 0 && j.skipped > 0) return 'You are past the early steps, so we start you here. Earlier steps stay open if you want them.';
   if (j.doneCount === 0) return 'Every big journey starts with one small step. This one takes a few minutes.';
   if (j.overallPct >= 75) return 'Almost there. The finish line is in sight!';
   if (j.overallPct >= 40) return 'You are making real progress. Keep the rhythm going.';

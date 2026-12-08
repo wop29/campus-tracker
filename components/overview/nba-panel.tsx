@@ -11,7 +11,6 @@ import { setRecStatus, snoozeRec } from '@/lib/nba-store';
 import { notifyXpChanged } from '@/lib/gamification-data';
 import type { SchoolRow, StoredRecommendation } from '@/lib/overview-data';
 
-const TONE = { high: 'danger', medium: 'warning', low: 'neutral' } as const;
 const BREAKDOWN_LABEL: Record<string, string> = { deadline: 'Deadline is close', mandatory: 'Required item', readiness: 'Application not ready yet', weakness: 'Fills a gap', impact: 'How much it helps', effort: 'Quick win', stage: 'You are already applying' };
 
 /** Renders the given suggestions (already chosen by the caller, see secondarySuggestions in lib/nba.ts). */
@@ -46,7 +45,6 @@ export function NbaPanel({ recs, schools, now, onChanged, error, note = true, em
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <Badge tone={TONE[r.priority]}>{r.priority} priority</Badge>
                       {r.status === 'accepted' && <Badge tone="accent">Accepted</Badge>}
                       {school && <span className="text-xs text-secondary">{school}</span>}
                     </div>

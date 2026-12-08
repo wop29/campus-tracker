@@ -18,7 +18,6 @@ import { NbaPanel } from '@/components/overview/nba-panel';
 import { NextStepCard } from '@/components/overview/next-step-card';
 import { ResumeCardPanel } from '@/components/overview/resume-card';
 import { ThisWeek } from '@/components/overview/this-week';
-import { OverviewStrip } from '@/components/gamification/overview-strip';
 import { useGamification } from '@/components/gamification/use-gamification';
 
 const Section = ({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) => (
@@ -91,7 +90,6 @@ export default function OverviewPage() {
         <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
       </Section>
       <div className="mt-6"><KpiCards k={kpis} /></div>
-      <OverviewStrip g={g} slim />
     </div>
   );
 }

@@ -194,7 +194,7 @@ export function buildComparison(inp: { schools: CompareSchool[]; data: DataRow[]
     if (p && isSourced(p) && p.value_num != null && a.gpa != null && a.gpaScale === 4) { const d = Math.round((a.gpa - p.value_num) * 100) / 100; parts.push(`GPA ${d > 0 ? '+' : ''}${d} (yours ${a.gpa} vs ${p.value_num})`); flagWords(dataFlags(p, now)).forEach((f) => flags.add(f)); }
     if (parts.length) return { text: parts.join('; '), missing: false, flags: [...flags] };
     const schoolHas = (g && isSourced(g)) || (p && isSourced(p));
-    return { text: schoolHas ? 'Add a valid GMAT or a 4.0-scale GPA in Your story' : 'Not researched', missing: true, flags: [] }; }) });
+    return { text: schoolHas ? 'Add a GMAT score in Your story to see this' : 'Not researched', missing: true, flags: [] }; }) });
   for (const r of rows) r.best = bestFlags(r);
   return rows;
 }

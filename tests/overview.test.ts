@@ -237,7 +237,7 @@ test('nba: undergrads never get GMAT/GRE or work experience items', () => {
   const d = empty(); d.work = [{ id: 'w', company: 'X', position: 'Y', measurable_impact: '' }];
   const k = keys(ug(d, { educationCount: 0, activityCount: 0 }));
   assert.ok(!k.some((x) => /^profile-(test|work|impact)/.test(x)), k.join(','));
-  assert.ok(k.includes('profile-english')); assert.ok(k.includes('profile-grades')); assert.ok(k.includes('profile-activities'));
+  assert.ok(k.includes('profile-english')); assert.ok(!k.includes('profile-grades')); assert.ok(k.includes('profile-activities'));
   assert.ok(!k.includes('profile-sat'), 'no SAT unless a school asks');
   for (const r of ug(d, { educationCount: 0, activityCount: 0 })) assert.doesNotMatch(`${r.title} ${r.description}`, /GMAT|GRE|work experience|—|\bactually\b/i);
 });

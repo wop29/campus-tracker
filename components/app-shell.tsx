@@ -1,6 +1,6 @@
 'use client';
 import { readSettingsRow } from '@/lib/settings-read';
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { Sidebar } from '@/components/sidebar';
 import { HeaderExtras } from '@/components/header-extras';
@@ -11,8 +11,36 @@ import { Mascot } from '@/components/mascot';
 import { ThemeLoader } from '@/components/theme/theme-loader';
 import { parseOnboarding } from '@/lib/onboarding';
 import { ONBOARDING_DONE_EVENT } from '@/components/onboarding/data';
+import { APP_NAME, NAV } from '@/lib/constants';
 
 const WELCOME = '/welcome';
+
+/** Email and Sign out live in one small menu, so the header stays about the student's work. */
+function AccountMenu({ email, onSignOut }: { email: string | null; onSignOut: () => void }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => { if (box.current && !box.current.contains(e.target as Node)) setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('mousedown', onDown); document.addEventListener('keydown', onKey);
+    return () => { document.removeEventListener('mousedown', onDown); document.removeEventListener('keydown', onKey); };
+  }, [open]);
+  const initial = (email ?? '?').trim().charAt(0).toUpperCase() || '?';
+  return (
+    <div className="relative" ref={box}>
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-haspopup="true" aria-expanded={open} aria-label="Account menu"
+        className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-fun-green-dark bg-fun-green text-sm font-extrabold text-on-fun">{initial}</button>
+      {open && (
+        <div className="absolute right-0 z-40 mt-1 w-64 rounded-2xl border-2 bg-surface p-3 shadow-xl" role="region" aria-label="Account">
+          <p className="truncate text-xs text-secondary">Signed in as</p>
+          <p className="truncate text-sm font-bold">{email ?? 'Your account'}</p>
+          <Button variant="secondary" size="sm" className="mt-3 min-h-11 w-full" onClick={onSignOut}>Sign out</Button>
+        </div>
+      )}
+    </div>
+  );
+}
 
 export function AppShell({ children }: { children: ReactNode }) {
   const router = useRouter();
@@ -45,6 +73,11 @@ export function AppShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (needsOnboarding && pathname !== WELCOME) router.replace(WELCOME);
   }, [needsOnboarding, pathname, router]);
+  // Each page gets its own tab title, so students with many tabs open can find the right one.
+  useEffect(() => {
+    const item = [...NAV].sort((a, b) => b.href.length - a.href.length).find((n) => (n.href === '/' ? pathname === '/' : pathname.startsWith(n.href)));
+    document.title = item ? `${item.label} · ${APP_NAME}` : APP_NAME;
+  }, [pathname]);
   const onWelcome = pathname === WELCOME;
   if (!configured) {
     return (
@@ -66,10 +99,9 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div className="flex h-screen">
         <Sidebar />
         <div className="flex min-w-0 flex-1 flex-col">
-          <header className="m-3 mb-0 flex h-14 shrink-0 items-center justify-end gap-3 rounded-2xl border-2 bg-surface px-4 pl-14 shadow-[0_3px_0_var(--color-border)] md:pl-4">
+          <header className="m-3 mb-0 flex h-14 shrink-0 items-center gap-3 rounded-2xl border-2 bg-surface px-4 pl-14 shadow-[0_3px_0_var(--color-border)] md:pl-4">
             <HeaderExtras />
-            <span className="hidden text-xs text-secondary sm:inline">{email}</span>
-            <Button variant="secondary" size="sm" onClick={async () => { await supabaseBrowser().auth.signOut(); router.replace('/login'); }}>Sign out</Button>
+            <AccountMenu email={email} onSignOut={async () => { await supabaseBrowser().auth.signOut(); router.replace('/login'); }} />
           </header>
           <main className="flex-1 overflow-auto p-4 md:p-6">{needsOnboarding === true && pathname !== WELCOME ? <Loading label="Getting things ready..." /> : children}</main>
         </div>

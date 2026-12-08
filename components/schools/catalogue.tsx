@@ -114,7 +114,7 @@ export function CatalogueView() {
       </Card>
 
       {filtered.length === 0 ? (
-        <EmptyState pose="search" title={track === 'undergrad' ? 'Undergraduate universities are coming soon' : "We haven't researched universities for this filter yet"}
+        <EmptyState pose="search" title={track === 'undergrad' ? 'Add the university you have in mind' : "We haven't researched universities for this filter yet"}
           hint={track === 'undergrad' ? UNDERGRAD_COMING_SOON : filtersOn ? 'Try another country or field, or add a university you like. You can still track it here.' : 'More universities are on the way. You can add a university you like in the meantime.'}
           action={<div className="flex flex-wrap justify-center gap-2">
             <Button onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add a university yourself</Button>

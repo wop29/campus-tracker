@@ -188,11 +188,6 @@ export function generateRecommendations(input: NbaInput): Recommendation[] {
         description: `${names} ${satSchools.length === 1 ? 'asks' : 'ask'} for the SAT or ACT. A planned test date is fine for now.`, reason: 'A school on your list asks for SAT or ACT and none is recorded.',
         effort: EFFORT_MIN.test, benefit: 'Test dates fill up early, so planning now keeps your options open.' });
     }
-    if (input.educationCount === 0) {
-      add('profile_missing_grades', { key: 'profile-grades', title: 'Add your school grades', weakness: true, daysLeft: nearest,
-        description: 'Add your high school and your rapor average. Your latest semester is enough to start.', reason: 'Profile has no education record.',
-        effort: EFFORT_MIN.grades, benefit: 'Universities look at your grades first, and it helps you see where you fit.' });
-    }
     if (input.activityCount === 0) {
       add('profile_missing_activities', { key: 'profile-activities', title: 'Add your activities', weakness: false, daysLeft: null,
         description: 'Clubs, competitions, volunteering, a part-time job or a project you care about. Anything outside class counts.', reason: 'Profile has no activities or achievements.',

@@ -63,7 +63,7 @@ function Bell_() {
 
   return (
     <div className="relative" ref={box}>
-      <button type="button" onClick={() => { setOpen((o) => !o); void refresh(); }} aria-haspopup="true" aria-expanded={open} aria-label={`Notifications${unread ? `, ${unread} unread` : ''}`} className="relative rounded-md p-2 text-secondary hover:bg-bg">
+      <button type="button" onClick={() => { setOpen((o) => !o); void refresh(); }} aria-haspopup="true" aria-expanded={open} aria-label={`Notifications${unread ? `, ${unread} unread` : ''}`} className="relative flex h-11 w-11 items-center justify-center rounded-xl text-secondary hover:bg-bg">
         <Bell size={18} />
         {unread ? <span className="absolute -right-0.5 -top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-danger px-1 text-[10px] font-semibold text-white">{unread > 99 ? '99+' : unread}</span> : null}
       </button>
@@ -92,5 +92,5 @@ function Bell_() {
 }
 
 export function HeaderExtras() {
-  return <><GamificationChips /><Suspense fallback={null}><SearchBox /></Suspense><Bell_ /></>;
+  return <><Suspense fallback={null}><SearchBox /></Suspense><span className="flex-1" /><GamificationChips /><Bell_ /></>;
 }
