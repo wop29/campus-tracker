@@ -1,0 +1,112 @@
+'use client';
+import Link from 'next/link';
+import { EmptyState } from '@/components/ui';
+import { cn } from '@/lib/utils';
+import type { DeadlineRowView } from '@/lib/overview-logic';
+import { CHART_DAYS, SOON_DAYS, calendarDaysLeft, daysLeftText, dotPosition, monthTicks, urgency, type Urgency } from '@/lib/deadline-chart';
+
+// Blue for later, orange for soon. Colour always comes with words ("4 days left"), never alone.
+const DOT: Record<Urgency, string> = { overdue: 'bg-fun-orange-dark', soon: 'bg-fun-orange-dark', later: 'bg-fun-blue-dark' };
+const RAIL: Record<Urgency, string> = { overdue: 'bg-fun-orange/30', soon: 'bg-fun-orange/30', later: 'bg-fun-blue/25' };
+const INK: Record<Urgency, string> = { overdue: 'text-warning-ink', soon: 'text-warning-ink', later: 'text-accent-ink' };
+
+/** "11 Dec, 11:59 PM EST" in the deadline's own time zone. */
+const fmtDue = (iso: string, timeZone: string) => {
+  const d = new Date(iso);
+  try {
+    const day = new Intl.DateTimeFormat('en-GB', { timeZone, day: 'numeric', month: 'short' }).format(d);
+    const time = new Intl.DateTimeFormat('en-US', { timeZone, hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }).format(d);
+    return `${day}, ${time}`;
+  } catch { return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); }
+};
+
+export type UndatedApp = { id: string; label: string };
+
+/** Drawn timeline of upcoming deadlines: one row per deadline, today on the left, about two months across. */
+export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: DeadlineRowView[]; now: Date; undated: UndatedApp[]; totalDeadlines: number }) {
+  const ticks = monthTicks(now, CHART_DAYS);
+  const items = rows.map((r) => {
+    const days = calendarDaysLeft(r.deadline.due_at, now, r.deadline.timezone);
+    return { r, days, u: urgency(days), pct: dotPosition(days) };
+  });
+  const next = items[0];
+  const name = (r: DeadlineRowView) => r.school?.short_name || r.school?.name || 'This school';
+  const headline = !next ? null
+    : next.days < 0 ? `${name(next.r)} is past its deadline`
+    : next.days === 0 ? `${name(next.r)} is due today`
+    : `Your next deadline is ${name(next.r)}, in ${next.days} ${next.days === 1 ? 'day' : 'days'}`;
+
+  if (!items.length) {
+    return (
+      <div className="space-y-3">
+        <EmptyState pose="reading" title={totalDeadlines ? 'Nothing due in the next two months. Breathe.' : 'Your deadlines will show up here'}
+          hint={totalDeadlines ? 'Deadlines appear on this timeline when they are less than two months away.' : 'Start an application and pick a round, and its deadline lands on this timeline.'}
+          action={<Link href="/applications" className="text-sm font-bold text-accent underline">Open Applications</Link>} />
+        <Undated list={undated} />
+      </div>
+    );
+  }
+
+  return (
+    <div className="space-y-3">
+      <div>
+        <p className="text-xl font-extrabold text-ink">{headline}</p>
+        <p className="text-sm text-secondary">{items.length} {items.length === 1 ? 'deadline' : 'deadlines'} in the next two months. Times are shown in each school&apos;s own time zone.</p>
+      </div>
+      <ul className="flex flex-wrap gap-x-5 gap-y-1 text-xs font-bold text-secondary" aria-label="How to read the timeline">
+        <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-orange-dark" aria-hidden />Due in {SOON_DAYS} days or fewer</li>
+        <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-blue-dark" aria-hidden />More than {SOON_DAYS} days away</li>
+        <li className="flex items-center gap-1.5"><span className="h-3.5 w-0.5 bg-ink" aria-hidden />Today</li>
+      </ul>
+      <div className="rounded-2xl border-2 border-b-4 bg-surface px-4 pb-2 pt-3">
+        {/* Month labels line up with the track column below. */}
+        <div className="hidden grid-cols-[13rem_minmax(0,1fr)] gap-4 sm:grid" aria-hidden>
+          <span className="text-xs font-extrabold text-secondary">Application</span>
+          <div className="relative h-5 text-xs font-extrabold text-secondary">
+            <span className="absolute left-0 text-ink">Today</span>
+            {ticks.map((t) => <span key={t.label} className="absolute -translate-x-1/2" style={{ left: `${t.pct}%` }}>{t.label}</span>)}
+          </div>
+        </div>
+        <ol>
+          {items.map(({ r, days, u, pct }) => {
+            const flip = pct > 62;
+            return (
+              <li key={r.deadline.id} className="grid gap-x-4 border-t border-line/20 py-2 first:border-t-0 sm:grid-cols-[13rem_minmax(0,1fr)] sm:items-center">
+                <div className="min-w-0">
+                  <Link href={`/applications?a=${r.app.id}`} className="block truncate font-extrabold text-ink hover:underline">{name(r)}</Link>
+                  <p className="truncate text-xs text-secondary">{r.total ? `${r.done} of ${r.total} items done` : 'No checklist yet'}</p>
+                  {/* On phones the floating label would run off the edge, so the date sits under the name instead. */}
+                  <p className="text-xs sm:hidden"><span className="font-bold text-ink">{fmtDue(r.deadline.due_at, r.deadline.timezone)} · {r.deadline.name}</span> <span className={cn('font-bold', INK[u])}>{daysLeftText(days)}</span></p>
+                </div>
+                <div className="relative h-8 sm:h-14" role="img" aria-label={`${name(r)}, ${r.deadline.name}, ${fmtDue(r.deadline.due_at, r.deadline.timezone)}, ${daysLeftText(days)}`}>
+                  {ticks.map((t) => <span key={t.label} className="absolute inset-y-0 w-px bg-line/20" style={{ left: `${t.pct}%` }} aria-hidden />)}
+                  <span className="absolute inset-x-0 top-1/2 h-0.5 -translate-y-1/2 bg-line/25" aria-hidden />
+                  <span className={cn('absolute left-0 top-1/2 h-2 -translate-y-1/2 rounded-full', RAIL[u])} style={{ width: `${pct}%` }} aria-hidden />
+                  <span className="absolute inset-y-0 left-0 w-0.5 bg-ink" aria-hidden />
+                  <span className={cn('absolute top-1/2 h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-surface shadow-[0_0_0_2px_currentColor]', DOT[u], INK[u])} style={{ left: `max(10px, ${pct}%)` }} aria-hidden />
+                  <span className={cn('absolute top-1/2 hidden -translate-y-1/2 whitespace-nowrap text-xs leading-tight sm:block', flip ? 'text-right' : 'text-left')}
+                    style={flip ? { right: `calc(${100 - pct}% + 16px)` } : { left: `calc(max(10px, ${pct}%) + 16px)` }} aria-hidden>
+                    <span className="block font-extrabold text-ink">{fmtDue(r.deadline.due_at, r.deadline.timezone)} · {r.deadline.name}</span>
+                    <span className={cn('block font-bold', INK[u])}>{daysLeftText(days)}</span>
+                  </span>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+      <Undated list={undated} />
+    </div>
+  );
+}
+
+function Undated({ list }: { list: UndatedApp[] }) {
+  if (!list.length) return null;
+  return (
+    <p className="rounded-2xl border-2 border-dashed border-line/50 bg-surface/60 px-4 py-3 text-sm text-secondary">
+      <span className="font-extrabold text-ink">No date yet: </span>
+      {list.map((a, i) => <span key={a.id}>{i > 0 && ', '}<Link href={`/applications?a=${a.id}`} className="font-bold text-accent underline">{a.label}</Link></span>)}.
+      {' '}{list.length === 1 ? 'It shows' : 'They show'} on the timeline once you pick a round.
+    </p>
+  );
+}

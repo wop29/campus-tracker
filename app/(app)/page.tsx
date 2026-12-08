@@ -14,6 +14,9 @@ import type { StoredRecommendation } from '@/lib/overview-data';
 import { useOverviewData } from '@/components/overview/use-overview';
 import { KpiCards } from '@/components/overview/kpi-cards';
 import { DeadlineTimeline } from '@/components/overview/deadline-timeline';
+import { DeadlineChart } from '@/components/overview/deadline-chart';
+import { CHART_DAYS } from '@/lib/deadline-chart';
+import { isSubmitted } from '@/lib/overview-logic';
 import { NbaPanel } from '@/components/overview/nba-panel';
 import { NextStepCard } from '@/components/overview/next-step-card';
 import { ResumeCardPanel } from '@/components/overview/resume-card';
@@ -30,6 +33,7 @@ export default function OverviewPage() {
   const recsQ = useQuery<StoredRecommendation[]>((sb) => sb.from('ai_recommendations').select('*').order('score', { ascending: false }), []);
   const [syncError, setSyncError] = useState<string | null>(null);
   const [showMore, setShowMore] = useState(false);
+  const [asList, setAsList] = useState(false);
   const synced = useRef(false);
   const ob = useMemo(() => parseOnboarding(data?.settings), [data]);
 
@@ -53,6 +57,15 @@ export default function OverviewPage() {
 
   const settings = useMemo(() => parseSettings(data?.settings), [data]);
   const timeline = useMemo(() => (data ? deadlineTimeline(data, data.applications, now) : []), [data, now]);
+  const chartRows = useMemo(() => (data ? deadlineTimeline(data, data.applications, now, CHART_DAYS) : []), [data, now]);
+  // Open applications with no deadline at all: shown under the timeline so they are not forgotten.
+  const undated = useMemo(() => {
+    if (!data) return [];
+    const dated = new Set(data.deadlines.map((d) => d.application_id));
+    const names = new Map(data.schools.map((s) => [s.id, s.short_name || s.name]));
+    return data.applications.filter((a) => !dated.has(a.id) && !isSubmitted(a) && !['withdrawn', 'rejected', 'admitted'].includes(a.stage))
+      .map((a) => ({ id: a.id, label: names.get(a.school_id) ?? a.program }));
+  }, [data]);
   const kpis = useMemo(() => (data ? computeKpis(data, settings.baseCurrency, now) : null), [data, settings.baseCurrency, now]);
   // One "what's next": the journey step first, then at most two suggestions from the rules engine (no repeats of the step).
   const step = useMemo(() => nextStep(g.journey), [g.journey]);
@@ -86,9 +99,18 @@ export default function OverviewPage() {
           )}
         </div>
       </Section>
-      <Section title="Deadlines in the next 30 days" hint="Overdue deadlines on unsubmitted applications are included. Edit a date to update it.">
-        <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
-      </Section>
+      <section className="mt-8" aria-labelledby="deadlines-h">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <h2 id="deadlines-h" className="text-base font-semibold">Deadlines</h2>
+          <button type="button" onClick={() => setAsList((v) => !v)} aria-pressed={asList} className="min-h-11 rounded-2xl border-2 border-b-4 bg-surface px-4 text-sm font-extrabold text-ink hover:bg-bg">{asList ? 'See as timeline' : 'See as list'}</button>
+        </div>
+        {asList ? (
+          <>
+            <p className="mb-3 text-xs text-secondary">The next 30 days. Overdue deadlines on unsubmitted applications are included. Edit a date to update it.</p>
+            <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
+          </>
+        ) : <DeadlineChart rows={chartRows} now={now} undated={undated} totalDeadlines={data.deadlines.length} />}
+      </section>
       <div className="mt-6"><KpiCards k={kpis} /></div>
     </div>
   );

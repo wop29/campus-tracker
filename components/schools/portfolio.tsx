@@ -1,85 +1,127 @@
 'use client';
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type DragEvent } from 'react';
 import Link from 'next/link';
-import { Plus } from 'lucide-react';
-import { Badge, Button, Card, ConfirmButton, EmptyState, ErrorBox, Input, Loading, PageHeader, Select } from '@/components/ui';
+import { GripVertical, Plus, Search } from 'lucide-react';
+import { Button, ConfirmButton, EmptyState, ErrorBox, Input, Loading, PageHeader } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { useQuery, must } from '@/lib/hooks';
 import { supabaseBrowser } from '@/lib/supabase/client';
-import { TIERS, TIER_LABEL } from '@/lib/constants';
-import { FIELD_CATALOGUE } from '@/lib/schools';
-import { SCHOOL_COLS, TIER_NOTE, type SchoolRow } from './shared';
+import { SHELVES, groupByShelf, type ShelfKey } from '@/lib/shelves';
+import { cn } from '@/lib/utils';
+import { SCHOOL_COLS, type SchoolRow } from './shared';
 import { CatalogueNav } from './catalogue-nav';
 import { SchoolFormModal } from './school-form';
 
-type SortKey = 'name' | 'priority' | 'tier' | 'researched';
-const TIER_ORDER: Record<string, number> = Object.fromEntries(TIERS.map((t, i) => [t, i]));
+// Full class names so Tailwind can see them. Each shelf has a soft fill and a matching edge; text stays ink.
+const LOOK: Record<ShelfKey, { box: string; chip: string }> = {
+  dream: { box: 'border-fun-yellow-dark bg-fun-yellow/15', chip: 'border-fun-yellow-dark bg-fun-yellow/30' },
+  target: { box: 'border-fun-blue-dark bg-fun-blue/15', chip: 'border-fun-blue-dark bg-fun-blue/20' },
+  safer: { box: 'border-fun-green-dark bg-fun-green/10', chip: 'border-fun-green-dark bg-fun-green/20' },
+};
+const DRAG_TYPE = 'text/x-campus-school';
 
 export function PortfolioList({ portfolioOnly }: { portfolioOnly: boolean }) {
   const toast = useToast();
   const schools = useQuery<SchoolRow[]>((sb) => sb.from('schools').select(SCHOOL_COLS).is('deleted_at', null).order('name'), []);
-  const points = useQuery<{ school_id: string; field: string }[]>((sb) => sb.from('school_admissions_data').select('school_id, field'), []);
-  const [q, setQ] = useState(''); const [country, setCountry] = useState(''); const [tier, setTier] = useState(''); const [pf, setPf] = useState(''); const [prio, setPrio] = useState(''); const [sort, setSort] = useState<SortKey>('name');
-  const [adding, setAdding] = useState(false); const [busy, setBusy] = useState<Set<string>>(new Set());
+  const [q, setQ] = useState('');
+  const [adding, setAdding] = useState(false);
+  // Moves show at once; the saved value replaces this after the reload.
+  const [pending, setPending] = useState<Record<string, string>>({});
 
   // My list holds only the schools the student picked. The researched catalogue lives in Find universities.
-  const mine = useMemo(() => (schools.data ?? []).filter((x) => !portfolioOnly || x.in_portfolio), [schools.data, portfolioOnly]);
-  const counts = useMemo(() => { const m = new Map<string, number>(); (points.data ?? []).forEach((p) => m.set(p.school_id, (m.get(p.school_id) ?? 0) + 1)); return m; }, [points.data]);
-  const countries = useMemo(() => [...new Set(mine.map((s) => s.country).filter(Boolean) as string[])].sort(), [mine]);
-  const shown = useMemo(() => {
-    let r = mine.filter((s) => (!q || `${s.name} ${s.short_name ?? ''} ${s.location ?? ''}`.toLowerCase().includes(q.toLowerCase())) && (!country || s.country === country)
-      && (!tier || (tier === 'none' ? !s.tier : s.tier === tier)) && (!pf || (pf === 'in' ? s.in_portfolio : !s.in_portfolio)) && (!prio || s.priority === Number(prio)));
-    r = [...r].sort((a, b) => sort === 'priority' ? a.priority - b.priority || a.name.localeCompare(b.name) : sort === 'tier' ? (TIER_ORDER[a.tier ?? ''] ?? 99) - (TIER_ORDER[b.tier ?? ''] ?? 99) || a.name.localeCompare(b.name) : sort === 'researched' ? (counts.get(b.id) ?? 0) - (counts.get(a.id) ?? 0) : a.name.localeCompare(b.name));
-    return r;
-  }, [mine, q, country, tier, pf, prio, sort, counts]);
+  const mine = useMemo(() => (schools.data ?? []).filter((x) => !portfolioOnly || x.in_portfolio).map((x) => (pending[x.id] ? { ...x, tier: pending[x.id] } : x)), [schools.data, portfolioOnly, pending]);
+  const shown = useMemo(() => (q ? mine.filter((s) => `${s.name} ${s.short_name ?? ''} ${s.location ?? ''}`.toLowerCase().includes(q.toLowerCase())) : mine), [mine, q]);
 
-  async function patch(id: string, p: Partial<SchoolRow>) {
-    if (busy.has(id)) return; setBusy((s) => new Set(s).add(id));
-    try { await must(supabaseBrowser().from('schools').update(p).eq('id', id).select('id')); await schools.reload(); } catch (e) { toast((e as Error).message, 'err'); }
-    finally { setBusy((s) => { const n = new Set(s); n.delete(id); return n; }); }
+  async function moveTo(s: SchoolRow, shelf: ShelfKey) {
+    if (s.tier === shelf) return;
+    setPending((p) => ({ ...p, [s.id]: shelf }));
+    try { await must(supabaseBrowser().from('schools').update({ tier: shelf }).eq('id', s.id).select('id')); await schools.reload(); toast(`${s.short_name || s.name} moved to ${SHELVES.find((x) => x.key === shelf)?.title}`); }
+    catch (e) { toast((e as Error).message, 'err'); }
+    finally { setPending((p) => { const n = { ...p }; delete n[s.id]; return n; }); }
   }
   async function remove(s: SchoolRow) {
-    try { await must(supabaseBrowser().from('schools').update({ deleted_at: new Date().toISOString() }).eq('id', s.id).select('id')); toast(`${s.name} removed`); await schools.reload(); } catch (e) { toast((e as Error).message, 'err'); }
+    try { await must(supabaseBrowser().from('schools').update({ in_portfolio: false }).eq('id', s.id).select('id')); toast(`${s.name} taken off your list`); await schools.reload(); } catch (e) { toast((e as Error).message, 'err'); }
   }
-
   const total = mine.length;
   return (
     <div>
-      <PageHeader title="My list" subtitle="The universities you picked. Mark your dream and target schools and set priorities." actions={<Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
+      <PageHeader title="My list" subtitle="The schools you picked. Sort each one onto a shelf. Drag cards, or use the Move to buttons." actions={<Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
       <CatalogueNav active="mine" />
       {schools.loading && !schools.data ? <Loading /> : schools.error ? <ErrorBox message={schools.error} onRetry={() => void schools.reload()} /> : total === 0 ? (
         <EmptyState pose="search" title="Your list is empty. Dream a little." hint="Pick from the universities we have already researched, or add one you have your eye on." action={<div className="flex flex-wrap justify-center gap-2"><Link href="/schools?view=find" className="btn-3d inline-flex min-h-11 items-center rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-bold text-on-fun">Find universities</Link><Button variant="secondary" onClick={() => setAdding(true)} className="min-h-11">Add a university yourself</Button></div>} />
       ) : (
         <>
-          <Card className="mb-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-6">
-            <Input aria-label="Search schools" placeholder="Search name or city" value={q} onChange={(e) => setQ(e.target.value)} className="lg:col-span-2" />
-            <Select aria-label="Country" value={country} onChange={(e) => setCountry(e.target.value)}><option value="">All countries</option>{countries.map((c) => <option key={c}>{c}</option>)}</Select>
-            <Select aria-label="Tier" value={tier} onChange={(e) => setTier(e.target.value)}><option value="">All tiers</option>{TIERS.map((t) => <option key={t} value={t}>{TIER_LABEL[t]}</option>)}<option value="none">Unclassified</option></Select>
-            {!portfolioOnly && <Select aria-label="Portfolio" value={pf} onChange={(e) => setPf(e.target.value)}><option value="">In or out of portfolio</option><option value="in">In portfolio</option><option value="out">Not in portfolio</option></Select>}
-            <Select aria-label="Priority" value={prio} onChange={(e) => setPrio(e.target.value)}><option value="">Any priority</option>{[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>Priority {n}</option>)}</Select>
-            <Select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value as SortKey)}><option value="name">Sort: name</option><option value="priority">Sort: priority</option><option value="tier">Sort: tier</option><option value="researched">Sort: most researched</option></Select>
-          </Card>
-          <p className="mb-2 text-xs text-secondary">{TIER_NOTE} Priority 1 is highest. Showing {shown.length} of {total}.</p>
-          {shown.length === 0 ? <EmptyState title="No schools match these filters" hint="Clear a filter, or find more universities." action={<Link href="/schools?view=find" className="text-sm font-bold text-accent underline">Find universities</Link>} /> : (
-            <div className="overflow-x-auto rounded-lg border bg-surface">
-              <table className="w-full text-sm">
-                <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="p-2">School</th><th className="p-2">Tier</th><th className="p-2">Priority</th><th className="p-2">In portfolio</th><th className="p-2">Researched</th><th className="p-2"><span className="sr-only">Actions</span></th></tr></thead>
-                <tbody className="divide-y">
-                  {shown.map((s) => (
-                    <tr key={s.id} className={busy.has(s.id) ? 'opacity-60' : ''}>
-                      <td className="p-2"><Link href={`/schools/${s.id}`} className="font-medium text-accent hover:underline">{s.name}</Link><div className="text-xs text-secondary">{[s.location, s.country].filter(Boolean).join(', ') || 'Location not set'}</div></td>
-                      <td className="p-2"><Select aria-label={`Tier for ${s.name}`} value={s.tier ?? ''} disabled={busy.has(s.id)} onChange={(e) => void patch(s.id, { tier: e.target.value || null })} className="w-36"><option value="">Unclassified</option>{TIERS.map((t) => <option key={t} value={t}>{TIER_LABEL[t]}</option>)}</Select></td>
-                      <td className="p-2"><Select aria-label={`Priority for ${s.name}`} value={s.priority} disabled={busy.has(s.id)} onChange={(e) => void patch(s.id, { priority: Number(e.target.value) })} className="w-20">{[1, 2, 3, 4, 5].map((n) => <option key={n}>{n}</option>)}</Select></td>
-                      <td className="p-2"><label className="inline-flex items-center gap-2"><input type="checkbox" checked={s.in_portfolio} disabled={busy.has(s.id)} onChange={(e) => void patch(s.id, { in_portfolio: e.target.checked })} /><span className="sr-only">In portfolio</span></label></td>
-                      <td className="p-2">{points.error ? <Badge>unknown</Badge> : counts.get(s.id) ? <Badge tone="accent">{counts.get(s.id)} of {FIELD_CATALOGUE.length} fields</Badge> : <span className="text-secondary">Not researched</span>}</td>
-                      <td className="p-2 text-right"><ConfirmButton size="sm" variant="ghost" message={`Remove ${s.name} from your list? Its research data stays in the database but is hidden.`} onConfirm={() => remove(s)}>Remove</ConfirmButton></td>
-                    </tr>))}
-                </tbody>
-              </table>
-            </div>)}
+          {total > 8 && (
+            <div className="relative mb-4 max-w-sm">
+              <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
+              <Input type="search" aria-label="Search your list" placeholder="Search your list" value={q} onChange={(e) => setQ(e.target.value)} className="min-h-11 pl-9" />
+            </div>
+          )}
+          <ShelfBoard schools={shown} pending={pending} onMove={(x, k) => void moveTo(x, k)} onRemove={(x) => void remove(x)} />
+          {q && shown.length === 0 && <p className="mt-4 text-sm text-secondary" role="status">No school on your list matches that search.</p>}
+          <p className="mt-4 text-xs text-secondary">Your shelves are your own call, based on your goals and chances as you see them, not only a ranking.</p>
         </>
       )}
       <SchoolFormModal open={adding} onClose={() => setAdding(false)} onSaved={() => { void schools.reload(); }} />
     </div>
+  );
+}
+
+/** The three shelves plus the unsorted tray. Drawing only: moving and removing are handled by the caller. */
+export function ShelfBoard({ schools, pending, onMove, onRemove }: { schools: SchoolRow[]; pending: Record<string, string>; onMove: (s: SchoolRow, shelf: ShelfKey) => void; onRemove: (s: SchoolRow) => void }) {
+  const [over, setOver] = useState<ShelfKey | null>(null);
+  const g = useMemo(() => groupByShelf(schools), [schools]);
+  const onDrop = (shelf: ShelfKey) => (e: DragEvent) => { e.preventDefault(); setOver(null); const s = schools.find((x) => x.id === e.dataTransfer.getData(DRAG_TYPE)); if (s) onMove(s, shelf); };
+  const dropZone = (shelf: ShelfKey) => ({
+    onDragOver: (e: DragEvent) => { if (e.dataTransfer.types.includes(DRAG_TYPE)) { e.preventDefault(); setOver(shelf); } },
+    onDragLeave: () => setOver((o) => (o === shelf ? null : o)),
+    onDrop: onDrop(shelf),
+  });
+
+  const SchoolCard = ({ s, here }: { s: SchoolRow; here: ShelfKey | null }) => (
+    <li draggable onDragStart={(e) => { e.dataTransfer.setData(DRAG_TYPE, s.id); e.dataTransfer.effectAllowed = 'move'; }}
+      className={cn('flex gap-2 rounded-2xl border-2 border-b-4 border-line/40 bg-surface p-3 transition', pending[s.id] && 'opacity-70')}>
+      <GripVertical size={18} aria-hidden className="mt-0.5 hidden shrink-0 cursor-grab text-secondary/60 md:block" />
+      <div className="min-w-0 flex-1">
+        <Link href={`/schools/${s.id}`} className="block truncate text-base font-extrabold text-ink hover:underline">{s.name}</Link>
+        <p className="truncate text-sm text-secondary">{[s.location, s.country].filter(Boolean).join(', ') || 'Location not set'}</p>
+        <div className="mt-2 flex flex-wrap items-center gap-1.5">
+          {here && <span className="text-xs font-bold text-secondary">Move to</span>}
+          {SHELVES.filter((x) => x.key !== here).map((x) => (
+            <button key={x.key} type="button" onClick={() => onMove(s, x.key)} aria-label={`Move ${s.name} to ${x.title}`}
+              className={cn('min-h-11 rounded-xl border-2 px-3 text-sm font-extrabold text-ink hover:brightness-95', here ? 'border-line/50 bg-bg' : LOOK[x.key].chip, !here && 'flex-1')}>{x.title}</button>
+          ))}
+          <ConfirmButton size="sm" variant="ghost" className="ml-auto min-h-11" message={`Take ${s.name} off your list? It stays in Find universities, and any application you started is kept.`} onConfirm={() => onRemove(s)}>Remove</ConfirmButton>
+        </div>
+      </div>
+    </li>
+  );
+
+  return (
+    <>
+          {g.unsorted.length > 0 && (
+            <section aria-labelledby="shelf-unsorted" className="mb-5 rounded-2xl border-2 border-dashed border-line/60 bg-surface/60 p-4">
+              <h2 id="shelf-unsorted" className="mb-3 text-xs font-extrabold uppercase tracking-wider text-secondary">Not sorted yet · {g.unsorted.length}</h2>
+              <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{g.unsorted.map((s) => <SchoolCard key={s.id} s={s} here={null} />)}</ul>
+            </section>
+          )}
+          <div className="grid gap-4 lg:grid-cols-3">
+            {SHELVES.map((sh) => {
+              const items = g[sh.key];
+              return (
+                <section key={sh.key} aria-labelledby={`shelf-${sh.key}`} {...dropZone(sh.key)}
+                  className={cn('flex flex-col gap-3 rounded-2xl border-2 p-4 transition', LOOK[sh.key].box, over === sh.key && 'ring-4 ring-accent/40')}>
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h2 id={`shelf-${sh.key}`} className="text-xl font-extrabold">{sh.title}</h2>
+                    <span className="text-sm font-bold text-secondary">{items.length} {items.length === 1 ? 'school' : 'schools'}</span>
+                  </div>
+                  <p className="-mt-2 text-sm text-secondary">{sh.hint}</p>
+                  {items.length ? <ul className="flex flex-col gap-3">{items.map((s) => <SchoolCard key={s.id} s={s} here={sh.key} />)}</ul>
+                    : <p className="rounded-2xl border-2 border-dashed border-line/50 p-5 text-center text-sm text-secondary">Nothing here yet. Move a school over.</p>}
+                </section>
+              );
+            })}
+          </div>
+    </>
   );
 }
