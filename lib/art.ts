@@ -8,9 +8,9 @@ export const MASCOT_POSES = {
   thinking: { src: '/art/mascot/thinking.webp', alt: 'Mochi thinking with a pencil' },
   cheer: { src: '/art/mascot/cheer.webp', alt: 'Mochi cheering' },
   sleepy: { src: '/art/mascot/sleepy.webp', alt: 'Mochi napping' },
-  checklist: { src: '/art/mascot/checklist.webp', alt: 'Mochi looking determined' },
+  checklist: { src: '/art/mascot/checklist.webp', alt: 'Mochi holding a checklist with every box ticked' },
   party: { src: '/art/mascot/party.webp', alt: 'Mochi celebrating with a party popper' },
-  search: { src: '/art/mascot/search.webp', alt: 'Mochi looking around, curious' },
+  search: { src: '/art/mascot/search.webp', alt: 'Mochi looking through a magnifying glass' },
   reading: { src: '/art/mascot/reading.webp', alt: 'Mochi reading a book' },
   happy: { src: '/art/character/face-happy.webp', alt: 'Mochi smiling' },
   surprised: { src: '/art/character/face-surprised.webp', alt: 'Mochi looking surprised' },
@@ -23,8 +23,8 @@ export type MascotPose = keyof typeof MASCOT_POSES;
 export const isMascotPose = (x: unknown): x is MascotPose => typeof x === 'string' && Object.hasOwn(MASCOT_POSES, x);
 
 export const EMPTY_ART = {
-  'no-applications': { src: '/art/empty/no-applications.webp', alt: 'Mochi with a suitcase and passport, ready to start' },
-  'no-essays': { src: '/art/empty/no-essays.webp', alt: 'Mochi thinking' },
+  'no-applications': { src: '/art/empty/no-applications.webp', alt: 'Mochi packing a suitcase, ready to start' },
+  'no-essays': { src: '/art/empty/no-essays.webp', alt: 'Mochi writing in a notebook' },
   'all-done': { src: '/art/empty/all-done.webp', alt: 'Mochi in a graduation gown holding a diploma' },
 } as const;
 export type EmptyArt = keyof typeof EMPTY_ART;
@@ -79,13 +79,13 @@ export const stampSrc = (s: Stamp) => `/art/stamp/${s}.webp`;
 
 // ------------------------------------------------------------------ city stamps (passport)
 /** Cities with their own ink stamp in public/art/stamp/city. Everything else gets the compass stamp. */
-export const CITY_STAMPS = ['adelaide', 'amsterdam', 'ann-arbor', 'atlanta', 'auckland', 'austin', 'berkeley', 'berlin', 'boston', 'brisbane', 'calgary', 'cambridge-ma', 'cambridge-uk',
-  'canberra', 'charlottesville', 'chicago', 'dubai', 'durham', 'edinburgh', 'edmonton', 'evanston', 'hamilton', 'hanover', 'ithaca', 'jakarta', 'kingston', 'kuala-lumpur', 'london',
-  'london-on', 'los-angeles', 'manchester', 'melbourne', 'montreal', 'munich', 'new-haven', 'new-york', 'ottawa', 'oxford', 'perth', 'philadelphia', 'pittsburgh', 'san-francisco',
-  'seattle', 'seoul', 'shanghai', 'stanford', 'sydney', 'tokyo', 'toronto', 'vancouver', 'washington-dc', 'waterloo', 'zurich'] as const;
+export const CITY_STAMPS = ['adelaide', 'amsterdam', 'ann-arbor', 'atlanta', 'auckland', 'austin', 'barcelona', 'berkeley', 'berlin', 'boston', 'brisbane', 'calgary', 'cambridge-ma', 'cambridge-uk',
+  'canberra', 'charlottesville', 'chicago', 'dubai', 'durham', 'edinburgh', 'edmonton', 'evanston', 'fontainebleau', 'hamilton', 'hanover', 'hong-kong', 'ithaca', 'jakarta', 'kingston', 'kuala-lumpur', 'london',
+  'lausanne', 'london-on', 'los-angeles', 'manchester', 'melbourne', 'montreal', 'munich', 'new-haven', 'new-york', 'ottawa', 'oxford', 'paris', 'perth', 'philadelphia', 'pittsburgh', 'san-francisco',
+  'seattle', 'seoul', 'shanghai', 'singapore', 'stanford', 'sydney', 'tokyo', 'toronto', 'vancouver', 'washington-dc', 'waterloo', 'zurich'] as const;
 export type CityStamp = (typeof CITY_STAMPS)[number] | 'generic';
 const CITY_ALIAS: Record<string, CityStamp> = {
-  'palo alto': 'stanford', 'new york city': 'new-york', nyc: 'new-york', manhattan: 'new-york', brooklyn: 'new-york', 'washington': 'washington-dc', 'washington, d.c.': 'washington-dc',
+  'palo alto': 'stanford', 'jouy-en-josas': 'paris', 'hong kong': 'hong-kong', 'new york city': 'new-york', nyc: 'new-york', manhattan: 'new-york', brooklyn: 'new-york', 'washington': 'washington-dc', 'washington, d.c.': 'washington-dc',
   'los angeles': 'los-angeles', 'san francisco': 'san-francisco', 'kuala lumpur': 'kuala-lumpur', 'ann arbor': 'ann-arbor', 'new haven': 'new-haven',
 };
 /** Passport stamp for a school, from its city ("Boston, MA") and country. Falls back to the compass stamp. */

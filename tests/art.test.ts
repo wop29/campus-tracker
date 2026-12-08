@@ -55,6 +55,9 @@ test('city stamps come from the school city, with sensible fallbacks', () => {
   assert.equal(cityStampFor('London', 'Canada'), 'london-on');
   assert.equal(cityStampFor('New York, NY', 'United States'), 'new-york');
   assert.equal(cityStampFor('Ann Arbor, MI', 'United States'), 'ann-arbor');
-  assert.equal(cityStampFor('Jouy-en-Josas', 'France'), 'generic');
+  assert.equal(cityStampFor('Jouy-en-Josas', 'France'), 'paris');
+  assert.equal(cityStampFor('Hong Kong', 'Hong Kong'), 'hong-kong');
+  assert.equal(cityStampFor('Shanghai', 'China'), 'shanghai');
+  assert.equal(cityStampFor('Lagos', 'Nigeria'), 'generic');
   assert.equal(cityStampFor(null, null), 'generic');
 });

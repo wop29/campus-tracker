@@ -14,7 +14,7 @@ test('stamps follow real records: submitted, admitted, close, preparing', () => 
   } as never;
   const p = buildPassport(d);
   assert.deepEqual(p.map((x) => [x.school, x.state, x.stamp]), [
-    ['Kellogg', 'admitted', 'evanston'], ['Harvard Business School', 'submitted', 'boston'], ['Wharton', 'close', 'philadelphia'], ['INSEAD', 'preparing', 'generic'],
+    ['Kellogg', 'admitted', 'evanston'], ['Harvard Business School', 'submitted', 'boston'], ['Wharton', 'close', 'philadelphia'], ['INSEAD', 'preparing', 'fontainebleau'],
   ]);
   const w = p.find((x) => x.school === 'Wharton')!;
   assert.equal(w.total, 4); assert.equal(w.done, 3); assert.equal(w.pct, 75);
