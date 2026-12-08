@@ -84,15 +84,16 @@ export function PassportView({ stamps, loading }: { stamps: PassportStamp[]; loa
               {(pages[spread] ?? []).map((s) => <Stamp key={s.appId} s={s} />)}
             </div>
           </div>
-          {(spreads > 1 || pages.length > 1) && (
-            <div className="mt-3 flex items-center justify-center gap-3">
+          {/* Page buttons: a spread holds two pages on wide screens, a phone shows one page at a time. */}
+          {[{ total: spreads, cls: 'hidden sm:flex' }, { total: pages.length, cls: 'flex sm:hidden' }].map(({ total, cls }) => total > 1 && (
+            <div key={cls} className={cn('mt-3 items-center justify-center gap-3', cls)}>
               <button type="button" onClick={() => setSpread((p) => Math.max(0, p - 1))} disabled={spread === 0} aria-label="Previous page"
                 className="flex h-11 w-11 items-center justify-center rounded-full border-2 bg-bg disabled:opacity-40"><ChevronLeft size={18} aria-hidden /></button>
-              <span className="text-xs font-bold text-secondary">Page {spread + 1}</span>
-              <button type="button" onClick={() => setSpread((p) => p + 1)} disabled={(spread + 1) * 2 >= pages.length && spread + 1 >= pages.length} aria-label="Next page"
+              <span className="text-xs font-bold text-secondary">Page {Math.min(spread, total - 1) + 1} of {total}</span>
+              <button type="button" onClick={() => setSpread((p) => Math.min(total - 1, p + 1))} disabled={spread >= total - 1} aria-label="Next page"
                 className="flex h-11 w-11 items-center justify-center rounded-full border-2 bg-bg disabled:opacity-40"><ChevronRight size={18} aria-hidden /></button>
             </div>
-          )}
+          ))}
           <p className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs font-bold text-secondary">
             <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full border-2 border-dashed border-[#9AA29A]" aria-hidden />Preparing</span>
             <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-[#2E6B3A]" aria-hidden />Sent</span>
