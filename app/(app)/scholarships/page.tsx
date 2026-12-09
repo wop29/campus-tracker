@@ -1,51 +1,58 @@
 'use client';
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { BadgeCheck, CircleHelp, CircleSlash, ExternalLink, Search } from 'lucide-react';
-import { Card, EmptyState, ErrorBox, Loading, PageHeader } from '@/components/ui';
+import { BadgeCheck, Bookmark, BookmarkCheck, ChevronDown, CircleHelp, CircleSlash, ExternalLink, Search } from 'lucide-react';
+import { EmptyState, ErrorBox, Input, Loading, PageHeader } from '@/components/ui';
+import { FilterSelect } from '@/components/filter-select';
+import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
+import { must } from '@/lib/hooks';
+import { buzz } from '@/lib/haptics';
 import { loadOnboarding } from '@/components/onboarding/data';
 import { PROGRAM_COLS } from '@/lib/programs';
 import { aidProfile, buildAid, rankAid, type AidEntry, type AidKind, type AidProfile, type Fit, type RankedAid } from '@/lib/aid';
 import { DESTINATION_LABEL, FUNDING_LABEL, type Onboarding } from '@/lib/onboarding';
 import { cn } from '@/lib/utils';
 
-type Loaded = { aid: AidEntry[]; ob: Onboarding; onList: string[]; applying: { school: string; program: string }[] };
+type SavedRow = { id: string; name: string; institution: string | null; notes: string | null; website_url: string | null; status: string };
+type Loaded = { aid: AidEntry[]; ob: Onboarding; onList: string[]; applying: { school: string; program: string }[]; saved: SavedRow[] };
 const FIT_UI: Record<Fit, { label: string; icon: React.ReactNode; cls: string }> = {
-  good: { label: 'Likely fits you', icon: <BadgeCheck size={14} aria-hidden />, cls: 'border-fun-green-dark bg-fun-green/15 text-ink' },
-  check: { label: 'Check if you qualify', icon: <CircleHelp size={14} aria-hidden />, cls: 'border-fun-yellow-dark bg-fun-yellow/20 text-ink' },
+  good: { label: 'Likely fits you', icon: <BadgeCheck size={14} aria-hidden />, cls: 'border-fun-green-dark/60 bg-fun-green/15 text-ink' },
+  check: { label: 'Worth checking', icon: <CircleHelp size={14} aria-hidden />, cls: 'border-fun-yellow-dark/60 bg-fun-yellow/25 text-ink' },
   no: { label: 'Probably not for you', icon: <CircleSlash size={14} aria-hidden />, cls: 'border-border bg-bg text-secondary' },
 };
-const KIND_LABEL: Record<AidKind, string> = { scholarship: 'Scholarship', fee_waiver: 'Fee waiver', government: 'Government' };
-
-function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
-  return (
-    <button type="button" aria-pressed={on} onClick={onClick}
-      className={cn('min-h-11 rounded-full border-2 px-3 text-sm', on ? 'border-accent bg-accent/10 font-semibold text-primary' : 'bg-surface text-secondary hover:text-primary')}>
-      {children}
-    </button>
-  );
-}
+const KIND_LABEL: Record<AidKind, string> = { scholarship: 'Scholarship', fee_waiver: 'Fee waiver', government: 'Government award' };
+const MARK = 'campus-quest:'; // notes marker that links a saved row to its catalogue entry
+const provider = (e: AidEntry) => (e.kind === 'government' ? 'Indonesian government' : e.school ?? 'University');
+const short = (t: string | null, n = 140) => (!t ? null : t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}...` : t);
+type Tab = 'all' | 'saved' | 'compare';
+type SortKey = 'fit' | 'name' | 'school';
 
 export default function ScholarshipsPage() {
+  const toast = useToast();
   const [data, setData] = useState<Loaded | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [tab, setTab] = useState<Tab>('all');
   const [countries, setCountries] = useState<string[] | null>(null);
-  const [kinds, setKinds] = useState<AidKind[]>(['government', 'scholarship', 'fee_waiver']);
-  const [fitsOnly, setFitsOnly] = useState(true);
+  const [kinds, setKinds] = useState<string[]>([]);
+  const [fit, setFit] = useState('');
+  const [hideNo, setHideNo] = useState(true);
+  const [sort, setSort] = useState<SortKey>('fit');
   const [q, setQ] = useState('');
   const [shown, setShown] = useState(24);
-  const [view, setView] = useState<'all' | 'good' | 'check'>('all');
+  const [open, setOpen] = useState<string | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
 
-  async function load() {
+  const load = useCallback(async () => {
     setError(null);
     try {
       const sb = supabaseBrowser();
-      const [ob, rows, schools, apps] = await Promise.all([
+      const [ob, rows, schools, apps, saved] = await Promise.all([
         loadOnboarding(sb),
         sb.from('program_requirements').select(PROGRAM_COLS),
         sb.from('schools').select('name, short_name, in_portfolio').is('deleted_at', null),
         sb.from('applications').select('program, schools(name, short_name), program_info:program_requirements(school_name, program_name)').is('deleted_at', null),
+        sb.from('scholarships').select('id, name, institution, notes, website_url, status').is('deleted_at', null),
       ]);
       if (rows.error) throw new Error(rows.error.message);
       const onList = (schools.data ?? []).filter((s) => s.in_portfolio).flatMap((s) => [s.name, s.short_name].filter((n): n is string => !!n));
@@ -54,102 +61,180 @@ export default function ScholarshipsPage() {
         const school = a.program_info?.school_name ?? a.schools?.name; const program = a.program_info?.program_name ?? a.program;
         return school ? [{ school, program }, ...(a.schools?.short_name ? [{ school: a.schools.short_name, program }] : [])] : [];
       });
-      setData({ aid: buildAid(rows.data), ob, onList, applying });
+      setData({ aid: buildAid(rows.data), ob, onList, applying, saved: (saved.data ?? []) as SavedRow[] });
     } catch (e) { setError(e instanceof Error ? e.message : 'Could not load scholarships'); }
-  }
-  useEffect(() => { void load(); }, []);
+  }, []);
+  useEffect(() => { void load(); }, [load]);
 
   const profile: AidProfile | null = useMemo(() => (data ? aidProfile(data.ob, data.onList, data.applying) : null), [data]);
   const picked = countries ?? profile?.countries ?? [];
   const allCountries = useMemo(() => [...new Set([...(data?.aid ?? []).map((a) => a.country).filter((c): c is string => !!c), ...(profile?.countries ?? [])])].sort(), [data, profile]);
-  const list: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: picked, q, fitsOnly, kinds }) : []), [data, profile, picked, q, fitsOnly, kinds]);
-  const visible = useMemo(() => (view === 'all' ? list : list.filter((e) => e.fit === view)), [list, view]);
-  const counts = useMemo(() => ({ good: list.filter((e) => e.fit === 'good').length, check: list.filter((e) => e.fit === 'check').length }), [list]);
+  // Everything that matches the plan, before the fit filter, so the counts and the Saved tab see the whole list.
+  const ranked: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: picked, q, fitsOnly: false, kinds: (kinds.length ? kinds : ['government', 'scholarship', 'fee_waiver']) as AidKind[] }) : []), [data, profile, picked, q, kinds]);
+  const savedKey = useMemo(() => new Map((data?.saved ?? []).flatMap((r) => (r.notes?.startsWith(MARK) ? [[r.notes.slice(MARK.length), r.id] as const] : []))), [data]);
+  const savedFree = useMemo(() => (data?.saved ?? []).filter((r) => !r.notes?.startsWith(MARK)), [data]);
+  const allRanked: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: [], q: '', fitsOnly: false, kinds: ['government', 'scholarship', 'fee_waiver'] }) : []), [data, profile]);
+  const savedList = useMemo(() => allRanked.filter((e) => savedKey.has(e.key)), [allRanked, savedKey]);
+  const list = useMemo(() => {
+    const f = ranked.filter((e) => (!fit || e.fit === fit) && (!hideNo || e.fit !== 'no' || fit === 'no'));
+    if (sort === 'name') return [...f].sort((a, b) => a.name.localeCompare(b.name));
+    if (sort === 'school') return [...f].sort((a, b) => provider(a).localeCompare(provider(b)) || a.name.localeCompare(b.name));
+    return f;
+  }, [ranked, fit, hideNo, sort]);
+  const counts = useMemo(() => ({ good: ranked.filter((e) => e.fit === 'good').length, check: ranked.filter((e) => e.fit === 'check').length }), [ranked]);
+
+  async function toggleSave(e: RankedAid) {
+    if (busy) return; setBusy(e.key);
+    const sb = supabaseBrowser(); const id = savedKey.get(e.key);
+    try {
+      if (id) { await must(sb.from('scholarships').update({ deleted_at: new Date().toISOString() }).eq('id', id).select('id')); toast(`${e.name} removed from saved`); }
+      else {
+        await must(sb.from('scholarships').insert({ name: e.name.slice(0, 200), institution: provider(e), eligibility: e.eligibility, website_url: e.sourceUrl, notes: `${MARK}${e.key}`, status: 'identified' }).select('id'));
+        buzz('success'); toast(`${e.name} saved. Find it under Saved.`);
+      }
+      await load();
+    } catch (err) { toast((err as Error).message, 'err'); } finally { setBusy(null); }
+  }
 
   if (error) return <ErrorBox message={error} onRetry={() => void load()} />;
   if (!data || !profile) return <Loading label="Loading scholarships..." />;
   const ob = data.ob;
   const planBits = [ob.track === 'undergrad' ? 'Undergraduate' : 'Graduate school', ob.destinations.map((d) => DESTINATION_LABEL[d]).join(', ') || 'any country', ob.about?.funding ? `Paying with: ${FUNDING_LABEL[ob.about.funding]}` : null].filter(Boolean);
+  const savedTotal = savedList.length + savedFree.length;
+  const rows = tab === 'saved' ? savedList : list;
 
   return (
-    <div className="max-w-4xl">
+    <div className="max-w-6xl">
       <PageHeader title="Scholarships" subtitle="Scholarships and fee waivers from the universities we researched, matched to your plan." />
+      <nav className="mb-4 flex gap-1 border-b-2 border-border" aria-label="Scholarship views">
+        {([['all', 'All scholarships'], ['saved', `Saved (${savedTotal})`], ['compare', 'Compare']] as const).map(([k, label]) => (
+          <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => { setTab(k); setShown(24); }}
+            className={cn('-mb-0.5 min-h-12 border-b-[3px] px-4 text-base transition', tab === k ? 'border-fun-green-dark font-extrabold text-heading' : 'border-transparent text-ink hover:text-heading')}>{label}</button>
+        ))}
+      </nav>
 
-      <Card className="mb-4">
-        <p className="text-sm"><span className="font-semibold">Matched to your plan:</span> {planBits.join(' · ')}. <Link href="/settings#plan" className="font-semibold text-accent underline underline-offset-4">Change your plan</Link></p>
-        <p className="mt-1 text-xs text-secondary">We read each scholarship&apos;s published rules and compare them with your plan. It is a helpful hint, not a promise, so always check the official page before you apply.</p>
-        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Show">
-          {([['all', `All (${counts.good + counts.check})`], ['good', `Likely fit you (${counts.good})`], ['check', `Worth checking (${counts.check})`]] as const).map(([k, label]) => (
-            <button key={k} type="button" aria-pressed={view === k} onClick={() => { setView(k); setShown(24); }}
-              className={cn('min-h-11 rounded-full border-2 border-b-4 px-4 text-sm font-extrabold', view === k ? 'border-fun-blue-dark bg-fun-blue text-on-fun' : 'border-border bg-surface text-ink hover:bg-bg')}>{label}</button>
-          ))}
-        </div>
-        <details className="mt-3 text-sm">
-          <summary className="min-h-11 cursor-pointer py-2 font-bold text-accent">How do we decide?</summary>
-          <ul className="mt-1 list-disc space-y-1 pl-5 text-secondary">
-            <li><b className="text-ink">Likely fits you:</b> LPDP or another Indonesian government award, or the published rules say it is open to international students or students from Indonesia or Southeast Asia, every admitted student is considered, or it is need-based and you said you need support.</li>
-            <li><b className="text-ink">Worth checking:</b> the rules do not say clearly whether you qualify. For example the page does not say who can apply, it is for a different program from the one you are applying to, or it is only for women or veterans. Open the official page and read who can apply.</li>
-            <li><b className="text-ink">Hidden:</b> it is only for citizens of another country, not open to international students, or for another level of study. Turn off &quot;Hide ones that don&apos;t fit me&quot; to see them.</li>
-          </ul>
-        </details>
-      </Card>
+      {tab === 'compare' ? <CompareSaved items={savedList} onBrowse={() => setTab('all')} /> : (
+        <>
+          {tab === 'all' && (
+            <section className="mb-4 space-y-3 rounded-3xl border-2 bg-surface p-4 shadow-[0_3px_0_var(--color-border)] sm:p-5">
+              <div className="relative">
+                <Search size={18} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
+                <Input type="search" value={q} onChange={(e) => { setQ(e.target.value); setShown(24); }} placeholder="Search by school, program or scholarship name" aria-label="Search scholarships" className="min-h-12 rounded-2xl pl-11" />
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:items-end">
+                <FilterSelect multi label="Country" anyLabel="All countries" options={allCountries.map((c) => ({ value: c, label: c }))} value={picked} onChange={(v) => setCountries(v)} />
+                <FilterSelect multi label="Type" anyLabel="All types" options={(['government', 'scholarship', 'fee_waiver'] as AidKind[]).map((k) => ({ value: k, label: `${KIND_LABEL[k]}s` }))} value={kinds} onChange={setKinds} />
+                <FilterSelect label="How well it fits" anyLabel="Any fit" value={fit} onChange={setFit} options={[{ value: 'good', label: `Likely fits you (${counts.good})` }, { value: 'check', label: `Worth checking (${counts.check})` }, { value: 'no', label: 'Probably not for you' }]} />
+                <label className="flex min-h-11 items-center gap-2 text-sm font-bold text-ink"><input type="checkbox" checked={hideNo} onChange={(e) => setHideNo(e.target.checked)} className="size-5 accent-[var(--color-accent)]" />Hide ones that don&apos;t fit me</label>
+              </div>
+              <p className="text-xs text-secondary"><b className="text-ink">Matched to your plan:</b> {planBits.join(' · ')}. <Link href="/settings#plan" className="font-bold text-accent underline">Change your plan</Link></p>
+              <details className="text-sm">
+                <summary className="min-h-10 cursor-pointer py-2 font-bold text-accent">How do we decide what fits?</summary>
+                <ul className="mt-1 list-disc space-y-1 pl-5 text-secondary">
+                  <li><b className="text-ink">Likely fits you:</b> LPDP or another Indonesian government award, or the published rules say it is open to international students or students from Indonesia or Southeast Asia, every admitted student is considered, or it is need-based and you said you need support.</li>
+                  <li><b className="text-ink">Worth checking:</b> the rules do not say clearly whether you qualify. For example the page does not say who can apply, it is for a different program from the one you are applying to, or it is only for women or veterans.</li>
+                  <li><b className="text-ink">Probably not for you:</b> only for citizens of another country, not open to international students, or for another level of study.</li>
+                </ul>
+              </details>
+            </section>
+          )}
 
-      <div className="mb-4 space-y-3">
-        <label className="relative block">
-          <span className="sr-only">Search scholarships</span>
-          <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
-          <input value={q} onChange={(e) => { setQ(e.target.value); setShown(24); }} placeholder="Search by school, program or scholarship name"
-            className="block min-h-11 w-full rounded-xl border-2 bg-surface pl-9 pr-3 text-sm" />
-        </label>
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Countries">
-          <Chip on={!picked.length} onClick={() => setCountries([])}>All countries</Chip>
-          {allCountries.map((c) => <Chip key={c} on={picked.includes(c)} onClick={() => setCountries(picked.includes(c) ? picked.filter((x) => x !== c) : [...picked, c])}>{c}</Chip>)}
-        </div>
-        <div className="flex flex-wrap gap-2" role="group" aria-label="Type">
-          {(['government', 'scholarship', 'fee_waiver'] as AidKind[]).map((k) => <Chip key={k} on={kinds.includes(k)} onClick={() => setKinds(kinds.includes(k) ? kinds.filter((x) => x !== k) : [...kinds, k])}>{KIND_LABEL[k]}s</Chip>)}
-          <Chip on={fitsOnly} onClick={() => setFitsOnly(!fitsOnly)}>Hide ones that don&apos;t fit me</Chip>
-        </div>
-      </div>
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-base text-ink" role="status">{tab === 'saved' ? `${savedTotal} saved` : `${list.length} ${list.length === 1 ? 'scholarship matches' : 'scholarships match'} your filters.`}</p>
+            {tab === 'all' && (
+              <label className="flex items-center gap-2 text-sm font-bold text-secondary">Sort by
+                <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="min-h-11 rounded-2xl border-2 border-line/40 bg-surface px-3 text-sm font-bold text-ink">
+                  <option value="fit">Likely fit (high to low)</option><option value="name">Name (A to Z)</option><option value="school">Provider (A to Z)</option>
+                </select>
+              </label>
+            )}
+          </div>
 
-      {visible.length === 0 && list.length > 0 ? <EmptyState pose="search" title={view === 'good' ? 'Nothing is a clear fit yet' : 'Nothing to check here'} hint="Try All, or another country." /> : list.length === 0 ? (
-        <EmptyState pose="search" title={ob.track === 'undergrad' ? "We haven't added undergraduate scholarships yet" : 'No scholarships match these filters'}
-          hint={ob.track === 'undergrad' ? 'We are still researching undergraduate funding. Each university page lists its own aid once we add it.' : 'Try another country or clear the search.'} />
-      ) : (
-        <ul className="grid gap-3">
-          {visible.slice(0, shown).map((e, i) => {
-            const f = FIT_UI[e.fit];
-            const head = view === 'all' && (i === 0 || visible[i - 1].fit !== e.fit);
-            return (
-              <li key={e.key}>
-                {head && <h2 className="mb-2 mt-2 text-sm font-extrabold uppercase tracking-wide text-secondary">{f.label} ({e.fit === 'good' ? counts.good : e.fit === 'check' ? counts.check : list.filter((x) => x.fit === 'no').length})</h2>}
-                <Card className={cn(e.fit === 'good' && 'border-fun-green-dark')}>
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <p className="text-xs font-semibold uppercase tracking-wide text-secondary">{KIND_LABEL[e.kind]}{e.school ? ` · ${e.school}` : ''}{e.country ? ` · ${e.country}` : ''}</p>
-                      <h2 className="mt-0.5 text-base font-bold">{e.name}</h2>
-                    </div>
-                    <span className={cn('inline-flex items-center gap-1 rounded-full border-2 px-2.5 py-1 text-xs font-bold', f.cls)}>{f.icon}{f.label}</span>
-                  </div>
-                  <p className="mt-2 text-sm"><span className="font-semibold">Amount:</span> {e.amount ?? 'Not published. The school decides case by case.'}</p>
-                  {e.eligibility && <p className="mt-1 text-sm text-secondary"><span className="font-semibold text-ink">Who can get it:</span> {e.eligibility}</p>}
-                  {e.programs.length > 0 && <p className="mt-1 text-xs text-secondary">For: {e.programs.slice(0, 4).join(', ')}{e.programs.length > 4 ? ` and ${e.programs.length - 4} more` : ''}</p>}
-                  {e.reasons.length > 0 && (
-                    <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Why">
-                      {e.reasons.map((r) => <li key={r} className="rounded-full bg-bg px-2 py-0.5 text-xs text-secondary">{r}</li>)}
-                    </ul>
-                  )}
-                  {e.sourceUrl && (
-                    <a href={e.sourceUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-accent underline underline-offset-4">
-                      Official page <ExternalLink size={13} aria-hidden />
-                    </a>
-                  )}
-                </Card>
-              </li>
-            );
-          })}
-        </ul>
+          {rows.length === 0 && !(tab === 'saved' && savedFree.length) ? (
+            <EmptyState pose="search" title={tab === 'saved' ? 'Nothing saved yet' : ob.track === 'undergrad' ? "We haven't added undergraduate scholarships yet" : 'No scholarships match these filters'}
+              hint={tab === 'saved' ? 'Tap Save on any scholarship to keep it here and compare them.' : ob.track === 'undergrad' ? 'We are still researching undergraduate funding.' : 'Try another country or type, or clear the search.'} />
+          ) : (
+            <div className="overflow-hidden rounded-3xl border-2 bg-surface shadow-[0_3px_0_var(--color-border)]">
+              <table className="w-full text-sm">
+                <thead className="hidden border-b-2 border-border text-left text-sm text-secondary md:table-header-group">
+                  <tr><th className="p-4 font-bold">Scholarship</th><th className="p-4 font-bold">Provider</th><th className="p-4 font-bold">Coverage</th><th className="p-4 font-bold">Who can get it</th><th className="p-4"><span className="sr-only">Save</span></th></tr>
+                </thead>
+                <tbody>
+                  {rows.slice(0, shown).map((e) => {
+                    const f = FIT_UI[e.fit]; const isOpen = open === e.key; const saved = savedKey.has(e.key);
+                    return (
+                      <Fragment key={e.key}>
+                        <tr className={cn('border-t-2 border-border/60 align-top transition first:border-t-0 hover:bg-bg/60', saved && 'bg-fun-green/5')}>
+                          <td className="p-4">
+                            <button type="button" onClick={() => setOpen(isOpen ? null : e.key)} aria-expanded={isOpen} className="text-left font-display text-lg font-bold text-heading hover:underline">{e.name}</button>
+                            <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                              <span className={cn('inline-flex items-center gap-1 rounded-full border-2 px-2 py-0.5 text-xs font-bold', f.cls)}>{f.icon}{f.label}</span>
+                              <span className="text-xs text-secondary">{KIND_LABEL[e.kind]}</span>
+                            </div>
+                            <p className="mt-1 text-xs text-secondary md:hidden">{provider(e)}</p>
+                          </td>
+                          <td className="hidden p-4 text-ink md:table-cell">{provider(e)}{e.country ? <span className="block text-xs text-secondary">{e.country}</span> : null}</td>
+                          <td className="hidden p-4 md:table-cell"><span className="inline-block rounded-xl bg-lavender px-2.5 py-1 text-xs font-bold text-heading">{short(e.amount, 60) ?? 'Not published'}</span></td>
+                          <td className="hidden max-w-sm p-4 text-ink md:table-cell">{short(e.eligibility) ?? <span className="text-secondary">Not stated on the page</span>}</td>
+                          <td className="p-4 text-right">
+                            <div className="flex items-center justify-end gap-1">
+                              <button type="button" aria-pressed={saved} disabled={busy === e.key} onClick={() => void toggleSave(e)} aria-label={saved ? `Saved. Remove ${e.name}` : `Save ${e.name}`}
+                                className={cn('btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-2xl border-2 border-b-4 px-3 text-sm font-extrabold transition active:translate-y-[2px] active:border-b-2', saved ? 'border-fun-green-dark bg-fun-green/25 text-ink' : 'border-border bg-surface text-heading hover:bg-lavender')}>
+                                {saved ? <BookmarkCheck size={16} aria-hidden /> : <Bookmark size={16} aria-hidden />}{saved ? 'Saved' : 'Save'}
+                              </button>
+                              <button type="button" onClick={() => setOpen(isOpen ? null : e.key)} aria-expanded={isOpen} aria-label={`${isOpen ? 'Hide' : 'Show'} details`} className="rounded-xl p-2 text-secondary hover:bg-bg hover:text-ink"><ChevronDown size={18} aria-hidden className={cn('transition-transform', isOpen && 'rotate-180')} /></button>
+                            </div>
+                          </td>
+                        </tr>
+                        {isOpen && (
+                          <tr className="bg-bg/50">
+                            <td colSpan={5} className="pop-in space-y-2 px-4 pb-4 pt-1">
+                              <p><b>Amount:</b> {e.amount ?? 'Not published. The school decides case by case.'}</p>
+                              {e.eligibility && <p><b>Who can get it:</b> {e.eligibility}</p>}
+                              {e.programs.length > 0 && <p className="text-secondary"><b className="text-ink">For:</b> {e.programs.join(', ')}</p>}
+                              {e.reasons.length > 0 && <ul className="flex flex-wrap gap-1.5" aria-label="Why">{e.reasons.map((r) => <li key={r} className="rounded-full bg-surface px-2 py-0.5 text-xs text-secondary">{r}</li>)}</ul>}
+                              {e.sourceUrl && <a href={e.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-bold text-accent underline underline-offset-4">Official page <ExternalLink size={13} aria-hidden /></a>}
+                            </td>
+                          </tr>
+                        )}
+                      </Fragment>
+                    );
+                  })}
+                </tbody>
+              </table>
+              {tab === 'saved' && savedFree.length > 0 && (
+                <div className="border-t-2 border-border p-4">
+                  <p className="mb-2 text-sm font-extrabold text-ink">Saved elsewhere in the app</p>
+                  <ul className="space-y-1 text-sm">{savedFree.map((r) => <li key={r.id}>{r.name}{r.institution ? <span className="text-secondary"> · {r.institution}</span> : null}{r.website_url && <a href={r.website_url} target="_blank" rel="noreferrer" className="ml-2 font-bold text-accent underline">Official page</a>}</li>)}</ul>
+                </div>
+              )}
+            </div>
+          )}
+          {rows.length > shown && <div className="mt-4 text-center"><button type="button" onClick={() => setShown(shown + 24)} className="min-h-11 rounded-2xl border-2 bg-surface px-4 text-sm font-bold">Show more ({rows.length - shown} left)</button></div>}
+        </>
       )}
-      {visible.length > shown && <div className="mt-4 text-center"><button type="button" onClick={() => setShown(shown + 24)} className="min-h-11 rounded-xl border-2 bg-surface px-4 text-sm font-semibold">Show more ({visible.length - shown} left)</button></div>}
+    </div>
+  );
+}
+
+/** Saved scholarships side by side: who gives it, how much, who can get it, and how well it fits. */
+function CompareSaved({ items, onBrowse }: { items: RankedAid[]; onBrowse: () => void }) {
+  if (items.length < 2) return <EmptyState pose="search" title="Save two or more to compare" hint="Tap Save on the scholarships you like, then come back here to see them side by side." action={<button type="button" onClick={onBrowse} className="min-h-11 rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-extrabold text-on-fun">Browse scholarships</button>} />;
+  const rows: { label: string; get: (e: RankedAid) => React.ReactNode }[] = [
+    { label: 'Fit', get: (e) => <span className={cn('inline-flex items-center gap-1 rounded-full border-2 px-2 py-0.5 text-xs font-bold', FIT_UI[e.fit].cls)}>{FIT_UI[e.fit].icon}{FIT_UI[e.fit].label}</span> },
+    { label: 'Provider', get: (e) => provider(e) },
+    { label: 'Type', get: (e) => KIND_LABEL[e.kind] },
+    { label: 'Amount', get: (e) => e.amount ?? 'Not published' },
+    { label: 'Who can get it', get: (e) => e.eligibility ?? 'Not stated' },
+    { label: 'For programs', get: (e) => e.programs.join(', ') || 'Any' },
+    { label: 'Official page', get: (e) => e.sourceUrl ? <a href={e.sourceUrl} target="_blank" rel="noreferrer" className="font-bold text-accent underline">Open</a> : 'Not linked' },
+  ];
+  return (
+    <div className="overflow-x-auto rounded-3xl border-2 bg-surface shadow-[0_3px_0_var(--color-border)]">
+      <table className="w-full min-w-[640px] text-sm">
+        <thead><tr className="border-b-2 border-border"><th className="w-40 p-4 text-left text-secondary"><span className="sr-only">Detail</span></th>{items.map((e) => <th key={e.key} className="p-4 text-left font-display text-lg font-bold text-heading">{e.name}</th>)}</tr></thead>
+        <tbody>{rows.map((r) => <tr key={r.label} className="border-t-2 border-border/60 align-top"><th scope="row" className="p-4 text-left font-bold text-secondary">{r.label}</th>{items.map((e) => <td key={e.key} className="p-4 text-ink">{r.get(e)}</td>)}</tr>)}</tbody>
+      </table>
     </div>
   );
 }
