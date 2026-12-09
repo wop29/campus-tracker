@@ -33,24 +33,24 @@ export const REQ_STATUS = ['not_started', 'in_progress', 'complete', 'waived'] a
  * Two journeys, kept apart: APPLY is the work of applying (applications, essays, and the answers you reuse in them),
  * EXPLORE is looking around (finding universities and scholarships). Applications come first.
  */
+// The menu follows the order a student works in: home, then choose schools, then apply. Settings sits apart at the bottom.
 export const NAV_GROUPS = [
-  { id: 'home', label: null, items: [
+  { id: 'home', label: null, step: null, tile: 'bg-fun-green', items: [
     { href: '/journey', label: 'Journey', icon: 'Map' },
-    { href: '/', label: 'To-do and deadlines', icon: 'LayoutDashboard' },
+    { href: '/', label: 'To-do and deadlines', icon: 'ListChecks' },
   ] },
-  { id: 'apply', label: 'Apply', items: [
-    { href: '/applications', label: 'Applications', icon: 'Kanban' },
-    { href: '/profile', label: 'Your story', icon: 'BookUser', sub: true },
-    { href: '/essays', label: 'Essays', icon: 'FileText' },
-  ] },
-  { id: 'explore', label: 'Explore', items: [
-    { href: '/schools', label: 'Find universities', icon: 'GraduationCap' },
+  { id: 'choose', label: 'Choose schools', step: 1, tile: 'bg-fun-blue', items: [
+    { href: '/schools?view=find', label: 'Find universities', icon: 'Search' },
+    { href: '/schools?view=mine', label: 'My list', icon: 'Bookmark' },
     { href: '/scholarships', label: 'Scholarships', icon: 'Award' },
   ] },
-  { id: 'account', label: null, items: [
-    { href: '/settings', label: 'Settings', icon: 'Settings' },
+  { id: 'apply', label: 'Apply', step: 2, tile: 'bg-fun-orange', items: [
+    { href: '/applications', label: 'Applications', icon: 'Send' },
+    { href: '/essays', label: 'Essays and documents', icon: 'FileText' },
+    { href: '/profile', label: 'Your story', icon: 'BookUser' },
   ] },
 ] as const;
-export type NavItem = { href: string; label: string; icon: string; sub?: boolean };
-/** Every item in menu order. */
-export const NAV: readonly NavItem[] = NAV_GROUPS.flatMap((g) => g.items as readonly NavItem[]);
+export const NAV_SETTINGS = { href: '/settings', label: 'Settings', icon: 'Settings' } as const;
+export type NavItem = { href: string; label: string; icon: string };
+/** Every item in menu order, settings last. */
+export const NAV: readonly NavItem[] = [...NAV_GROUPS.flatMap((g) => g.items as readonly NavItem[]), NAV_SETTINGS];

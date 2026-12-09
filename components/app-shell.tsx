@@ -11,7 +11,8 @@ import { Mascot } from '@/components/mascot';
 import { ThemeLoader } from '@/components/theme/theme-loader';
 import { parseOnboarding } from '@/lib/onboarding';
 import { ONBOARDING_DONE_EVENT } from '@/components/onboarding/data';
-import { APP_NAME, NAV } from '@/lib/constants';
+import { APP_NAME } from '@/lib/constants';
+import { activeNav } from '@/lib/nav';
 
 const WELCOME = '/welcome';
 
@@ -74,16 +75,18 @@ export function AppShell({ children }: { children: ReactNode }) {
     if (needsOnboarding && pathname !== WELCOME) router.replace(WELCOME);
   }, [needsOnboarding, pathname, router]);
   // Each page gets its own tab title, so students with many tabs open can find the right one.
-  const navItem = [...NAV].sort((a, b) => b.href.length - a.href.length).find((n) => (n.href === '/' ? pathname === '/' : pathname.startsWith(n.href)));
-  const pageTitle = navItem ? `${navItem.label} · ${APP_NAME}` : APP_NAME;
-  // The framework re-applies the site title after navigation, so keep ours in place whenever <head> changes.
+  // My list and Find universities share a path, so the title reads the view from the address each time.
   useEffect(() => {
-    const apply = () => { if (document.title !== pageTitle) document.title = pageTitle; };
+    const titleNow = () => {
+      const item = activeNav(pathname, new URLSearchParams(window.location.search).get('view'));
+      return item ? `${item.label} · ${APP_NAME}` : APP_NAME;
+    };
+    const apply = () => { const t = titleNow(); if (document.title !== t) document.title = t; };
     apply();
     const obs = new MutationObserver(apply);
     obs.observe(document.head, { childList: true, subtree: true, characterData: true });
     return () => obs.disconnect();
-  }, [pageTitle]);
+  }, [pathname]);
   const onWelcome = pathname === WELCOME;
   if (!configured) {
     return (

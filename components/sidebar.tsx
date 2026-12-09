@@ -1,44 +1,58 @@
 'use client';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useSearchParams } from 'next/navigation';
 import * as Icons from 'lucide-react';
-import { useState } from 'react';
-import { APP_NAME, NAV, NAV_GROUPS, type NavItem } from '@/lib/constants';
+import { Suspense, useState } from 'react';
+import { APP_NAME, NAV_GROUPS, NAV_SETTINGS, type NavItem } from '@/lib/constants';
+import { activeNav } from '@/lib/nav';
 import { cn } from '@/lib/utils';
 import { Mascot } from '@/components/mascot';
 
-// Full class names so Tailwind can see them. Icon tile is a bright fill with the dark on-fun glyph.
-const TILES = ['bg-fun-green', 'bg-fun-blue', 'bg-fun-orange', 'bg-fun-pink', 'bg-fun-yellow', 'bg-fun-purple'] as const;
 // One active look for every item, so the highlight always means "you are here".
 const ACTIVE = 'border-fun-green bg-fun-green/20 font-extrabold text-ink';
 
-export function Sidebar() {
+function Item({ n, tile, active, collapsed, onGo }: { n: NavItem; tile: string; active: boolean; collapsed: boolean; onGo: () => void }) {
+  const Icon = (Icons as unknown as Record<string, Icons.LucideIcon>)[n.icon] ?? Icons.Circle;
+  return (
+    <Link href={n.href} onClick={onGo} title={n.label} aria-current={active ? 'page' : undefined}
+      className={cn('flex min-h-11 items-center gap-3 rounded-2xl border-2 px-2 py-1 text-sm transition', collapsed && 'justify-center', active ? ACTIVE : 'border-transparent font-bold text-secondary hover:bg-bg hover:text-ink')}>
+      <span className={cn('flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-on-fun', tile)} aria-hidden><Icon size={17} /></span>
+      {!collapsed && <span className="truncate">{n.label}</span>}
+    </Link>
+  );
+}
+
+function Nav({ view, collapsed, onGo }: { view: string | null; collapsed: boolean; onGo: () => void }) {
   const path = usePathname();
+  const current = activeNav(path, view)?.href;
+  return (
+    <>
+      <nav className="flex-1 overflow-y-auto p-2" aria-label="Main">
+        {NAV_GROUPS.map((g, gi) => (
+          <div key={g.id} role="group" aria-label={g.label ?? 'Home'} className={cn('space-y-0.5', gi > 0 && 'mt-4')}>
+            {g.label && (collapsed
+              ? <hr className="mx-2 mb-2 border-line" aria-hidden />
+              : <p className="flex items-center gap-2 px-2 pb-1 text-xs font-extrabold text-ink">
+                  <span className={cn('flex h-5 w-5 items-center justify-center rounded-full text-[11px] text-on-fun', g.tile)} aria-hidden>{g.step}</span>
+                  {g.label}
+                </p>)}
+            {(g.items as readonly NavItem[]).map((n) => <Item key={n.href} n={n} tile={g.tile} active={current === n.href} collapsed={collapsed} onGo={onGo} />)}
+          </div>
+        ))}
+      </nav>
+      <div className="border-t-2 p-2"><Item n={NAV_SETTINGS} tile="border-2 border-line bg-bg !text-ink" active={current === NAV_SETTINGS.href} collapsed={collapsed} onGo={onGo} /></div>
+    </>
+  );
+}
+
+function NavWithView(props: { collapsed: boolean; onGo: () => void }) {
+  return <Nav view={useSearchParams().get('view')} {...props} />;
+}
+
+export function Sidebar() {
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const nav = (
-    <nav className="flex-1 overflow-y-auto p-2" aria-label="Main">
-      {NAV_GROUPS.map((g, gi) => (
-        <div key={g.id} role="group" aria-label={g.label ?? undefined} className={cn('space-y-1', gi > 0 && 'mt-3')}>
-          {g.label && (collapsed
-            ? <hr className="mx-2 border-line" aria-hidden />
-            : <p className="px-2 pb-0.5 pt-1 text-[11px] font-extrabold uppercase tracking-wider text-secondary">{g.label}</p>)}
-          {(g.items as readonly NavItem[]).map((n) => {
-            const Icon = (Icons as unknown as Record<string, Icons.LucideIcon>)[n.icon] ?? Icons.Circle;
-            const active = n.href === '/' ? path === '/' : path.startsWith(n.href);
-            const tile = TILES[NAV.findIndex((x) => x.href === n.href) % TILES.length];
-            return (
-              <Link key={n.href} href={n.href} onClick={() => setMobileOpen(false)} title={n.label} aria-current={active ? 'page' : undefined}
-                className={cn('flex items-center gap-3 rounded-2xl border-2 px-2 py-1.5 text-sm transition', n.sub && !collapsed && 'ml-5', active ? ACTIVE : 'border-transparent font-bold text-secondary hover:bg-bg hover:text-ink')}>
-                <span className={cn('flex shrink-0 items-center justify-center rounded-xl text-on-fun', tile, n.sub ? 'h-7 w-7' : 'h-8 w-8')} aria-hidden><Icon size={n.sub ? 15 : 17} /></span>
-                {!collapsed && <span className="truncate">{n.label}</span>}
-              </Link>
-            );
-          })}
-        </div>
-      ))}
-    </nav>
-  );
+  const go = () => setMobileOpen(false);
   return (
     <>
       <button className="btn-3d fixed left-3 top-3 z-40 rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green p-2 text-on-fun md:hidden" onClick={() => setMobileOpen(true)} aria-label="Open navigation"><Icons.Menu size={18} /></button>
@@ -48,7 +62,7 @@ export function Sidebar() {
           <div className="flex min-w-0 items-center gap-2"><Mascot pose="happy" size={collapsed ? 34 : 40} decorative priority />{!collapsed && <span className="truncate text-base font-extrabold">{APP_NAME}</span>}</div>
           <button onClick={() => setCollapsed((c) => !c)} className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-xl text-secondary hover:bg-bg hover:text-ink md:flex" aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}>{collapsed ? <Icons.ChevronsRight size={16} /> : <Icons.ChevronsLeft size={16} />}</button>
         </div>
-        {nav}
+        <Suspense fallback={<Nav view={null} collapsed={collapsed} onGo={go} />}><NavWithView collapsed={collapsed} onGo={go} /></Suspense>
       </aside>
     </>
   );
