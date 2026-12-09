@@ -14,6 +14,7 @@ import { PROGRAM_COLS } from '@/lib/programs';
 import { aidProfile, buildAid, rankAid, type AidEntry, type AidKind, type AidProfile, type Fit, type RankedAid } from '@/lib/aid';
 import { DESTINATION_LABEL, FUNDING_LABEL, type Onboarding } from '@/lib/onboarding';
 import { cn } from '@/lib/utils';
+import { COVERAGE_LABEL, PROVIDER_LABEL, coverageOf, eligibilityOf, kindLabel, providerOf, type Coverage, type Provider } from '@/lib/aid-tags';
 
 type SavedRow = { id: string; name: string; institution: string | null; notes: string | null; website_url: string | null; status: string };
 type Loaded = { aid: AidEntry[]; ob: Onboarding; onList: string[]; applying: { school: string; program: string }[]; saved: SavedRow[] };
@@ -24,7 +25,27 @@ const FIT_UI: Record<Fit, { label: string; icon: React.ReactNode; cls: string }>
 };
 const KIND_LABEL: Record<AidKind, string> = { scholarship: 'Scholarship', fee_waiver: 'Fee waiver', government: 'Government award' };
 const MARK = 'campus-quest:'; // notes marker that links a saved row to its catalogue entry
-const provider = (e: AidEntry) => (e.kind === 'government' ? 'Indonesian government' : e.school ?? 'University');
+const provider = (e: AidEntry) => {
+  const p = providerOf(e);
+  if (p === 'id-gov') return 'Indonesian government';
+  if (p === 'university') return e.school ?? 'The university';
+  return `${p === 'gov' ? 'A government or international body' : 'A foundation or company'}${e.school ? `, through ${e.school}` : ''}`;
+};
+const WHO_TONE: Record<string, string> = { Citizenship: 'text-fun-blue-dark', Who: 'text-fun-purple-dark', 'Field or background': 'text-fun-orange-dark', 'How it is chosen': 'text-fun-green-dark' };
+/** What it covers, as small chips. */
+function Covers({ e }: { e: AidEntry }) {
+  return <ul className="flex flex-wrap gap-1.5">{coverageOf(e).map((c) => <li key={c.text} className={cn('rounded-xl px-2.5 py-1 text-xs font-bold', c.tag === 'unknown' ? 'bg-bg text-secondary' : 'bg-lavender text-heading')}>{c.text}</li>)}</ul>;
+}
+/** Who can get it, as labelled bullets. */
+function WhoList({ e, max }: { e: AidEntry; max?: number }) {
+  const all = eligibilityOf(e); const list = max ? all.slice(0, max) : all;
+  return (
+    <ul className="space-y-1">
+      {list.map((w) => <li key={w.label + w.text} className="flex gap-1.5 text-sm"><span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-current opacity-60" /><span><b className={cn('font-extrabold', WHO_TONE[w.label])}>{w.label}:</b> {w.text}</span></li>)}
+      {max && all.length > max && <li className="text-xs font-bold text-secondary">+{all.length - max} more in details</li>}
+    </ul>
+  );
+}
 const short = (t: string | null, n = 140) => (!t ? null : t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}...` : t);
 type Tab = 'all' | 'saved' | 'compare';
 type SortKey = 'fit' | 'name' | 'school';
@@ -35,7 +56,8 @@ export default function ScholarshipsPage() {
   const [error, setError] = useState<string | null>(null);
   const [tab, setTab] = useState<Tab>('all');
   const [countries, setCountries] = useState<string[] | null>(null);
-  const [kinds, setKinds] = useState<string[]>([]);
+  const [givers, setGivers] = useState<string[]>([]);
+  const [covers, setCovers] = useState<string[]>([]);
   const [fit, setFit] = useState('');
   const [hideNo, setHideNo] = useState(true);
   const [sort, setSort] = useState<SortKey>('fit');
@@ -71,7 +93,7 @@ export default function ScholarshipsPage() {
   const picked = countries ?? profile?.countries ?? [];
   const allCountries = useMemo(() => [...new Set([...(data?.aid ?? []).map((a) => a.country).filter((c): c is string => !!c), ...(profile?.countries ?? [])])].sort(), [data, profile]);
   // Everything that matches the plan, before the fit filter, so the counts and the Saved tab see the whole list.
-  const ranked: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: picked, q, fitsOnly: false, kinds: (kinds.length ? kinds : ['government', 'scholarship', 'fee_waiver']) as AidKind[] }) : []), [data, profile, picked, q, kinds]);
+  const ranked: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: picked, q, fitsOnly: false, kinds: ['government', 'scholarship', 'fee_waiver'] }) : []).filter((e) => (!givers.length || givers.includes(providerOf(e))) && (!covers.length || coverageOf(e).some((c) => covers.includes(c.tag)))), [data, profile, picked, q, givers, covers]);
   const savedKey = useMemo(() => new Map((data?.saved ?? []).flatMap((r) => (r.notes?.startsWith(MARK) ? [[r.notes.slice(MARK.length), r.id] as const] : []))), [data]);
   const savedFree = useMemo(() => (data?.saved ?? []).filter((r) => !r.notes?.startsWith(MARK)), [data]);
   const allRanked: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: [], q: '', fitsOnly: false, kinds: ['government', 'scholarship', 'fee_waiver'] }) : []), [data, profile]);
@@ -122,9 +144,10 @@ export default function ScholarshipsPage() {
                 <Search size={18} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
                 <Input type="search" value={q} onChange={(e) => { setQ(e.target.value); setShown(24); }} placeholder="Search by school, program or scholarship name" aria-label="Search scholarships" className="min-h-12 rounded-2xl pl-11" />
               </div>
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:items-end">
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:items-end">
                 <FilterSelect multi label="Country" anyLabel="All countries" options={allCountries.map((c) => ({ value: c, label: c }))} value={picked} onChange={(v) => setCountries(v)} />
-                <FilterSelect multi label="Type" anyLabel="All types" options={(['government', 'scholarship', 'fee_waiver'] as AidKind[]).map((k) => ({ value: k, label: `${KIND_LABEL[k]}s` }))} value={kinds} onChange={setKinds} />
+                <FilterSelect multi label="Given by" anyLabel="Anyone" options={(Object.keys(PROVIDER_LABEL) as Provider[]).map((k) => ({ value: k, label: PROVIDER_LABEL[k] }))} value={givers} onChange={(v) => { setGivers(v); setShown(24); }} />
+                <FilterSelect multi label="What it covers" anyLabel="Anything" options={(Object.keys(COVERAGE_LABEL) as Coverage[]).map((k) => ({ value: k, label: COVERAGE_LABEL[k] }))} value={covers} onChange={(v) => { setCovers(v); setShown(24); }} />
                 <FilterSelect label="How well it fits" anyLabel="Any fit" value={fit} onChange={setFit} options={[{ value: 'good', label: `Likely fits you (${counts.good})` }, { value: 'check', label: `Worth checking (${counts.check})` }, { value: 'no', label: 'Probably not for you' }]} />
                 <label className="flex min-h-11 items-center gap-2 text-sm font-bold text-ink"><input type="checkbox" checked={hideNo} onChange={(e) => setHideNo(e.target.checked)} className="size-5 accent-[var(--color-accent)]" />Hide ones that don&apos;t fit me</label>
               </div>
@@ -158,7 +181,7 @@ export default function ScholarshipsPage() {
             <div className="overflow-hidden rounded-3xl border-2 bg-surface shadow-[0_3px_0_var(--color-border)]">
               <table className="w-full text-sm">
                 <thead className="hidden border-b-2 border-border text-left text-sm text-secondary md:table-header-group">
-                  <tr><th className="p-4 font-bold">Scholarship</th><th className="p-4 font-bold">Provider</th><th className="p-4 font-bold">Coverage</th><th className="p-4 font-bold">Who can get it</th><th className="p-4"><span className="sr-only">Save</span></th></tr>
+                  <tr><th className="p-4 font-bold">Scholarship</th><th className="p-4 font-bold">Given by</th><th className="p-4 font-bold">What it covers</th><th className="p-4 font-bold">Who can get it</th><th className="p-4"><span className="sr-only">Save</span></th></tr>
                 </thead>
                 <tbody>
                   {rows.slice(0, shown).map((e) => {
@@ -170,13 +193,13 @@ export default function ScholarshipsPage() {
                             <button type="button" onClick={() => setOpen(isOpen ? null : e.key)} aria-expanded={isOpen} className="text-left font-display text-lg font-bold text-heading hover:underline">{e.name}</button>
                             <div className="mt-1 flex flex-wrap items-center gap-1.5">
                               <span className={cn('inline-flex items-center gap-1 rounded-full border-2 px-2 py-0.5 text-xs font-bold', f.cls)}>{f.icon}{f.label}</span>
-                              <span className="text-xs text-secondary">{KIND_LABEL[e.kind]}</span>
+                              <span className="text-xs text-secondary">{kindLabel(e)}</span>
                             </div>
                             <p className="mt-1 text-xs text-secondary md:hidden">{provider(e)}</p>
                           </td>
                           <td className="hidden p-4 text-ink md:table-cell">{provider(e)}{e.country ? <span className="block text-xs text-secondary">{e.country}</span> : null}</td>
-                          <td className="hidden p-4 md:table-cell"><span className="inline-block rounded-xl bg-lavender px-2.5 py-1 text-xs font-bold text-heading">{short(e.amount, 60) ?? 'Not published'}</span></td>
-                          <td className="hidden max-w-sm p-4 text-ink md:table-cell">{short(e.eligibility) ?? <span className="text-secondary">Not stated on the page</span>}</td>
+                          <td className="hidden p-4 md:table-cell"><Covers e={e} /></td>
+                          <td className="hidden max-w-sm p-4 text-ink md:table-cell"><WhoList e={e} max={4} /></td>
                           <td className="p-4 text-right">
                             <div className="flex items-center justify-end gap-1">
                               <button type="button" aria-pressed={saved} disabled={busy === e.key} onClick={() => void toggleSave(e)} aria-label={saved ? `Saved. Remove ${e.name}` : `Save ${e.name}`}
@@ -190,8 +213,10 @@ export default function ScholarshipsPage() {
                         {isOpen && (
                           <tr className="bg-bg/50">
                             <td colSpan={5} className="pop-in space-y-2 px-4 pb-4 pt-1">
-                              <p><b>Amount:</b> {e.amount ?? 'Not published. The school decides case by case.'}</p>
-                              {e.eligibility && <p><b>Who can get it:</b> {e.eligibility}</p>}
+                              <div className="grid gap-4 md:hidden"><div><p className="mb-1 text-xs font-extrabold uppercase text-secondary">What it covers</p><Covers e={e} /></div></div>
+                              <div><p className="mb-1 text-xs font-extrabold uppercase text-secondary">Who can get it</p><WhoList e={e} /></div>
+                              <p><b>In the school&apos;s words, amount:</b> {e.amount ?? 'Not published. The school decides case by case.'}</p>
+                              {e.eligibility && <p><b>In the school&apos;s words, who can apply:</b> {e.eligibility}</p>}
                               {e.programs.length > 0 && <p className="text-secondary"><b className="text-ink">For:</b> {e.programs.join(', ')}</p>}
                               {e.reasons.length > 0 && <ul className="flex flex-wrap gap-1.5" aria-label="Why">{e.reasons.map((r) => <li key={r} className="rounded-full bg-surface px-2 py-0.5 text-xs text-secondary">{r}</li>)}</ul>}
                               {e.sourceUrl && <a href={e.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-bold text-accent underline underline-offset-4">Official page <ExternalLink size={13} aria-hidden /></a>}
@@ -223,10 +248,10 @@ function CompareSaved({ items, onBrowse }: { items: RankedAid[]; onBrowse: () =>
   if (items.length < 2) return <EmptyState art="compare" title="Save two or more to compare" hint="Tap Save on the scholarships you like, then come back here to see them side by side." action={<button type="button" onClick={onBrowse} className="min-h-11 rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-extrabold text-on-fun">Browse scholarships</button>} />;
   const rows: { label: string; get: (e: RankedAid) => React.ReactNode }[] = [
     { label: 'Fit', get: (e) => <span className={cn('inline-flex items-center gap-1 rounded-full border-2 px-2 py-0.5 text-xs font-bold', FIT_UI[e.fit].cls)}>{FIT_UI[e.fit].icon}{FIT_UI[e.fit].label}</span> },
-    { label: 'Provider', get: (e) => provider(e) },
-    { label: 'Type', get: (e) => KIND_LABEL[e.kind] },
-    { label: 'Amount', get: (e) => e.amount ?? 'Not published' },
-    { label: 'Who can get it', get: (e) => e.eligibility ?? 'Not stated' },
+    { label: 'Given by', get: (e) => provider(e) },
+    { label: 'Type', get: (e) => kindLabel(e) },
+    { label: 'What it covers', get: (e) => <Covers e={e} /> },
+    { label: 'Who can get it', get: (e) => <WhoList e={e} /> },
     { label: 'For programs', get: (e) => e.programs.join(', ') || 'Any' },
     { label: 'Official page', get: (e) => e.sourceUrl ? <a href={e.sourceUrl} target="_blank" rel="noreferrer" className="font-bold text-accent underline">Open</a> : 'Not linked' },
   ];
