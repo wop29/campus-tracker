@@ -36,7 +36,10 @@ function useFirstName() {
       const meta = (u.user?.user_metadata ?? {}) as { full_name?: string; name?: string };
       const row = p.data as { preferred_name: string | null; full_name: string | null } | null;
       const full = row?.preferred_name || row?.full_name || meta.full_name || meta.name || '';
-      setName(full.trim().split(/\s+/)[0] || null);
+      // Last resort: the first part of the email, "octavia.wenisah@..." becomes Octavia.
+      const fromEmail = (u.user?.email ?? '').split('@')[0].split(/[._\d-]/)[0];
+      const first = full.trim().split(/\s+/)[0] || fromEmail;
+      setName(first ? first[0].toUpperCase() + first.slice(1) : null);
       if (ob) setDegree(ob.track === 'undergrad' ? 'university' : ob.program?.[0] === 'mba' || !ob.program?.length ? 'MBA' : ob.program[0] === 'phd' ? 'PhD' : "master's");
     })();
   }, []);

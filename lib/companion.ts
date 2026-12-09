@@ -32,6 +32,7 @@ const words = (s: string) => (s.trim() ? s.trim().split(/\s+/).length : 0);
 export function essayStarter(title: string, draft = ''): string {
   const t = title.toLowerCase(); const w = words(draft);
   if (w > 40) return `You already have ${w} words. Read the draft once, out loud, and improve just one paragraph: the one that sounds least like you.`;
+  if (/matters most|who are you|introduce|personal|pick six|values|choices/.test(t)) return 'Write down three moments that shaped what you care about, or three choices you are proud of. Pick the one you can tell most honestly; that is your essay.';
   if (/post-mba|career goal|aspiration|short-term|long-term|goal/.test(t)) return 'Before writing, spend five minutes outlining the role you want right after your degree: the industry, the kind of company, and one problem you want to solve. Then add one line on why now.';
   if (/optional|additional information|clarify/.test(t)) return 'Only write this if something in your application needs context. Three short bullet points are often enough.';
   if (/characters|short answer|one sentence/.test(t)) return 'Short answers reward clarity. Write five versions in one sentence each, then keep the clearest one.';
@@ -46,11 +47,13 @@ export function planFor(intent: Intent, d: Data, now: Date): Plan {
   const schoolOf = (appId: string | null) => rows.find((r) => r.appId === appId)?.school ?? null;
   const appDue = (appId: string | null) => rows.find((r) => r.appId === appId)?.dueAt ?? null;
   const first = rows.find((r) => r.next.length);
+  // Same order as the milestone and To-do: nearest deadline, then the school order there.
+  const order = (appId: string | null) => { const i = rows.findIndex((r) => r.appId === appId); return i < 0 ? 99 : i; };
 
   if (intent === 'essay') {
     const open = d.essays.filter((e) => !DONE_ESSAY.includes(e.status) && (!e.application_id || rows.some((r) => r.appId === e.application_id)))
       .map((e) => ({ e, due: e.deadline ?? appDue(e.application_id) }))
-      .sort((a, b) => (a.due ?? '9999').localeCompare(b.due ?? '9999') || (/optional/i.test(a.e.title) ? 1 : 0) - (/optional/i.test(b.e.title) ? 1 : 0) || a.e.title.localeCompare(b.e.title, undefined, { numeric: true }));
+      .sort((a, b) => (a.due ?? '9999').localeCompare(b.due ?? '9999') || order(a.e.application_id) - order(b.e.application_id) || (/optional/i.test(a.e.title) ? 1 : 0) - (/optional/i.test(b.e.title) ? 1 : 0) || a.e.title.localeCompare(b.e.title, undefined, { numeric: true }));
     const top = open[0];
     if (!top) return { headline: 'Every essay is approved or submitted.', task: null, start: 'Lovely work. Read your submitted essays once more to remember your stories for interviews.', more: [{ title: 'Open Essays', href: '/essays' }] };
     const school = schoolOf(top.e.application_id);
