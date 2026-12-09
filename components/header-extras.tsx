@@ -6,7 +6,6 @@ import { Bell, Search } from 'lucide-react';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { NOTIFICATIONS_CHANGED } from '@/lib/notifications';
 import { fmtDateTime } from '@/lib/utils';
-import { GamificationChips } from '@/components/gamification/chips';
 
 type N = { id: string; title: string; body: string | null; link: string | null; read_at: string | null; created_at: string };
 
@@ -92,5 +91,5 @@ function Bell_() {
 }
 
 export function HeaderExtras() {
-  return <><Suspense fallback={null}><SearchBox /></Suspense><span className="flex-1" /><GamificationChips /><Bell_ /></>;
+  return <><Suspense fallback={null}><SearchBox /></Suspense><span className="flex-1" /><Bell_ /></>;
 }
