@@ -56,7 +56,7 @@ function ProfileInner() {
           <li><b className="text-ink">See where you stand.</b> Add your GMAT or GRE score and Find universities shows how it compares with each school&apos;s class.</li>
           <li><b className="text-ink">Ready for the forms.</b> Application forms ask for dates, titles and scores. Having them in one place saves digging through old files.</li>
         </ul>
-        <p className="mt-2 text-xs text-secondary">Start with Goals and Tests. The optional extras are there if you want them.</p>
+        <p className="mt-2 text-xs text-secondary">Start with the first tab and your test scores. The optional extras are there if you want them.</p>
       </section>
       <div className="mb-2 flex flex-wrap gap-1 border-b" role="tablist">
         {main.map((t) => <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)} className={cn('-mb-px border-b-2 px-3 py-2 text-sm', tab === t.key ? 'border-accent font-medium text-primary' : 'border-transparent text-secondary hover:text-primary')}>{t.label}</button>)}
