@@ -35,6 +35,7 @@ export default function ScholarshipsPage() {
   const [fitsOnly, setFitsOnly] = useState(true);
   const [q, setQ] = useState('');
   const [shown, setShown] = useState(24);
+  const [view, setView] = useState<'all' | 'good' | 'check'>('all');
 
   async function load() {
     setError(null);
@@ -62,6 +63,7 @@ export default function ScholarshipsPage() {
   const picked = countries ?? profile?.countries ?? [];
   const allCountries = useMemo(() => [...new Set([...(data?.aid ?? []).map((a) => a.country).filter((c): c is string => !!c), ...(profile?.countries ?? [])])].sort(), [data, profile]);
   const list: RankedAid[] = useMemo(() => (data && profile ? rankAid(data.aid, profile, { level: profile.level, countries: picked, q, fitsOnly, kinds }) : []), [data, profile, picked, q, fitsOnly, kinds]);
+  const visible = useMemo(() => (view === 'all' ? list : list.filter((e) => e.fit === view)), [list, view]);
   const counts = useMemo(() => ({ good: list.filter((e) => e.fit === 'good').length, check: list.filter((e) => e.fit === 'check').length }), [list]);
 
   if (error) return <ErrorBox message={error} onRetry={() => void load()} />;
@@ -76,7 +78,20 @@ export default function ScholarshipsPage() {
       <Card className="mb-4">
         <p className="text-sm"><span className="font-semibold">Matched to your plan:</span> {planBits.join(' · ')}. <Link href="/settings#plan" className="font-semibold text-accent underline underline-offset-4">Change your plan</Link></p>
         <p className="mt-1 text-xs text-secondary">We read each scholarship&apos;s published rules and compare them with your plan. It is a helpful hint, not a promise, so always check the official page before you apply.</p>
-        <p className="mt-2 text-sm"><span className="font-semibold">{counts.good}</span> likely fit you, <span className="font-semibold">{counts.check}</span> worth checking.</p>
+        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Show">
+          {([['all', `All (${counts.good + counts.check})`], ['good', `Likely fit you (${counts.good})`], ['check', `Worth checking (${counts.check})`]] as const).map(([k, label]) => (
+            <button key={k} type="button" aria-pressed={view === k} onClick={() => { setView(k); setShown(24); }}
+              className={cn('min-h-11 rounded-full border-2 border-b-4 px-4 text-sm font-extrabold', view === k ? 'border-fun-blue-dark bg-fun-blue text-on-fun' : 'border-border bg-surface text-ink hover:bg-bg')}>{label}</button>
+          ))}
+        </div>
+        <details className="mt-3 text-sm">
+          <summary className="min-h-11 cursor-pointer py-2 font-bold text-accent">How do we decide?</summary>
+          <ul className="mt-1 list-disc space-y-1 pl-5 text-secondary">
+            <li><b className="text-ink">Likely fits you:</b> LPDP or another Indonesian government award, or the published rules say it is open to international students or students from Indonesia or Southeast Asia, every admitted student is considered, or it is need-based and you said you need support.</li>
+            <li><b className="text-ink">Worth checking:</b> the rules do not say clearly whether you qualify. For example the page does not say who can apply, it is for a different program from the one you are applying to, or it is only for women or veterans. Open the official page and read who can apply.</li>
+            <li><b className="text-ink">Hidden:</b> it is only for citizens of another country, not open to international students, or for another level of study. Turn off &quot;Hide ones that don&apos;t fit me&quot; to see them.</li>
+          </ul>
+        </details>
       </Card>
 
       <div className="mb-4 space-y-3">
@@ -96,15 +111,17 @@ export default function ScholarshipsPage() {
         </div>
       </div>
 
-      {list.length === 0 ? (
+      {visible.length === 0 && list.length > 0 ? <EmptyState pose="search" title={view === 'good' ? 'Nothing is a clear fit yet' : 'Nothing to check here'} hint="Try All, or another country." /> : list.length === 0 ? (
         <EmptyState pose="search" title={ob.track === 'undergrad' ? "We haven't added undergraduate scholarships yet" : 'No scholarships match these filters'}
           hint={ob.track === 'undergrad' ? 'We are still researching undergraduate funding. Each university page lists its own aid once we add it.' : 'Try another country or clear the search.'} />
       ) : (
         <ul className="grid gap-3">
-          {list.slice(0, shown).map((e) => {
+          {visible.slice(0, shown).map((e, i) => {
             const f = FIT_UI[e.fit];
+            const head = view === 'all' && (i === 0 || visible[i - 1].fit !== e.fit);
             return (
               <li key={e.key}>
+                {head && <h2 className="mb-2 mt-2 text-sm font-extrabold uppercase tracking-wide text-secondary">{f.label} ({e.fit === 'good' ? counts.good : e.fit === 'check' ? counts.check : list.filter((x) => x.fit === 'no').length})</h2>}
                 <Card className={cn(e.fit === 'good' && 'border-fun-green-dark')}>
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div className="min-w-0">
@@ -132,7 +149,7 @@ export default function ScholarshipsPage() {
           })}
         </ul>
       )}
-      {list.length > shown && <div className="mt-4 text-center"><button type="button" onClick={() => setShown(shown + 24)} className="min-h-11 rounded-xl border-2 bg-surface px-4 text-sm font-semibold">Show more ({list.length - shown} left)</button></div>}
+      {visible.length > shown && <div className="mt-4 text-center"><button type="button" onClick={() => setShown(shown + 24)} className="min-h-11 rounded-xl border-2 bg-surface px-4 text-sm font-semibold">Show more ({visible.length - shown} left)</button></div>}
     </div>
   );
 }

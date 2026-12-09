@@ -13,8 +13,8 @@ import { parseSettings } from '@/lib/settings';
 import { fitFor, myGmat, type MyGmat } from '@/lib/fit';
 import { visaFor, VISA_REVIEWED } from '@/lib/visa';
 import {
-  FIELDS, buildCatalogue, catalogueCountries, chipsFor, countriesFromDestinations, fieldsFromOnboarding, filterCatalogue, schoolKey, SORT_LABEL, sortUniversities, tidyIntake,
-  type CatalogueProgram, type SortBy, type ExistingSchool, type FieldKey, type Level, type University,
+  FIELDS, applyMoreFilters, buildCatalogue, programStats, statsLine, catalogueCountries, chipsFor, countriesFromDestinations, fieldsFromOnboarding, filterCatalogue, schoolKey, SORT_LABEL, sortUniversities, tidyIntake,
+  type CatalogueProgram, type MoreFilters, type SortBy, type ExistingSchool, type FieldKey, type Level, type University,
 } from '@/lib/catalogue';
 import { cn } from '@/lib/utils';
 import { CatalogueNav } from './catalogue-nav';
@@ -40,6 +40,8 @@ export function CatalogueView() {
   const [track, setTrack] = useState<Level>('grad'); const [countries, setCountries] = useState<string[]>([]); const [fields, setFields] = useState<FieldKey[]>([]);
   const [q, setQ] = useState(''); const [limit, setLimit] = useState(PAGE); const [sel, setSel] = useState<Set<string>>(new Set());
   const [sortBy, setSortBy] = useState<SortBy>('name');
+  const [more, setMore] = useState<MoreFilters>({});
+  const [gmatBand, setGmatBand] = useState(''); const [tuitionMax, setTuitionMax] = useState('');
   const [home, setHome] = useState('IDR');
   const [confirming, setConfirming] = useState(false); const [adding, setAdding] = useState(false);
 
@@ -67,19 +69,22 @@ export function CatalogueView() {
 
   const filtered = useMemo(() => {
     if (!st) return [];
-    const f = filterCatalogue(st.unis, { track, countries, fields, q, preferred: st.ob.program });
+    const band = { high: [700, null], mid: [650, 699], low: [null, 649] }[gmatBand as 'high'] ?? [null, null];
+    const f = applyMoreFilters(filterCatalogue(st.unis, { track, countries, fields, q, preferred: st.ob.program }),
+      { ...more, minGmat: band[0], maxGmat: band[1], maxTuitionUsd: tuitionMax ? Number(tuitionMax) : null }, new Date());
     return sortBy === 'name' && track === 'undergrad' ? f : sortUniversities(f, sortBy, new Date());
-  }, [st, track, countries, fields, q, sortBy]);
+  }, [st, track, countries, fields, q, sortBy, more, gmatBand, tuitionMax]);
   const countryOptions = useMemo(() => (st ? catalogueCountries(st.unis.filter((u) => u.programs.some((p) => p.level === track)), countriesFromDestinations(st.ob.destinations)) : []), [st, track]);
   const onList = useMemo(() => new Map((st?.mine ?? []).filter((s) => !s.deleted_at && s.in_portfolio).map((s) => [schoolKey(s.name), s.id])), [st]);
   const byId = useMemo(() => new Map((st?.unis ?? []).flatMap((u) => u.programs.map((p) => [p.program.id, p] as const))), [st]);
   const picks = useMemo(() => [...sel].map((id) => byId.get(id)).filter((p): p is CatalogueProgram => !!p), [sel, byId]);
   const today = useMemo(() => new Date(), []);
 
-  useEffect(() => { setLimit(PAGE); }, [track, countries, fields, q, sortBy]);
+  useEffect(() => { setLimit(PAGE); }, [track, countries, fields, q, sortBy, more, gmatBand, tuitionMax]);
   const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   const flip = (ids: string[], on: boolean) => setSel((s) => { const n = new Set(s); ids.forEach((id) => (on ? n.add(id) : n.delete(id))); return n; });
-  const filtersOn = countries.length > 0 || fields.length > 0 || q.trim() !== '';
+  const filtersOn = countries.length > 0 || fields.length > 0 || q.trim() !== '' || !!gmatBand || !!tuitionMax || Object.values(more).some(Boolean);
+  const clearAll = () => { setCountries([]); setFields([]); setQ(''); setMore({}); setGmatBand(''); setTuitionMax(''); };
 
   const addForm = <SchoolFormModal open={adding} onClose={() => setAdding(false)} onSaved={(id) => router.push(`/schools/${id}`)} />;
   if (error) return <div><Header onAdd={() => setAdding(true)} /><ErrorBox message={error} onRetry={() => void load(false)} />{addForm}</div>;
@@ -104,7 +109,24 @@ export function CatalogueView() {
           <div className="flex flex-wrap gap-2">{FIELDS.map((f) => <Toggle key={f.key} on={fields.includes(f.key)} onClick={() => setFields((l) => toggle(l, f.key))}>{f.label}</Toggle>)}</div>
           {track === 'undergrad' && <p className="mt-1 text-xs text-secondary">Undergraduate entries cover first-year admission for every major, so they show for any field.</p>}
         </fieldset>
-        {filtersOn && <button type="button" onClick={() => { setCountries([]); setFields([]); setQ(''); }} className="min-h-11 text-sm font-bold text-accent underline">Clear filters</button>}
+        <fieldset>
+          <legend className="mb-1 text-xs font-bold text-secondary">More filters</legend>
+          <div className="flex flex-wrap items-center gap-2">
+            {track === 'grad' && (
+              <select value={gmatBand} onChange={(e) => setGmatBand(e.target.value)} aria-label="Median GMAT of the class" className="min-h-11 rounded-lg border-2 border-line bg-surface px-2 text-sm font-bold text-ink">
+                <option value="">Median GMAT: any</option><option value="high">Median GMAT 700 and above</option><option value="mid">Median GMAT 650 to 699</option><option value="low">Median GMAT below 650</option>
+              </select>
+            )}
+            <select value={tuitionMax} onChange={(e) => setTuitionMax(e.target.value)} aria-label="Tuition per year" className="min-h-11 rounded-lg border-2 border-line bg-surface px-2 text-sm font-bold text-ink">
+              <option value="">Tuition: any</option><option value="30000">Tuition up to USD 30,000 a year</option><option value="50000">Tuition up to USD 50,000 a year</option><option value="75000">Tuition up to USD 75,000 a year</option><option value="100000">Tuition up to USD 100,000 a year</option>
+            </select>
+            <Toggle on={!!more.lpdpOnly} onClick={() => setMore((m) => ({ ...m, lpdpOnly: !m.lpdpOnly }))}>LPDP partner schools</Toggle>
+            <Toggle on={!!more.openOnly} onClick={() => setMore((m) => ({ ...m, openOnly: !m.openOnly }))}>Deadline still open</Toggle>
+            {track === 'grad' && <Toggle on={!!more.withData} onClick={() => setMore((m) => ({ ...m, withData: !m.withData }))}>Has class and salary numbers</Toggle>}
+          </div>
+          <p className="mt-1 text-xs text-secondary">GMAT is the class median on the classic scale (GMAT Focus uses a different scale). Salary is the median base salary from the school&apos;s latest employment report.</p>
+        </fieldset>
+        {filtersOn && <button type="button" onClick={clearAll} className="min-h-11 text-sm font-bold text-accent underline">Clear filters</button>}
       </Card>
 
       {filtered.length === 0 ? (
@@ -112,7 +134,7 @@ export function CatalogueView() {
           hint={track === 'undergrad' ? UNDERGRAD_COMING_SOON : filtersOn ? 'Try another country or field, or add a university you like. You can still track it here.' : 'More universities are on the way. You can add a university you like in the meantime.'}
           action={<div className="flex flex-wrap justify-center gap-2">
             <Button onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add a university yourself</Button>
-            {filtersOn && <Button variant="secondary" onClick={() => { setCountries([]); setFields([]); setQ(''); }} className="min-h-11">Clear filters</Button>}
+            {filtersOn && <Button variant="secondary" onClick={clearAll} className="min-h-11">Clear filters</Button>}
           </div>} />
       ) : (
         <>
@@ -169,6 +191,7 @@ export function CatalogueView() {
                                 </span>
                               </span>
                             </label>
+                            {(() => { const line = statsLine(programStats(p)); return line ? <p className="mt-2 text-xs font-bold text-ink">{line}</p> : null; })()}
                             {(() => { const line = costLine(costOf(p.tuition, p.living, p.program.duration), home); return line ? <p className="mt-2 text-xs text-secondary">{line}. Estimate: rates are rough and living costs are the school&apos;s own figure.</p> : null; })()}
                             {chips.length > 0 && <div className="mt-2 flex flex-wrap gap-1.5">{(() => { const f = fitFor(st.me, p.program.class_profile); return f ? <span title={`${f.basis}. A rough guide from the class profile, not a prediction.`}><Pill tone={f.tag === 'reach' ? 'orange' : f.tag === 'safe' ? 'green' : 'blue'}>{f.text}</Pill></span> : null; })()}{chips.map((c) => <Pill key={c.key} tone={c.tone}>{c.text}</Pill>)}</div>}
                             {p.noVisa && <p className="mt-2 flex items-start gap-1.5 text-xs font-bold text-warning-ink"><AlertTriangle size={14} className="mt-px shrink-0" aria-hidden /> No student visa: this program does not sponsor a student visa, so check before you apply from Indonesia.</p>}

@@ -1,0 +1,110 @@
+/**
+ * What to do next, school by school, plus the one nearest deadline. Used by To-do (top of the page) and Journey.
+ * Pure, so it is tested on its own. Only real records count: nothing here is a score or a point.
+ */
+import { isSubmitted, reqDone } from './overview-logic.ts';
+import type { OverviewData } from './overview-data.ts';
+
+const CLOSED = ['withdrawn', 'rejected', 'admitted'];
+const DAY = 86_400_000;
+
+export type NextItem = { id: string; name: string; optional: boolean };
+export type SchoolNext = {
+  appId: string; school: string; round: string | null;
+  dueAt: string | null; daysLeft: number | null; deadlineName: string | null;
+  done: number; total: number; left: number;
+  next: NextItem[];
+};
+
+/** Whole days from now to the deadline, counted on calendar days (due tomorrow = 1, earlier today = 0). */
+export function daysLeft(dueAt: string, now: Date): number {
+  const d = new Date(dueAt);
+  const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const b = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  return Math.round((b - a) / DAY);
+}
+
+/**
+ * One row per open application (not submitted, not closed), nearest deadline first, then schools with no deadline.
+ * `next` is the first few open checklist items: required ones first, in the checklist's own order.
+ */
+export function schoolNextSteps(d: Pick<OverviewData, 'applications' | 'schools' | 'deadlines' | 'requirements'>, now: Date, perSchool = 3): SchoolNext[] {
+  const schools = new Map(d.schools.map((s) => [s.id, s]));
+  const out: SchoolNext[] = [];
+  for (const a of d.applications) {
+    if (isSubmitted(a) || CLOSED.includes(a.stage)) continue;
+    const s = schools.get(a.school_id);
+    // The deadline that matters: the primary one if set, otherwise the next one still ahead, otherwise the latest.
+    const dls = d.deadlines.filter((x) => x.application_id === a.id).sort((x, y) => x.due_at.localeCompare(y.due_at));
+    const ahead = dls.filter((x) => new Date(x.due_at).getTime() >= now.getTime() - DAY);
+    const dl = dls.find((x) => x.is_primary && ahead.includes(x)) ?? ahead[0] ?? dls[dls.length - 1] ?? null;
+    const reqs = d.requirements.filter((r) => r.application_id === a.id && r.name !== 'Submission confirmation');
+    const required = reqs.filter((r) => r.mandatory);
+    const open = reqs.filter((r) => !reqDone(r))
+      .sort((x, y) => Number(y.mandatory) - Number(x.mandatory) || (x.sort_order ?? 0) - (y.sort_order ?? 0) || x.name.localeCompare(y.name));
+    out.push({
+      appId: a.id, school: s?.short_name || s?.name || a.program, round: a.round,
+      dueAt: dl?.due_at ?? null, daysLeft: dl ? daysLeft(dl.due_at, now) : null, deadlineName: dl?.name ?? null,
+      done: required.filter(reqDone).length, total: required.length, left: open.filter((r) => r.mandatory).length,
+      next: open.slice(0, perSchool).map((r) => ({ id: r.id, name: r.name, optional: !r.mandatory })),
+    });
+  }
+  return out.sort((x, y) => (x.dueAt ? 0 : 1) - (y.dueAt ? 0 : 1) || (x.dueAt ?? '').localeCompare(y.dueAt ?? '') || x.school.localeCompare(y.school));
+}
+
+/** "today", "tomorrow", "in 12 days", "3 days ago". */
+export function whenLabel(days: number): string {
+  if (days === 0) return 'today';
+  if (days === 1) return 'tomorrow';
+  if (days < 0) return `${-days} ${days === -1 ? 'day' : 'days'} ago`;
+  return `in ${days} days`;
+}
+
+/** The headline for the top of To-do and Journey. */
+export function nextDeadlineLine(rows: SchoolNext[]): string {
+  const n = rows.find((r) => r.daysLeft !== null && r.daysLeft >= 0);
+  if (!n) return rows.length ? 'No upcoming deadlines are set. Pick a round on each application to see them here.' : 'Add a school to see your deadlines here.';
+  const left = n.left ? ` ${n.left} required ${n.left === 1 ? 'item is' : 'items are'} still open.` : ' Everything required is ready, so you can submit.';
+  return `Your next deadline is ${n.school}${n.round ? ` (${n.round})` : ''} ${whenLabel(n.daysLeft!)}.${left}`;
+}
+
+/**
+ * Practical advice for where the student is in time, from the nearest deadline. Plain and specific, general enough
+ * to hold for most schools (each school's own rules still win).
+ */
+export function adviceForNow(days: number | null): { title: string; points: string[] } {
+  if (days === null) return { title: 'Getting started', points: [
+    'Pick a round on each application so your deadlines show up.',
+    'Book your English test (and GMAT or GRE if your program needs one) early. Scores take one to three weeks to arrive.',
+    'Write down two or three stories you are proud of. Most essays draw on the same few.',
+  ] };
+  if (days > 60) return { title: 'More than two months to go', points: [
+    'Ask your recommenders now. Six weeks or more is the polite minimum.',
+    'Book any test you still need, so a retake is still possible.',
+    'Start a rough draft of your longest essay. Rough is the point.',
+  ] };
+  if (days > 30) return { title: 'One to two months to go', points: [
+    'Send each recommender the deadline and a one-page brief about you.',
+    'Finish a first draft of every essay, then let them rest a few days.',
+    'Order official transcripts now. Registrars slow down near deadlines.',
+  ] };
+  if (days > 14) return { title: 'Two to four weeks to go', points: [
+    'Revise essays against the exact question each one asks.',
+    'Check with recommenders that they have started, kindly.',
+    'Fill in the online form: it always takes longer than it looks.',
+  ] };
+  if (days > 7) return { title: 'The last two weeks', points: [
+    'Proofread everything out loud once.',
+    'Check the application fee and whether a fee waiver applies.',
+    'Make sure each recommender has submitted, or has a firm date.',
+  ] };
+  if (days >= 0) return { title: 'Deadline week', points: [
+    'Aim to submit a day or two early. Portals get slow on the last day.',
+    'The deadline is in the school\'s time zone, not yours.',
+    'Save the confirmation email or page after you submit.',
+  ] };
+  return { title: 'A deadline has passed', points: [
+    'If you submitted, mark it as submitted so your passport gets its stamp.',
+    'If you missed it, check whether a later round is still open on the application.',
+  ] };
+}

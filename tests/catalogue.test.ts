@@ -155,3 +155,23 @@ test('next deadline comes from the researched rounds, not decision dates in the 
   assert.equal(d?.kind, 'next'); assert.equal((d as { label: string }).label, 'Round 2, 5 Jan 2027');
   assert.equal(programNextDeadline({ rounds: [{ round: 'Round 1', deadline: '2026-01-01' }], program: { deadlines: null } } as never, new Date(2026, 11, 7))?.kind, 'passed');
 });
+
+test('find universities: salary to USD, number sorts and extra filters', async () => {
+  const { salaryToUsd, sortUniversities, applyMoreFilters, programStats, statsLine } = await import('../lib/catalogue.ts');
+  assert.equal(salaryToUsd('USD 184,500'), 184500);
+  assert.equal(salaryToUsd('not reported'), null);
+  const prog = (id: string, gmat: number | null, salary: string | null, lpdp = false) => ({
+    program: { id, class_profile: gmat == null ? null : { gmat_median: gmat, gmat_avg: null, gmat_focus_median: null, class_size: 500, international_pct: 40, work_exp_avg_years: 5 }, employment: salary ? { median_base_salary: salary, mean_base_salary: null } : null },
+    level: 'grad', lpdpOnList: lpdp, tuition: { amount: gmat ? 80000 : 40000, currency: 'USD', basis: null, year: null }, rounds: [],
+  });
+  const uni = (name: string, p: ReturnType<typeof prog>) => ({ name, fullName: null, country: null, city: null, ranking: null, programs: [p] });
+  const unis = [uni('A', prog('a', 700, 'USD 150,000')), uni('B', prog('b', 730, 'USD 180,000', true)), uni('C', prog('c', null, null))] as never[];
+  const today = new Date(2026, 11, 8);
+  assert.deepEqual(sortUniversities(unis, 'gmat', today).map((u: { name: string }) => u.name), ['B', 'A', 'C']);
+  assert.deepEqual(sortUniversities(unis, 'salary', today).map((u: { name: string }) => u.name), ['B', 'A', 'C']);
+  assert.deepEqual(sortUniversities(unis, 'tuition', today).map((u: { name: string }) => u.name), ['C', 'A', 'B']);
+  assert.deepEqual(applyMoreFilters(unis, { minGmat: 720 }, today).map((u: { name: string }) => u.name), ['B']);
+  assert.deepEqual(applyMoreFilters(unis, { lpdpOnly: true }, today).map((u: { name: string }) => u.name), ['B']);
+  assert.deepEqual(applyMoreFilters(unis, { maxTuitionUsd: 50000 }, today).map((u: { name: string }) => u.name), ['C']);
+  assert.equal(statsLine(programStats((unis[1] as { programs: never[] }).programs[0])), 'Median GMAT 730 · Median salary USD 180,000 · Class of 500 · 40% international · 5 years\' work on average');
+});

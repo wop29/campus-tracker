@@ -8,21 +8,21 @@ import { cn } from '@/lib/utils';
 import { currentUserId, useProfileData } from '@/components/profile/data';
 import type { Verification } from '@/components/profile/forms';
 import { AchievementsTab, EducationTab, GoalsTab, LeadershipTab, NarrativeTab, PersonalTab, TestsTab, WorkTab } from '@/components/profile/sections';
-import { CompetitivenessPanel, CompletenessPanel } from '@/components/profile/summary';
 import { parseOnboarding } from '@/lib/onboarding';
 import { sectionLabels, type SectionKey } from '@/lib/profile';
 
-type Tab = 'summary' | 'competitiveness' | SectionKey;
+type Tab = SectionKey;
 type TabDef = { key: Tab; label: string };
 // Main tabs are the few things everyone needs. The rest are optional extras, shown smaller so they do not overwhelm.
 // Undergrads rarely have work history, so it moves to the extras, and activities move up to the main tabs.
 function tabsFor(track: 'grad' | 'undergrad', program?: 'mba' | 'masters' | 'phd'): { main: TabDef[]; extra: TabDef[] } {
   const L = sectionLabels(track, program); const sec = (k: SectionKey): TabDef => ({ key: k, label: L[k] });
-  const tail: TabDef[] = [{ key: 'summary', label: 'Completeness' }, { key: 'competitiveness', label: 'Competitiveness' }];
+  // Completeness and Competitiveness scores were removed: they were numbers without a clear use.
+  const tail: TabDef[] = [];
   if (track === 'undergrad') return { main: [...(['goals', 'education', 'tests', 'leadership', 'personal'] as SectionKey[]).map(sec)], extra: [...(['achievements', 'narrative', 'work'] as SectionKey[]).map(sec), ...tail] };
   return { main: [...(['goals', 'work', 'education', 'tests', 'personal'] as SectionKey[]).map(sec)], extra: [...(['leadership', 'achievements', 'narrative'] as SectionKey[]).map(sec), ...tail] };
 }
-const TAB_KEYS: Tab[] = ['summary', 'competitiveness', 'personal', 'education', 'tests', 'work', 'leadership', 'achievements', 'goals', 'narrative'];
+const TAB_KEYS: Tab[] = ['personal', 'education', 'tests', 'work', 'leadership', 'achievements', 'goals', 'narrative'];
 
 function ProfileInner() {
   const router = useRouter(); const sp = useSearchParams();
@@ -48,7 +48,16 @@ function ProfileInner() {
   const props = { data, ver, reload: reloadAll };
   return (
     <div>
-      <PageHeader title="Your story" subtitle="Optional. The answers schools ask for again and again, kept in one place so you can copy them into your essays. Fill in what you like, skip the rest." />
+      <PageHeader title="Your story" subtitle="Optional. Fill in what you like, skip the rest." />
+      <section aria-label="What this is for" className="mb-4 rounded-2xl border-2 bg-surface p-4 text-sm">
+        <p className="font-extrabold">Why fill this in?</p>
+        <ul className="mt-1 list-disc space-y-1 pl-5 text-secondary">
+          <li><b className="text-ink">Type it once, reuse it everywhere.</b> Every school asks for the same things: your goals, your jobs, your education, your scores. Write them here and they sit next to every essay you open, ready to copy.</li>
+          <li><b className="text-ink">See where you stand.</b> Add your GMAT or GRE score and Find universities shows how it compares with each school&apos;s class.</li>
+          <li><b className="text-ink">Ready for the forms.</b> Application forms ask for dates, titles and scores. Having them in one place saves digging through old files.</li>
+        </ul>
+        <p className="mt-2 text-xs text-secondary">Start with Goals and Tests. The optional extras are there if you want them.</p>
+      </section>
       <div className="mb-2 flex flex-wrap gap-1 border-b" role="tablist">
         {main.map((t) => <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)} className={cn('-mb-px border-b-2 px-3 py-2 text-sm', tab === t.key ? 'border-accent font-medium text-primary' : 'border-transparent text-secondary hover:text-primary')}>{t.label}</button>)}
       </div>
@@ -57,8 +66,6 @@ function ProfileInner() {
         {extra.map((t) => <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)} className={cn('rounded-full border px-2.5 py-1', tab === t.key ? 'border-accent font-medium text-primary' : 'text-secondary hover:text-primary')}>{t.label}</button>)}
       </div>
       <div role="tabpanel">
-        {tab === 'summary' && <CompletenessPanel data={data} onOpen={(k) => setTab(k)} />}
-        {tab === 'competitiveness' && <CompetitivenessPanel data={data} reload={reloadAll} />}
         {tab === 'personal' && <PersonalTab {...props} />}
         {tab === 'education' && <EducationTab {...props} />}
         {tab === 'tests' && <TestsTab {...props} />}

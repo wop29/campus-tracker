@@ -3,6 +3,7 @@
 import { programRounds, type RoundDate } from './results.ts';
 import { englishSummary, noStudentVisa, parseProgram, type Program, type ProgramRow } from './programs.ts';
 import { DESTINATION_LABEL, type Destination, type Program as ProgramChoice } from './onboarding.ts';
+import { convert } from './cost.ts';
 
 export type Level = 'grad' | 'undergrad';
 
@@ -189,13 +190,80 @@ export function filterCatalogue(unis: University[], f: CatalogueFilter): Univers
   return out;
 }
 
-export type SortBy = 'name' | 'deadline' | 'ranking';
-export const SORT_LABEL: Record<SortBy, string> = { name: 'Name (A to Z)', deadline: 'Next deadline', ranking: 'Ranking' };
+export type SortBy = 'name' | 'deadline' | 'ranking' | 'gmat' | 'salary' | 'tuition' | 'class' | 'international';
+export const SORT_LABEL: Record<SortBy, string> = {
+  name: 'Name (A to Z)', deadline: 'Next deadline', ranking: 'Ranking', gmat: 'Highest median GMAT', salary: 'Highest median salary',
+  tuition: 'Lowest tuition', class: 'Largest class', international: 'Most international students',
+};
+
+/* ------------------------------------------------------------------ numbers students compare */
+export type ProgramStats = {
+  gmat: number | null; gmatFocus: number | null; salaryUsd: number | null; salaryText: string | null;
+  classSize: number | null; intlPct: number | null; workYears: number | null; tuitionUsd: number | null;
+};
+/** "USD 184,500", "GBP 95,000", "SGD 120000" as US dollars, or null when it cannot be read. */
+export function salaryToUsd(text: string | null | undefined): number | null {
+  const m = text?.match(/\b([A-Z]{3})\s*([\d,]+(?:\.\d+)?)/);
+  if (!m) return null;
+  const n = Number(m[2].replace(/,/g, ''));
+  return Number.isFinite(n) && n > 0 ? convert(n, m[1], 'USD') : null;
+}
+/** The class profile and employment numbers of one program, with money in US dollars so programs compare fairly. */
+export function programStats(p: CatalogueProgram): ProgramStats {
+  const cp = p.program.class_profile, em = p.program.employment;
+  return {
+    gmat: cp?.gmat_median ?? cp?.gmat_avg ?? null, gmatFocus: cp?.gmat_focus_median ?? null,
+    salaryUsd: salaryToUsd(em?.median_base_salary ?? em?.mean_base_salary), salaryText: em?.median_base_salary ?? em?.mean_base_salary ?? null,
+    classSize: cp?.class_size ?? null, intlPct: cp?.international_pct ?? null, workYears: cp?.work_exp_avg_years ?? null,
+    tuitionUsd: p.tuition ? convert(p.tuition.amount, p.tuition.currency, 'USD') : null,
+  };
+}
+/** A short line of the numbers we have: "Median GMAT 730 · Median salary USD 184,500 · Class of 930 · 38% international". */
+export function statsLine(st: ProgramStats): string {
+  return [
+    st.gmat != null ? `Median GMAT ${st.gmat}` : st.gmatFocus != null ? `Median GMAT Focus ${st.gmatFocus}` : null,
+    st.salaryText ? `Median salary ${st.salaryText}` : null,
+    st.classSize != null ? `Class of ${st.classSize.toLocaleString('en-US')}` : null,
+    st.intlPct != null ? `${st.intlPct}% international` : null,
+    st.workYears != null ? `${st.workYears} years' work on average` : null,
+  ].filter(Boolean).join(' · ');
+}
+
+export type MoreFilters = { minGmat?: number | null; maxGmat?: number | null; maxTuitionUsd?: number | null; lpdpOnly?: boolean; openOnly?: boolean; withData?: boolean };
+/** Extra filters on top of the country, field and search ones. Universities with no program left are dropped. */
+export function applyMoreFilters(unis: University[], f: MoreFilters, today: Date): University[] {
+  const keep = (p: CatalogueProgram) => {
+    const st = programStats(p);
+    if (f.minGmat != null && (st.gmat == null || st.gmat < f.minGmat)) return false;
+    if (f.maxGmat != null && (st.gmat == null || st.gmat > f.maxGmat)) return false;
+    if (f.maxTuitionUsd != null && (st.tuitionUsd == null || st.tuitionUsd > f.maxTuitionUsd)) return false;
+    if (f.lpdpOnly && !p.lpdpOnList) return false;
+    if (f.openOnly && programNextDeadline(p, today)?.kind !== 'next') return false;
+    if (f.withData && st.gmat == null && st.salaryUsd == null && st.classSize == null) return false;
+    return true;
+  };
+  return unis.map((u) => ({ ...u, programs: u.programs.filter(keep) })).filter((u) => u.programs.length > 0);
+}
 /** Universities in the chosen order. Deadline: the nearest open deadline among a university's programs first, those without one last. Ranking: ranked first. */
 export function sortUniversities(unis: University[], by: SortBy, today: Date): University[] {
   const nameOrder = (a: University, b: University) => a.name.localeCompare(b.name);
   if (by === 'name') return [...unis].sort(nameOrder);
   if (by === 'ranking') return [...unis].sort((a, b) => (a.ranking ?? 9999) - (b.ranking ?? 9999) || nameOrder(a, b));
+  // Number sorts: each university by its best program on that number; universities with no data go last.
+  const best = (u: University, pick: (s: ProgramStats) => number | null, dir: 1 | -1) => {
+    const vals = u.programs.map((p) => pick(programStats(p))).filter((v): v is number => v != null);
+    return vals.length ? (dir === 1 ? Math.max(...vals) : Math.min(...vals)) : null;
+  };
+  const byNum = (pick: (s: ProgramStats) => number | null, dir: 1 | -1) => [...unis].sort((a, b) => {
+    const x = best(a, pick, dir), y = best(b, pick, dir);
+    if (x == null || y == null) return (x == null ? 1 : 0) - (y == null ? 1 : 0) || nameOrder(a, b);
+    return dir === 1 ? y - x || nameOrder(a, b) : x - y || nameOrder(a, b);
+  });
+  if (by === 'gmat') return byNum((s) => s.gmat, 1); // Classic scale only: Focus scores use a different scale, so they are not mixed in.
+  if (by === 'salary') return byNum((s) => s.salaryUsd, 1);
+  if (by === 'tuition') return byNum((s) => s.tuitionUsd, -1);
+  if (by === 'class') return byNum((s) => s.classSize, 1);
+  if (by === 'international') return byNum((s) => s.intlPct, 1);
   const soon = (u: University) => Math.min(...u.programs.map((p) => { const d = programNextDeadline(p, today); return d?.kind === 'next' ? d.daysLeft : 99999; }));
   return [...unis].sort((a, b) => soon(a) - soon(b) || nameOrder(a, b));
 }
