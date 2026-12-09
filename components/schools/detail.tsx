@@ -50,7 +50,7 @@ export function SchoolDetail({ id }: { id: string }) {
   if (error) return <ErrorBox message={error} onRetry={() => void load()} />;
   if (!st) return <Loading />;
   const { school, program, data } = st;
-  if (!school) return <div className="space-y-3"><ErrorBox message="This school was not found or has been removed." /><Link href="/schools?view=mine" className="text-sm text-accent underline">Back to My list</Link></div>;
+  if (!school) return <div className="space-y-3"><ErrorBox message="This school was not found or has been removed." /><Link href="/schools?view=saved" className="text-sm text-accent underline">Back to your saved schools</Link></div>;
   const byField = new Map(data.map((d) => [d.field, d]));
   const unknown = data.filter((d) => !FIELD_BY_KEY[d.field]);
 
@@ -86,7 +86,7 @@ export function SchoolDetail({ id }: { id: string }) {
 
   return (
     <div className="space-y-5">
-      <Link href="/schools?view=mine" className="inline-flex min-h-11 items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} aria-hidden /> My list</Link>
+      <Link href="/schools?view=saved" className="inline-flex min-h-11 items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} aria-hidden /> Saved schools</Link>
       <PageHeader title={school.name} subtitle={[school.location, school.country].filter(Boolean).join(', ') || 'Location not set'}
         actions={<><Button variant="secondary" onClick={() => setEditing(true)}>Edit general info</Button><Link href={`/applications?new=${school.id}`} className="inline-flex items-center rounded-md bg-primary px-3.5 py-2 text-sm font-medium text-white hover:bg-secondary">Create application</Link></>} />
 

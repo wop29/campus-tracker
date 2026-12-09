@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useMemo, useRef, useState } from 'react';
 import { ChevronDown, ChevronRight, Download, Eye, Pencil, Trash2, Upload } from 'lucide-react';
 import { Badge, Button, EmptyState, ErrorBox, Field, Input, Loading, Modal, Select } from '@/components/ui';
@@ -68,7 +69,7 @@ export function DocumentsTab() {
                     {cur && <Button size="sm" variant="secondary" onClick={() => void download(cur)}><Download size={12} /> Download</Button>}
                     <Button size="sm" variant="secondary" onClick={() => setNewVerFor(d)}><Upload size={12} /> New version</Button>
                     <Button size="sm" variant="ghost" aria-label={`Edit ${d.name}`} onClick={() => setEdit(d)}><Pencil size={12} /></Button>
-                    <Button size="sm" variant="ghost" aria-label={`Delete ${d.name}`} onClick={() => { if (window.confirm(`Delete "${d.name}"? It is hidden; the stored files are kept.`)) void remove(d); }}><Trash2 size={12} /></Button>
+                    <Button size="sm" variant="ghost" aria-label={`Delete ${d.name}`} onClick={async () => { if (await askConfirm({ message: `Delete "${d.name}"? It is hidden; the stored files are kept.`, danger: true })) void remove(d); }}><Trash2 size={12} /></Button>
                   </div></td>
                 </tr>
                 {isOpen && <tr className="border-b bg-bg/50"><td /><td colSpan={6} className="p-2"><ul className="space-y-1 text-xs">{vs.length === 0 ? <li>No versions.</li> : vs.map((v) => (

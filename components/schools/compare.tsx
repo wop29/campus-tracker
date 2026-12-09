@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Download, Save, Trash2 } from 'lucide-react';
@@ -96,7 +97,7 @@ export function CompareView() {
             <Card className="space-y-2">
               <h2 className="text-sm font-semibold">Saved comparisons</h2>
               {saved.error ? <p className="text-xs text-danger">{saved.error}</p> : (saved.data ?? []).length === 0 ? <p className="text-xs text-secondary">None saved yet.</p> : (
-                <ul className="space-y-1">{saved.data!.map((c) => (<li key={c.id} className="flex items-center justify-between gap-2 text-sm"><button className="truncate text-left text-accent hover:underline" title={`Load (${c.school_ids.length} schools, saved ${fmtDate(c.created_at)})`} onClick={() => load(c)}>{c.name}</button><button aria-label={`Delete ${c.name}`} onClick={() => { if (window.confirm('Delete this saved comparison?')) void del(c); }} className="rounded p-1 text-secondary hover:bg-bg"><Trash2 size={14} /></button></li>))}</ul>)}
+                <ul className="space-y-1">{saved.data!.map((c) => (<li key={c.id} className="flex items-center justify-between gap-2 text-sm"><button className="truncate text-left text-accent hover:underline" title={`Load (${c.school_ids.length} schools, saved ${fmtDate(c.created_at)})`} onClick={() => load(c)}>{c.name}</button><button aria-label={`Delete ${c.name}`} onClick={async () => { if (await askConfirm({ message: 'Delete this saved comparison?', danger: true })) void del(c); }} className="rounded p-1 text-secondary hover:bg-bg"><Trash2 size={14} /></button></li>))}</ul>)}
               <form className="space-y-2 border-t pt-2" onSubmit={(e) => { e.preventDefault(); void save(); }}>
                 <Field label="Save current selection as" error={nameErr}><Input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. East coast shortlist" maxLength={120} /></Field>
                 <Button type="submit" size="sm" disabled={saving || sel.length < MIN_COMPARE}><Save size={14} /> {saving ? 'Saving...' : 'Save comparison'}</Button>

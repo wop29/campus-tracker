@@ -41,7 +41,6 @@ export const NAV_GROUPS = [
   ] },
   { id: 'choose', label: 'Choose schools', step: 1, tile: 'bg-fun-blue', items: [
     { href: '/schools?view=find', label: 'Find universities', icon: 'Search' },
-    { href: '/schools?view=mine', label: 'My list', icon: 'Bookmark' },
     { href: '/scholarships', label: 'Scholarships', icon: 'Award' },
   ] },
   { id: 'apply', label: 'Apply', step: 2, tile: 'bg-fun-orange', items: [

@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { Sidebar } from '@/components/sidebar';
 import { HeaderExtras } from '@/components/header-extras';
 import { ToastProvider } from '@/components/toast';
+import { ConfirmHost } from '@/components/confirm';
 import { supabaseBrowser, supabaseConfigured } from '@/lib/supabase/client';
 import { Button, Loading } from '@/components/ui';
 import { Mascot } from '@/components/mascot';
@@ -75,7 +76,6 @@ export function AppShell({ children }: { children: ReactNode }) {
     if (needsOnboarding && pathname !== WELCOME) router.replace(WELCOME);
   }, [needsOnboarding, pathname, router]);
   // Each page gets its own tab title, so students with many tabs open can find the right one.
-  // My list and Find universities share a path, so the title reads the view from the address each time.
   useEffect(() => {
     const titleNow = () => {
       const item = activeNav(pathname, new URLSearchParams(window.location.search).get('view'));
@@ -99,6 +99,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <ToastProvider>
         <ThemeLoader />
         <main className="flex min-h-screen overflow-auto bg-bg">{children}</main>
+        <ConfirmHost />
       </ToastProvider>
     );
   }
@@ -112,7 +113,8 @@ export function AppShell({ children }: { children: ReactNode }) {
             <HeaderExtras />
             <AccountMenu email={email} onSignOut={async () => { await supabaseBrowser().auth.signOut(); router.replace('/login'); }} />
           </header>
-          <main className="flex-1 overflow-auto p-4 md:p-6">{needsOnboarding === true && pathname !== WELCOME ? <Loading label="Getting things ready..." /> : children}</main>
+          <main className="flex-1 overflow-auto p-4 md:p-6"><div key={pathname} className="page-in">{needsOnboarding === true && pathname !== WELCOME ? <Loading label="Getting things ready..." /> : children}</div></main>
+          <ConfirmHost />
         </div>
       </div>
     </ToastProvider>

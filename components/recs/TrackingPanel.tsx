@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useMemo, useState } from 'react';
 import { CalendarClock, LayoutGrid, Plus, Sparkles, Table2, Trash2, Pencil } from 'lucide-react';
 import { Badge, Button, Card, EmptyState, Select } from '@/components/ui';
@@ -50,7 +51,7 @@ export function TrackingPanel({ recommenders, recs, apps, onChanged, track }: { 
       {aiEnabled() && <Button size="sm" variant="secondary" onClick={() => setAi(r)}><Sparkles size={12} /> AI help</Button>}
       <Button size="sm" variant="ghost" onClick={() => void logContact(r)} title="Set last contact to today"><CalendarClock size={12} /></Button>
       <Button size="sm" variant="ghost" aria-label="Edit tracking" onClick={() => setEdit(r)}><Pencil size={12} /></Button>
-      <Button size="sm" variant="ghost" aria-label="Remove assignment" onClick={() => { if (window.confirm('Remove this assignment? A submitted status would reopen the checklist item.')) void remove(r); }}><Trash2 size={12} /></Button>
+      <Button size="sm" variant="ghost" aria-label="Remove assignment" onClick={async () => { if (await askConfirm({ message: 'Remove this assignment? A submitted status would reopen the checklist item.', danger: true })) void remove(r); }}><Trash2 size={12} /></Button>
     </div>);
   const StatusSelect = ({ r }: { r: RecommendationRow }) => <Select aria-label="Status" className="py-1 text-xs" value={r.status} disabled={busy === r.id} onChange={(e) => void move(r, e.target.value as RecStatus)}>{REC_STATUSES.map((s) => <option key={s} value={s}>{REC_STATUS_LABEL[s]}</option>)}</Select>;
 

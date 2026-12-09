@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { Fragment, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronDown, ChevronRight, Plus, Trash2 } from 'lucide-react';
@@ -105,7 +106,7 @@ export function EssaysTab() {
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>
                   <td className="p-2">{fmtDate(e.deadline)}</td>
                   <td className="p-2"><div className="flex justify-end gap-1">
-                    <Button size="sm" variant="ghost" disabled={busyId === e.id} aria-label={`Delete ${e.title}`} onClick={() => { if (window.confirm(`Delete "${e.title}"? It is hidden but its versions are kept.`)) void remove(e); }}><Trash2 size={12} /></Button>
+                    <Button size="sm" variant="ghost" disabled={busyId === e.id} aria-label={`Delete ${e.title}`} onClick={async () => { if (await askConfirm({ message: `Delete "${e.title}"? It is hidden but its versions are kept.`, danger: true })) void remove(e); }}><Trash2 size={12} /></Button>
                   </div></td>
                 </tr>
                 )}

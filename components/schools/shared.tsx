@@ -27,7 +27,7 @@ export const SourceLink = ({ name, url }: { name: string; url: string }) => (
   <a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-accent underline-offset-2 hover:underline">{name}<ExternalLink size={12} aria-hidden /></a>
 );
 
-const VIEWS = [{ key: 'find', label: 'Find universities', href: '/schools?view=find' }, { key: 'mine', label: 'My list', href: '/schools?view=mine' }, { key: 'compare', label: 'Compare', href: '/schools?view=compare' }, { key: 'research', label: 'Research assistant', href: '/schools?view=research' }];
+const VIEWS = [{ key: 'find', label: 'Find universities', href: '/schools?view=find' }, { key: 'compare', label: 'Compare', href: '/schools?view=compare' }, { key: 'research', label: 'Research assistant', href: '/schools?view=research' }];
 /** Older tab bar, kept for compatibility. New pages use CatalogueNav from ./catalogue-nav. */
 export function SchoolsNav({ active }: { active: string }) {
   return (

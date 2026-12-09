@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useState } from 'react';
 import { Mail, Pencil, Plus, Trash2 } from 'lucide-react';
 import { Button, Card, EmptyState, Field, Input, Modal, Textarea } from '@/components/ui';
@@ -25,7 +26,7 @@ export function RecommendersPanel({ recommenders, onChanged, track }: { recommen
           <Card key={r.id} className="space-y-1">
             <div className="flex items-start justify-between gap-2"><div><h3 className="font-medium">{r.name}</h3><p className="text-sm text-secondary">{[r.position, r.company].filter(Boolean).join(', ') || 'No position recorded'}</p></div>
               <div className="flex gap-1"><Button size="sm" variant="ghost" aria-label={`Edit ${r.name}`} onClick={() => setEdit(r)}><Pencil size={13} /></Button>
-                <Button size="sm" variant="ghost" aria-label={`Remove ${r.name}`} onClick={() => { if (window.confirm(`Remove ${r.name}? Their school assignments will be hidden too.`)) void remove(r); }}><Trash2 size={13} /></Button></div></div>
+                <Button size="sm" variant="ghost" aria-label={`Remove ${r.name}`} onClick={async () => { if (await askConfirm({ message: `Remove ${r.name}? Their school assignments will be hidden too.`, danger: true })) void remove(r); }}><Trash2 size={13} /></Button></div></div>
             {r.email && <p className="flex items-center gap-1 text-sm"><Mail size={12} /> <a className="text-accent hover:underline" href={`mailto:${r.email}`}>{r.email}</a></p>}
             {r.relationship && <p className="text-sm"><span className="text-secondary">Relationship: </span>{r.relationship}</p>}
             {r.background && <p className="whitespace-pre-line text-sm"><span className="text-secondary">Background: </span>{r.background}</p>}

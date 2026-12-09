@@ -43,10 +43,15 @@
   --color-fun-yellow-dark: #D6A400;
   --color-fun-purple: #B68CFF;
   --color-fun-purple-dark: #7F4FD6;
-  --font-sans: "Nunito", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Nunito Variable", "Nunito", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif;
+  --color-heading: #2A1B5C;
+  --color-lavender: #EFE9FF;
 }
 
 [data-theme="sunny"] {
+  --color-heading: #2A1B5C;
+  --color-lavender: #EFE9FF;
   --color-primary: #2D7A1F;
   --color-secondary: #55604F;
   --color-bg: #FFF8E7;
@@ -79,6 +84,8 @@
 }
 
 [data-theme="ocean"] {
+  --color-heading: #12305A;
+  --color-lavender: #E6F0FF;
   --color-primary: #0B6AA8;
   --color-secondary: #3C586B;
   --color-bg: #EEF8FF;
@@ -111,6 +118,8 @@
 }
 
 [data-theme="berry"] {
+  --color-heading: #4A1440;
+  --color-lavender: #FBE7F3;
   --color-primary: #8A2A8A;
   --color-secondary: #6A3F5D;
   --color-bg: #FFF4FA;
@@ -143,6 +152,8 @@
 }
 
 [data-theme="midnight"] {
+  --color-heading: #E4DAFF;
+  --color-lavender: #1D2147;
   --color-primary: #5566E0;
   --color-secondary: #B9C0E6;
   --color-bg: #0E1126;
@@ -231,4 +242,30 @@ body { background: var(--color-bg); color: var(--color-ink); font-family: var(--
 .plane-glide { animation: plane-glide 5s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
   .stamp-press, .plane-glide { animation: none; }
+}
+
+/* ---------- Display type and storybook details (Dec 2026 refresh) ---------- */
+.font-display { font-family: var(--font-display); font-variation-settings: "SOFT" 100, "WONK" 0; letter-spacing: -0.01em; }
+.text-heading { color: var(--color-heading); }
+.bg-lavender { background-color: var(--color-lavender); }
+/* A soft lift on hover and a press on click for anything that acts like a card link. */
+.lift { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.lift:hover { transform: translateY(-2px); box-shadow: 0 8px 20px -12px rgb(42 27 92 / .35); }
+.lift:active { transform: translateY(0) scale(.99); }
+/* Mochi breathes gently while idle and hops when something good happens. */
+@keyframes mochi-idle { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-3px) rotate(-1.5deg); } }
+@keyframes mochi-hop { 0% { transform: translateY(0) scale(1); } 30% { transform: translateY(-14px) scale(1.04, .96); } 55% { transform: translateY(0) scale(1.06, .94); } 75% { transform: translateY(-4px); } 100% { transform: translateY(0) scale(1); } }
+@keyframes mochi-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px) rotate(-3deg); } 75% { transform: translateX(4px) rotate(3deg); } }
+@keyframes sparkle-twinkle { 0%, 100% { opacity: .9; transform: scale(1) rotate(0); } 50% { opacity: .5; transform: scale(.85) rotate(-8deg); } }
+@keyframes page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes bar-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.mochi-idle { animation: mochi-idle 4.5s ease-in-out infinite; transform-origin: 50% 100%; }
+.mochi-hop { animation: mochi-hop .7s cubic-bezier(.3,.7,.4,1.4); transform-origin: 50% 100%; }
+.mochi-shake { animation: mochi-shake .45s ease-in-out 2; }
+.sparkle { animation: sparkle-twinkle 2.6s ease-in-out infinite; transform-origin: 0 100%; }
+.page-in { animation: page-in .28s ease-out both; }
+.bar-grow { animation: bar-grow .6s cubic-bezier(.2,.8,.2,1) both; transform-origin: 0 50%; }
+@media (prefers-reduced-motion: reduce) {
+  .mochi-idle, .mochi-hop, .mochi-shake, .sparkle, .page-in, .bar-grow { animation: none !important; }
+  .lift, .lift:hover, .lift:active { transform: none !important; transition: none !important; }
 }

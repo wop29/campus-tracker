@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { ReuseDraftPanel } from './ReuseDraftPanel';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -113,7 +114,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
             <Field label="Change notes (optional)" hint="Stored with the new version, e.g. Tightened the opening"><Input value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={300} /></Field>
             <div className="flex flex-wrap gap-2">
               <Button onClick={() => void saveDraft()} disabled={saving}><Save size={14} /> {saving ? 'Saving...' : 'Save draft'}</Button>
-              {dirty && <Button variant="ghost" onClick={() => { if (window.confirm('Discard your unsaved edits?')) setDraft(essay.draft); }}>Discard edits</Button>}
+              {dirty && <Button variant="ghost" onClick={async () => { if (await askConfirm({ message: 'Discard your unsaved edits?', danger: true })) setDraft(essay.draft); }}>Discard edits</Button>}
             </div>
           </Card>
           <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold">Essay details{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent">Not linked to an application yet: pick one below</span>}</summary>

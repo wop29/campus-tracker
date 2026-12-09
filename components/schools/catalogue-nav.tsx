@@ -3,10 +3,10 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { aiEnabled } from '@/lib/features';
 
-export type SchoolsView = 'find' | 'mine' | 'compare' | 'research';
+export type SchoolsView = 'find' | 'saved' | 'compare' | 'research';
 const VIEWS: { key: SchoolsView; label: string; href: string }[] = [
   { key: 'find', label: 'Find universities', href: '/schools?view=find' },
-  { key: 'mine', label: 'My list', href: '/schools?view=mine' },
+  { key: 'saved', label: 'Saved', href: '/schools?view=saved' },
   { key: 'compare', label: 'Compare', href: '/schools?view=compare' },
   { key: 'research', label: 'Research assistant', href: '/schools?view=research' },
 ];

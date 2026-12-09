@@ -1,3 +1,5 @@
+import '@fontsource-variable/nunito/wght.css';
+import '@fontsource-variable/fraunces/full.css';
 import './globals.css';
 import { ThemeBootScript } from '@/components/theme/boot-script';
 import type { Metadata, Viewport } from 'next';

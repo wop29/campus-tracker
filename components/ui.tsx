@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { cn } from '@/lib/utils';
 import { X } from 'lucide-react';
 import { useEffect, type ButtonHTMLAttributes, type InputHTMLAttributes, type ReactNode, type SelectHTMLAttributes, type TextareaHTMLAttributes } from 'react';
@@ -8,7 +9,7 @@ import { EMPTY_ART, type EmptyArt } from '@/lib/art';
 
 type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger';
 /** Chunky "3D" button: the thick bottom border shrinks and the button drops 2px while pressed. */
-export function Button({ variant = 'primary', size = 'md', className, ...p }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: ButtonVariant; size?: 'sm' | 'md' }) {
+export function Button({ variant = 'primary', size = 'md', className, ...p }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: ButtonVariant; size?: 'sm' | 'md'; ref?: React.Ref<HTMLButtonElement> }) {
   const v = {
     primary: 'border-fun-green-dark bg-fun-green text-on-fun hover:brightness-105',
     secondary: 'border-border bg-surface text-ink hover:bg-bg',
@@ -58,7 +59,7 @@ export const RiskBadge = ({ risk }: { risk: 'green' | 'yellow' | 'red' }) => <Ba
 export function PageHeader({ title, subtitle, actions }: { title: string; subtitle?: string; actions?: ReactNode }) {
   return (
     <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
-      <div><h1 className="text-2xl font-extrabold tracking-tight text-ink">{title}</h1>{subtitle && <p className="mt-0.5 text-sm text-secondary">{subtitle}</p>}</div>
+      <div><h1 className="font-display text-3xl font-bold text-heading sm:text-4xl">{title}</h1>{subtitle && <p className="mt-1 text-base text-secondary">{subtitle}</p>}</div>
       <div className="flex gap-2">{actions}</div>
     </div>
   );
@@ -135,5 +136,5 @@ export function StatTile({ label, value, hint, icon, tone = 'green', className }
   );
 }
 export function ConfirmButton({ onConfirm, children, message = 'Are you sure?', ...p }: { onConfirm: () => void; message?: string } & ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'secondary' | 'ghost' | 'danger'; size?: 'sm' | 'md' }) {
-  return <Button {...p} onClick={() => { if (window.confirm(message)) onConfirm(); }}>{children}</Button>;
+  return <Button {...p} onClick={async () => { if (await askConfirm({ message, danger: p.variant === 'danger' || /delete|remove/i.test(String(children)) })) onConfirm(); }}>{children}</Button>;
 }

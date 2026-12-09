@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Pencil, Plus, Trash2, TriangleAlert } from 'lucide-react';
@@ -65,7 +66,7 @@ export function StoryBankTab() {
                   <Badge tone={u === 'overused' ? 'danger' : u === 'unused' ? 'neutral' : 'success'}>{u === 'unused' ? 'Unused' : `Used in ${n} essay${n === 1 ? '' : 's'}`}</Badge>
                   {s.competencies.map((c) => <Badge key={c}>{c}</Badge>)}</div></div>
                 <div className="flex shrink-0 gap-1"><Button size="sm" variant="ghost" aria-label={`Edit ${s.title}`} onClick={() => setEdit(s)}><Pencil size={13} /></Button>
-                  <Button size="sm" variant="ghost" aria-label={`Delete ${s.title}`} onClick={() => { if (window.confirm(`Delete "${s.title}"? It will no longer be available to link.`)) void remove(s); }}><Trash2 size={13} /></Button></div>
+                  <Button size="sm" variant="ghost" aria-label={`Delete ${s.title}`} onClick={async () => { if (await askConfirm({ message: `Delete "${s.title}"? It will no longer be available to link.`, danger: true })) void remove(s); }}><Trash2 size={13} /></Button></div>
               </div>
               <dl className="space-y-1 text-sm">
                 {([['Situation', s.situation], ['Task', s.task], ['Action', s.action], ['Result', s.result], ['Lessons', s.lessons_learned], ['Impact', s.quantified_impact]] as const).filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="inline font-medium text-secondary">{k}: </dt><dd className="inline whitespace-pre-line">{v}</dd></div>)}

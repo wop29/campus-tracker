@@ -112,7 +112,7 @@ export function buildUnits(p: JourneyProfile = DEFAULT_JOURNEY_PROFILE, data: Jo
   return [
     { id: 'pick-schools', title: 'Pick schools', blurb: 'A short list beats a perfect one.', color: 'blue', lessons: [
       { id: 'add-schools', title: 'Add 3 schools to your list', hint: c.schoolsHint, href: '/schools', measure: (d) => atLeast(d.schools.inPortfolio, 3) },
-      { id: 'mark-tier', title: 'Mark a dream or target school', hint: 'Just pick one. It helps you plan.', href: '/schools?view=mine', measure: (d) => atLeast(d.schools.withTier, 1) },
+      { id: 'mark-tier', title: 'Mark a dream or target school', hint: 'Just pick one. It helps you plan.', href: '/schools?view=saved', measure: (d) => atLeast(d.schools.withTier, 1) },
     ] },
     { id: 'plan', title: 'Plan', blurb: 'Turn one school into a plan.', color: 'orange', lessons: [
       { id: 'create-app', title: 'Create one application', hint: 'Pick a school and a round or intake.', href: '/applications', measure: (d) => atLeast(d.applications.total, 1) },

@@ -6,7 +6,7 @@ import type { Kpis } from '@/lib/overview-logic';
 /** Four tiles. Application tiles open the Applications page; the schools tile opens Schools. */
 export function KpiCards({ k }: { k: Kpis }) {
   const cards: { label: string; value: string | number; sub?: string; href: string }[] = [
-    { label: 'Saved schools', value: k.targetSchools, sub: 'Your shortlist, applied or not', href: '/schools?view=mine' },
+    { label: 'Saved schools', value: k.targetSchools, sub: 'Your shortlist, applied or not', href: '/schools?view=saved' },
     { label: 'Applying to', value: k.applyingTo, sub: 'Schools with an application started', href: '/applications' },
     { label: 'Submitted', value: k.submitted, href: '/applications' },
     { label: 'Deadlines soon', value: k.upcomingDeadlines, sub: k.overdueDeadlines ? `${k.overdueDeadlines} overdue, not submitted` : 'Next 30 days', href: '/applications' },

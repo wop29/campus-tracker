@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useMemo, useState } from 'react';
 import { Eye, GitCompare, RotateCcw, Send } from 'lucide-react';
 import { AiLabel, Badge, Button, Card, EmptyState, Modal, Select, Textarea } from '@/components/ui';
@@ -61,7 +62,7 @@ export function VersionHistory({ versions, currentDraft, canRestore, onRestore, 
             <div className="ml-auto flex gap-1">
               <Button size="sm" variant="secondary" onClick={() => setView(v)}><Eye size={12} /> View</Button>
               {essayId && <Button size="sm" variant="secondary" disabled={marking === v.id} onClick={() => void markSubmitted(v, !v.submitted_at)}><Send size={12} /> {v.submitted_at ? 'Unmark' : 'This is the one I submitted'}</Button>}
-              {i > 0 && <Button size="sm" variant="secondary" disabled={!canRestore || restoring === v.id} title={canRestore ? undefined : 'Save or discard your unsaved edits first'} onClick={async () => { if (!window.confirm(`Restore version ${v.version_number}? It will be saved as a new version. Nothing is deleted.`)) return; setRestoring(v.id); try { await onRestore(v); } finally { setRestoring(null); } }}><RotateCcw size={12} /> Restore</Button>}
+              {i > 0 && <Button size="sm" variant="secondary" disabled={!canRestore || restoring === v.id} title={canRestore ? undefined : 'Save or discard your unsaved edits first'} onClick={async () => { if (!(await askConfirm({ title: 'Restore this version?', message: `Restore version ${v.version_number}? It will be saved as a new version. Nothing is deleted.`, confirmLabel: 'Restore' }))) return; setRestoring(v.id); try { await onRestore(v); } finally { setRestoring(null); } }}><RotateCcw size={12} /> Restore</Button>}
             </div>
           </div>
           <p className="text-xs text-secondary">{v.change_notes ? <>Notes: {v.change_notes}</> : 'No change notes'}</p>

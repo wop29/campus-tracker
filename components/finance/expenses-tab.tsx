@@ -1,4 +1,5 @@
 'use client';
+import { askConfirm } from '@/components/confirm';
 import { useMemo, useState } from 'react';
 import { Download, Pencil, Plus, Trash2, Zap } from 'lucide-react';
 import { Badge, Button, Card, EmptyState, Input, Select } from '@/components/ui';
@@ -75,7 +76,7 @@ export function ExpensesTab({ expenses, schools, apps, base, reload }: { expense
                   <td className="px-3 py-2"><Badge tone={tone[e.payment_status as keyof typeof tone] ?? 'neutral'}>{titleCase(e.payment_status)}</Badge></td>
                   <td className="whitespace-nowrap px-3 py-2 text-right">
                     <Button size="sm" variant="ghost" aria-label="Edit expense" onClick={() => { setEditing(e); setOpen(true); }}><Pencil size={14} /></Button>
-                    <Button size="sm" variant="ghost" aria-label="Delete expense" disabled={busyId === e.id} onClick={() => { if (window.confirm('Delete this expense?')) void remove(e.id); }}><Trash2 size={14} /></Button>
+                    <Button size="sm" variant="ghost" aria-label="Delete expense" disabled={busyId === e.id} onClick={async () => { if (await askConfirm({ message: 'Delete this expense?', danger: true })) void remove(e.id); }}><Trash2 size={14} /></Button>
                   </td>
                 </tr>);
             })}</tbody>
