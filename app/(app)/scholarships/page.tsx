@@ -2,7 +2,8 @@
 import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { BadgeCheck, Bookmark, BookmarkCheck, ChevronDown, CircleHelp, CircleSlash, ExternalLink, Search } from 'lucide-react';
-import { EmptyState, ErrorBox, Input, Loading, PageHeader } from '@/components/ui';
+import { EmptyState, ErrorBox, Input, Loading } from '@/components/ui';
+import { PageHero } from '@/components/page-hero';
 import { FilterSelect } from '@/components/filter-select';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -104,8 +105,8 @@ export default function ScholarshipsPage() {
   const rows = tab === 'saved' ? savedList : list;
 
   return (
-    <div className="max-w-6xl">
-      <PageHeader title="Scholarships" subtitle="Scholarships and fee waivers from the universities we researched, matched to your plan." />
+    <div>
+      <PageHero title="Scholarships" subtitle="Scholarships and fee waivers from the universities we researched, matched to your plan." pose="ribbon" scene="campus-lawn" />
       <nav className="mb-4 flex gap-1 border-b-2 border-border" aria-label="Scholarship views">
         {([['all', 'All scholarships'], ['saved', `Saved (${savedTotal})`], ['compare', 'Compare']] as const).map(([k, label]) => (
           <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => { setTab(k); setShown(24); }}
@@ -151,7 +152,7 @@ export default function ScholarshipsPage() {
           </div>
 
           {rows.length === 0 && !(tab === 'saved' && savedFree.length) ? (
-            <EmptyState pose="search" title={tab === 'saved' ? 'Nothing saved yet' : ob.track === 'undergrad' ? "We haven't added undergraduate scholarships yet" : 'No scholarships match these filters'}
+            <EmptyState art={tab === 'saved' ? 'saved-scholarships' : undefined} pose="search" title={tab === 'saved' ? 'Nothing saved yet' : ob.track === 'undergrad' ? "We haven't added undergraduate scholarships yet" : 'No scholarships match these filters'}
               hint={tab === 'saved' ? 'Tap Save on any scholarship to keep it here and compare them.' : ob.track === 'undergrad' ? 'We are still researching undergraduate funding.' : 'Try another country or type, or clear the search.'} />
           ) : (
             <div className="overflow-hidden rounded-3xl border-2 bg-surface shadow-[0_3px_0_var(--color-border)]">
@@ -219,7 +220,7 @@ export default function ScholarshipsPage() {
 
 /** Saved scholarships side by side: who gives it, how much, who can get it, and how well it fits. */
 function CompareSaved({ items, onBrowse }: { items: RankedAid[]; onBrowse: () => void }) {
-  if (items.length < 2) return <EmptyState pose="search" title="Save two or more to compare" hint="Tap Save on the scholarships you like, then come back here to see them side by side." action={<button type="button" onClick={onBrowse} className="min-h-11 rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-extrabold text-on-fun">Browse scholarships</button>} />;
+  if (items.length < 2) return <EmptyState art="compare" title="Save two or more to compare" hint="Tap Save on the scholarships you like, then come back here to see them side by side." action={<button type="button" onClick={onBrowse} className="min-h-11 rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-extrabold text-on-fun">Browse scholarships</button>} />;
   const rows: { label: string; get: (e: RankedAid) => React.ReactNode }[] = [
     { label: 'Fit', get: (e) => <span className={cn('inline-flex items-center gap-1 rounded-full border-2 px-2 py-0.5 text-xs font-bold', FIT_UI[e.fit].cls)}>{FIT_UI[e.fit].icon}{FIT_UI[e.fit].label}</span> },
     { label: 'Provider', get: (e) => provider(e) },

@@ -40,6 +40,11 @@ function Nav({ view, collapsed, onGo }: { view: string | null; collapsed: boolea
           </div>
         ))}
       </nav>
+      {!collapsed && (
+        // Painted books and globe above Settings, like the reference screens. Only on tall screens, never in the way.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src="/art/spot/books-globe.webp" alt="" aria-hidden className="pointer-events-none mx-auto hidden w-36 select-none object-contain opacity-95 [@media(min-height:820px)]:block" />
+      )}
       <div className="border-t-2 p-2"><Item n={NAV_SETTINGS} tile="border-2 border-line bg-bg !text-ink" active={current === NAV_SETTINGS.href} collapsed={collapsed} onGo={onGo} /></div>
     </>
   );

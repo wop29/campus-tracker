@@ -3,7 +3,8 @@ import { Suspense, useCallback, useRef, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { ErrorBox, Loading } from '@/components/ui';
 import { PageHero } from '@/components/page-hero';
-import { Award, BarChart3, BookOpen, Briefcase, ClipboardCheck, GraduationCap, Layers, Plus, RefreshCw, Target, User, Users, type LucideIcon } from 'lucide-react';
+import { SPOT_ART } from '@/lib/art';
+import { Award, BarChart3, BookOpen, Briefcase, GraduationCap, Layers, Plus, RefreshCw, Target, User, Users, type LucideIcon } from 'lucide-react';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { must } from '@/lib/hooks';
 import { cn } from '@/lib/utils';
@@ -56,10 +57,11 @@ function ProfileInner() {
   const props = { data, ver, reload: reloadAll };
   return (
     <div>
-      <PageHero title="Your story" subtitle="The answers schools ask for again and again, in one place. Optional: fill in what you like." pose="reading" />
+      <PageHero title="Your story" subtitle="The answers schools ask for again and again, in one place. Optional: fill in what you like." pose="book" scene="library-steps" />
       <section aria-labelledby="why-h" className="mb-5 grid gap-4 rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5 lg:grid-cols-[auto_repeat(3,minmax(0,1fr))] lg:items-center">
         <div className="flex items-center gap-3 lg:border-r-2 lg:border-fun-purple/15 lg:pr-5">
-          <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-surface text-fun-purple-dark shadow-sm" aria-hidden><ClipboardCheck size={30} /></span>
+          {/* eslint-disable-next-line @next/next/no-img-element -- painted clipboard */}
+          <img src={SPOT_ART.clipboard.src} alt="" aria-hidden className="h-16 w-16 shrink-0 object-contain" />
           <h2 id="why-h" className="font-display text-2xl font-bold text-heading">Why fill this in?</h2>
         </div>
         {WHY.map((w) => (

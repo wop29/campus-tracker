@@ -3,7 +3,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { AlertTriangle, Bookmark, BookmarkCheck, ChevronDown, Columns3, ExternalLink, Plus, Search, SlidersHorizontal } from 'lucide-react';
-import { Button, Card, EmptyState, ErrorBox, Input, Loading, PageHeader, Pill } from '@/components/ui';
+import { Button, Card, EmptyState, ErrorBox, Input, Loading, Pill } from '@/components/ui';
+import { PageHero } from '@/components/page-hero';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { loadSettings } from '@/components/onboarding/data';
 import { UNDERGRAD_COMING_SOON, parseOnboarding, type Onboarding } from '@/lib/onboarding';
@@ -196,7 +197,7 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
       </div>
 
       {filtered.length === 0 && !(savedOnly && customSaved.length) ? (
-        <EmptyState pose="search" title={savedOnly ? 'No saved universities yet' : track === 'undergrad' ? 'Add the university you have in mind' : "We haven't researched universities for this filter yet"}
+        <EmptyState art={savedOnly ? 'saved-schools' : undefined} pose="search" title={savedOnly ? 'No saved universities yet' : track === 'undergrad' ? 'Add the university you have in mind' : "We haven't researched universities for this filter yet"}
           hint={savedOnly ? 'Tap Save on any university to keep it here. Saved schools feed your scholarships and Compare.' : track === 'undergrad' ? UNDERGRAD_COMING_SOON : filtersOn ? 'Try another country or field, or add a university you like. You can still track it here.' : 'More universities are on the way. You can add a university you like in the meantime.'}
           action={<div className="flex flex-wrap justify-center gap-2">
             {savedOnly ? <Button onClick={() => setSavedOnly(false)} className="min-h-11">Browse all universities</Button> : <Button onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add a university yourself</Button>}
@@ -349,7 +350,7 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
 function Header({ onAdd }: { onAdd: () => void }) {
   return (
     <>
-      <PageHeader title="Find universities" subtitle="Universities we have researched for you, from their official pages. Save the ones you like." actions={<Button variant="secondary" onClick={onAdd} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
+      <PageHero title="Find universities" subtitle="Universities we have researched for you, from their official pages. Save the ones you like." pose="magnifier" scene="city-park" actions={<Button variant="secondary" onClick={onAdd} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
     </>
   );
 }

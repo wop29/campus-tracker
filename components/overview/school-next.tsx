@@ -1,8 +1,10 @@
 'use client';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, ArrowUpDown, CalendarClock, CalendarDays, CheckCircle2, ChevronRight, Flag, Landmark, Lightbulb, ListChecks, RefreshCw } from 'lucide-react';
+import { ArrowRight, ArrowUpDown, CalendarClock, CalendarDays, CheckCircle2, ChevronRight, Landmark, Lightbulb, ListChecks, RefreshCw } from 'lucide-react';
 import { Mascot } from '@/components/mascot';
+import { EmptyState } from '@/components/ui';
+import { SPOT_ART } from '@/lib/art';
 import { FilterSelect } from '@/components/filter-select';
 import { adviceForNow, daysLeft, mochiTip, nextDeadlineLine, overallCounts, whenLabel, type SchoolNext } from '@/lib/school-next';
 import { cn } from '@/lib/utils';
@@ -56,7 +58,8 @@ export function WhatNextCard({ rows }: { rows: SchoolNext[] }) {
   return (
     <section aria-labelledby="whatnext-h" className="overflow-hidden rounded-3xl border-2 border-fun-green/40 bg-fun-green/10">
       <div className="flex items-start gap-3 p-4">
-        <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-surface text-fun-pink-dark shadow-sm" aria-hidden><Flag size={28} /></span>
+        {/* eslint-disable-next-line @next/next/no-img-element -- painted flag on a hill */}
+        <img src={SPOT_ART['flag-hill'].src} alt="" aria-hidden className="h-16 w-16 shrink-0 object-contain" />
         <div>
           <h2 id="whatnext-h" className="font-display text-2xl font-bold text-heading">What to do next</h2>
           <p className="text-sm text-secondary">Nearest deadline first. Tap a school to see its full checklist.</p>
@@ -91,7 +94,7 @@ export function WhatNextCard({ rows }: { rows: SchoolNext[] }) {
 export function MochiTipCard({ rows }: { rows: SchoolNext[] }) {
   return (
     <section aria-label="Mochi's tip" className="flex items-center gap-3 rounded-3xl border-2 border-fun-yellow/50 bg-fun-yellow/20 p-4">
-      <Mascot pose="cheer" size={84} decorative className="mochi-idle shrink-0" />
+      <Mascot pose="pointing" size={84} decorative className="mochi-idle shrink-0" />
       <div>
         <h2 className="font-display text-xl font-bold text-heading">Mochi&apos;s tip</h2>
         <p className="mt-0.5 text-sm text-ink">{mochiTip(rows)}</p>
@@ -131,7 +134,8 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
         </label>
       </div>
       {shown.length === 0 ? (
-        <p className="rounded-2xl border-2 border-dashed bg-surface p-6 text-center text-sm text-secondary">{rows.length ? 'Nothing matches these filters.' : 'No open applications yet.'}</p>
+        rows.length ? <p className="rounded-2xl border-2 border-dashed bg-surface p-6 text-center text-sm text-secondary">Nothing matches these filters.</p>
+          : <EmptyState art="nothing-due" title="Nothing to do right now" hint="No open applications. Save a few schools in Find universities and start one when you are ready." />
       ) : (
         <ul className="space-y-3">
           {shown.map((r) => {

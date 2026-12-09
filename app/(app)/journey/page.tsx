@@ -1,7 +1,8 @@
 'use client';
 import { useMemo } from 'react';
 import Link from 'next/link';
-import { ArrowRight, CalendarDays, CheckCircle2, ClipboardList, Flag } from 'lucide-react';
+import { ArrowRight, CalendarDays, CheckCircle2, ClipboardList } from 'lucide-react';
+import { SPOT_ART } from '@/lib/art';
 import { MochiSays } from '@/components/mochi';
 import { ErrorBox, Loading } from '@/components/ui';
 import { PassportView } from '@/components/journey/passport';
@@ -55,7 +56,8 @@ export default function JourneyPage() {
 
       {next && next.left > 0 && (
         <Link href={`/applications?a=${next.appId}`} className="lift group relative mb-5 flex flex-wrap items-center gap-4 overflow-hidden rounded-3xl border-2 border-fun-green/40 bg-gradient-to-r from-fun-green/25 via-fun-green/15 to-fun-green/25 p-4 sm:p-5">
-          <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-surface/80 text-fun-pink-dark shadow-sm" aria-hidden><Flag size={32} /></span>
+          {/* eslint-disable-next-line @next/next/no-img-element -- painted flag on a hill */}
+          <img src={SPOT_ART['flag-hill'].src} alt="" aria-hidden className="h-20 w-20 shrink-0 object-contain transition-transform group-hover:-rotate-3 group-hover:scale-105" />
           <div className="min-w-0 flex-1">
             <p className="text-xs font-extrabold uppercase tracking-wide text-ink">Next stamp to earn</p>
             <p className="font-display text-2xl font-bold text-heading sm:text-3xl">Finish {next.school} to stamp your passport</p>

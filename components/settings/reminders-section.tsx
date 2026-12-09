@@ -146,7 +146,7 @@ export function RemindersSection() {
   return (
     <Card className="my-4 space-y-4">
       <div>
-        <h2 className="flex items-center gap-2 text-lg font-extrabold"><Bell size={18} aria-hidden /> Email reminders</h2>
+        <h2 className="flex items-center gap-2 text-lg font-extrabold">{/* eslint-disable-next-line @next/next/no-img-element -- painted envelope */}<img src="/art/spot/envelope.webp" alt="" aria-hidden className="h-10 w-10 object-contain" /> Email reminders</h2>
         <p className="text-sm text-secondary">{EMAIL_PROMISE}</p>
         {emailReady === false && <p className="mt-2 rounded-lg bg-fun-yellow/20 p-2 text-sm" role="status">{EMAIL_NOT_CONNECTED} Your choices below are saved and will be used then.</p>}
       </div>

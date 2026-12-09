@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { PageHeader } from '@/components/ui';
+import { PageHero } from '@/components/page-hero';
 import { cn } from '@/lib/utils';
 import { EssaysTab } from '@/components/essays/EssaysTab';
 import { StoryBankTab } from '@/components/essays/StoryBankTab';
@@ -11,7 +11,7 @@ export default function Page() {
   const [tab, setTab] = useState<(typeof TABS)[number]['id']>('essays');
   return (
     <div>
-      <PageHeader title="Essays & Documents" subtitle="Draft essays with full version history, keep your stories organised, and store your application documents." />
+      <PageHero title="Essays and documents" subtitle="Draft with full version history, keep your stories, and store your documents." pose="pencil" scene="library-steps" />
       <div role="tablist" aria-label="Essays and documents" className="mb-4 flex gap-1 border-b">
         {TABS.map((t) => (
           <button key={t.id} role="tab" id={`tab-${t.id}`} aria-selected={tab === t.id} aria-controls={`panel-${t.id}`} onClick={() => setTab(t.id)}

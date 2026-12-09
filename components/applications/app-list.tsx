@@ -35,7 +35,7 @@ export function ApplicationList({ views, selectedId, className }: { views: AppVi
   const shown = useMemo(() => sortViews(views, by), [views, by]);
   return (
     <nav aria-label="My applications" className={cn('w-full shrink-0 flex-col gap-3 lg:w-[300px]', className)}>
-      <h2 className="mb-1 font-display text-2xl font-bold text-heading">My applications</h2>
+      <h2 className="mb-1 flex items-center gap-2 font-display text-2xl font-bold text-heading">{/* eslint-disable-next-line @next/next/no-img-element -- Mochi on a laptop */}<img src="/art/mochi/header-laptop.webp" alt="" aria-hidden className="mochi-idle h-12 w-12 object-contain" />My applications</h2>
       {views.length > 1 && (
         <label className="flex items-center gap-2 text-[13px] font-bold text-secondary">Sort by
           <select value={by} onChange={(e) => setBy(e.target.value as SortId)} aria-label="Sort applications" className="min-h-9 flex-1 rounded-lg border-2 border-line bg-surface px-2 text-[13px] font-bold text-ink">

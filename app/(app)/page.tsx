@@ -75,7 +75,7 @@ export default function OverviewPage() {
   if (error || !data || !kpis) return <ErrorBox message={error ?? 'Could not load data'} onRetry={() => void reload()} />;
   return (
     <div>
-      <PageHero title="To-do and deadlines" subtitle="Your next deadline first, then what to do next for each school." pose="checklist">
+      <PageHero title="To-do and deadlines" subtitle="Your next deadline first, then what to do next for each school." pose="clipboard" scene="campus-lawn">
         <NextDeadlineBanner rows={bySchool} className="relative z-10 -mt-2" />
       </PageHero>
       <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_22rem]">

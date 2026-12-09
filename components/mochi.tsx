@@ -27,7 +27,8 @@ export function PokeMochi({ pose, size = 88, side = 'right', className }: { pose
     window.addEventListener(MOCHI_EVENT, on);
     return () => window.removeEventListener(MOCHI_EVENT, on);
   }, []);
-  const reactPose: MascotPose | null = react ? (react.mood === 'oops' ? 'thinking' : react.mood === 'stuck' ? 'thinking' : react.mood === 'proud' ? 'party' : 'cheer') : null;
+  const REACT_POSE: Record<MochiMood, MascotPose> = { oops: 'worried', stuck: 'pointing', proud: 'proud-stamp', saved: 'relieved', cheer: 'cheer' };
+  const reactPose: MascotPose | null = react ? REACT_POSE[react.mood] : null;
   function poke() {
     const n = count + 1;
     setCount(n); setSay(pokeLine(n)); setWiggle((w) => w + 1);

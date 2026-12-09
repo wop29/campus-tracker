@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { PokeMochi } from '@/components/mochi';
 import type { MascotPose } from '@/components/mascot';
 import { cn } from '@/lib/utils';
+import { HERO_SCENES, type HeroScene } from '@/lib/art';
 
 /** Three little strokes beside a title, like the doodles in the reference screens. Decorative only. */
 export function Sparkle({ className }: { className?: string }) {
@@ -16,20 +17,20 @@ export function Sparkle({ className }: { className?: string }) {
 }
 
 /**
- * The storybook header for the main pages: a big display title, one line under it, the sunny campus painting on the
+ * The storybook header for the main pages: a big display title, one line under it, a painted scene on the
  * right fading into the page, and Mochi, who can be poked and reacts to what you do. `scene={false}` keeps it plain.
  */
-export function PageHero({ title, subtitle, pose = 'wave', scene = true, actions, children, className }: {
-  title: string; subtitle?: ReactNode; pose?: MascotPose; scene?: boolean; actions?: ReactNode; children?: ReactNode; className?: string;
+export function PageHero({ title, subtitle, pose = 'wave', scene = 'campus-lawn', actions, children, className }: {
+  title: string; subtitle?: ReactNode; pose?: MascotPose; scene?: HeroScene | false; actions?: ReactNode; children?: ReactNode; className?: string;
 }) {
   return (
     <header className={cn('relative mb-5', className)}>
       <div className="relative overflow-hidden rounded-3xl">
         {scene && (
           <>
-            {/* eslint-disable-next-line @next/next/no-img-element -- decorative painting, flipped so the campus sits on the right */}
-            <img src="/art/scene/campus.webp" alt="" aria-hidden className="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-[62%] -scale-x-100 object-cover object-[30%_45%] sm:block" />
-            <div aria-hidden className="pointer-events-none absolute inset-0 hidden sm:block" style={{ backgroundImage: 'linear-gradient(90deg, var(--color-bg) 38%, color-mix(in srgb, var(--color-bg) 70%, transparent) 55%, transparent 80%)' }} />
+            {/* eslint-disable-next-line @next/next/no-img-element -- decorative painting; it already fades to cream on the left */}
+            <img src={HERO_SCENES[scene]} alt="" aria-hidden className="pointer-events-none absolute inset-0 hidden h-full w-full object-cover object-right sm:block" />
+            <div aria-hidden className="pointer-events-none absolute inset-0 hidden sm:block" style={{ backgroundImage: 'linear-gradient(90deg, var(--color-bg) 25%, color-mix(in srgb, var(--color-bg) 55%, transparent) 45%, transparent 65%)' }} />
           </>
         )}
         <div className="relative flex min-h-[132px] flex-wrap items-end justify-between gap-4 py-3 sm:min-h-[168px] sm:pr-2">

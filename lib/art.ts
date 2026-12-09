@@ -18,7 +18,36 @@ export const MASCOT_POSES = {
   waitlisted: { src: '/art/result/waitlisted.webp', alt: 'Mochi waiting patiently with a coffee' },
   'not-admitted': { src: '/art/result/not-admitted.webp', alt: 'Mochi wrapped in a blanket with a warm drink' },
   interview: { src: '/art/result/interview.webp', alt: 'Mochi dressed up in a batik shirt' },
+  // Page header poses (Dec 2026 sheet)
+  clipboard: { src: '/art/mochi/header-clipboard.webp', alt: 'Mochi holding a clipboard with three ticks' },
+  book: { src: '/art/mochi/header-book.webp', alt: 'Mochi hugging an open purple book' },
+  magnifier: { src: '/art/mochi/header-magnifier.webp', alt: 'Mochi peering through a magnifying glass' },
+  ribbon: { src: '/art/mochi/header-ribbon.webp', alt: 'Mochi holding up a gold ribbon' },
+  pencil: { src: '/art/mochi/header-pencil.webp', alt: 'Mochi writing in a notebook' },
+  laptop: { src: '/art/mochi/header-laptop.webp', alt: 'Mochi typing on a laptop' },
+  // Reactions
+  worried: { src: '/art/mochi/react-worried.webp', alt: 'Mochi looking a little worried' },
+  pointing: { src: '/art/mochi/react-pointing.webp', alt: 'Mochi pointing helpfully' },
+  relieved: { src: '/art/mochi/react-relieved.webp', alt: 'Mochi wiping its forehead, relieved' },
+  'proud-stamp': { src: '/art/mochi/react-proud-stamp.webp', alt: 'Mochi holding a stamp high, proud' },
 } as const;
+
+/** Small painted spot illustrations for banners and cards. */
+export const SPOT_ART = {
+  'flag-hill': { src: '/art/spot/flag-hill.webp', alt: 'A pink flag on a small grassy hill' },
+  clipboard: { src: '/art/spot/clipboard.webp', alt: 'A clipboard with three ticks and a pencil' },
+  'books-globe': { src: '/art/spot/books-globe.webp', alt: 'A stack of books and a small globe on the grass' },
+  envelope: { src: '/art/spot/envelope.webp', alt: 'An open envelope with a letter and a gold star' },
+} as const;
+export type SpotArt = keyof typeof SPOT_ART;
+
+/** Wide header paintings: the scene sits on the right and fades to cream on the left, where the title goes. */
+export const HERO_SCENES = {
+  'campus-lawn': '/art/scene/hero-campus-lawn.webp',
+  'library-steps': '/art/scene/hero-library-steps.webp',
+  'city-park': '/art/scene/hero-city-park.webp',
+} as const;
+export type HeroScene = keyof typeof HERO_SCENES;
 export type MascotPose = keyof typeof MASCOT_POSES;
 export const isMascotPose = (x: unknown): x is MascotPose => typeof x === 'string' && Object.hasOwn(MASCOT_POSES, x);
 
@@ -26,6 +55,10 @@ export const EMPTY_ART = {
   'no-applications': { src: '/art/empty/no-applications.webp', alt: 'Mochi packing a suitcase, ready to start' },
   'no-essays': { src: '/art/empty/no-essays.webp', alt: 'Mochi writing in a notebook' },
   'all-done': { src: '/art/empty/all-done.webp', alt: 'Mochi in a graduation gown holding a diploma' },
+  'saved-schools': { src: '/art/empty/saved-schools.webp', alt: 'Mochi peeking out of an empty bookmark pocket' },
+  'saved-scholarships': { src: '/art/empty/saved-scholarships.webp', alt: 'Mochi holding an empty gift box' },
+  compare: { src: '/art/empty/compare.webp', alt: 'Mochi between two blank cards, thinking' },
+  'nothing-due': { src: '/art/empty/nothing-due.webp', alt: 'Mochi relaxing in a hammock with a warm drink' },
 } as const;
 export type EmptyArt = keyof typeof EMPTY_ART;
 
