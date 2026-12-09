@@ -150,9 +150,10 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
   const summarizeTypes = (v: string[]) => {
     const has = (list: ProgramType[]) => list.filter((t) => present.has(t)).every((t) => v.includes(t));
     const mba = has(MBA_TYPES), ms = has(MASTERS_TYPES);
+    const n = v.filter((t) => present.has(t as ProgramType)).length;
     if (mba && ms) return "Any MBA or master's";
-    if (mba && v.length === MBA_TYPES.filter((t) => present.has(t)).length) return 'Any MBA';
-    if (ms && v.length === MASTERS_TYPES.filter((t) => present.has(t)).length) return "Any master's";
+    if (mba && n === MBA_TYPES.filter((t) => present.has(t)).length) return 'Any MBA';
+    if (ms && n === MASTERS_TYPES.filter((t) => present.has(t)).length) return "Any master's";
     return null;
   };
   const moreOn = !!more.lpdpOnly || !!more.openOnly || !!more.withData;
