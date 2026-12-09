@@ -14,6 +14,7 @@ import { ThemeSection } from '@/components/settings/theme-section';
 import { ImportSection } from '@/components/settings/import-section';
 import { RemindersSection } from '@/components/settings/reminders-section';
 import { PlanSection } from '@/components/settings/plan-section';
+import { FeelSection } from '@/components/settings/feel-section';
 import { useEmailConfigured } from '@/components/settings/use-email-status';
 import { aiEnabled } from '@/lib/features';
 import { HIGH_AT, MEDIUM_AT } from '@/lib/nba';
@@ -48,6 +49,7 @@ export default function SettingsPage() {
       <ProfileSection onSaved={reload} />
       <ThemeSection />
       <RemindersSection />
+      <FeelSection />
       <AdvancedSection>
       <PlanningSection hours={s.workingHours} days={s.reminderDays} currency={s.baseCurrency} onSaved={reload} />
       <WeightsSection weights={s.weights} onSaved={reload} />

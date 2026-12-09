@@ -35,7 +35,7 @@ export function ApplicationList({ views, selectedId, className }: { views: AppVi
   const shown = useMemo(() => sortViews(views, by), [views, by]);
   return (
     <nav aria-label="My applications" className={cn('w-full shrink-0 flex-col gap-3 lg:w-[300px]', className)}>
-      <h2 className="mb-1 text-sm font-extrabold uppercase tracking-wider text-secondary">My applications</h2>
+      <h2 className="mb-1 font-display text-2xl font-bold text-heading">My applications</h2>
       {views.length > 1 && (
         <label className="flex items-center gap-2 text-[13px] font-bold text-secondary">Sort by
           <select value={by} onChange={(e) => setBy(e.target.value as SortId)} aria-label="Sort applications" className="min-h-9 flex-1 rounded-lg border-2 border-line bg-surface px-2 text-[13px] font-bold text-ink">
@@ -54,10 +54,10 @@ export function ApplicationList({ views, selectedId, className }: { views: AppVi
             className={cn('relative flex flex-col gap-2 rounded-2xl border-2 bg-surface p-4 transition hover:bg-bg',
               active ? 'border-fun-green-dark shadow-[0_3px_0_var(--color-fun-green-dark)]' : 'shadow-[0_3px_0_var(--color-border)]')}>
             {stamp && <InkStamp stamp={stamp} size={56} color="#2E6B3A" rotate={tiltFor(v.row.id)} className="pointer-events-none absolute right-2 top-2 opacity-90" />}
-            <span className={cn('text-[17px] font-black leading-tight text-ink', stamp && 'pr-12')}>{v.school}</span>
+            <span className={cn('font-display text-lg font-bold leading-tight text-heading', stamp && 'pr-12')}>{v.school}</span>
             <span className={cn('text-sm text-secondary', stamp && 'pr-12')}>{v.row.program}</span>
             <span className="block h-2 overflow-hidden rounded-full bg-border/70" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={v.phase === 'prepare' ? v.progress.percent : 100} aria-label="Checklist progress">
-              <span className="block h-2 rounded-full bg-fun-green-dark" style={{ width: `${v.phase === 'prepare' ? v.progress.percent : 100}%` }} />
+              <span className="bar-grow block h-2 rounded-full bg-fun-green-dark" style={{ width: `${v.phase === 'prepare' ? v.progress.percent : 100}%` }} />
             </span>
             <span className="flex justify-between gap-2 text-[13px] font-bold text-secondary"><span>{left}</span><span>{right}</span></span>
           </Link>

@@ -61,7 +61,7 @@ function DeadlineBadge({ v, onEdit }: { v: AppView; onEdit: () => void }) {
   const late = n < 0;
   return (
     <button type="button" onClick={onEdit} title="Change the deadline" className={cn('rounded-2xl px-4 py-2.5 text-right transition hover:brightness-95', late ? 'bg-danger/10 text-danger-ink' : 'bg-fun-yellow/30 text-warning-ink')}>
-      <span className="block text-[26px] font-black leading-tight">{n === 0 ? 'Today' : days(Math.abs(n))}</span>
+      <span className="block font-display text-[30px] font-bold leading-tight">{n === 0 ? 'Today' : days(Math.abs(n))}</span>
       <span className="block text-[13px] font-bold">{n === 0 ? 'is the deadline' : late ? 'past the deadline' : 'until the deadline'}</span>
     </button>
   );
@@ -260,7 +260,7 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
   return (
     <>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 text-xl font-black text-ink">{left > 0 && <PokeMochi pose="checklist" size={44} side="below" />}What you still need</h2>
+        <h2 className="flex items-center gap-2 font-display text-2xl font-bold text-heading">{left > 0 && <PokeMochi pose="checklist" size={44} side="below" />}What you still need</h2>
         <span className="text-sm font-bold text-secondary">{readyText(p)}</span>
       </div>
       <p className="-mt-1 text-sm font-bold text-accent-ink">{progressLine(p.done.length, p.done.length + p.todo.length)}</p>
@@ -389,7 +389,7 @@ function ResultCountdown({ v, reload }: { v: AppView; reload: () => void }) {
     return (
       <section className={cn(panel, 'flex flex-col gap-3 border-fun-green-dark p-6')}>
         <div className="flex items-start justify-between gap-4">
-          <h2 className="text-[22px] font-black leading-tight text-ink">{r.needsRoundChoice ? 'Tell us your round to see the result date' : 'The school has not published result dates yet.'}</h2>
+          <h2 className="font-display text-[22px] font-bold leading-tight text-heading">{r.needsRoundChoice ? 'Tell us your round to see the result date' : 'The school has not published result dates yet.'}</h2>
           <Mascot pose={waitPose} size={80} priority />
         </div>
         <p className="text-[15px] text-secondary">{submittedOn ? `You submitted on ${submittedOn}. ` : ''}Nothing more to do for now.</p>
@@ -407,7 +407,7 @@ function ResultCountdown({ v, reload }: { v: AppView; reload: () => void }) {
         <span className="text-sm font-extrabold text-secondary">{n === 1 ? 'day to go' : 'days to go'}</span>
       </div>
       <div className="flex min-w-[240px] flex-1 flex-col gap-2">
-        <h2 className="text-[22px] font-black leading-tight text-ink">Result expected on {fmtDay(r.date)}</h2>
+        <h2 className="font-display text-[22px] font-bold leading-tight text-heading">Result expected on {fmtDay(r.date)}</h2>
         <p className="text-[15px] text-secondary">
           {submittedOn ? `You submitted on ${submittedOn}. ` : ''}
           {n > 0 ? (emailOn ? 'Nothing more to do for now. We will email you a reminder the day before results come out.' : 'Nothing more to do for now. We will remind you here the day before results come out.') : n === 0 ? 'Today is the day. Check your email and the school portal.' : 'The date has passed. Check your email and the school portal, then tell us how it went.'}
@@ -445,7 +445,7 @@ function OutcomeButtons({ v, reload, onAdmitted }: { v: AppView; reload: () => v
   const invited = isInterviewStage(v.row.stage);
   return (
     <section className={cn(panel, 'flex flex-col gap-3 p-5')}>
-      <h2 className="text-lg font-black text-ink">When the result arrives</h2>
+      <h2 className="font-display text-xl font-bold text-heading">When the result arrives</h2>
       <p className="text-[15px] text-secondary">Tell us how it went so your list stays up to date.</p>
       <div className="flex flex-wrap gap-2.5">
         {OUTCOMES.map((o) => {
@@ -483,7 +483,7 @@ function ResultCard({ v, reload, onAdmitted }: { v: AppView; reload: () => void;
     <section className={cn('flex flex-wrap items-center gap-5 rounded-2xl border-2 p-6', copy.tone)}>
       {pose && <Mascot pose={pose} size={120} priority />}
       <div className="flex min-w-[240px] flex-1 flex-col gap-3">
-      <h2 className="text-[22px] font-black leading-tight text-ink">{copy.title}</h2>
+      <h2 className="font-display text-[22px] font-bold leading-tight text-heading">{copy.title}</h2>
       {copy.body && <p className="text-[15px] text-secondary">{copy.body}</p>}
       {copy.next.length > 0 && (
         <div>
@@ -574,7 +574,7 @@ export function ApplicationDetail({ v, reload, onEdit, onDelete }: { v: AppView;
       <header className={cn(panel, 'flex flex-col gap-4 p-5')}>
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0">
-            <h1 className="text-[28px] font-black leading-tight text-ink">{v.school}</h1>
+            <h1 className="font-display text-3xl font-bold leading-tight text-heading sm:text-4xl">{v.school}</h1>
             <p className="mt-1 text-base text-secondary">{[a.program, a.intake, a.round].filter(Boolean).join(' · ')}</p>
           </div>
           {v.phase === 'prepare' ? <DeadlineBadge v={v} onEdit={() => setDeadlineOpen(true)} />
