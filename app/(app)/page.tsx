@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ErrorBox, Loading, PageHeader } from '@/components/ui';
+import { ErrorBox, Loading } from '@/components/ui';
 import { useQuery } from '@/lib/hooks';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { syncRecommendations } from '@/lib/nba-store';
@@ -17,7 +17,9 @@ import { DeadlineChart } from '@/components/overview/deadline-chart';
 import { CHART_DAYS } from '@/lib/deadline-chart';
 import { isSubmitted } from '@/lib/overview-logic';
 import { NbaPanel } from '@/components/overview/nba-panel';
-import { AdviceCard, NextDeadlineBanner, SchoolNextList } from '@/components/overview/school-next';
+import { AdviceCard, MochiTipCard, NextActions, NextDeadlineBanner, WhatNextCard } from '@/components/overview/school-next';
+import { PageHero } from '@/components/page-hero';
+import { CalendarRange, GanttChart, List } from 'lucide-react';
 import { schoolNextSteps } from '@/lib/school-next';
 import { ResumeCardPanel } from '@/components/overview/resume-card';
 
@@ -73,24 +75,34 @@ export default function OverviewPage() {
   if (error || !data || !kpis) return <ErrorBox message={error ?? 'Could not load data'} onRetry={() => void reload()} />;
   return (
     <div>
-      <PageHeader title="To-do and deadlines" subtitle="Your next deadline first, then what to do next for each school." />
-      <NextDeadlineBanner rows={bySchool} />
-      <section className="mt-6" aria-labelledby="deadlines-h">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <h2 id="deadlines-h" className="text-base font-extrabold">Deadlines</h2>
-          <button type="button" onClick={() => setAsList((v) => !v)} aria-pressed={asList} className="min-h-11 rounded-2xl border-2 border-b-4 bg-surface px-4 text-sm font-extrabold text-ink hover:bg-bg">{asList ? 'See as timeline' : 'See as list'}</button>
-        </div>
-        {asList ? (
-          <>
-            <p className="mb-3 text-xs text-secondary">The next 30 days. Overdue deadlines on unsubmitted applications are included. Edit a date to update it.</p>
-            <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
-          </>
-        ) : <DeadlineChart rows={chartRows} now={now} undated={undated} totalDeadlines={data.deadlines.length} />}
-      </section>
-      <Section title="What to do next, school by school" hint="Nearest deadline first. The arrow marks the next item to do; tap a school for its full checklist.">
-        <SchoolNextList rows={bySchool} />
-      </Section>
-      <div className="mt-6 grid gap-4 lg:grid-cols-2">
+      <PageHero title="To-do and deadlines" subtitle="Your next deadline first, then what to do next for each school." pose="checklist">
+        <NextDeadlineBanner rows={bySchool} className="relative z-10 -mt-2" />
+      </PageHero>
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_22rem]">
+        <section aria-labelledby="deadlines-h" className="min-w-0 rounded-3xl border-2 bg-surface p-4 shadow-[0_3px_0_var(--color-border)] sm:p-5">
+          <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
+            <div className="flex items-center gap-3">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-lavender text-fun-purple-dark" aria-hidden><CalendarRange size={22} /></span>
+              <h2 id="deadlines-h" className="font-display text-2xl font-bold text-heading">Application deadlines</h2>
+            </div>
+            <button type="button" onClick={() => setAsList((v) => !v)} aria-pressed={asList} className="inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 border-b-4 bg-surface px-4 text-sm font-extrabold text-ink transition hover:bg-bg active:translate-y-[2px] active:border-b-2">
+              {asList ? <><GanttChart size={16} aria-hidden />See as timeline</> : <><List size={16} aria-hidden />See as list</>}
+            </button>
+          </div>
+          {asList ? (
+            <>
+              <p className="mb-3 text-xs text-secondary">The next 30 days. Overdue deadlines on unsubmitted applications are included. Edit a date to update it.</p>
+              <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
+            </>
+          ) : <DeadlineChart rows={chartRows} now={now} undated={undated} totalDeadlines={data.deadlines.length} />}
+        </section>
+        <aside className="space-y-4">
+          <WhatNextCard rows={bySchool} />
+          <MochiTipCard rows={bySchool} />
+        </aside>
+      </div>
+      <div className="mt-8"><NextActions rows={bySchool} now={now} /></div>
+      <div className="mt-8 grid gap-4 lg:grid-cols-2">
         <AdviceCard rows={bySchool} />
         <ResumeCardPanel data={data} now={now} />
       </div>

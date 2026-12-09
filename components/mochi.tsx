@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Mascot, type MascotPose } from '@/components/mascot';
 import { dailyPep, dailyTip, pokeLine } from '@/lib/pep';
+import { MOCHI_EVENT, mochiLine, type MochiMood, type MochiReaction } from '@/lib/mochi-bus';
 import { cn } from '@/lib/utils';
 
 /**
@@ -13,7 +14,20 @@ export function PokeMochi({ pose, size = 88, side = 'right', className }: { pose
   const [say, setSay] = useState<string | null>(null);
   const [wiggle, setWiggle] = useState(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [react, setReact] = useState<{ n: number; mood: MochiMood } | null>(null);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+  // Reactions from the rest of the app: a hop for good news, a little shake for a problem, with a short line.
+  useEffect(() => {
+    const on = (e: Event) => {
+      const r = (e as CustomEvent<MochiReaction>).detail;
+      setReact((x) => ({ n: (x?.n ?? 0) + 1, mood: r.mood })); setSay(mochiLine(r));
+      if (timer.current) clearTimeout(timer.current);
+      timer.current = setTimeout(() => { setSay(null); setReact(null); }, 4000);
+    };
+    window.addEventListener(MOCHI_EVENT, on);
+    return () => window.removeEventListener(MOCHI_EVENT, on);
+  }, []);
+  const reactPose: MascotPose | null = react ? (react.mood === 'oops' ? 'thinking' : react.mood === 'stuck' ? 'thinking' : react.mood === 'proud' ? 'party' : 'cheer') : null;
   function poke() {
     const n = count + 1;
     setCount(n); setSay(pokeLine(n)); setWiggle((w) => w + 1);
@@ -24,7 +38,9 @@ export function PokeMochi({ pose, size = 88, side = 'right', className }: { pose
     <span className={cn('relative inline-flex shrink-0', className)}>
       <button type="button" onClick={poke} aria-label="Poke Mochi" title="Poke me"
         className="cursor-pointer rounded-full transition-transform hover:scale-105 active:scale-95 motion-reduce:transition-none motion-reduce:hover:scale-100">
-        <span key={wiggle} className={cn('block', wiggle > 0 && 'mochi-wiggle')}><Mascot pose={count > 0 && count % 3 === 0 ? 'surprised' : pose} size={size} decorative priority /></span>
+        <span key={`${wiggle}-${react?.n ?? 0}`} className={cn('block', react ? (react.mood === 'oops' ? 'mochi-shake' : 'mochi-hop') : wiggle > 0 ? 'mochi-wiggle' : 'mochi-idle')}>
+          <Mascot pose={reactPose ?? (count > 0 && count % 3 === 0 ? 'surprised' : pose)} size={size} decorative priority />
+        </span>
       </button>
       <span role="status" aria-live="polite"
         className={cn('pointer-events-none absolute z-20 w-max max-w-[240px] rounded-2xl border-2 border-line bg-surface px-3 py-2 text-sm font-bold text-ink shadow-md',
@@ -42,12 +58,12 @@ export function MochiSays({ className }: { className?: string }) {
   useEffect(() => { setNow(new Date()); }, []);
   if (!now) return null;
   return (
-    <aside aria-label="Mochi says" className={cn('flex flex-wrap items-start gap-3 rounded-2xl border-2 border-fun-yellow-dark bg-fun-yellow/20 p-4', className)}>
-      <PokeMochi pose="reading" size={56} side="below" />
-      <div className="min-w-[220px] flex-1">
-        <p className="text-xs font-extrabold uppercase tracking-wide text-secondary">Mochi says</p>
-        <p className="mt-0.5 text-base font-extrabold text-ink">{dailyPep(now)}</p>
-        <p className="mt-2 text-sm text-secondary"><b className="text-ink">Tip of the day:</b> {dailyTip(now)}</p>
+    <aside aria-label="Mochi says" className={cn('flex flex-wrap items-start gap-3 rounded-3xl border-2 border-fun-yellow/50 bg-fun-yellow/20 p-4 sm:p-5', className)}>
+      <PokeMochi pose="cheer" size={76} side="below" />
+      <div className="min-w-[200px] flex-1">
+        <h2 className="font-display text-xl font-bold text-heading">Mochi says</h2>
+        <p className="mt-0.5 font-display text-lg font-bold text-heading">{dailyPep(now)}</p>
+        <p className="mt-2 text-sm text-ink"><b>Tip of the day:</b> {dailyTip(now)}</p>
       </div>
     </aside>
   );

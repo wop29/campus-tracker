@@ -1,0 +1,47 @@
+'use client';
+import type { ReactNode } from 'react';
+import { PokeMochi } from '@/components/mochi';
+import type { MascotPose } from '@/components/mascot';
+import { cn } from '@/lib/utils';
+
+/** Three little strokes beside a title, like the doodles in the reference screens. Decorative only. */
+export function Sparkle({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 32 32" aria-hidden className={cn('sparkle inline-block h-7 w-7 shrink-0', className)}>
+      <path d="M6 22 L2 30" stroke="#F4A62A" strokeWidth="3.2" strokeLinecap="round" />
+      <path d="M13 14 L11 4" stroke="#F4A62A" strokeWidth="3.2" strokeLinecap="round" />
+      <path d="M20 20 L30 15" stroke="#F4A62A" strokeWidth="3.2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/**
+ * The storybook header for the main pages: a big display title, one line under it, the sunny campus painting on the
+ * right fading into the page, and Mochi, who can be poked and reacts to what you do. `scene={false}` keeps it plain.
+ */
+export function PageHero({ title, subtitle, pose = 'wave', scene = true, actions, children, className }: {
+  title: string; subtitle?: ReactNode; pose?: MascotPose; scene?: boolean; actions?: ReactNode; children?: ReactNode; className?: string;
+}) {
+  return (
+    <header className={cn('relative mb-5', className)}>
+      <div className="relative overflow-hidden rounded-3xl">
+        {scene && (
+          <>
+            {/* eslint-disable-next-line @next/next/no-img-element -- decorative painting, flipped so the campus sits on the right */}
+            <img src="/art/scene/campus.webp" alt="" aria-hidden className="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-[62%] -scale-x-100 object-cover object-[30%_45%] sm:block" />
+            <div aria-hidden className="pointer-events-none absolute inset-0 hidden sm:block" style={{ backgroundImage: 'linear-gradient(90deg, var(--color-bg) 38%, color-mix(in srgb, var(--color-bg) 70%, transparent) 55%, transparent 80%)' }} />
+          </>
+        )}
+        <div className="relative flex min-h-[132px] flex-wrap items-end justify-between gap-4 py-3 sm:min-h-[168px] sm:pr-2">
+          <div className="min-w-0 max-w-2xl flex-1">
+            <h1 className="flex items-start gap-1 font-display text-4xl font-bold leading-tight text-heading sm:text-5xl">{title}<Sparkle className="-mt-2" /></h1>
+            {subtitle && <p className="mt-2 text-base text-secondary sm:text-lg">{subtitle}</p>}
+            {actions && <div className="mt-3 flex flex-wrap gap-2">{actions}</div>}
+          </div>
+          <PokeMochi pose={pose} size={132} side="below" className="hidden self-end sm:inline-flex [&_[role=status]]:left-auto [&_[role=status]]:right-0" />
+        </div>
+      </div>
+      {children}
+    </header>
+  );
+}

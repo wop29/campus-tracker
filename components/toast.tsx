@@ -1,4 +1,5 @@
 'use client';
+import { mochiReact } from '@/lib/mochi-bus';
 import { createContext, useCallback, useContext, useState, type ReactNode } from 'react';
 import { CheckCircle2, AlertCircle } from 'lucide-react';
 type T = { id: number; msg: string; tone: 'ok' | 'err' };
@@ -7,6 +8,7 @@ export const useToast = () => useContext(Ctx);
 export function ToastProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<T[]>([]);
   const push = useCallback((msg: string, tone: 'ok' | 'err' = 'ok') => {
+    if (tone === 'err') mochiReact('oops');
     const id = Date.now() + Math.random(); setItems((s) => [...s, { id, msg, tone }]);
     setTimeout(() => setItems((s) => s.filter((x) => x.id !== id)), tone === 'err' ? 7000 : 3500);
   }, []);

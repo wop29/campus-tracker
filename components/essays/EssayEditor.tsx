@@ -1,4 +1,5 @@
 'use client';
+import { mochiReact } from '@/lib/mochi-bus';
 import { askConfirm } from '@/components/confirm';
 import { ReuseDraftPanel } from './ReuseDraftPanel';
 import { useEffect, useMemo, useState } from 'react';
@@ -54,7 +55,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
       const nextStatus = statusAfterSave(essay.status, text);
       const row = await must(supabaseBrowser().from('essays').update({ draft: text, change_notes: notes.trim() || null, ...(nextStatus ? { status: nextStatus } : {}) }).eq('id', essay.id).select('id').maybeSingle());
       if (!row) throw new Error('The essay could not be updated. It may have been deleted.');
-      setNotes(''); toast(nextStatus ? `Draft saved. Nice start, this essay is now "${ESSAY_STATUS_LABEL[nextStatus]}".` : 'Draft saved as a new version'); await reloadAll();
+      setNotes(''); mochiReact('saved'); toast(nextStatus ? `Draft saved. Nice start, this essay is now "${ESSAY_STATUS_LABEL[nextStatus]}".` : 'Draft saved as a new version'); await reloadAll();
     } catch (e) { toast(errMsg(e), 'err'); } finally { setSaving(false); }
   }
   async function setStatus(s: EssayStatus) {

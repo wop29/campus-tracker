@@ -1,7 +1,7 @@
 'use client';
 import { useState, type ReactNode } from 'react';
 import type { z } from 'zod';
-import { Plus } from 'lucide-react';
+import { Award, BookOpen, Briefcase, Building2, CalendarClock, Compass, Flag, Globe2, GraduationCap, Heart, Lightbulb, Plus, Sparkles, Target, TrendingUp, Users, type LucideIcon } from 'lucide-react';
 import { Badge, Button, Card, ConfirmButton, EmptyState, Field, Input, Modal, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -151,6 +151,23 @@ export function RecordCrud<T extends { id: string }>(p: {
 }
 
 /** One-row-per-user form (personal details, career goals, narrative) with a per-field verification toggle. */
+const TILES = ['bg-fun-orange/15 text-fun-orange-dark', 'bg-lavender text-fun-purple-dark', 'bg-fun-yellow/25 text-fun-orange-dark', 'bg-fun-green/15 text-fun-green-dark', 'bg-fun-blue/15 text-fun-blue-dark'];
+const SECTION_ICON: Partial<Record<SectionKey, LucideIcon>> = { goals: Target, narrative: BookOpen, personal: Users, education: GraduationCap, work: Briefcase, leadership: Users, achievements: Award, tests: TrendingUp };
+const FIELD_ICONS: [RegExp, LucideIcon][] = [[/why_mba|why/, Lightbulb], [/now|time/, CalendarClock], [/short/, Flag], [/long/, Compass], [/transition/, TrendingUp], [/compan|employer/, Building2], [/geograph/, Globe2], [/passion|value|why_you/, Heart]];
+const fieldIcon = (name: string): LucideIcon => FIELD_ICONS.find(([re]) => re.test(name))?.[1] ?? Sparkles;
+/** Example text inside empty boxes, so a blank box never feels like a test. */
+const EXAMPLE: Record<string, string> = {
+  why_mba: 'e.g. What do you hope to gain from this degree, and why now in your career?',
+  why_now: 'e.g. Why is this the right moment for you?',
+  short_term_goal: 'e.g. What do you want to do in the 1 to 3 years after you graduate?',
+  long_term_goal: 'e.g. Where do you hope to be in 10 years, and what impact do you want to have?',
+  career_transition: 'e.g. How does your experience so far lead to your goal?',
+  target_industry: 'e.g. Fintech, consulting',
+  target_function: 'e.g. Strategy, product',
+  target_geography: 'e.g. Southeast Asia, United States',
+  target_companies: 'e.g. One per line',
+};
+
 export function SingleForm(p: {
   section: SectionKey; fields: FDef[]; initial: Vals; schema: z.ZodType; ver: Verification; save: (payload: Record<string, unknown>) => Promise<void>; title: string; intro?: ReactNode;
 }) {
@@ -163,18 +180,43 @@ export function SingleForm(p: {
     setSaving(true);
     try { await p.save(payload); toast('Saved'); notifyXpChanged(); } catch (er) { toast((er as Error).message, 'err'); } finally { setSaving(false); }
   }
+  // Long answers read as rows: an icon, the question, then a roomy box with an example in it. Short ones sit two a row.
+  const long = (f: FDef) => f.type === 'textarea' || f.type === 'list';
+  const SecIcon = SECTION_ICON[p.section] ?? Target;
   return (
-    <form onSubmit={(e) => { e.preventDefault(); void submit(); }} className="space-y-4" noValidate>
-      <div><h2 className="font-semibold">{p.title}</h2>{p.intro}</div>
-      <div className="grid gap-4 sm:grid-cols-2">
-        {p.fields.map((f) => (
-          <div key={f.name} className={f.wide || f.type === 'textarea' || f.type === 'list' ? 'space-y-1 sm:col-span-2' : 'space-y-1'}>
-            <Control f={{ ...f, wide: false }} vals={vals} set={set} err={errors[f.name]} />
-            <VerifyToggle k={verifyKey(p.section, f.name)} ver={p.ver} />
-          </div>
-        ))}
+    <form onSubmit={(e) => { e.preventDefault(); void submit(); }} className="space-y-5 rounded-3xl border-2 bg-surface p-4 shadow-[0_3px_0_var(--color-border)] sm:p-6" noValidate>
+      <div className="flex items-center gap-3">
+        <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-lavender text-fun-purple-dark" aria-hidden><SecIcon size={22} /></span>
+        <div><h2 className="font-display text-2xl font-bold text-heading">{p.title}</h2>{p.intro}</div>
       </div>
-      <div className="flex items-center gap-3"><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save'}</Button><Badge>Fields marked "needs verification" keep the section from showing as complete.</Badge></div>
+      <div className="space-y-5">
+        {p.fields.filter(long).map((f, i) => {
+          const Icon = fieldIcon(f.name); const id = `f-${f.name}`;
+          return (
+            <div key={f.name} className="grid gap-2 sm:grid-cols-[2.75rem_10rem_minmax(0,1fr)] sm:gap-4">
+              <span className={cn('hidden h-11 w-11 items-center justify-center rounded-2xl sm:flex', TILES[i % TILES.length])} aria-hidden><Icon size={20} /></span>
+              <label htmlFor={id} className="pt-2 text-base font-extrabold text-ink">{f.label}{f.required ? ' *' : ''}</label>
+              <div className="space-y-1">
+                <Textarea id={id} value={vals[f.name] ?? ''} onChange={(e) => set(f.name, e.target.value)} aria-invalid={!!errors[f.name]} placeholder={f.placeholder ?? EXAMPLE[f.name]} className="min-h-[96px] rounded-2xl" />
+                {f.hint && !errors[f.name] && <p className="text-xs text-secondary">{f.hint}</p>}
+                {errors[f.name] && <p className="text-xs font-medium text-danger" role="alert">{errors[f.name]}</p>}
+                <VerifyToggle k={verifyKey(p.section, f.name)} ver={p.ver} />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      {p.fields.some((f) => !long(f)) && (
+        <div className="grid gap-4 sm:grid-cols-2">
+          {p.fields.filter((f) => !long(f)).map((f) => (
+            <div key={f.name} className="space-y-1">
+              <Control f={{ ...f, wide: false, placeholder: f.placeholder ?? EXAMPLE[f.name] }} vals={vals} set={set} err={errors[f.name]} />
+              <VerifyToggle k={verifyKey(p.section, f.name)} ver={p.ver} />
+            </div>
+          ))}
+        </div>
+      )}
+      <div className="flex flex-wrap items-center gap-3"><Button type="submit" disabled={saving} className="min-h-11">{saving ? 'Saving...' : 'Save'}</Button><p className="text-xs text-secondary">Tick &quot;Double-check later&quot; on anything you want to come back to.</p></div>
     </form>
   );
 }

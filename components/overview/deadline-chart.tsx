@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { Landmark } from 'lucide-react';
 import { EmptyState } from '@/components/ui';
 import { cn } from '@/lib/utils';
 import type { DeadlineRowView } from '@/lib/overview-logic';
@@ -60,23 +61,32 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
       </ul>
       <div className="rounded-2xl border-2 border-b-4 bg-surface px-4 pb-2 pt-3">
         {/* Month labels line up with the track column below. */}
-        <div className="hidden grid-cols-[13rem_minmax(0,1fr)] gap-4 sm:grid" aria-hidden>
+        <div className="hidden grid-cols-[12rem_7rem_minmax(0,1fr)] gap-4 sm:grid" aria-hidden>
           <span className="text-xs font-extrabold text-secondary">Application</span>
+          <span className="text-xs font-extrabold text-secondary">Progress</span>
           <div className="relative h-5 text-xs font-extrabold text-secondary">
             <span className="absolute left-0 text-ink">Today</span>
             {ticks.map((t) => <span key={t.label} className="absolute -translate-x-1/2" style={{ left: `${t.pct}%` }}>{t.label}</span>)}
           </div>
         </div>
         <ol>
-          {items.map(({ r, days, u, pct }) => {
+          {items.map(({ r, days, u, pct }, idx) => {
             const flip = pct > 62;
+            const done = r.total ? Math.round((r.done / r.total) * 100) : 0;
             return (
-              <li key={r.deadline.id} className="grid gap-x-4 border-t border-line/20 py-2 first:border-t-0 sm:grid-cols-[13rem_minmax(0,1fr)] sm:items-center">
-                <div className="min-w-0">
+              <li key={r.deadline.id} className="grid gap-x-4 border-t border-line/20 py-2 first:border-t-0 sm:grid-cols-[12rem_7rem_minmax(0,1fr)] sm:items-center">
+                <div className="flex min-w-0 items-center gap-3">
+                  <span className={cn('hidden h-10 w-10 shrink-0 items-center justify-center rounded-2xl sm:flex', TILE[idx % TILE.length])} aria-hidden><Landmark size={20} /></span>
+                  <div className="min-w-0">
                   <Link href={`/applications?a=${r.app.id}`} className="block truncate font-extrabold text-ink hover:underline">{name(r)}</Link>
                   <p className="truncate text-xs text-secondary">{r.total ? `${r.done} of ${r.total} items done` : 'No checklist yet'}</p>
                   {/* On phones the floating label would run off the edge, so the date sits under the name instead. */}
                   <p className="text-xs sm:hidden"><span className="font-bold text-ink">{fmtDue(r.deadline.due_at, r.deadline.timezone)} · {r.deadline.name}</span> <span className={cn('font-bold', INK[u])}>{daysLeftText(days)}</span></p>
+                  </div>
+                </div>
+                <div className="hidden sm:block" aria-label={`${done}% of items done`}>
+                  <p className="text-sm font-extrabold tabular-nums text-ink">{done}%</p>
+                  <div className="mt-1 h-2 overflow-hidden rounded-full bg-border"><div className="bar-grow h-full rounded-full bg-fun-green" style={{ width: `${done}%` }} /></div>
                 </div>
                 <div className="relative h-8 sm:h-14" role="img" aria-label={`${name(r)}, ${r.deadline.name}, ${fmtDue(r.deadline.due_at, r.deadline.timezone)}, ${daysLeftText(days)}`}>
                   {ticks.map((t) => <span key={t.label} className="absolute inset-y-0 w-px bg-line/20" style={{ left: `${t.pct}%` }} aria-hidden />)}
@@ -99,6 +109,8 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
     </div>
   );
 }
+
+const TILE = ['bg-fun-purple/20 text-fun-purple-dark', 'bg-fun-orange/20 text-fun-orange-dark', 'bg-fun-blue/20 text-fun-blue-dark', 'bg-fun-green/20 text-fun-green-dark', 'bg-fun-pink/20 text-fun-pink-dark'];
 
 function Undated({ list }: { list: UndatedApp[] }) {
   if (!list.length) return null;

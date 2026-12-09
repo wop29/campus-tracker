@@ -1,6 +1,7 @@
 'use client';
 import { PokeMochi } from '@/components/mochi';
 import { progressLine, tickCheer } from '@/lib/pep';
+import { mochiReact } from '@/lib/mochi-bus';
 import { visaFor } from '@/lib/visa';
 import { RecommendersPanel } from './recommenders-panel';
 import { documentsFor, startBy } from '@/lib/doc-readiness';
@@ -233,6 +234,8 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
         if (others.length) await must(sb.from('application_requirements').update({ status: 'complete' }).in('id', others).select('id'));
       }
     }, done ? (others.length ? undefined : tickCheer(p.done.length + 1)) : undefined);
+    // Mochi hops on a tick, and does a bigger dance when the last required item is done.
+    if (ok && done) mochiReact(p.todo.length <= 1 ? 'proud' : 'cheer', p.todo.length <= 1 ? 'Every required item is ready. Time to submit on the school site!' : undefined);
     if (ok && done && others.length) setShared({ name: r.name, ids: others });
     if (ok && !done) setShared(null);
     if (ok) reload();
@@ -245,7 +248,7 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
       await must(sb.from('admissions_decisions').upsert({ application_id: v.row.id, decision: 'awaiting' }, { onConflict: 'application_id', ignoreDuplicates: true }));
     }, 'Submitted! That took real work. Go celebrate a little.');
     setConfirm(false);
-    if (ok) { onSubmitted(); reload(); }
+    if (ok) { mochiReact('proud', 'Your passport just got a new stamp. So proud of you.'); onSubmitted(); reload(); }
   }
   const byId = new Map((v.row.application_requirements ?? []).map((r) => [r.id, r]));
   // while frozen: the old order, with fresh data; rows added since then go at the end

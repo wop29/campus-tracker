@@ -1,7 +1,9 @@
 'use client';
 import { Suspense, useCallback, useRef, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { ErrorBox, Loading, PageHeader } from '@/components/ui';
+import { ErrorBox, Loading } from '@/components/ui';
+import { PageHero } from '@/components/page-hero';
+import { Award, BarChart3, BookOpen, Briefcase, ClipboardCheck, GraduationCap, Layers, Plus, RefreshCw, Target, User, Users, type LucideIcon } from 'lucide-react';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { must } from '@/lib/hooks';
 import { cn } from '@/lib/utils';
@@ -22,6 +24,12 @@ function tabsFor(track: 'grad' | 'undergrad', program?: 'mba' | 'masters' | 'phd
   if (track === 'undergrad') return { main: [...(['goals', 'education', 'tests', 'leadership', 'personal'] as SectionKey[]).map(sec)], extra: [...(['achievements', 'narrative', 'work'] as SectionKey[]).map(sec), ...tail] };
   return { main: [...(['goals', 'work', 'education', 'tests', 'personal'] as SectionKey[]).map(sec)], extra: [...(['leadership', 'achievements', 'narrative'] as SectionKey[]).map(sec), ...tail] };
 }
+const TAB_ICON: Record<SectionKey, LucideIcon> = { goals: Target, work: Briefcase, education: GraduationCap, tests: BarChart3, personal: User, leadership: Users, achievements: Award, narrative: BookOpen };
+const WHY: { icon: LucideIcon; title: string; text: string }[] = [
+  { icon: RefreshCw, title: 'Write once, reuse everywhere.', text: 'Your answers sit next to every essay you open, ready to copy.' },
+  { icon: BarChart3, title: 'See where you stand.', text: 'Add your GMAT or GRE and Find universities compares it with each class.' },
+  { icon: Layers, title: 'Be ready for the forms.', text: 'Key dates, titles and scores in one place, no digging through old files.' },
+];
 const TAB_KEYS: Tab[] = ['personal', 'education', 'tests', 'work', 'leadership', 'achievements', 'goals', 'narrative'];
 
 function ProfileInner() {
@@ -48,22 +56,35 @@ function ProfileInner() {
   const props = { data, ver, reload: reloadAll };
   return (
     <div>
-      <PageHeader title="Your story" subtitle="Optional. Fill in what you like, skip the rest." />
-      <section aria-label="What this is for" className="mb-4 rounded-2xl border-2 bg-surface p-4 text-sm">
-        <p className="font-extrabold">Why fill this in?</p>
-        <ul className="mt-1 list-disc space-y-1 pl-5 text-secondary">
-          <li><b className="text-ink">Type it once, reuse it everywhere.</b> Every school asks for the same things: your goals, your jobs, your education, your scores. Write them here and they sit next to every essay you open, ready to copy.</li>
-          <li><b className="text-ink">See where you stand.</b> Add your GMAT or GRE score and Find universities shows how it compares with each school&apos;s class.</li>
-          <li><b className="text-ink">Ready for the forms.</b> Application forms ask for dates, titles and scores. Having them in one place saves digging through old files.</li>
-        </ul>
-        <p className="mt-2 text-xs text-secondary">Start with the first tab and your test scores. The optional extras are there if you want them.</p>
+      <PageHero title="Your story" subtitle="The answers schools ask for again and again, in one place. Optional: fill in what you like." pose="reading" />
+      <section aria-labelledby="why-h" className="mb-5 grid gap-4 rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5 lg:grid-cols-[auto_repeat(3,minmax(0,1fr))] lg:items-center">
+        <div className="flex items-center gap-3 lg:border-r-2 lg:border-fun-purple/15 lg:pr-5">
+          <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-surface text-fun-purple-dark shadow-sm" aria-hidden><ClipboardCheck size={30} /></span>
+          <h2 id="why-h" className="font-display text-2xl font-bold text-heading">Why fill this in?</h2>
+        </div>
+        {WHY.map((w) => (
+          <div key={w.title} className="flex items-start gap-3 lg:border-r-2 lg:border-fun-purple/15 lg:pr-4 lg:last:border-r-0">
+            <w.icon size={26} className="mt-0.5 shrink-0 text-fun-purple-dark" aria-hidden />
+            <p className="text-sm text-ink"><b className="block text-base text-heading">{w.title}</b>{w.text}</p>
+          </div>
+        ))}
       </section>
-      <div className="mb-2 flex flex-wrap gap-1 border-b" role="tablist">
-        {main.map((t) => <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)} className={cn('-mb-px border-b-2 px-3 py-2 text-sm', tab === t.key ? 'border-accent font-medium text-primary' : 'border-transparent text-secondary hover:text-primary')}>{t.label}</button>)}
+      <div className="mb-3 flex gap-1 overflow-x-auto border-b-2 border-border" role="tablist" aria-label="Sections">
+        {main.map((t) => { const Icon = TAB_ICON[t.key]; return (
+          <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)}
+            className={cn('-mb-0.5 inline-flex min-h-12 shrink-0 items-center gap-2 rounded-t-2xl border-b-[3px] px-4 text-base transition', tab === t.key ? 'border-fun-purple-dark bg-lavender font-extrabold text-heading' : 'border-transparent text-ink hover:bg-surface')}>
+            <Icon size={18} aria-hidden />{t.label}
+          </button>
+        ); })}
       </div>
-      <div className="mb-5 flex flex-wrap items-center gap-1 text-xs" role="tablist" aria-label="Optional extras">
-        <span className="mr-1 text-secondary">Optional extras:</span>
-        {extra.map((t) => <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)} className={cn('rounded-full border px-2.5 py-1', tab === t.key ? 'border-accent font-medium text-primary' : 'text-secondary hover:text-primary')}>{t.label}</button>)}
+      <div className="mb-5 flex flex-wrap items-center gap-2" role="tablist" aria-label="Optional extras">
+        <span className="mr-1 text-sm text-secondary">Optional extras:</span>
+        {extra.map((t) => (
+          <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)}
+            className={cn('inline-flex min-h-10 items-center gap-1.5 rounded-full border-2 px-3 text-sm font-bold transition', tab === t.key ? 'border-fun-green-dark bg-fun-green/25 text-ink' : 'border-fun-green/40 bg-fun-green/10 text-ink hover:bg-fun-green/20')}>
+            <Plus size={14} aria-hidden />{t.label}
+          </button>
+        ))}
       </div>
       <div role="tabpanel">
         {tab === 'personal' && <PersonalTab {...props} />}

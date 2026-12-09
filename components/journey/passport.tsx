@@ -44,12 +44,12 @@ export function PassportView({ stamps, loading }: { stamps: PassportStamp[]; loa
   const left = pages[spread * 2] ?? [], right = pages[spread * 2 + 1] ?? [];
 
   return (
-    <section aria-labelledby="passport-h" className="relative mb-6 overflow-hidden rounded-3xl border bg-surface p-4 sm:p-5">
+    <section aria-labelledby="passport-h" className="relative mb-6 overflow-hidden rounded-3xl border-2 bg-surface p-4 shadow-[0_3px_0_var(--color-border)] sm:p-5">
       {/* eslint-disable-next-line @next/next/no-img-element -- decorative painted art */}
       <img src="/art/journey/plane.webp" alt="" aria-hidden className="plane-glide pointer-events-none absolute right-4 top-2 hidden w-40 sm:block" />
       <div className="mb-3 flex flex-wrap items-end justify-between gap-2 pr-0 sm:pr-44">
         <div>
-          <h2 id="passport-h" className="text-xl font-extrabold">Your passport</h2>
+          <h2 id="passport-h" className="font-display text-3xl font-bold text-heading">Your passport</h2>
           <p className="text-sm text-secondary">
             {loading ? 'Opening your passport...' : stamps.length === 0 ? 'Start an application and its stamp appears here.' : `${stamps.length} ${stamps.length === 1 ? 'school' : 'schools'} · ${sent} stamped. A stamp is inked when you confirm you submitted.`}
           </p>

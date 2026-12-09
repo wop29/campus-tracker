@@ -47,3 +47,11 @@ test('schools due the same day are named together', () => {
   const r = (school: string, left: number) => ({ appId: school, school, round: 'Round 2', dueAt: '2027-01-05', daysLeft: 28, deadlineName: null, done: 0, total: 1, left, next: [] });
   assert.equal(nextDeadlineLine([r('CBS', 7), r('HBS', 9)]), 'Your next deadlines are CBS and HBS, both in 28 days. 16 required items are still open across them.');
 });
+test('banner counts and Mochi tip come from the real list', async () => {
+  const { overallCounts, mochiTip } = await import('../lib/school-next.ts');
+  const rows = schoolNextSteps(data, now);
+  assert.deepEqual(overallCounts(rows), { schools: 2, done: 2, total: 4, nextDays: 12 });
+  assert.match(mochiTip(rows), /HBS/);
+  assert.match(mochiTip([]), /Save a few schools/);
+  assert.equal(rows[1].next[0].dueAt, '2027-01-05T17:00:00Z');
+});

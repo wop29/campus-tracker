@@ -8,9 +8,9 @@ import type { OverviewData } from './overview-data.ts';
 const CLOSED = ['withdrawn', 'rejected', 'admitted'];
 const DAY = 86_400_000;
 
-export type NextItem = { id: string; name: string; optional: boolean };
+export type NextItem = { id: string; name: string; optional: boolean; category: string; dueAt: string | null; inProgress: boolean };
 export type SchoolNext = {
-  appId: string; school: string; round: string | null;
+  appId: string; school: string; fullName: string; round: string | null;
   dueAt: string | null; daysLeft: number | null; deadlineName: string | null;
   done: number; total: number; left: number;
   next: NextItem[];
@@ -43,10 +43,11 @@ export function schoolNextSteps(d: Pick<OverviewData, 'applications' | 'schools'
     const open = reqs.filter((r) => !reqDone(r))
       .sort((x, y) => Number(y.mandatory) - Number(x.mandatory) || (x.sort_order ?? 0) - (y.sort_order ?? 0) || x.name.localeCompare(y.name));
     out.push({
-      appId: a.id, school: s?.short_name || s?.name || a.program, round: a.round,
+      appId: a.id, school: s?.short_name || s?.name || a.program, fullName: s?.name || s?.short_name || a.program, round: a.round,
       dueAt: dl?.due_at ?? null, daysLeft: dl ? daysLeft(dl.due_at, now) : null, deadlineName: dl?.name ?? null,
       done: required.filter(reqDone).length, total: required.length, left: open.filter((r) => r.mandatory).length,
-      next: open.slice(0, perSchool).map((r) => ({ id: r.id, name: r.name, optional: !r.mandatory })),
+      // Each item is due by its own date when it has one, otherwise by the application deadline.
+      next: open.slice(0, perSchool).map((r) => ({ id: r.id, name: r.name, optional: !r.mandatory, category: r.category, dueAt: r.due_date ?? dl?.due_at ?? null, inProgress: r.status === 'in_progress' })),
     });
   }
   return out.sort((x, y) => (x.dueAt ? 0 : 1) - (y.dueAt ? 0 : 1) || (x.dueAt ?? '').localeCompare(y.dueAt ?? '') || x.school.localeCompare(y.school));
@@ -115,4 +116,27 @@ export function adviceForNow(days: number | null): { title: string; points: stri
     'If you submitted, mark it as submitted so your passport gets its stamp.',
     'If you missed it, check whether a later round is still open on the application.',
   ] };
+}
+
+/** The overall counts for the banner: open schools, required items done across them, days to the next deadline. */
+export function overallCounts(rows: SchoolNext[]): { schools: number; done: number; total: number; nextDays: number | null } {
+  const n = rows.find((r) => r.daysLeft !== null && r.daysLeft >= 0);
+  return { schools: rows.length, done: rows.reduce((t, r) => t + r.done, 0), total: rows.reduce((t, r) => t + r.total, 0), nextDays: n?.daysLeft ?? null };
+}
+
+/**
+ * Mochi's tip for the To-do page, from the student's own list: which schools to work on first and why.
+ * Essays get named because they take the longest; otherwise the next item is named.
+ */
+export function mochiTip(rows: SchoolNext[]): string {
+  const open = rows.filter((r) => r.left > 0 && r.daysLeft !== null && r.daysLeft >= 0);
+  if (!rows.length) return 'Save a few schools in Find universities, then start an application. I will build the checklist for you.';
+  if (!open.length) return 'Everything required is ready or submitted. Lovely. Check your recommenders and enjoy a breather.';
+  const first = open[0];
+  const same = open.filter((r) => r.daysLeft === first.daysLeft).slice(0, 2);
+  const names = same.map((r) => r.school).join(' and ');
+  const essays = same.some((r) => r.next.some((i) => /essay/i.test(i.category) || /^essay/i.test(i.name)));
+  if (essays) return `Tackle the essays for ${names} first. ${same.length > 1 ? 'They are' : 'It is'} due soonest and essays take the most time.`;
+  const item = first.next[0];
+  return item ? `Start with "${item.name}" for ${first.school}. Small steps on the nearest deadline keep everything calm.` : `Keep going on ${names}: it is due ${whenLabel(first.daysLeft!)}.`;
 }
