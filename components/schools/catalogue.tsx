@@ -8,7 +8,7 @@ import { PageHero } from '@/components/page-hero';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { loadSettings } from '@/components/onboarding/data';
 import { UNDERGRAD_COMING_SOON, parseOnboarding, type Onboarding } from '@/lib/onboarding';
-import { DEGREE_LABEL, PROGRAM_COLS } from '@/lib/programs';
+import { PROGRAM_COLS } from '@/lib/programs';
 import { COST_CURRENCIES, convert, costLine, costOf, formatMoney } from '@/lib/cost';
 import { parseSettings } from '@/lib/settings';
 import { fitFor, myGmat, type MyGmat } from '@/lib/fit';
@@ -18,6 +18,7 @@ import {
   type CatalogueProgram, type MoreFilters, type SortBy, type ExistingSchool, type FieldKey, type Level, type University,
 } from '@/lib/catalogue';
 import { cn } from '@/lib/utils';
+import { DUAL_LABEL, PROGRAM_TYPE_HINT, PROGRAM_TYPE_LABEL, PROGRAM_TYPE_ORDER, programKindLabel, type DualWith, type ProgramType } from '@/lib/program-type';
 import { FilterSelect } from '@/components/filter-select';
 import { useToast } from '@/components/toast';
 import { must } from '@/lib/hooks';
@@ -27,6 +28,11 @@ import { CatalogueAddModal } from './catalogue-add';
 import { SchoolFormModal } from './school-form';
 
 const PAGE = 24;
+const MBA_TYPES = PROGRAM_TYPE_ORDER.filter((t) => t.startsWith('mba-'));
+const MASTERS_TYPES = PROGRAM_TYPE_ORDER.filter((t) => t.startsWith('ms-') || t === 'pro' || t === 'research');
+const typeGroup = (t: ProgramType) => (t.startsWith('mba-') ? 'MBA' : MASTERS_TYPES.includes(t) ? "Master's" : 'Other');
+/** Program types picked from onboarding: every MBA type for an MBA applicant, every master's type for a master's one. */
+const typesFromProgram = (p: string | null | undefined): ProgramType[] => (p === 'mba' ? MBA_TYPES : p === 'masters' ? MASTERS_TYPES : []);
 type Mine = ExistingSchool & { tier?: string | null };
 type Loaded = { me: MyGmat | null; unis: University[]; ob: Onboarding; fields: FieldKey[]; mine: Mine[]; started: Set<string> };
 
@@ -47,6 +53,7 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
   const setSavedOnly = (on: boolean) => { setSavedOnlyRaw(on); router.replace(on ? '/schools?view=saved' : '/schools?view=find', { scroll: false }); };
   const [st, setSt] = useState<Loaded | null>(null); const [error, setError] = useState<string | null>(null);
   const [track, setTrack] = useState<Level>('grad'); const [countries, setCountries] = useState<string[]>([]); const [fields, setFields] = useState<FieldKey[]>([]);
+  const [types, setTypes] = useState<ProgramType[]>([]); const [dualWith, setDualWith] = useState<DualWith[]>([]);
   const [q, setQ] = useState(''); const [limit, setLimit] = useState(PAGE); const [sel, setSel] = useState<Set<string>>(new Set());
   const [sortBy, setSortBy] = useState<SortBy>('name');
   const [more, setMore] = useState<MoreFilters>({});
@@ -71,7 +78,7 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
         started: new Set(((apps.data ?? []) as { program_requirement_id: string }[]).map((a) => a.program_requirement_id)),
       };
       setSt(loaded); setError(null);
-      if (first) { const bc = (settings as Record<string, unknown> | null)?.base_currency; if (typeof bc === 'string') setHome(parseSettings({ base_currency: bc }).baseCurrency); setTrack(ob.track); setCountries(countriesFromDestinations(ob.destinations)); setFields(loaded.fields); }
+      if (first) { const bc = (settings as Record<string, unknown> | null)?.base_currency; if (typeof bc === 'string') setHome(parseSettings({ base_currency: bc }).baseCurrency); setTrack(ob.track); setCountries(countriesFromDestinations(ob.destinations)); setFields(loaded.fields); setTypes(typesFromProgram(ob.program)); }
     } catch (e) { setError(e instanceof Error ? e.message : String(e)); }
   }, []);
   useEffect(() => { void load(true); }, [load]);
@@ -79,12 +86,12 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
   const filtered = useMemo(() => {
     if (!st) return [];
     const band = { high: [700, null], mid: [650, 699], low: [null, 649] }[gmatBand as 'high'] ?? [null, null];
-    const f = applyMoreFilters(filterCatalogue(st.unis, { track, countries, fields, q, preferred: st.ob.program }),
-      { ...more, minGmat: band[0], maxGmat: band[1], maxTuitionUsd: tuitionMax ? Number(tuitionMax) : null }, new Date());
+    const f = applyMoreFilters(filterCatalogue(st.unis, { track, countries, fields: track === 'grad' ? [] : fields, q, preferred: st.ob.program }),
+      { ...more, types: track === 'grad' ? types : [], dualWith: track === 'grad' && types.includes('mba-dual') ? dualWith : [], minGmat: band[0], maxGmat: band[1], maxTuitionUsd: tuitionMax ? Number(tuitionMax) : null }, new Date());
     const live = new Set(st.mine.filter((m) => !m.deleted_at && m.in_portfolio).map((m) => schoolKey(m.name)));
     const g = savedOnly ? f.filter((u) => live.has(schoolKey(u.name))) : f;
     return sortBy === 'name' && track === 'undergrad' ? g : sortUniversities(g, sortBy, new Date());
-  }, [st, track, countries, fields, q, sortBy, more, gmatBand, tuitionMax, savedOnly]);
+  }, [st, track, countries, fields, types, dualWith, q, sortBy, more, gmatBand, tuitionMax, savedOnly]);
   const countryOptions = useMemo(() => (st ? catalogueCountries(st.unis.filter((u) => u.programs.some((p) => p.level === track)), countriesFromDestinations(st.ob.destinations)) : []), [st, track]);
   const onList = useMemo(() => new Map((st?.mine ?? []).filter((s) => !s.deleted_at && s.in_portfolio).map((s) => [schoolKey(s.name), s.id])), [st]);
   const byId = useMemo(() => new Map((st?.unis ?? []).flatMap((u) => u.programs.map((p) => [p.program.id, p] as const))), [st]);
@@ -120,11 +127,11 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
     catch (e) { toast((e as Error).message, 'err'); }
   }
 
-  useEffect(() => { setLimit(PAGE); }, [track, countries, fields, q, sortBy, more, gmatBand, tuitionMax, savedOnly]);
+  useEffect(() => { setLimit(PAGE); }, [track, countries, fields, types, dualWith, q, sortBy, more, gmatBand, tuitionMax, savedOnly]);
   const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   const flip = (ids: string[], on: boolean) => setSel((s) => { const n = new Set(s); ids.forEach((id) => (on ? n.add(id) : n.delete(id))); return n; });
-  const filtersOn = countries.length > 0 || fields.length > 0 || q.trim() !== '' || !!gmatBand || !!tuitionMax || Object.values(more).some(Boolean);
-  const clearAll = () => { setCountries([]); setFields([]); setQ(''); setMore({}); setGmatBand(''); setTuitionMax(''); };
+  const filtersOn = countries.length > 0 || (track === 'grad' ? types.length > 0 : fields.length > 0) || q.trim() !== '' || !!gmatBand || !!tuitionMax || Object.values(more).some(Boolean);
+  const clearAll = () => { setCountries([]); setFields([]); setTypes([]); setDualWith([]); setQ(''); setMore({}); setGmatBand(''); setTuitionMax(''); };
   // The Toggle chips are still used inside More filters.
   void toggle;
 
@@ -136,6 +143,18 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
   const shown = filtered.slice(0, limit);
   const countryOpts = countryOptions.map((c) => ({ value: c, label: c }));
   const fieldOpts = FIELDS.map((f) => ({ value: f.key, label: f.label }));
+  // Only types that have at least one program, MBA first, then master's.
+  const present = new Set(st.unis.flatMap((u) => u.programs.filter((p) => p.level === 'grad').flatMap((p) => p.kind.types)));
+  const typeOpts = PROGRAM_TYPE_ORDER.filter((t) => present.has(t)).map((t) => ({ value: t, label: PROGRAM_TYPE_LABEL[t], group: typeGroup(t), hint: PROGRAM_TYPE_HINT[t] }));
+  const presentDual = new Set(st.unis.flatMap((u) => u.programs.map((p) => p.kind.dualWith).filter(Boolean)));
+  const summarizeTypes = (v: string[]) => {
+    const has = (list: ProgramType[]) => list.filter((t) => present.has(t)).every((t) => v.includes(t));
+    const mba = has(MBA_TYPES), ms = has(MASTERS_TYPES);
+    if (mba && ms) return "Any MBA or master's";
+    if (mba && v.length === MBA_TYPES.filter((t) => present.has(t)).length) return 'Any MBA';
+    if (ms && v.length === MASTERS_TYPES.filter((t) => present.has(t)).length) return "Any master's";
+    return null;
+  };
   const moreOn = !!more.lpdpOnly || !!more.openOnly || !!more.withData;
   return (
     <div className="pb-24">
@@ -147,7 +166,9 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
         </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1fr_auto] lg:items-end">
           <FilterSelect multi label="Country" anyLabel="All countries" options={countryOpts} value={countries} onChange={setCountries} />
-          <FilterSelect multi label="Field of study" anyLabel="All fields" options={fieldOpts} value={fields} onChange={(v) => setFields(v as FieldKey[])} />
+          {track === 'grad'
+            ? <FilterSelect multi label="Program type" anyLabel="All programs" options={typeOpts} value={types} summarize={summarizeTypes} onChange={(v) => setTypes(v as ProgramType[])} />
+            : <FilterSelect multi label="Field of study" anyLabel="All fields" options={fieldOpts} value={fields} onChange={(v) => setFields(v as FieldKey[])} />}
           {track === 'grad'
             ? <FilterSelect label="GMAT (class median)" value={gmatBand} onChange={setGmatBand} options={[{ value: 'high', label: '700 and above' }, { value: 'mid', label: '650 to 699' }, { value: 'low', label: 'Below 650' }]} />
             : <span className="hidden lg:block" />}
@@ -157,6 +178,15 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
             <SlidersHorizontal size={16} aria-hidden />More filters{moreOn ? ' (on)' : ''}
           </button>
         </div>
+        {track === 'grad' && types.includes('mba-dual') && (
+          <div role="group" aria-label="Dual degree paired with" className="flex flex-wrap items-center gap-2">
+            <span className="text-xs font-extrabold text-secondary">MBA dual degree with:</span>
+            {(Object.keys(DUAL_LABEL) as DualWith[]).filter((k) => presentDual.has(k)).map((k) => (
+              <Toggle key={k} on={dualWith.includes(k)} onClick={() => setDualWith((d) => toggle(d, k))}>{DUAL_LABEL[k]}</Toggle>
+            ))}
+            {dualWith.length > 0 && <button type="button" onClick={() => setDualWith([])} className="min-h-11 px-2 text-xs font-extrabold text-accent hover:underline">Any pairing</button>}
+          </div>
+        )}
         {showMore && (
           <div className="pop-in flex flex-wrap items-center gap-2 rounded-2xl bg-bg/70 p-3">
             <Toggle on={!!more.lpdpOnly} onClick={() => setMore((m) => ({ ...m, lpdpOnly: !m.lpdpOnly }))}>LPDP partner schools</Toggle>
@@ -320,7 +350,10 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
           <input type="checkbox" checked={picked} onChange={(e) => onPick(e.target.checked)} className="mt-0.5 size-5 shrink-0 accent-[var(--color-accent)]" aria-label={`Pick ${p.program.program_name} to start an application`} />
           <span className="min-w-0">
             <span className="block text-base font-extrabold text-ink">{p.program.program_name}</span>
-            <span className="block text-xs text-secondary">{[p.level === 'undergrad' ? 'Undergraduate' : DEGREE_LABEL[p.program.degree_type], p.program.duration, tidyIntake(p.program.intake)].filter(Boolean).join(' · ')}{started && ' · Application started'}</span>
+            {p.level === 'grad' && (() => { const k = programKindLabel(p.kind); return (
+              <span className="my-1 flex flex-wrap gap-1"><span className="rounded-full bg-lavender px-2.5 py-0.5 text-xs font-extrabold text-heading">{k.main}</span>{k.extras.map((x) => <Pill key={x} tone="neutral">{x}</Pill>)}</span>
+            ); })()}
+            <span className="block text-xs text-secondary">{[p.level === 'undergrad' ? 'Undergraduate' : null, p.program.duration, tidyIntake(p.program.intake)].filter(Boolean).join(' · ')}{started && ' · Application started'}</span>
           </span>
         </label>
         {cols.map((c) => (

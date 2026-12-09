@@ -1,5 +1,6 @@
 // "Find universities": the researched catalogue (public.program_requirements) grouped by university, plus the
 // filters and summary chips the Find view shows. Pure logic only: no React, no Supabase. Tested in tests/catalogue.test.ts.
+import { classifyProgram, hiddenProgram, type DualWith, type ProgramKind, type ProgramType } from './program-type.ts';
 import { programRounds, type RoundDate } from './results.ts';
 import { englishSummary, noStudentVisa, parseProgram, type Program, type ProgramRow } from './programs.ts';
 import { DESTINATION_LABEL, type Destination, type Program as ProgramChoice } from './onboarding.ts';
@@ -74,6 +75,8 @@ export type Money = { amount: number; currency: string; basis: string | null; ye
 export type CatalogueProgram = {
   program: Program; level: Level; school: string; fullName: string | null; country: string | null; city: string | null;
   rounds: RoundDate[]; tuition: Money | null; living: Money | null; lpdpOnList: boolean; noVisa: boolean; fields: FieldKey[]; ranking: number | null;
+  /** Program type ("MBA, part-time", "Master's in finance"), read from the name. */
+  kind: ProgramKind;
 };
 export type University = { name: string; fullName: string | null; country: string | null; city: string | null; ranking: number | null; programs: CatalogueProgram[] };
 
@@ -113,7 +116,7 @@ export function toCatalogueProgram(row: ProgramRow): CatalogueProgram | null {
     program, level, school: program.school, fullName: text(d.full_name),
     country: text(d.country, 80) ?? place?.country ?? null, city: text(d.city, 80) ?? place?.city ?? null,
     rounds: programRounds(row.decision_dates, d.deadlines), tuition: moneyOf(d.cost, 'tuition'), living: moneyOf(d.cost, 'living'), lpdpOnList: isObj(d.lpdp) && d.lpdp.on_list === true, noVisa: noStudentVisa(program.notes),
-    fields: fieldsFor(program.program_name), ranking: ranking != null && ranking > 0 ? ranking : null,
+    fields: fieldsFor(program.program_name), kind: classifyProgram(program.program_name, program.degree_type), ranking: ranking != null && ranking > 0 ? ranking : null,
   };
 }
 
@@ -123,7 +126,7 @@ export function buildCatalogue(rows: unknown): University[] {
   const by = new Map<string, University>();
   for (const r of rows) {
     const cp = toCatalogueProgram(r as ProgramRow);
-    if (!cp) continue;
+    if (!cp || hiddenProgram(cp.school, cp.program.program_name)) continue;
     let u = by.get(cp.school);
     if (!u) { u = { name: cp.school, fullName: null, country: null, city: null, ranking: null, programs: [] }; by.set(cp.school, u); }
     u.fullName ??= cp.fullName; u.country ??= cp.country; u.city ??= cp.city; u.ranking ??= cp.ranking;
@@ -229,10 +232,13 @@ export function statsLine(st: ProgramStats): string {
   ].filter(Boolean).join(' · ');
 }
 
-export type MoreFilters = { minGmat?: number | null; maxGmat?: number | null; maxTuitionUsd?: number | null; lpdpOnly?: boolean; openOnly?: boolean; withData?: boolean };
+export type MoreFilters = { types?: ProgramType[]; dualWith?: DualWith[]; minGmat?: number | null; maxGmat?: number | null; maxTuitionUsd?: number | null; lpdpOnly?: boolean; openOnly?: boolean; withData?: boolean };
 /** Extra filters on top of the country, field and search ones. Universities with no program left are dropped. */
 export function applyMoreFilters(unis: University[], f: MoreFilters, today: Date): University[] {
   const keep = (p: CatalogueProgram) => {
+    // Program type applies to graduate programs; undergraduate entries keep the field filter.
+    if (p.level === 'grad' && f.types?.length && !p.kind.types.some((t) => f.types!.includes(t))) return false;
+    if (p.level === 'grad' && f.dualWith?.length && p.kind.types[0] === 'mba-dual' && !(p.kind.dualWith && f.dualWith.includes(p.kind.dualWith))) return false;
     const st = programStats(p);
     if (f.minGmat != null && (st.gmat == null || st.gmat < f.minGmat)) return false;
     if (f.maxGmat != null && (st.gmat == null || st.gmat > f.maxGmat)) return false;
