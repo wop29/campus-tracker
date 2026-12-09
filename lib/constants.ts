@@ -35,15 +35,15 @@ export const REQ_STATUS = ['not_started', 'in_progress', 'complete', 'waived'] a
  */
 // The menu follows the order a student works in: home, then choose schools, then apply. Settings sits apart at the bottom.
 export const NAV_GROUPS = [
-  { id: 'home', label: null, step: null, tile: 'bg-fun-green', items: [
+  { id: 'home', label: null, step: null, tile: 'bg-fun-green/20 text-fun-green-dark', items: [
     { href: '/journey', label: 'Journey', icon: 'Map' },
     { href: '/', label: 'To-do and deadlines', icon: 'ListChecks' },
   ] },
-  { id: 'choose', label: 'Choose schools', step: 1, tile: 'bg-fun-blue', items: [
+  { id: 'choose', label: 'Choose schools', step: 1, tile: 'bg-lavender text-fun-purple-dark', items: [
     { href: '/schools?view=find', label: 'Find universities', icon: 'Search' },
     { href: '/scholarships', label: 'Scholarships', icon: 'Award' },
   ] },
-  { id: 'apply', label: 'Apply', step: 2, tile: 'bg-fun-orange', items: [
+  { id: 'apply', label: 'Apply', step: 2, tile: 'bg-fun-orange/20 text-fun-orange-dark', items: [
     { href: '/applications', label: 'Applications', icon: 'Send' },
     { href: '/essays', label: 'Essays and documents', icon: 'FileText' },
     { href: '/profile', label: 'Your story', icon: 'BookUser' },
