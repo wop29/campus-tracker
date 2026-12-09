@@ -43,3 +43,7 @@ test('advice changes with time left and has no em dashes', () => {
   assert.equal(new Set(titles).size, titles.length);
   for (const d of [null, 90, 45, 20, 10, 3, -2]) for (const p of adviceForNow(d).points) assert.ok(!p.includes('—'));
 });
+test('schools due the same day are named together', () => {
+  const r = (school: string, left: number) => ({ appId: school, school, round: 'Round 2', dueAt: '2027-01-05', daysLeft: 28, deadlineName: null, done: 0, total: 1, left, next: [] });
+  assert.equal(nextDeadlineLine([r('CBS', 7), r('HBS', 9)]), 'Your next deadlines are CBS and HBS, both in 28 days. 16 required items are still open across them.');
+});

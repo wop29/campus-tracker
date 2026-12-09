@@ -50,7 +50,7 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
   return (
     <div className="space-y-3">
       <div>
-        <p className="text-xl font-extrabold text-ink">{headline}</p>
+        <p className="sr-only">{headline}</p>
         <p className="text-sm text-secondary">{items.length} {items.length === 1 ? 'deadline' : 'deadlines'} in the next two months. Times are shown in each school&apos;s own time zone.</p>
       </div>
       <ul className="flex flex-wrap gap-x-5 gap-y-1 text-xs font-bold text-secondary" aria-label="How to read the timeline">

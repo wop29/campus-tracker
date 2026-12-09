@@ -64,6 +64,14 @@ export function whenLabel(days: number): string {
 export function nextDeadlineLine(rows: SchoolNext[]): string {
   const n = rows.find((r) => r.daysLeft !== null && r.daysLeft >= 0);
   if (!n) return rows.length ? 'No upcoming deadlines are set. Pick a round on each application to see them here.' : 'Add a school to see your deadlines here.';
+  // Several schools due the same day are named together, so the line never picks one of them at random.
+  const same = rows.filter((r) => r.daysLeft === n.daysLeft);
+  if (same.length > 1) {
+    const names = same.map((r) => r.school);
+    const list = names.length === 2 ? names.join(' and ') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+    const open = same.reduce((t, r) => t + r.left, 0);
+    return `Your next deadlines are ${list}, ${names.length === 2 ? 'both' : 'all'} ${whenLabel(n.daysLeft!)}.${open ? ` ${open} required ${open === 1 ? 'item is' : 'items are'} still open across them.` : ' Everything required is ready, so you can submit.'}`;
+  }
   const left = n.left ? ` ${n.left} required ${n.left === 1 ? 'item is' : 'items are'} still open.` : ' Everything required is ready, so you can submit.';
   return `Your next deadline is ${n.school}${n.round ? ` (${n.round})` : ''} ${whenLabel(n.daysLeft!)}.${left}`;
 }
