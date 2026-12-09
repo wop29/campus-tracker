@@ -153,11 +153,11 @@ export function RecordCrud<T extends { id: string }>(p: {
 /** One-row-per-user form (personal details, career goals, narrative) with a per-field verification toggle. */
 const TILES = ['bg-fun-orange/15 text-fun-orange-dark', 'bg-lavender text-fun-purple-dark', 'bg-fun-yellow/25 text-fun-orange-dark', 'bg-fun-green/15 text-fun-green-dark', 'bg-fun-blue/15 text-fun-blue-dark'];
 const SECTION_ICON: Partial<Record<SectionKey, LucideIcon>> = { goals: Target, narrative: BookOpen, personal: Users, education: GraduationCap, work: Briefcase, leadership: Users, achievements: Award, tests: TrendingUp };
-const FIELD_ICONS: [RegExp, LucideIcon][] = [[/why_mba|why/, Lightbulb], [/now|time/, CalendarClock], [/short/, Flag], [/long/, Compass], [/transition/, TrendingUp], [/compan|employer/, Building2], [/geograph/, Globe2], [/passion|value|why_you/, Heart]];
+const FIELD_ICONS: [RegExp, LucideIcon][] = [[/now|time/, CalendarClock], [/why_mba|why/, Lightbulb], [/short/, Flag], [/long/, Compass], [/transition/, TrendingUp], [/compan|employer/, Building2], [/geograph/, Globe2], [/passion|value|why_you/, Heart]];
 const fieldIcon = (name: string): LucideIcon => FIELD_ICONS.find(([re]) => re.test(name))?.[1] ?? Sparkles;
 /** Example text inside empty boxes, so a blank box never feels like a test. */
 const EXAMPLE: Record<string, string> = {
-  why_mba: 'e.g. What do you hope to gain from this degree, and why now in your career?',
+  why_mba: 'e.g. What do you hope to gain from this degree?',
   why_now: 'e.g. Why is this the right moment for you?',
   short_term_goal: 'e.g. What do you want to do in the 1 to 3 years after you graduate?',
   long_term_goal: 'e.g. Where do you hope to be in 10 years, and what impact do you want to have?',
