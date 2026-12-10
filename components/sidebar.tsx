@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
 import * as Icons from 'lucide-react';
-import { Suspense, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { APP_NAME, NAV_GROUPS, NAV_SETTINGS, type NavItem } from '@/lib/constants';
 import { activeNav } from '@/lib/nav';
 import { cn } from '@/lib/utils';
@@ -53,8 +53,57 @@ function NavWithView(props: { collapsed: boolean; onGo: () => void }) {
   return <Nav view={useSearchParams().get('view')} {...props} />;
 }
 
+/** True while the window is mid-sized (tablet up to `px`), updated live as the window is resized. Phones use the drawer, which always shows labels. */
+function useNarrower(px: number) {
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia(`(min-width: 768px) and (max-width: ${px - 1}px)`);
+    const on = () => setNarrow(mq.matches);
+    on(); mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, [px]);
+  return narrow;
+}
+
+/** The five places students open most, as a tab bar along the bottom on phones. Everything else stays in the menu. */
+const TABS = [
+  { href: '/journey', label: 'Journey', icon: Icons.Map },
+  { href: '/', label: 'To-do', icon: Icons.ListChecks },
+  { href: '/schools?view=find', label: 'Find', icon: Icons.Search },
+  { href: '/applications', label: 'Apply', icon: Icons.Send },
+  { href: '/essays', label: 'Essays', icon: Icons.FileText },
+] as const;
+function TabBarInner({ view }: { view: string | null }) {
+  const current = activeNav(usePathname(), view)?.href;
+  return (
+    <nav aria-label="Quick links" className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-border/70 bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden">
+      <ul className="mx-auto grid max-w-md grid-cols-5">
+        {TABS.map((t) => {
+          const on = current === t.href;
+          return (
+            <li key={t.href}>
+              <Link href={t.href} aria-current={on ? 'page' : undefined} className={cn('flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-extrabold transition', on ? 'text-heading' : 'text-secondary')}>
+                <span className={cn('flex h-8 w-12 items-center justify-center rounded-full transition', on && 'bg-fun-green/30')} aria-hidden><t.icon size={20} /></span>
+                {t.label}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}
+function TabBarWithView() { return <TabBarInner view={useSearchParams().get('view')} />; }
+export function TabBar() { return <Suspense fallback={<TabBarInner view={null} />}><TabBarWithView /></Suspense>; }
+
 export function Sidebar() {
-  const [collapsed, setCollapsed] = useState(false);
+  // The menu narrows to icons on its own when the window gets mid-sized, so the page keeps its room.
+  // A tap on the arrow overrides that until the window crosses the size again.
+  const narrow = useNarrower(1200);
+  const [choice, setChoice] = useState<boolean | null>(null);
+  useEffect(() => { setChoice(null); }, [narrow]);
+  const collapsed = choice ?? narrow;
+  const setCollapsed = (f: (c: boolean) => boolean) => setChoice(f(collapsed));
   const [mobileOpen, setMobileOpen] = useState(false);
   const go = () => setMobileOpen(false);
   return (
@@ -62,8 +111,8 @@ export function Sidebar() {
       <button className="btn-3d fixed left-3 top-3 z-40 rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green p-2 text-on-fun md:hidden" onClick={() => setMobileOpen(true)} aria-label="Open navigation"><Icons.Menu size={18} /></button>
       {mobileOpen && <div className="fixed inset-0 z-40 bg-ink/50 md:hidden" onClick={() => setMobileOpen(false)} />}
       <aside className={cn('z-50 flex flex-col border-r-2 border-border/70 bg-gradient-to-b from-surface via-bg to-bg text-ink transition-all', 'fixed inset-y-0 left-0 w-64 md:static', mobileOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0', collapsed && 'md:w-20')}>
-        <div className="flex h-20 items-center justify-between gap-2 border-b-2 border-border/60 px-3">
-          <div className="flex min-w-0 items-center gap-2"><Mascot pose="happy" size={collapsed ? 38 : 52} decorative priority className="mochi-idle" />{!collapsed && <span className="font-display text-2xl font-bold leading-[0.95] text-heading">{APP_NAME.split(' ').map((w) => <span key={w} className="block">{w}</span>)}</span>}</div>
+        <div className={cn('flex items-center justify-between gap-2 border-b-2 border-border/60 px-3', collapsed ? 'md:h-auto md:flex-col md:py-2 h-20' : 'h-20')}>
+          <div className="flex min-w-0 shrink-0 items-center gap-2"><Mascot pose="happy" size={collapsed ? 38 : 52} decorative priority className="mochi-idle" />{!collapsed && <span className="font-display text-2xl font-bold leading-[0.95] text-heading">{APP_NAME.split(' ').map((w) => <span key={w} className="block">{w}</span>)}</span>}</div>
           <button onClick={() => setCollapsed((c) => !c)} className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-xl text-secondary hover:bg-bg hover:text-ink md:flex" aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}>{collapsed ? <Icons.ChevronsRight size={16} /> : <Icons.ChevronsLeft size={16} />}</button>
         </div>
         <Suspense fallback={<Nav view={null} collapsed={collapsed} onGo={go} />}><NavWithView collapsed={collapsed} onGo={go} /></Suspense>

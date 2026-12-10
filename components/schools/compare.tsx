@@ -83,7 +83,7 @@ export function CompareView() {
       <PageHeader title="Compare universities" subtitle="Compare 2 to 5 schools on your list side by side. Only sourced data is shown." />
       <CatalogueNav active="compare" />
       {schools.loading && !schools.data ? <Loading /> : schools.error ? <ErrorBox message={schools.error} onRetry={() => void schools.reload()} /> : (schools.data ?? []).length === 0 ? <EmptyState title="No schools to compare" hint="Add universities to your list first." action={<Link href="/schools?view=find" className="text-sm font-bold text-accent underline">Find universities</Link>} /> : (
-        <div className="grid gap-4 lg:grid-cols-[18rem_1fr]">
+        <div className="grid gap-4 @4xl:grid-cols-[18rem_1fr]">
           <div className="space-y-3">
             <Card className="space-y-2">
               <div className="flex items-center justify-between"><h2 className="text-sm font-semibold">Pick schools</h2><Badge tone={sel.length >= MIN_COMPARE ? 'success' : 'neutral'}>{sel.length} of {MAX_COMPARE}</Badge></div>

@@ -144,7 +144,7 @@ export default function ScholarshipsPage() {
                 <Search size={18} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
                 <Input type="search" value={q} onChange={(e) => { setQ(e.target.value); setShown(24); }} placeholder="Search by school, program or scholarship name" aria-label="Search scholarships" className="min-h-12 rounded-2xl pl-11" />
               </div>
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:items-end">
+              <div className="grid gap-3 @xl:grid-cols-2 @4xl:grid-cols-5 @4xl:items-end">
                 <FilterSelect multi label="Country" anyLabel="All countries" options={allCountries.map((c) => ({ value: c, label: c }))} value={picked} onChange={(v) => setCountries(v)} />
                 <FilterSelect multi label="Given by" anyLabel="Anyone" options={(Object.keys(PROVIDER_LABEL) as Provider[]).map((k) => ({ value: k, label: PROVIDER_LABEL[k] }))} value={givers} onChange={(v) => { setGivers(v); setShown(24); }} />
                 <FilterSelect multi label="What it covers" anyLabel="Anything" options={(Object.keys(COVERAGE_LABEL) as Coverage[]).map((k) => ({ value: k, label: COVERAGE_LABEL[k] }))} value={covers} onChange={(v) => { setCovers(v); setShown(24); }} />

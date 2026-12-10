@@ -59,9 +59,9 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
         <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-blue-dark" aria-hidden />More than {SOON_DAYS} days away</li>
         <li className="flex items-center gap-1.5"><span className="h-3.5 w-0.5 bg-ink" aria-hidden />Today</li>
       </ul>
-      <div className="rounded-2xl border-2 border-b-4 bg-surface px-4 pb-2 pt-3">
+      <div className="@container rounded-2xl border-2 border-b-4 bg-surface px-4 pb-2 pt-3">
         {/* Month labels line up with the track column below. */}
-        <div className="hidden grid-cols-[12rem_7rem_minmax(0,1fr)] gap-4 sm:grid" aria-hidden>
+        <div className="hidden grid-cols-[10rem_6rem_minmax(0,1fr)] gap-4 @2xl:grid @4xl:grid-cols-[12rem_7rem_minmax(0,1fr)]" aria-hidden>
           <span className="text-xs font-extrabold text-secondary">Application</span>
           <span className="text-xs font-extrabold text-secondary">Progress</span>
           <div className="relative h-5 text-xs font-extrabold text-secondary">
@@ -71,30 +71,31 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
         </div>
         <ol>
           {items.map(({ r, days, u, pct }, idx) => {
-            const flip = pct > 62;
+            // Labels sit on the roomier side of the dot, so they never run past the card.
+            const flip = pct > 45;
             const done = r.total ? Math.round((r.done / r.total) * 100) : 0;
             return (
-              <li key={r.deadline.id} className="grid gap-x-4 border-t border-line/20 py-2 first:border-t-0 sm:grid-cols-[12rem_7rem_minmax(0,1fr)] sm:items-center">
+              <li key={r.deadline.id} className="grid gap-x-4 border-t border-line/20 py-2 first:border-t-0 @2xl:grid-cols-[10rem_6rem_minmax(0,1fr)] @2xl:items-center @4xl:grid-cols-[12rem_7rem_minmax(0,1fr)]">
                 <div className="flex min-w-0 items-center gap-3">
-                  <span className={cn('hidden h-10 w-10 shrink-0 items-center justify-center rounded-2xl sm:flex', TILE[idx % TILE.length])} aria-hidden><Landmark size={20} /></span>
+                  <span className={cn('hidden h-10 w-10 shrink-0 items-center justify-center rounded-2xl @2xl:flex', TILE[idx % TILE.length])} aria-hidden><Landmark size={20} /></span>
                   <div className="min-w-0">
                   <Link href={`/applications?a=${r.app.id}`} className="block truncate font-extrabold text-ink hover:underline">{name(r)}</Link>
                   <p className="truncate text-xs text-secondary">{r.total ? `${r.done} of ${r.total} items done` : 'No checklist yet'}</p>
                   {/* On phones the floating label would run off the edge, so the date sits under the name instead. */}
-                  <p className="text-xs sm:hidden"><span className="font-bold text-ink">{fmtDue(r.deadline.due_at, r.deadline.timezone)} · {r.deadline.name}</span> <span className={cn('font-bold', INK[u])}>{daysLeftText(days)}</span></p>
+                  <p className="text-xs @2xl:hidden"><span className="font-bold text-ink">{fmtDue(r.deadline.due_at, r.deadline.timezone)} · {r.deadline.name}</span> <span className={cn('font-bold', INK[u])}>{daysLeftText(days)}</span></p>
                   </div>
                 </div>
-                <div className="hidden sm:block" aria-label={`${done}% of items done`}>
+                <div className="hidden @2xl:block" aria-label={`${done}% of items done`}>
                   <p className="text-sm font-extrabold tabular-nums text-ink">{done}%</p>
                   <div className="mt-1 h-2 overflow-hidden rounded-full bg-border"><div className="bar-grow h-full rounded-full bg-fun-green" style={{ width: `${done}%` }} /></div>
                 </div>
-                <div className="relative h-8 sm:h-14" role="img" aria-label={`${name(r)}, ${r.deadline.name}, ${fmtDue(r.deadline.due_at, r.deadline.timezone)}, ${daysLeftText(days)}`}>
+                <div className="relative h-8 @2xl:h-14" role="img" aria-label={`${name(r)}, ${r.deadline.name}, ${fmtDue(r.deadline.due_at, r.deadline.timezone)}, ${daysLeftText(days)}`}>
                   {ticks.map((t) => <span key={t.label} className="absolute inset-y-0 w-px bg-line/20" style={{ left: `${t.pct}%` }} aria-hidden />)}
                   <span className="absolute inset-x-0 top-1/2 h-0.5 -translate-y-1/2 bg-line/25" aria-hidden />
                   <span className={cn('absolute left-0 top-1/2 h-2 -translate-y-1/2 rounded-full', RAIL[u])} style={{ width: `${pct}%` }} aria-hidden />
                   <span className="absolute inset-y-0 left-0 w-0.5 bg-ink" aria-hidden />
                   <span className={cn('absolute top-1/2 h-5 w-5 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-surface shadow-[0_0_0_2px_currentColor]', DOT[u], INK[u])} style={{ left: `max(10px, ${pct}%)` }} aria-hidden />
-                  <span className={cn('absolute top-1/2 hidden -translate-y-1/2 whitespace-nowrap text-xs leading-tight sm:block', flip ? 'text-right' : 'text-left')}
+                  <span className={cn('absolute top-1/2 hidden -translate-y-1/2 whitespace-nowrap text-xs leading-tight @2xl:block', flip ? 'text-right' : 'text-left')}
                     style={flip ? { right: `calc(${100 - pct}% + 16px)` } : { left: `calc(max(10px, ${pct}%) + 16px)` }} aria-hidden>
                     <span className="block font-extrabold text-ink">{fmtDue(r.deadline.due_at, r.deadline.timezone)} · {r.deadline.name}</span>
                     <span className={cn('block font-bold', INK[u])}>{daysLeftText(days)}</span>

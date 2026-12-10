@@ -225,7 +225,7 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
           )}
           {ug && <UndergradSection p={p} official={official} />}
           {((p.class_profile && !ug) || p.employment) && (
-            <div className="grid gap-3 lg:grid-cols-2">
+            <div className="grid gap-3 @4xl:grid-cols-2">
               {p.class_profile && !ug && <WhoGetsIn cp={p.class_profile} official={official} />}
               {p.employment && <WhereTheyGo em={p.employment} official={official} />}
             </div>

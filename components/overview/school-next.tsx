@@ -25,7 +25,7 @@ export function NextDeadlineBanner({ rows, className }: { rows: SchoolNext[]; cl
     { icon: <CalendarDays size={20} aria-hidden />, value: c.nextDays === null ? 'None' : `${c.nextDays} ${c.nextDays === 1 ? 'day' : 'days'}`, label: 'until next deadline' },
   ];
   return (
-    <section aria-label="Next deadline" className={cn('grid gap-4 rounded-3xl border-2 border-fun-purple/30 bg-lavender p-4 sm:p-5 lg:grid-cols-[minmax(0,1.3fr)_auto_auto] lg:items-center', className)}>
+    <section aria-label="Next deadline" className={cn('grid gap-4 rounded-3xl border-2 border-fun-purple/30 bg-lavender p-4 sm:p-5 @4xl:grid-cols-[minmax(0,1.3fr)_auto_auto] @4xl:items-center', className)}>
       <div className="flex min-w-0 items-start gap-3">
         <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface text-fun-purple-dark shadow-sm" aria-hidden><CalendarClock size={26} /></span>
         <div className="min-w-0">

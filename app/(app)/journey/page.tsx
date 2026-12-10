@@ -95,11 +95,11 @@ export default function JourneyPage() {
       </header>
 
       {/* 2 and 3. What would you like to work on today, and the next step it leads to */}
-      <section aria-labelledby="today-h" className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
+      <section aria-labelledby="today-h" className="grid gap-4 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
         <div className="rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5">
           <h2 id="today-h" className="font-display text-2xl font-bold text-heading">What would you like to work on today?</h2>
           <p className="mb-3 text-sm text-secondary">Pick one. I will find the right next step in your applications.</p>
-          <div role="radiogroup" aria-labelledby="today-h" className="grid gap-2 sm:grid-cols-2">
+          <div role="radiogroup" aria-labelledby="today-h" className="grid gap-2 grid-cols-1 min-[420px]:grid-cols-2">
             {INTENTS.map((i) => {
               const Icon = (Icons as unknown as Record<string, Icons.LucideIcon>)[i.icon] ?? Sparkles; const on = intent === i.key;
               return (
@@ -166,7 +166,7 @@ export default function JourneyPage() {
       </section>
 
       {/* 4. Your next milestone */}
-      <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid gap-4 @4xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <section aria-labelledby="milestone-h" className="rounded-3xl border-2 border-fun-green/40 bg-gradient-to-r from-fun-green/20 to-fun-green/5 p-4 sm:p-5">
           <div className="flex items-start gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element -- painted flag on a hill */}

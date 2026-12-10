@@ -148,6 +148,7 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
   const typeOpts = PROGRAM_TYPE_ORDER.filter((t) => present.has(t)).map((t) => ({ value: t, label: PROGRAM_TYPE_LABEL[t], group: typeGroup(t), hint: PROGRAM_TYPE_HINT[t] }));
   const presentDual = new Set(st.unis.flatMap((u) => u.programs.map((p) => p.kind.dualWith).filter(Boolean)));
   const summarizeTypes = (v: string[]) => {
+    if (!present.size) return null;
     const has = (list: ProgramType[]) => list.filter((t) => present.has(t)).every((t) => v.includes(t));
     const mba = has(MBA_TYPES), ms = has(MASTERS_TYPES);
     const n = v.filter((t) => present.has(t as ProgramType)).length;
@@ -165,7 +166,7 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
           <Search size={18} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
           <Input type="search" aria-label="Search universities, cities or programs" placeholder="Search a university, city or program" value={q} onChange={(e) => setQ(e.target.value)} className="min-h-12 rounded-2xl pl-11 text-base" />
         </div>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_1fr_auto] lg:items-end">
+        <div className="grid gap-3 @xl:grid-cols-2 @5xl:grid-cols-[1fr_1fr_1fr_1fr_auto] @5xl:items-end">
           <FilterSelect multi label="Country" anyLabel="All countries" options={countryOpts} value={countries} onChange={setCountries} />
           {track === 'grad'
             ? <FilterSelect multi label="Program type" anyLabel="All programs" options={typeOpts} value={types} summarize={summarizeTypes} onChange={(v) => setTypes(v as ProgramType[])} />
@@ -179,7 +180,7 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
             <SlidersHorizontal size={16} aria-hidden />More filters{moreOn ? ' (on)' : ''}
           </button>
         </div>
-        {track === 'grad' && types.includes('mba-dual') && (
+        {track === 'grad' && types.includes('mba-dual') && summarizeTypes(types) == null && (
           <div role="group" aria-label="Dual degree paired with" className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-extrabold text-secondary">MBA dual degree with:</span>
             {(Object.keys(DUAL_LABEL) as DualWith[]).filter((k) => presentDual.has(k)).map((k) => (
@@ -345,9 +346,9 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
   ];
   const v = visaFor(country);
   return (
-    <li className={cn('rounded-2xl border-2 bg-bg/60 transition', picked ? 'border-accent' : 'border-transparent')}>
-      <div className="grid gap-3 p-3 sm:grid-cols-[minmax(0,1.6fr)_repeat(4,minmax(0,1fr))_auto] sm:items-center">
-        <label className="flex min-h-11 cursor-pointer items-start gap-3">
+    <li className={cn('@container rounded-2xl border-2 bg-bg/60 transition', picked ? 'border-accent' : 'border-transparent')}>
+      <div className="grid grid-cols-2 gap-3 p-3 @lg:grid-cols-4 @4xl:grid-cols-[minmax(0,1.6fr)_repeat(4,minmax(0,1fr))_auto] @4xl:items-center">
+        <label className="col-span-2 flex min-h-11 cursor-pointer items-start gap-3 @lg:col-span-4 @4xl:col-span-1">
           <input type="checkbox" checked={picked} onChange={(e) => onPick(e.target.checked)} className="mt-0.5 size-5 shrink-0 accent-[var(--color-accent)]" aria-label={`Pick ${p.program.program_name} to start an application`} />
           <span className="min-w-0">
             <span className="block text-base font-extrabold text-ink">{p.program.program_name}</span>
@@ -358,13 +359,13 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
           </span>
         </label>
         {cols.map((c) => (
-          <div key={c.label} className="min-w-0 sm:border-l-2 sm:border-border sm:pl-3">
+          <div key={c.label} className="min-w-0 @4xl:border-l-2 @4xl:border-border @4xl:pl-3">
             <p className="text-xs font-bold text-secondary">{c.label}</p>
             <p className={cn('text-sm font-extrabold', c.value === 'Not published' ? 'font-bold text-secondary' : 'text-ink')}>{c.value}</p>
           </div>
         ))}
         <button type="button" aria-expanded={open} aria-label={`${open ? 'Hide' : 'Show'} details for ${p.program.program_name}`} onClick={() => setOpen((o) => !o)}
-          className="justify-self-end rounded-xl p-2 text-secondary transition hover:bg-surface hover:text-ink"><ChevronDown size={20} aria-hidden className={cn('transition-transform', open && 'rotate-180')} /></button>
+          className="col-span-2 flex min-h-11 items-center justify-center gap-1 justify-self-stretch rounded-xl p-2 text-sm font-bold text-secondary transition hover:bg-surface hover:text-ink @lg:col-span-4 @4xl:col-span-1 @4xl:justify-self-end"><span className="@4xl:hidden">{open ? 'Hide details' : 'More details'}</span><ChevronDown size={20} aria-hidden className={cn('transition-transform', open && 'rotate-180')} /></button>
       </div>
       {open && (
         <div className="pop-in space-y-2 border-t-2 border-border px-3 pb-3 pt-2 text-sm">

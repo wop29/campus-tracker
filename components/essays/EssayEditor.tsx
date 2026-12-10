@@ -101,7 +101,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
       </div>
       {essay.prompt && <Card className="bg-bg"><p className="text-xs font-medium text-secondary">Prompt</p><p className="whitespace-pre-line text-sm">{essay.prompt}</p></Card>}
 
-      <div className="grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+      <div className="grid gap-4 @4xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <div className="space-y-3">
           <Card className="space-y-3">
             {!text.trim() && <div className="mb-3"><ReuseDraftPanel essay={{ id: essay.id, title: essay.title, prompt: essay.prompt }} onUse={(t) => setDraft(t)} /></div>}

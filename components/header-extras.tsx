@@ -15,11 +15,11 @@ function SearchBox() {
   const [q, setQ] = useState(params.get('q') ?? '');
   useEffect(() => { setQ(params.get('q') ?? ''); }, [params]);
   return (
-    <form role="search" className="relative" onSubmit={(e) => { e.preventDefault(); const t = q.trim(); if (t) router.push(`/search?q=${encodeURIComponent(t)}`); }}>
+    <form role="search" className="relative min-w-0 flex-1 sm:flex-none" onSubmit={(e) => { e.preventDefault(); const t = q.trim(); if (t) router.push(`/search?q=${encodeURIComponent(t)}`); }}>
       <label htmlFor="global-search" className="sr-only">Search schools, programs, applications, essays</label>
       <Search size={14} className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
-      <input id="global-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search schools, programs, applications, essays" maxLength={100}
-        className="w-44 rounded-md border bg-white py-1.5 pl-8 pr-2 text-sm outline-none focus:border-accent focus:ring-1 focus:ring-accent sm:w-64" />
+      <input id="global-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search" maxLength={100}
+        className="w-full rounded-xl border bg-white py-2 pl-8 pr-2 text-sm outline-none focus:border-accent focus:ring-1 focus:ring-accent sm:w-[clamp(14rem,28vw,22rem)]" />
     </form>
   );
 }
@@ -67,7 +67,7 @@ function Bell_() {
         {unread ? <span className="absolute -right-0.5 -top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-danger px-1 text-[10px] font-semibold text-white">{unread > 99 ? '99+' : unread}</span> : null}
       </button>
       {open && (
-        <div className="absolute right-0 z-40 mt-1 w-80 rounded-lg border bg-white shadow-xl" role="region" aria-label="Recent notifications">
+        <div className="absolute right-0 z-40 mt-1 w-[min(20rem,calc(100vw-1.5rem))] rounded-lg border bg-white shadow-xl" role="region" aria-label="Recent notifications">
           <div className="flex items-center justify-between border-b px-3 py-2"><span className="text-sm font-semibold">Notifications</span>
             <button type="button" className="text-xs text-accent underline disabled:opacity-50" disabled={busy || !unread} onClick={markAll}>Mark all read</button></div>
           {error && <p className="px-3 py-2 text-xs text-danger" role="alert">{error}</p>}

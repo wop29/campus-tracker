@@ -55,7 +55,7 @@ export function StoryBankTab() {
       {stories.loading || links.loading ? <Loading /> : stories.error ? <ErrorBox message={stories.error} onRetry={stories.reload} /> : links.error ? <ErrorBox message={links.error} onRetry={links.reload} /> : !all.length ? (
         <EmptyState title="Your story bank is empty (for now)" hint="Save the moments you are proud of once, then reuse them across essays. A simple shape works: the situation, what you had to do, what you did, and what happened." action={<Button onClick={() => setEdit('new')}>Add a story</Button>} />
       ) : !rows.length ? <EmptyState title="No stories match these filters" /> : (
-        <div className="grid gap-3 lg:grid-cols-2">{rows.map((s) => {
+        <div className="grid gap-3 @4xl:grid-cols-2">{rows.map((s) => {
           const n = counts.get(s.id) ?? 0; const u = usageState(n);
           const used = liveLinks.filter((l) => l.story_id === s.id);
           const alts = u === 'overused' ? suggestAlternatives(s, all, counts) : [];

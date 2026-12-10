@@ -35,11 +35,11 @@ export function PageHero({ title, subtitle, pose = 'wave', scene = 'campus-lawn'
         )}
         <div className="relative flex min-h-[132px] flex-wrap items-end justify-between gap-4 py-3 sm:min-h-[168px] sm:pr-2">
           <div className="min-w-0 max-w-2xl flex-1">
-            <h1 className="flex items-start gap-1 font-display text-4xl font-bold leading-tight text-heading sm:text-5xl">{title}<Sparkle className="-mt-2" /></h1>
-            {subtitle && <p className="mt-2 text-base text-secondary sm:text-lg">{subtitle}</p>}
+            <h1 className="flex items-start gap-1 font-display text-[clamp(2rem,1.3rem+2.4vw,3rem)] font-bold leading-tight text-heading">{title}<Sparkle className="-mt-2" /></h1>
+            {subtitle && <p className="mt-2 text-[clamp(1rem,0.92rem+0.35vw,1.125rem)] text-secondary">{subtitle}</p>}
             {actions && <div className="mt-3 flex flex-wrap gap-2">{actions}</div>}
           </div>
-          <PokeMochi pose={pose} size={132} side="below" className="hidden self-end sm:inline-flex [&_[role=status]]:left-auto [&_[role=status]]:right-0" />
+          <PokeMochi pose={pose} size={120} side="below" className="hidden self-end sm:inline-flex [&_[role=status]]:left-auto [&_[role=status]]:right-0" />
         </div>
       </div>
       {children}

@@ -2,7 +2,7 @@
 import { readSettingsRow } from '@/lib/settings-read';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { Sidebar } from '@/components/sidebar';
+import { Sidebar, TabBar } from '@/components/sidebar';
 import { HeaderExtras } from '@/components/header-extras';
 import { ToastProvider } from '@/components/toast';
 import { ConfirmHost } from '@/components/confirm';
@@ -106,16 +106,17 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <ToastProvider>
       <ThemeLoader />
-      <div className="flex h-screen">
+      <div className="flex h-dvh">
         <Sidebar />
         <div className="flex min-w-0 flex-1 flex-col">
-          <header className="m-3 mb-0 flex h-14 shrink-0 items-center gap-3 rounded-2xl border-2 bg-surface px-4 pl-14 shadow-[0_3px_0_var(--color-border)] md:pl-4">
+          <header className="m-2 mb-0 flex h-14 shrink-0 items-center gap-2 rounded-2xl sm:m-3 sm:mb-0 sm:gap-3 border-2 bg-surface px-3 pl-14 shadow-[0_3px_0_var(--color-border)] md:pl-4">
             <HeaderExtras />
             <AccountMenu email={email} onSignOut={async () => { await supabaseBrowser().auth.signOut(); router.replace('/login'); }} />
           </header>
-          <main className="flex-1 overflow-auto p-4 md:p-6"><div key={pathname} className="page-in">{needsOnboarding === true && pathname !== WELCOME ? <Loading label="Getting things ready..." /> : children}</div></main>
+          <main className="flex-1 overflow-auto px-[clamp(0.75rem,2.2vw,1.5rem)] pb-24 pt-[clamp(0.75rem,2vw,1.5rem)] md:pb-6"><div key={pathname} className="page-in @container mx-auto max-w-[1600px]">{needsOnboarding === true && pathname !== WELCOME ? <Loading label="Getting things ready..." /> : children}</div></main>
           <ConfirmHost />
         </div>
+        <TabBar />
       </div>
     </ToastProvider>
   );

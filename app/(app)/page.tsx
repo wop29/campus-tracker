@@ -78,7 +78,7 @@ export default function OverviewPage() {
       <PageHero title="To-do and deadlines" subtitle="Your next deadline first, then what to do next for each school." pose="clipboard" scene="campus-lawn">
         <NextDeadlineBanner rows={bySchool} className="relative z-10 -mt-2" />
       </PageHero>
-      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_22rem]">
+      <div className="grid gap-5 @5xl:grid-cols-[minmax(0,1fr)_20rem] @7xl:grid-cols-[minmax(0,1fr)_22rem]">
         <section aria-labelledby="deadlines-h" className="min-w-0 rounded-3xl border-2 bg-surface p-4 shadow-[0_3px_0_var(--color-border)] sm:p-5">
           <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
             <div className="flex items-center gap-3">
@@ -102,7 +102,7 @@ export default function OverviewPage() {
         </aside>
       </div>
       <div className="mt-8"><NextActions rows={bySchool} now={now} /></div>
-      <div className="mt-8 grid gap-4 lg:grid-cols-2">
+      <div className="mt-8 grid gap-4 @4xl:grid-cols-2">
         <AdviceCard rows={bySchool} />
         <ResumeCardPanel data={data} now={now} />
       </div>

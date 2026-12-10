@@ -58,14 +58,14 @@ function ProfileInner() {
   return (
     <div>
       <PageHero title="Your story" subtitle="The answers schools ask for again and again, in one place. Optional: fill in what you like." pose="book" scene="library-steps" />
-      <section aria-labelledby="why-h" className="mb-5 grid gap-4 rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5 lg:grid-cols-[auto_repeat(3,minmax(0,1fr))] lg:items-center">
-        <div className="flex items-center gap-3 lg:border-r-2 lg:border-fun-purple/15 lg:pr-5">
+      <section aria-labelledby="why-h" className="mb-5 grid gap-4 rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5 @4xl:grid-cols-[auto_repeat(3,minmax(0,1fr))] @4xl:items-center">
+        <div className="flex items-center gap-3 @4xl:border-r-2 @4xl:border-fun-purple/15 @4xl:pr-5">
           {/* eslint-disable-next-line @next/next/no-img-element -- painted clipboard */}
           <img src={SPOT_ART.clipboard.src} alt="" aria-hidden className="h-16 w-16 shrink-0 object-contain" />
           <h2 id="why-h" className="font-display text-2xl font-bold text-heading">Why fill this in?</h2>
         </div>
         {WHY.map((w) => (
-          <div key={w.title} className="flex items-start gap-3 lg:border-r-2 lg:border-fun-purple/15 lg:pr-4 lg:last:border-r-0">
+          <div key={w.title} className="flex items-start gap-3 @4xl:border-r-2 @4xl:border-fun-purple/15 @4xl:pr-4 @4xl:last:border-r-0">
             <w.icon size={26} className="mt-0.5 shrink-0 text-fun-purple-dark" aria-hidden />
             <p className="text-sm text-ink"><b className="block text-base text-heading">{w.title}</b>{w.text}</p>
           </div>
