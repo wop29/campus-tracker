@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { askConfirm } from '@/components/confirm';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -49,11 +50,11 @@ export function StoryBankTab() {
         <Input className="max-w-[240px]" placeholder="Search stories" aria-label="Search stories" value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} />
         <Select className="max-w-[200px]" aria-label="Filter by category" value={f.category} onChange={(e) => setF({ ...f, category: e.target.value })}><option value="">All categories</option>{STORY_CATEGORIES.map((c) => <option key={c} value={c}>{STORY_CATEGORY_LABEL[c]}</option>)}</Select>
         <Select className="max-w-[200px]" aria-label="Filter by competency" value={f.competency} onChange={(e) => setF({ ...f, competency: e.target.value })}><option value="">All competencies</option>{competencies.map((c) => <option key={c}>{c}</option>)}</Select>
-        <Button className="ml-auto" onClick={() => setEdit('new')}><Plus size={14} /> New story</Button>
+        <Button className="ml-auto" onClick={() => setEdit('new')}><Plus size={14} /> <T>{"New story"}</T></Button>
       </div>
-      <p className="text-xs text-secondary">A story used in {OVERUSE_THRESHOLD} or more essays is flagged as overused. Usage is counted from the essays it is linked to.</p>
+      <p className="text-xs text-secondary"><T>{"A story used in"}</T>{" "}{OVERUSE_THRESHOLD} <T>{"or more essays is flagged as overused. Usage is counted from the essays it is linked to."}</T></p>
       {stories.loading || links.loading ? <Loading /> : stories.error ? <ErrorBox message={stories.error} onRetry={stories.reload} /> : links.error ? <ErrorBox message={links.error} onRetry={links.reload} /> : !all.length ? (
-        <EmptyState title="Your story bank is empty (for now)" hint="Save the moments you are proud of once, then reuse them across essays. A simple shape works: the situation, what you had to do, what you did, and what happened." action={<Button onClick={() => setEdit('new')}>Add a story</Button>} />
+        <EmptyState title="Your story bank is empty (for now)" hint="Save the moments you are proud of once, then reuse them across essays. A simple shape works: the situation, what you had to do, what you did, and what happened." action={<Button onClick={() => setEdit('new')}><T>{"Add a story"}</T></Button>} />
       ) : !rows.length ? <EmptyState title="No stories match these filters" /> : (
         <div className="grid gap-3 @4xl:grid-cols-2">{rows.map((s) => {
           const n = counts.get(s.id) ?? 0; const u = usageState(n);
@@ -62,7 +63,7 @@ export function StoryBankTab() {
           return (
             <Card key={s.id} className="space-y-2">
               <div className="flex items-start justify-between gap-2">
-                <div><h3 className="font-medium">{s.title}</h3><div className="mt-1 flex flex-wrap gap-1"><Badge tone="accent">{STORY_CATEGORY_LABEL[s.category]}</Badge>
+                <div><h3 className="font-medium">{s.title}</h3><div className="mt-1 flex flex-wrap gap-1"><Badge tone="accent"><T>{STORY_CATEGORY_LABEL[s.category]}</T></Badge>
                   <Badge tone={u === 'overused' ? 'danger' : u === 'unused' ? 'neutral' : 'success'}>{u === 'unused' ? 'Unused' : `Used in ${n} essay${n === 1 ? '' : 's'}`}</Badge>
                   {s.competencies.map((c) => <Badge key={c}>{c}</Badge>)}</div></div>
                 <div className="flex shrink-0 gap-1"><Button size="sm" variant="ghost" aria-label={`Edit ${s.title}`} onClick={() => setEdit(s)}><Pencil size={13} /></Button>
@@ -71,10 +72,10 @@ export function StoryBankTab() {
               <dl className="space-y-1 text-sm">
                 {([['Situation', s.situation], ['Task', s.task], ['Action', s.action], ['Result', s.result], ['Lessons', s.lessons_learned], ['Impact', s.quantified_impact]] as const).filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="inline font-medium text-secondary">{k}: </dt><dd className="inline whitespace-pre-line">{v}</dd></div>)}
               </dl>
-              {used.length > 0 && <p className="text-xs text-secondary">Used in: {used.map((l, i) => <span key={l.essay_id}>{i > 0 && ', '}<Link className="text-accent hover:underline" href={`/essays/${l.essay_id}`}>{l.essays!.title}</Link></span>)}</p>}
+              {used.length > 0 && <p className="text-xs text-secondary"><T>{"Used in:"}</T>{" "}{used.map((l, i) => <span key={l.essay_id}>{i > 0 && ', '}<Link className="text-accent hover:underline" href={`/essays/${l.essay_id}`}><T>{l.essays!.title}</T></Link></span>)}</p>}
               {u === 'overused' && (
-                <div className="rounded-md bg-warning/10 p-2 text-xs"><p className="flex items-center gap-1 font-medium"><TriangleAlert size={12} /> Overused: this story appears in {n} essays.</p>
-                  {alts.length ? <p className="mt-1">Consider: {alts.map((a) => `${a.title} (${counts.get(a.id) ?? 0} use${(counts.get(a.id) ?? 0) === 1 ? '' : 's'})`).join(', ')}.</p> : <p className="mt-1">No less-used story in this category yet. Add another {STORY_CATEGORY_LABEL[s.category].toLowerCase()} story.</p>}</div>)}
+                <div className="rounded-md bg-warning/10 p-2 text-xs"><p className="flex items-center gap-1 font-medium"><TriangleAlert size={12} /> <T>{"Overused: this story appears in"}</T>{" "}{n} essays.</p>
+                  {alts.length ? <p className="mt-1">Consider: {alts.map((a) => `${a.title} (${counts.get(a.id) ?? 0} use${(counts.get(a.id) ?? 0) === 1 ? '' : 's'})`).join(', ')}.</p> : <p className="mt-1"><T>{"No less-used story in this category yet. Add another"}</T>{" "}{STORY_CATEGORY_LABEL[s.category].toLowerCase()} story.</p>}</div>)}
             </Card>
           );
         })}</div>

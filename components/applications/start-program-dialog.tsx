@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 // Confirm step for "Start this application" on a program card: shows the intake and lets the student pick a round,
 // and warns when they already have an application to this school ("Open existing" or "Create another").
 import { useEffect, useMemo, useState } from 'react';
@@ -67,35 +68,35 @@ export function StartProgramDialog({ open, onClose, schoolId, schoolName, progra
 
   return (
     <Modal open={open} onClose={onClose} title={`Start ${schoolName}, ${program.program_name}?`}>
-      {existing === null ? <p className="text-[15px] text-secondary">Getting the details...</p> : showDupe ? (
+      {existing === null ? <p className="text-[15px] text-secondary"><T>{"Getting the details..."}</T></p> : showDupe ? (
         <div className="space-y-4">
           <p className="flex items-start gap-2 rounded-2xl border-2 border-fun-yellow-dark/50 bg-fun-yellow/20 p-3 text-[15px] text-ink">
             <AlertTriangle size={18} className="mt-0.5 shrink-0 text-warning-ink" aria-hidden />
-            <span>You already have {dupes.length === 1 ? 'an application' : `${dupes.length} applications`} to {schoolName}. Do you want to open it, or start another one?</span>
+            <span><T>{"You already have"}</T>{" "}{dupes.length === 1 ? 'an application' : `${dupes.length} applications`} to {schoolName}<T>{". Do you want to open it, or start another one?"}</T></span>
           </p>
           <ul className="space-y-2">
             {dupes.map((d) => (
               <li key={d.id}>
                 <Link href={`/applications?a=${d.id}`} onClick={onClose} className="flex min-h-11 items-center justify-between gap-3 rounded-2xl border-2 border-line px-3 py-2 text-[15px] hover:bg-bg">
                   <span className="font-bold text-ink">{[d.program, d.intake, d.round].filter(Boolean).join(' · ')}</span>
-                  <span className="text-sm font-extrabold text-primary">Open existing</span>
+                  <span className="text-sm font-extrabold text-primary"><T>{"Open existing"}</T></span>
                 </Link>
               </li>
             ))}
           </ul>
           <div className="flex flex-wrap justify-end gap-2">
-            <Button variant="secondary" className="min-h-11" onClick={onClose}>Cancel</Button>
-            <Button className="min-h-11" onClick={() => setAnother(true)}>Create another</Button>
+            <Button variant="secondary" className="min-h-11" onClick={onClose}><T>{"Cancel"}</T></Button>
+            <Button className="min-h-11" onClick={() => setAnother(true)}><T>{"Create another"}</T></Button>
           </div>
         </div>
       ) : (
         <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); void create(); }}>
           <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[15px]">
-            <dt className="font-bold text-secondary">Intake</dt><dd className="text-ink">{intake}</dd>
-            <dt className="font-bold text-secondary">Checklist</dt><dd className="text-ink">{items} items{essays ? `, ${essays} essay${essays === 1 ? '' : 's'} with prompts` : ''}</dd>
+            <dt className="font-bold text-secondary"><T>{"Intake"}</T></dt><dd className="text-ink">{intake}</dd>
+            <dt className="font-bold text-secondary"><T>{"Checklist"}</T></dt><dd className="text-ink">{items} items{essays ? `, ${essays} essay${essays === 1 ? '' : 's'} with prompts` : ''}</dd>
           </dl>
           <fieldset className="space-y-2">
-            <legend className="mb-1 text-sm font-bold text-ink">Which round will you apply in?</legend>
+            <legend className="mb-1 text-sm font-bold text-ink"><T>{"Which round will you apply in?"}</T></legend>
             {openRounds.map((r) => (
               <label key={keyOf(r)} className="flex min-h-11 cursor-pointer items-center gap-3 rounded-2xl border-2 border-line px-3 py-2 text-[15px] hover:bg-bg has-[:checked]:border-fun-green-dark has-[:checked]:bg-fun-green/15">
                 <input type="radio" name="start-round" checked={choice === keyOf(r)} onChange={() => setChoice(keyOf(r))} className="h-4 w-4" />
@@ -107,11 +108,11 @@ export function StartProgramDialog({ open, onClose, schoolId, schoolName, progra
               <input type="radio" name="start-round" checked={choice === LATER} onChange={() => setChoice(LATER)} className="h-4 w-4" />
               <span className="flex-1 font-bold text-ink">{openRounds.length ? 'I will decide later' : 'Pick it later from the checklist'}</span>
             </label>
-            {rounds.some((r) => r.closed) && <p className="text-xs text-secondary">Rounds whose deadline has passed are not shown.</p>}
-            {!rounds.length && <p className="text-xs text-secondary">We could not find round dates for this program. Check them on the school website.</p>}
+            {rounds.some((r) => r.closed) && <p className="text-xs text-secondary"><T>{"Rounds whose deadline has passed are not shown."}</T></p>}
+            {!rounds.length && <p className="text-xs text-secondary"><T>{"We could not find round dates for this program. Check them on the school website."}</T></p>}
           </fieldset>
           <div className="flex flex-wrap justify-end gap-2">
-            <Button type="button" variant="secondary" className="min-h-11" onClick={onClose}>Cancel</Button>
+            <Button type="button" variant="secondary" className="min-h-11" onClick={onClose}><T>{"Cancel"}</T></Button>
             <Button type="submit" className="min-h-11" disabled={busy}>{busy ? 'Starting...' : 'Start application'}</Button>
           </div>
         </form>

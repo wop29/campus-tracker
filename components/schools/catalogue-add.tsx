@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import { Button, Modal } from '@/components/ui';
 import { useToast } from '@/components/toast';
@@ -66,12 +67,12 @@ export function CatalogueAddModal({ open, onClose, picks, unis, mine, started, i
         {names.map((n) => (
           <li key={n} className="rounded-xl border-2 p-2">
             <p className="font-bold text-ink">{n}</p>
-            <ul className="text-secondary">{picks.filter((p) => p.school === n).map((p) => <li key={p.program.id}>{p.program.program_name}{started.has(p.program.id) ? <span className="ml-1 text-xs">(already started)</span> : (() => { const r = nextRound(p); return r ? <span className="ml-1 text-xs">· {r.name}, due {fmtDay(new Date(`${r.deadline}T00:00:00`))}</span> : null; })()}</li>)}</ul>
+            <ul className="text-secondary">{picks.filter((p) => p.school === n).map((p) => <li key={p.program.id}>{p.program.program_name}{started.has(p.program.id) ? <span className="ml-1 text-xs"><T>{"(already started)"}</T></span> : (() => { const r = nextRound(p); return r ? <span className="ml-1 text-xs">· {r.name}<T>{", due"}</T>{" "}{fmtDay(new Date(`${r.deadline}T00:00:00`))}</span> : null; })()}</li>)}</ul>
           </li>
         ))}
       </ul>
       <p className="mb-4 text-sm text-secondary">
-        Starting an application makes a checklist from the school&apos;s own requirements, with its essay prompts ready to write. I pick the next open round for you; you can change it any time in Edit.
+        <T>{"Starting an application makes a checklist from the school's own requirements, with its essay prompts ready to write. I pick the next open round for you; you can change it any time in Edit."}</T>
         {already > 0 && ` ${plural(already, 'program')} you already started will be skipped.`}
       </p>
       <div className="flex flex-col gap-2 sm:flex-row sm:justify-end">

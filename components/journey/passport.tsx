@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
@@ -49,7 +50,7 @@ export function PassportView({ stamps, loading }: { stamps: PassportStamp[]; loa
       <img src="/art/journey/plane.webp" alt="" aria-hidden className="plane-glide pointer-events-none absolute right-4 top-2 hidden w-40 sm:block" />
       <div className="mb-3 flex flex-wrap items-end justify-between gap-2 pr-0 sm:pr-44">
         <div>
-          <h2 id="passport-h" className="font-display text-3xl font-bold text-heading">Your passport</h2>
+          <h2 id="passport-h" className="font-display text-3xl font-bold text-heading"><T>{"Your passport"}</T></h2>
           <p className="text-sm text-secondary">
             {loading ? 'Opening your passport...' : stamps.length === 0 ? 'Start an application and its stamp appears here.' : `${stamps.length} ${stamps.length === 1 ? 'school' : 'schools'} · ${sent} stamped. A stamp is inked when you confirm you submitted.`}
           </p>
@@ -61,9 +62,9 @@ export function PassportView({ stamps, loading }: { stamps: PassportStamp[]; loa
           {/* eslint-disable-next-line @next/next/no-img-element -- decorative painted art */}
           <img src="/art/passport/cover.webp" alt="" aria-hidden className="w-28 -rotate-6 drop-shadow-md sm:w-32" />
           <div className="max-w-xs text-center sm:text-left">
-            <p className="font-extrabold">A fresh passport, waiting for its first page</p>
-            <p className="mt-1 text-sm text-secondary">Pick a university and start an application. Each one gets a stamp from its city.</p>
-            <Link href="/schools" className="mt-3 inline-flex min-h-11 items-center rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-extrabold text-on-fun">Find universities</Link>
+            <p className="font-extrabold"><T>{"A fresh passport, waiting for its first page"}</T></p>
+            <p className="mt-1 text-sm text-secondary"><T>{"Pick a university and start an application. Each one gets a stamp from its city."}</T></p>
+            <Link href="/schools" className="mt-3 inline-flex min-h-11 items-center rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 text-sm font-extrabold text-on-fun"><T>{"Find universities"}</T></Link>
           </div>
         </div>
       ) : (
@@ -89,15 +90,15 @@ export function PassportView({ stamps, loading }: { stamps: PassportStamp[]; loa
             <div key={cls} className={cn('mt-3 items-center justify-center gap-3', cls)}>
               <button type="button" onClick={() => setSpread((p) => Math.max(0, p - 1))} disabled={spread === 0} aria-label="Previous page"
                 className="flex h-11 w-11 items-center justify-center rounded-full border-2 bg-bg disabled:opacity-40"><ChevronLeft size={18} aria-hidden /></button>
-              <span className="text-xs font-bold text-secondary">Page {Math.min(spread, total - 1) + 1} of {total}</span>
+              <span className="text-xs font-bold text-secondary"><T>{"Page"}</T>{" "}{Math.min(spread, total - 1) + 1} of {total}</span>
               <button type="button" onClick={() => setSpread((p) => Math.min(total - 1, p + 1))} disabled={spread >= total - 1} aria-label="Next page"
                 className="flex h-11 w-11 items-center justify-center rounded-full border-2 bg-bg disabled:opacity-40"><ChevronRight size={18} aria-hidden /></button>
             </div>
           ))}
           <p className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs font-bold text-secondary">
-            <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full border-2 border-dashed border-[#9AA29A]" aria-hidden />Preparing</span>
-            <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-[#2E6B3A]" aria-hidden />Sent</span>
-            <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-[#B8860B]" aria-hidden />Admitted</span>
+            <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full border-2 border-dashed border-[#9AA29A]" aria-hidden /><T>{"Preparing"}</T></span>
+            <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-[#2E6B3A]" aria-hidden /><T>{"Sent"}</T></span>
+            <span className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-[#B8860B]" aria-hidden /><T>{"Admitted"}</T></span>
           </p>
         </>
       )}

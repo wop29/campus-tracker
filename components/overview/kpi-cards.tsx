@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { Card } from '@/components/ui';
 import type { Kpis } from '@/lib/overview-logic';
@@ -16,7 +17,7 @@ export function KpiCards({ k }: { k: Kpis }) {
       {cards.map((c) => (
         <Link key={c.label} href={c.href} className="group block min-h-[44px] rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent">
           <Card className="h-full transition group-hover:border-accent">
-            <p className="text-xs font-medium text-secondary">{c.label}</p>
+            <p className="text-xs font-medium text-secondary"><T>{c.label}</T></p>
             <p className={typeof c.value === 'number' ? 'mt-1 text-2xl font-semibold' : 'mt-1 text-lg font-semibold'}>{c.value}</p>
             {c.sub && <p className="mt-0.5 text-xs text-secondary">{c.sub}</p>}
           </Card>

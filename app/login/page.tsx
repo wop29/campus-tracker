@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import { APP_NAME } from '@/lib/constants';
 import { useRouter } from 'next/navigation';
@@ -39,7 +40,7 @@ export default function LoginPage() {
     const { error } = await supabaseBrowser().auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(nextPath())}`, queryParams: { prompt: 'select_account' } } });
     if (error) { setError(error.message); setBusy(false); }
   }
-  if (!supabaseConfigured()) return <div className="mx-auto max-w-md p-10 text-sm">Supabase is not configured. See README.md (Setup).</div>;
+  if (!supabaseConfigured()) return <div className="mx-auto max-w-md p-10 text-sm"><T>{"Supabase is not configured. See README.md (Setup)."}</T></div>;
   async function submit(e: React.FormEvent) {
     e.preventDefault(); setError(null); setInfo(null); setBusy(true);
     const sb = supabaseBrowser();

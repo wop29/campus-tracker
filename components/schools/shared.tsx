@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { ExternalLink } from 'lucide-react';
 import { Badge } from '@/components/ui';
@@ -16,10 +17,10 @@ export function DataBadges({ row }: { row: Pick<DataRow, 'verification_status' |
   const f = dataFlags(row);
   return (
     <span className="inline-flex flex-wrap gap-1">
-      {f.unverified && <Badge tone="warning">Unverified</Badge>}
-      {row.verification_status === 'verified' && <Badge tone="success">Verified</Badge>}
+      {f.unverified && <Badge tone="warning"><T>{"Unverified"}</T></Badge>}
+      {row.verification_status === 'verified' && <Badge tone="success"><T>{"Verified"}</T></Badge>}
       {f.outdated && <Badge tone="danger">{f.outdatedByYear ? 'Possibly outdated (older than 2 years)' : 'Marked outdated'}</Badge>}
-      {f.yearUnknown && <Badge>Year unknown</Badge>}
+      {f.yearUnknown && <Badge><T>{"Year unknown"}</T></Badge>}
     </span>
   );
 }
@@ -32,7 +33,7 @@ const VIEWS = [{ key: 'find', label: 'Find universities', href: '/schools?view=f
 export function SchoolsNav({ active }: { active: string }) {
   return (
     <nav className="mb-5 flex flex-wrap gap-1 border-b" aria-label="School views">
-      {VIEWS.filter((v) => v.key !== 'research' || aiEnabled() || active === 'research').map((v) => <Link key={v.key} href={v.href} aria-current={active === v.key ? 'page' : undefined} className={cn('-mb-px border-b-2 px-3 py-2 text-sm', active === v.key ? 'border-accent font-medium text-primary' : 'border-transparent text-secondary hover:text-primary')}>{v.label}</Link>)}
+      {VIEWS.filter((v) => v.key !== 'research' || aiEnabled() || active === 'research').map((v) => <Link key={v.key} href={v.href} aria-current={active === v.key ? 'page' : undefined} className={cn('-mb-px border-b-2 px-3 py-2 text-sm', active === v.key ? 'border-accent font-medium text-primary' : 'border-transparent text-secondary hover:text-primary')}><T>{v.label}</T></Link>)}
     </nav>
   );
 }

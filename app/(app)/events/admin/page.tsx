@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ChevronLeft, Copy, Download, Plus, Star } from 'lucide-react';
@@ -70,7 +71,7 @@ export default function EventsAdmin() {
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2"><EventStatusPill event={e} now={now} /><code className="text-xs text-secondary">/e/{e.slug}</code></div>
-                  <h2 className="mt-1 font-display text-lg font-bold text-heading">{eventText(e, lang).title}</h2>
+                  <h2 className="mt-1 font-display text-lg font-bold text-heading"><T>{eventText(e, lang).title}</T></h2>
                   <p className="text-xs text-secondary">{new Date(e.starts_at).toLocaleString(lang === 'id' ? 'id-ID' : 'en-GB', { timeZone: e.timezone, dateStyle: 'medium', timeStyle: 'short' })}</p>
                 </div>
                 <div className="flex flex-wrap gap-2">

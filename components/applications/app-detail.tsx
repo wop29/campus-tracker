@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { PokeMochi } from '@/components/mochi';
 import { progressLine, tickCheer } from '@/lib/pep';
 import { mochiReact } from '@/lib/mochi-bus';
@@ -46,7 +47,7 @@ function Steps({ phase }: { phase: Phase }) {
             <span className={cn('flex h-7 w-7 items-center justify-center rounded-full text-sm font-black', done || current ? 'bg-fun-green-dark text-white' : 'bg-border/70 text-secondary')}>
               {done ? <Check size={15} strokeWidth={4} aria-label="Done" /> : i + 1}
             </span>
-            <span className={cn('text-[15px]', done || current ? 'font-black text-ink' : 'font-bold text-secondary')}>{PHASE_LABEL[p]}</span>
+            <span className={cn('text-[15px]', done || current ? 'font-black text-ink' : 'font-bold text-secondary')}><T>{PHASE_LABEL[p]}</T></span>
             {i < PHASES.length - 1 && <span aria-hidden className={cn('h-[3px] w-6 rounded-sm sm:w-10', i < at ? 'bg-fun-green-dark' : 'bg-border')} />}
           </li>
         );
@@ -56,7 +57,7 @@ function Steps({ phase }: { phase: Phase }) {
 }
 
 function DeadlineBadge({ v, onEdit }: { v: AppView; onEdit: () => void }) {
-  if (!v.due) return <button type="button" onClick={onEdit} className={outlineBtn}>Set your deadline</button>;
+  if (!v.due) return <button type="button" onClick={onEdit} className={outlineBtn}><T>{"Set your deadline"}</T></button>;
   const n = daysUntil(v.due.due_at);
   const late = n < 0;
   return (
@@ -75,8 +76,8 @@ function RoundsLine({ v }: { v: AppView }) {
   const mine = v.row.round ? t.find((r) => r.round.toLowerCase() === v.row.round!.toLowerCase()) : null;
   return (
     <div className="flex flex-col gap-2">
-      <p className={cn('text-[15px] font-extrabold', nextOpenRound(t) ? 'text-ink' : 'text-secondary')}>{line}</p>
-      {mine?.closed && <p className="text-sm font-bold text-danger-ink">Your round ({mine.round}) closed on {fmtDay(mine.deadline)}. You can still pick the next open round.</p>}
+      <p className={cn('text-[15px] font-extrabold', nextOpenRound(t) ? 'text-ink' : 'text-secondary')}><T>{line}</T></p>
+      {mine?.closed && <p className="text-sm font-bold text-danger-ink"><T>{"Your round ("}</T>{mine.round}<T>{") closed on"}</T>{" "}{fmtDay(mine.deadline)}<T>{". You can still pick the next open round."}</T></p>}
       <ul className="flex flex-wrap gap-2" aria-label="Application rounds">
         {t.map((r) => (
           <li key={`${r.round}-${r.deadline}`} className={cn('rounded-full border-2 px-3 py-1 text-[13px] font-bold',
@@ -116,7 +117,7 @@ function DeadlineDialog({ v, open, onClose, onSaved }: { v: AppView; open: boole
       <form onSubmit={(e) => { e.preventDefault(); void save(); }} className="space-y-4">
         {openRounds.length > 0 && (
           <fieldset className="space-y-2">
-            <legend className="mb-1 text-sm font-bold text-ink">Rounds still open</legend>
+            <legend className="mb-1 text-sm font-bold text-ink"><T>{"Rounds still open"}</T></legend>
             {openRounds.map((r) => (
               <label key={`${r.round}-${r.deadline}`} className={cn('flex min-h-11 cursor-pointer items-center gap-3 rounded-2xl border-2 px-3 py-2 text-[15px]', round === r.round && date === r.deadline ? 'border-fun-green-dark bg-fun-green/15' : 'border-line hover:bg-bg')}>
                 <input type="radio" name="round" checked={round === r.round && date === r.deadline} onChange={() => pick(r)} className="h-4 w-4" />
@@ -124,12 +125,12 @@ function DeadlineDialog({ v, open, onClose, onSaved }: { v: AppView; open: boole
                 <span className="text-secondary">{fmtDay(r.deadline)} · {r.daysLeft === 0 ? 'today' : days(r.daysLeft)}</span>
               </label>
             ))}
-            {v.rounds.some((r) => r.closed) && <p className="text-xs text-secondary">Rounds whose deadline has passed are not shown.</p>}
+            {v.rounds.some((r) => r.closed) && <p className="text-xs text-secondary"><T>{"Rounds whose deadline has passed are not shown."}</T></p>}
           </fieldset>
         )}
         <Field label="Deadline date" hint={openRounds.length ? 'Filled in from the round you pick. Check it on the school website.' : 'Copy the date from the school website.'}><Input type="date" required value={date} onChange={(e) => setDate(e.target.value)} /></Field>
         <Field label="Round (optional)" hint="For example Round 2. Leave blank if the school has a single deadline."><Input value={round} maxLength={40} onChange={(e) => setRound(e.target.value)} /></Field>
-        <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}>Cancel</Button><Button type="submit" disabled={busy || !date}>{busy ? 'Saving...' : 'Save deadline'}</Button></div>
+        <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}><T>{"Cancel"}</T></Button><Button type="submit" disabled={busy || !date}>{busy ? 'Saving...' : 'Save deadline'}</Button></div>
       </form>
     </Modal>
   );
@@ -150,7 +151,7 @@ function Tick({ checked, label, disabled, onChange }: { checked: boolean; label:
 function Group({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className={cn(panel, 'overflow-hidden')}>
-      <h3 className="border-b bg-bg px-4 py-3 text-[13px] font-black uppercase tracking-wider text-secondary">{title}</h3>
+      <h3 className="border-b bg-bg px-4 py-3 text-[13px] font-black uppercase tracking-wider text-secondary"><T>{title}</T></h3>
       <ul className="divide-y">{children}</ul>
     </section>
   );
@@ -175,15 +176,15 @@ function Row({ r, v, busy, onToggle, readOnly, struck, onPickRound }: {
         : <Tick checked={done} disabled={busy} label={`${r.name}: ${done ? 'done, untick to reopen' : 'tick when done'}`} onChange={(next) => onToggle(r, next)} />}
       {icon ? <ArtImg src={reqIconSrc(icon)} alt="" size={36} className={cn(done && 'opacity-60')} /> : <span aria-hidden className="w-9 shrink-0" />}
       <span className="flex min-w-[220px] flex-1 flex-col gap-0.5">
-        <span className={cn('flex flex-wrap items-center gap-2 text-base font-extrabold text-ink', struck && 'text-secondary line-through')}>{r.name}{!r.mandatory && <span className="rounded-full border-2 px-2 py-px text-[11px] font-extrabold uppercase tracking-wide text-secondary">Optional</span>}</span>
+        <span className={cn('flex flex-wrap items-center gap-2 text-base font-extrabold text-ink', struck && 'text-secondary line-through')}>{r.name}{!r.mandatory && <span className="rounded-full border-2 px-2 py-px text-[11px] font-extrabold uppercase tracking-wide text-secondary"><T>{"Optional"}</T></span>}</span>
         {detail && !open && <span className="text-sm text-secondary">{detail}</span>}
-        {!done && (() => { const t = estimateLabel(estimateMinutes(r, essay)); return t ? <span className="text-xs font-bold text-secondary">{t} (rough estimate)</span> : null; })()}
+        {!done && (() => { const t = estimateLabel(estimateMinutes(r, essay)); return t ? <span className="text-xs font-bold text-secondary">{t} <T>{"(rough estimate)"}</T></span> : null; })()}
         {open && (
           <span className="flex flex-col gap-1 text-sm text-secondary">
             {full.points.length > 1
               ? <ul className="list-disc space-y-1 pl-5">{full.points.map((t) => <li key={t}>{t}</li>)}</ul>
               : <span>{full.points[0] ?? detail}</span>}
-            {full.source && <a href={full.source} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">See it on the school&apos;s official page</a>}
+            {full.source && <a href={full.source} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline"><T>{"See it on the school's official page"}</T></a>}
           </span>
         )}
         {full.more && (
@@ -194,10 +195,10 @@ function Row({ r, v, busy, onToggle, readOnly, struck, onPickRound }: {
       </span>
       <Badge tone={done ? 'success' : status === 'in_progress' ? 'accent' : 'warning'} className="whitespace-nowrap px-2.5 py-1 font-extrabold">{done ? (r.status === 'waived' ? 'Not needed' : 'Done') : status === 'in_progress' ? 'In progress' : 'Not started'}</Badge>
       {!done && !readOnly && (r.name === ROUND_ITEM && onPickRound
-        ? <button type="button" disabled={busy} onClick={onPickRound} className={outlineBtn}>Pick a round</button>
+        ? <button type="button" disabled={busy} onClick={onPickRound} className={outlineBtn}><T>{"Pick a round"}</T></button>
         : action.kind === 'link'
-        ? <Link href={action.href} className={outlineBtn}>{action.label}</Link>
-        : <button type="button" disabled={busy} onClick={() => onToggle(r, true)} className={outlineBtn}>{action.label}</button>)}
+        ? <Link href={action.href} className={outlineBtn}><T>{action.label}</T></Link>
+        : <button type="button" disabled={busy} onClick={() => onToggle(r, true)} className={outlineBtn}><T>{action.label}</T></button>)}
     </li>
   );
 }
@@ -260,18 +261,18 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
   return (
     <>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 font-display text-2xl font-bold text-heading">{left > 0 && <PokeMochi pose="checklist" size={44} side="below" />}What you still need</h2>
+        <h2 className="flex items-center gap-2 font-display text-2xl font-bold text-heading">{left > 0 && <PokeMochi pose="checklist" size={44} side="below" />}<T>{"What you still need"}</T></h2>
         <span className="text-sm font-bold text-secondary">{readyText(p)}</span>
       </div>
       <p className="-mt-1 text-sm font-bold text-accent-ink">{progressLine(p.done.length, p.done.length + p.todo.length)}</p>
       {shared && (
         <div role="status" className="flex flex-wrap items-center gap-3 rounded-xl border-2 border-fun-green-dark bg-fun-green/15 px-4 py-2 text-sm">
-          <span className="min-w-0 flex-1"><b>{shared.name}</b> is the same for every school, so I ticked it on your {shared.ids.length} other open {shared.ids.length === 1 ? 'application' : 'applications'} too.</span>
+          <span className="min-w-0 flex-1"><b>{shared.name}</b> <T>{"is the same for every school, so I ticked it on your"}</T>{" "}{shared.ids.length} <T>{"other open"}</T>{" "}{shared.ids.length === 1 ? 'application' : 'applications'} too.</span>
           <button type="button" disabled={busy} className="min-h-11 font-bold text-accent underline" onClick={async () => {
             const ids = shared.ids;
             const ok = await run(async () => { await must(sb.from('application_requirements').update({ status: 'not_started' }).in('id', ids).select('id')); }, 'Undone for the other schools.');
             if (ok) { setShared(null); reload(); }
-          }}>Undo for the others</button>
+          }}><T>{"Undo for the others"}</T></button>
           <button type="button" className="min-h-11 text-secondary underline" onClick={() => setShared(null)}>OK</button>
         </div>
       )}
@@ -280,22 +281,22 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
         : p.total
           ? <div className={cn(panel, 'flex flex-wrap items-center gap-4 border-fun-green-dark p-5')}>
               <ArtImg src={EMPTY_ART['all-done'].src} alt={EMPTY_ART['all-done'].alt} size={112} priority />
-              <p className="min-w-[200px] flex-1 text-[15px] font-bold text-ink">Everything on your list is ticked off. Nice work! Mochi is taking a well earned break.</p>
+              <p className="min-w-[200px] flex-1 text-[15px] font-bold text-ink"><T>{"Everything on your list is ticked off. Nice work! Mochi is taking a well earned break."}</T></p>
             </div>
-          : <div className={cn(panel, 'border-fun-green-dark p-5 text-[15px] font-bold text-ink')}>There is nothing on this checklist yet.</div>}
+          : <div className={cn(panel, 'border-fun-green-dark p-5 text-[15px] font-bold text-ink')}><T>{"There is nothing on this checklist yet."}</T></div>}
       {doneRows.length > 0 && <Group title={`Done · ${p.done.length}`}>{doneRows.map((r) => <Row key={r.id} r={r} v={v} busy={busy} onToggle={toggle} />)}</Group>}
       <RecommendersPanel v={v} />
       <DocsReady v={v} />
       <div className={cn(panel, 'flex flex-wrap items-center justify-between gap-4 px-5 py-4')}>
         <p className="text-[15px] text-secondary">{finishText(p)}</p>
-        <Button className="min-h-12 px-6 text-base font-black" disabled={busy} onClick={() => (p.mandatoryOpen.length ? setConfirm(true) : void submit())}>I have submitted</Button>
+        <Button className="min-h-12 px-6 text-base font-black" disabled={busy} onClick={() => (p.mandatoryOpen.length ? setConfirm(true) : void submit())}><T>{"I have submitted"}</T></Button>
       </div>
       <Modal open={confirm} onClose={() => setConfirm(false)} title="Some items are not ticked off yet">
         <p className="text-[15px] text-secondary">{p.mandatoryOpen.length === 1 ? 'This required item is still open:' : `These ${p.mandatoryOpen.length} required items are still open:`}</p>
         <ul className="my-3 list-disc space-y-1 pl-5 text-[15px] font-bold text-ink">{p.mandatoryOpen.map((r) => <li key={r.id}>{r.name}</li>)}</ul>
-        <p className="text-sm text-secondary">If you have already sent your application to the school, you can still mark it as submitted.</p>
+        <p className="text-sm text-secondary"><T>{"If you have already sent your application to the school, you can still mark it as submitted."}</T></p>
         <div className="mt-5 flex flex-wrap justify-end gap-2">
-          <Button variant="secondary" onClick={() => setConfirm(false)}>Go back</Button>
+          <Button variant="secondary" onClick={() => setConfirm(false)}><T>{"Go back"}</T></Button>
           <Button disabled={busy} onClick={() => void submit()}>{busy ? 'Saving...' : 'Submit anyway'}</Button>
         </div>
       </Modal>
@@ -311,8 +312,8 @@ function DocsReady({ v }: { v: AppView }) {
   const due = v.due ? new Date(v.due.due_at) : null;
   return (
     <details className={cn(panel, 'px-5 py-3')}>
-      <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink">Documents to get ready</summary>
-      <p className="mb-2 text-sm text-secondary">A general guide. Your school&apos;s own list comes first.{due ? ' Start dates are counted back from your deadline.' : ''}</p>
+      <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink"><T>{"Documents to get ready"}</T></summary>
+      <p className="mb-2 text-sm text-secondary"><T>{"A general guide. Your school's own list comes first."}</T>{due ? ' Start dates are counted back from your deadline.' : ''}</p>
       <ul className="divide-y divide-line">
         {list.map((d) => {
           const start = due ? startBy(due, d.weeks) : null;
@@ -320,7 +321,7 @@ function DocsReady({ v }: { v: AppView }) {
           return (
             <li key={d.id} className="py-2 text-sm">
               <p className="font-bold text-ink">{d.name}</p>
-              <p className="text-xs text-secondary">About {d.weeks} {d.weeks === 1 ? 'week' : 'weeks'}.{start ? <> <span className={late ? 'font-bold text-danger' : 'font-bold'}>{late ? 'Start now.' : `Start by ${fmtDate(start.toISOString())}.`}</span></> : null} {d.note}</p>
+              <p className="text-xs text-secondary"><T>{"About"}</T>{" "}{d.weeks} {d.weeks === 1 ? 'week' : 'weeks'}.{start ? <> <span className={late ? 'font-bold text-danger' : 'font-bold'}>{late ? 'Start now.' : `Start by ${fmtDate(start.toISOString())}.`}</span></> : null} {d.note}</p>
             </li>
           );
         })}
@@ -345,11 +346,11 @@ function Submitted({ v, reload }: { v: AppView; reload: () => void }) {
   const all = [...p.done, ...p.todo];
   return (
     <details className={cn(panel, 'px-5 py-4')}>
-      <summary className="cursor-pointer text-base font-extrabold text-ink">See what you submitted ({p.done.length} of {p.total} items)</summary>
+      <summary className="cursor-pointer text-base font-extrabold text-ink"><T>{"See what you submitted ("}</T>{p.done.length} of {p.total} items)</summary>
       <ul className="mt-3 divide-y border-t">{all.map((r) => <Row key={r.id} r={r} v={v} busy readOnly onToggle={() => undefined} />)}</ul>
       {v.phase === 'submitted' && (
-        <p className="mt-3 border-t pt-3 text-sm text-secondary">Marked this as submitted by mistake?{' '}
-          <ConfirmButton variant="ghost" size="sm" disabled={busy} message="Move this application back to Prepare? Your checklist is kept." onConfirm={() => void undo()}>Move it back to Prepare</ConfirmButton>
+        <p className="mt-3 border-t pt-3 text-sm text-secondary"><T>{"Marked this as submitted by mistake?"}</T>{' '}
+          <ConfirmButton variant="ghost" size="sm" disabled={busy} message="Move this application back to Prepare? Your checklist is kept." onConfirm={() => void undo()}><T>{"Move it back to Prepare"}</T></ConfirmButton>
         </p>
       )}
     </details>
@@ -367,7 +368,7 @@ function ResultCountdown({ v, reload }: { v: AppView; reload: () => void }) {
   const patch = async (values: Record<string, unknown>, msg: string) => { if (await run(async () => { await must(sb.from('applications').update(values).eq('id', v.row.id)); }, msg)) reload(); };
   const submittedOn = fmtDay(v.row.submitted_at);
   const roundPicker = rounds.length > 1 || r.needsRoundChoice ? (
-    <label className="flex flex-wrap items-center gap-2 text-sm font-bold text-secondary">Which round did you apply in?
+    <label className="flex flex-wrap items-center gap-2 text-sm font-bold text-secondary"><T>{"Which round did you apply in?"}</T>
       <Select className="w-auto min-w-[10rem]" value={r.round?.round ?? ''} disabled={busy} onChange={(e) => void patch({ result_round: e.target.value || null }, 'Round saved')}>
         {!r.round && <option value="">Pick your round</option>}
         {rounds.map((x) => <option key={x.round} value={x.round}>{x.round}</option>)}
@@ -377,13 +378,13 @@ function ResultCountdown({ v, reload }: { v: AppView; reload: () => void }) {
   const ownDate = (
     <form className="flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); void patch({ expected_result_on: own || null }, own ? 'Date saved' : 'Date cleared'); }}>
       <Field label={r.from === 'you' ? 'Change your expected date' : 'When do you expect to hear back?'}><Input type="date" value={own} onChange={(e) => setOwn(e.target.value)} className="w-auto" /></Field>
-      <Button type="submit" variant="secondary" disabled={busy || own === (v.row.expected_result_on ?? '')}>Save date</Button>
+      <Button type="submit" variant="secondary" disabled={busy || own === (v.row.expected_result_on ?? '')}><T>{"Save date"}</T></Button>
     </form>
   );
   const invited = isInterviewStage(v.row.stage);
   const waitPose: MascotPose = invited ? 'interview' : 'reading';
   const note = resultNote(r);
-  const source = r.sourceUrl && <>You can check the latest dates on <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-primary underline">the school&apos;s website</a>.</>;
+  const source = r.sourceUrl && <><T>{"You can check the latest dates on"}</T>{" "}<a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-primary underline"><T>{"the school's website"}</T></a>.</>;
 
   if (!r.date) {
     return (
@@ -392,10 +393,10 @@ function ResultCountdown({ v, reload }: { v: AppView; reload: () => void }) {
           <h2 className="font-display text-[22px] font-bold leading-tight text-heading">{r.needsRoundChoice ? 'Tell us your round to see the result date' : 'The school has not published result dates yet.'}</h2>
           <Mascot pose={waitPose} size={80} priority />
         </div>
-        <p className="text-[15px] text-secondary">{submittedOn ? `You submitted on ${submittedOn}. ` : ''}Nothing more to do for now.</p>
+        <p className="text-[15px] text-secondary">{submittedOn ? `You submitted on ${submittedOn}. ` : ''}<T>{"Nothing more to do for now."}</T></p>
         {(note || source) && <p className="text-[15px] text-ink">{note ? `The school says: ${note}. ` : ''}{source}</p>}
         {roundPicker}
-        {!r.needsRoundChoice && <><p className="text-sm text-secondary">If you have an idea of when you will hear back, add your own date and we will count down to it.</p>{ownDate}</>}
+        {!r.needsRoundChoice && <><p className="text-sm text-secondary"><T>{"If you have an idea of when you will hear back, add your own date and we will count down to it."}</T></p>{ownDate}</>}
       </section>
     );
   }
@@ -407,14 +408,14 @@ function ResultCountdown({ v, reload }: { v: AppView; reload: () => void }) {
         <span className="text-sm font-extrabold text-secondary">{n === 1 ? 'day to go' : 'days to go'}</span>
       </div>
       <div className="flex min-w-[240px] flex-1 flex-col gap-2">
-        <h2 className="font-display text-[22px] font-bold leading-tight text-heading">Result expected on {fmtDay(r.date)}</h2>
+        <h2 className="font-display text-[22px] font-bold leading-tight text-heading"><T>{"Result expected on"}</T>{" "}{fmtDay(r.date)}</h2>
         <p className="text-[15px] text-secondary">
           {submittedOn ? `You submitted on ${submittedOn}. ` : ''}
           {n > 0 ? (emailOn ? 'Nothing more to do for now. We will email you a reminder the day before results come out.' : 'Nothing more to do for now. We will remind you here the day before results come out.') : n === 0 ? 'Today is the day. Check your email and the school portal.' : 'The date has passed. Check your email and the school portal, then tell us how it went.'}
         </p>
         {r.from === 'school'
-          ? <p className="text-sm text-secondary">Date taken from the school&apos;s published decision calendar{r.round ? ` (${r.round.round})` : ''}. {source}</p>
-          : <p className="text-sm text-secondary">This is your own estimate. The school has not published result dates yet. {note ? `The school says: ${note}. ` : ''}{source}</p>}
+          ? <p className="text-sm text-secondary"><T>{"Date taken from the school's published decision calendar"}</T>{r.round ? ` (${r.round.round})` : ''}. {source}</p>
+          : <p className="text-sm text-secondary"><T>{"This is your own estimate. The school has not published result dates yet."}</T>{" "}{note ? `The school says: ${note}. ` : ''}{source}</p>}
         {roundPicker}
         {r.from === 'you' && ownDate}
       </div>
@@ -445,8 +446,8 @@ function OutcomeButtons({ v, reload, onAdmitted }: { v: AppView; reload: () => v
   const invited = isInterviewStage(v.row.stage);
   return (
     <section className={cn(panel, 'flex flex-col gap-3 p-5')}>
-      <h2 className="font-display text-xl font-bold text-heading">When the result arrives</h2>
-      <p className="text-[15px] text-secondary">Tell us how it went so your list stays up to date.</p>
+      <h2 className="font-display text-xl font-bold text-heading"><T>{"When the result arrives"}</T></h2>
+      <p className="text-[15px] text-secondary"><T>{"Tell us how it went so your list stays up to date."}</T></p>
       <div className="flex flex-wrap gap-2.5">
         {OUTCOMES.map((o) => {
           const pressed = o.decision === 'interview_invited' && invited;
@@ -460,7 +461,7 @@ function OutcomeButtons({ v, reload, onAdmitted }: { v: AppView; reload: () => v
           );
         })}
       </div>
-      {invited && <p className="text-sm font-bold text-accent-ink">You are invited to interview. Good luck! The countdown keeps running until the final result.</p>}
+      {invited && <p className="text-sm font-bold text-accent-ink"><T>{"You are invited to interview. Good luck! The countdown keeps running until the final result."}</T></p>}
     </section>
   );
 }
@@ -483,22 +484,22 @@ function ResultCard({ v, reload, onAdmitted }: { v: AppView; reload: () => void;
     <section className={cn('flex flex-wrap items-center gap-5 rounded-2xl border-2 p-6', copy.tone)}>
       {pose && <Mascot pose={pose} size={120} priority />}
       <div className="flex min-w-[240px] flex-1 flex-col gap-3">
-      <h2 className="font-display text-[22px] font-bold leading-tight text-heading">{copy.title}</h2>
-      {copy.body && <p className="text-[15px] text-secondary">{copy.body}</p>}
+      <h2 className="font-display text-[22px] font-bold leading-tight text-heading"><T>{copy.title}</T></h2>
+      {copy.body && <p className="text-[15px] text-secondary"><T>{copy.body}</T></p>}
       {copy.next.length > 0 && (
         <div>
-          <p className="text-[13px] font-black uppercase tracking-wider text-secondary">What to do next</p>
+          <p className="text-[13px] font-black uppercase tracking-wider text-secondary"><T>{"What to do next"}</T></p>
           <ul className="mt-1 list-disc space-y-1 pl-5 text-[15px] text-ink">{copy.next.map((t) => <li key={t}>{t}</li>)}</ul>
-          {visa?.link && <p className="mt-2 text-sm text-secondary">Visa basics for {visa.country}: <a href={visa.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{visa.linkLabel}</a></p>}
+          {visa?.link && <p className="mt-2 text-sm text-secondary"><T>{"Visa basics for"}</T>{" "}{visa.country}: <a href={visa.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{visa.linkLabel}</a></p>}
         </div>
       )}
       <div className="flex flex-wrap items-center gap-2.5">
         {s === 'waitlisted' && <>
-          <button type="button" disabled={busy} onClick={() => void record('admitted', 'Result saved')} className={outlineBtn}>Admitted</button>
-          <button type="button" disabled={busy} onClick={() => void record('rejected', 'Result saved')} className={outlineBtn}>Not admitted</button>
+          <button type="button" disabled={busy} onClick={() => void record('admitted', 'Result saved')} className={outlineBtn}><T>{"Admitted"}</T></button>
+          <button type="button" disabled={busy} onClick={() => void record('rejected', 'Result saved')} className={outlineBtn}><T>{"Not admitted"}</T></button>
         </>}
-        {s === 'admitted' && <Link href="/applications?view=decisions" className={outlineBtn}>Compare your offers</Link>}
-        <ConfirmButton variant="ghost" size="sm" disabled={busy} message="Clear this result and go back to waiting?" onConfirm={() => void record('awaiting', 'Result cleared')}>Change the result</ConfirmButton>
+        {s === 'admitted' && <Link href="/applications?view=decisions" className={outlineBtn}><T>{"Compare your offers"}</T></Link>}
+        <ConfirmButton variant="ghost" size="sm" disabled={busy} message="Clear this result and go back to waiting?" onConfirm={() => void record('awaiting', 'Result cleared')}><T>{"Change the result"}</T></ConfirmButton>
       </div>
       </div>
     </section>
@@ -546,18 +547,18 @@ function UpdateChecklistBanner({ v, reload }: { v: AppView; reload: () => void }
   }
   return (
     <section className={cn(panel, 'flex flex-col gap-3 border-fun-blue-dark bg-fun-blue/10 p-4')} aria-label="Update this checklist">
-      <p className="text-[15px] font-extrabold text-ink">Update this checklist from {v.school}&apos;s official requirements</p>
-      <p className="text-sm text-secondary">This list uses our general template. We can switch it to the school&apos;s own items and essay prompts. Anything you have done or started stays.</p>
+      <p className="text-[15px] font-extrabold text-ink"><T>{"Update this checklist from"}</T>{" "}{v.school}<T>{"'s official requirements"}</T></p>
+      <p className="text-sm text-secondary"><T>{"This list uses our general template. We can switch it to the school's own items and essay prompts. Anything you have done or started stays."}</T></p>
       <div className="flex flex-wrap items-center gap-2">
         {programs.length > 1 && (
-          <label className="flex flex-wrap items-center gap-2 text-sm font-bold text-secondary">Program
+          <label className="flex flex-wrap items-center gap-2 text-sm font-bold text-secondary"><T>{"Program"}</T>
             <Select className="w-auto min-w-[12rem]" value={pickId} onChange={(e) => setPickId(e.target.value)}>
               {programs.map((p) => <option key={p.id} value={p.id}>{p.program_name}</option>)}
             </Select>
           </label>
         )}
         <Button disabled={busy || !program} onClick={() => void apply()} className="min-h-11">{busy ? 'Updating...' : 'Update checklist'}</Button>
-        <Button variant="ghost" className="min-h-11" onClick={() => { setHidden(true); try { localStorage.setItem(dismissKey, '1'); } catch { /* ignore */ } }}>Not now</Button>
+        <Button variant="ghost" className="min-h-11" onClick={() => { setHidden(true); try { localStorage.setItem(dismissKey, '1'); } catch { /* ignore */ } }}><T>{"Not now"}</T></Button>
       </div>
     </section>
   );
@@ -584,8 +585,8 @@ export function ApplicationDetail({ v, reload, onEdit, onDelete }: { v: AppView;
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Steps phase={v.phase} />
           <div className="flex gap-1">
-            <Button variant="ghost" size="sm" className="min-h-11" onClick={onEdit}><Pencil size={13} /> Edit</Button>
-            <Button variant="ghost" size="sm" className="min-h-11" onClick={onDelete} aria-label={`Delete ${v.school}, ${a.program}`}><Trash2 size={13} /> Delete</Button>
+            <Button variant="ghost" size="sm" className="min-h-11" onClick={onEdit}><Pencil size={13} /> <T>{"Edit"}</T></Button>
+            <Button variant="ghost" size="sm" className="min-h-11" onClick={onDelete} aria-label={`Delete ${v.school}, ${a.program}`}><Trash2 size={13} /> <T>{"Delete"}</T></Button>
           </div>
         </div>
       </header>
@@ -595,8 +596,8 @@ export function ApplicationDetail({ v, reload, onEdit, onDelete }: { v: AppView;
         <div className={cn(panel, 'pop-in flex flex-wrap items-center gap-4 border-fun-green-dark bg-fun-green/15 p-5')} role="status">
           <Mascot pose="party" size={96} priority />
           <div className="min-w-[200px] flex-1">
-            <p className="text-[20px] font-black leading-tight text-ink">Submitted. You did it!</p>
-            <p className="mt-1 text-[15px] text-secondary">Your application to {v.school} is in. Mochi is throwing you a little party.</p>
+            <p className="text-[20px] font-black leading-tight text-ink"><T>{"Submitted. You did it!"}</T></p>
+            <p className="mt-1 text-[15px] text-secondary"><T>{"Your application to"}</T>{" "}{v.school} <T>{"is in. Mochi is throwing you a little party."}</T></p>
           </div>
         </div>
       )}

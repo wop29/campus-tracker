@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ErrorBox, Loading } from '@/components/ui';
 import { useQuery } from '@/lib/hooks';
@@ -24,7 +25,7 @@ import { schoolNextSteps } from '@/lib/school-next';
 import { ResumeCardPanel } from '@/components/overview/resume-card';
 
 const Section = ({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) => (
-  <section className="mt-8"><h2 className="text-base font-semibold">{title}</h2>{hint && <p className="mb-3 text-xs text-secondary">{hint}</p>}<div className={hint ? '' : 'mt-3'}>{children}</div></section>
+  <section className="mt-8"><h2 className="text-base font-semibold"><T>{title}</T></h2>{hint && <p className="mb-3 text-xs text-secondary"><T>{hint}</T></p>}<div className={hint ? '' : 'mt-3'}>{children}</div></section>
 );
 
 export default function OverviewPage() {
@@ -83,15 +84,15 @@ export default function OverviewPage() {
           <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
             <div className="flex items-center gap-3">
               <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-lavender text-fun-purple-dark" aria-hidden><CalendarRange size={22} /></span>
-              <h2 id="deadlines-h" className="font-display text-2xl font-bold text-heading">Application deadlines</h2>
+              <h2 id="deadlines-h" className="font-display text-2xl font-bold text-heading"><T>{"Application deadlines"}</T></h2>
             </div>
             <button type="button" onClick={() => setAsList((v) => !v)} aria-pressed={asList} className="inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 border-b-4 bg-surface px-4 text-sm font-extrabold text-ink transition hover:bg-bg active:translate-y-[2px] active:border-b-2">
-              {asList ? <><GanttChart size={16} aria-hidden />See as timeline</> : <><List size={16} aria-hidden />See as list</>}
+              {asList ? <><GanttChart size={16} aria-hidden /><T>{"See as timeline"}</T></> : <><List size={16} aria-hidden /><T>{"See as list"}</T></>}
             </button>
           </div>
           {asList ? (
             <>
-              <p className="mb-3 text-xs text-secondary">The next 30 days. Overdue deadlines on unsubmitted applications are included. Edit a date to update it.</p>
+              <p className="mb-3 text-xs text-secondary"><T>{"The next 30 days. Overdue deadlines on unsubmitted applications are included. Edit a date to update it."}</T></p>
               <DeadlineTimeline rows={timeline} now={now} onChanged={() => void reload()} totalDeadlines={data.deadlines.length} />
             </>
           ) : <DeadlineChart rows={chartRows} now={now} undated={undated} totalDeadlines={data.deadlines.length} />}

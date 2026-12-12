@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { Landmark } from 'lucide-react';
 import { EmptyState } from '@/components/ui';
@@ -42,7 +43,7 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
       <div className="space-y-3">
         <EmptyState pose="reading" title={totalDeadlines ? 'Nothing due in the next two months. Breathe.' : 'Your deadlines will show up here'}
           hint={totalDeadlines ? 'Deadlines appear on this timeline when they are less than two months away.' : 'Start an application and pick a round, and its deadline lands on this timeline.'}
-          action={<Link href="/applications" className="text-sm font-bold text-accent underline">Open Applications</Link>} />
+          action={<Link href="/applications" className="text-sm font-bold text-accent underline"><T>{"Open Applications"}</T></Link>} />
         <Undated list={undated} />
       </div>
     );
@@ -51,22 +52,22 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
   return (
     <div className="space-y-3">
       <div>
-        <p className="sr-only">{headline}</p>
-        <p className="text-sm text-secondary">{items.length} {items.length === 1 ? 'deadline' : 'deadlines'} in the next two months. Times are shown in each school&apos;s own time zone.</p>
+        <p className="sr-only"><T>{headline}</T></p>
+        <p className="text-sm text-secondary">{items.length} {items.length === 1 ? 'deadline' : 'deadlines'} <T>{"in the next two months. Times are shown in each school's own time zone."}</T></p>
       </div>
       <ul className="flex flex-wrap gap-x-5 gap-y-1 text-xs font-bold text-secondary" aria-label="How to read the timeline">
-        <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-orange-dark" aria-hidden />Due in {SOON_DAYS} days or fewer</li>
-        <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-blue-dark" aria-hidden />More than {SOON_DAYS} days away</li>
-        <li className="flex items-center gap-1.5"><span className="h-3.5 w-0.5 bg-ink" aria-hidden />Today</li>
+        <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-orange-dark" aria-hidden /><T>{"Due in"}</T>{" "}{SOON_DAYS} <T>{"days or fewer"}</T></li>
+        <li className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-full bg-fun-blue-dark" aria-hidden /><T>{"More than"}</T>{" "}{SOON_DAYS} <T>{"days away"}</T></li>
+        <li className="flex items-center gap-1.5"><span className="h-3.5 w-0.5 bg-ink" aria-hidden /><T>{"Today"}</T></li>
       </ul>
       <div className="@container rounded-2xl border-2 border-b-4 bg-surface px-4 pb-2 pt-3">
         {/* Month labels line up with the track column below. */}
         <div className="hidden grid-cols-[10rem_6rem_minmax(0,1fr)] gap-4 @2xl:grid @4xl:grid-cols-[12rem_7rem_minmax(0,1fr)]" aria-hidden>
-          <span className="text-xs font-extrabold text-secondary">Application</span>
-          <span className="text-xs font-extrabold text-secondary">Progress</span>
+          <span className="text-xs font-extrabold text-secondary"><T>{"Application"}</T></span>
+          <span className="text-xs font-extrabold text-secondary"><T>{"Progress"}</T></span>
           <div className="relative h-5 text-xs font-extrabold text-secondary">
-            <span className="absolute left-0 text-ink">Today</span>
-            {ticks.map((t) => <span key={t.label} className="absolute -translate-x-1/2" style={{ left: `${t.pct}%` }}>{t.label}</span>)}
+            <span className="absolute left-0 text-ink"><T>{"Today"}</T></span>
+            {ticks.map((t) => <span key={t.label} className="absolute -translate-x-1/2" style={{ left: `${t.pct}%` }}><T>{t.label}</T></span>)}
           </div>
         </div>
         <ol>
@@ -117,9 +118,9 @@ function Undated({ list }: { list: UndatedApp[] }) {
   if (!list.length) return null;
   return (
     <p className="rounded-2xl border-2 border-dashed border-line/50 bg-surface/60 px-4 py-3 text-sm text-secondary">
-      <span className="font-extrabold text-ink">No date yet: </span>
-      {list.map((a, i) => <span key={a.id}>{i > 0 && ', '}<Link href={`/applications?a=${a.id}`} className="font-bold text-accent underline">{a.label}</Link></span>)}.
-      {' '}{list.length === 1 ? 'It shows' : 'They show'} on the timeline once you pick a round.
+      <span className="font-extrabold text-ink"><T>{"No date yet:"}</T>{" "}</span>
+      {list.map((a, i) => <span key={a.id}>{i > 0 && ', '}<Link href={`/applications?a=${a.id}`} className="font-bold text-accent underline"><T>{a.label}</T></Link></span>)}.
+      {' '}{list.length === 1 ? 'It shows' : 'They show'} <T>{"on the timeline once you pick a round."}</T>
     </p>
   );
 }

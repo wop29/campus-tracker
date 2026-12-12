@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import { Check, Copy, MessageCircle } from 'lucide-react';
 import { useLang } from '@/components/lang';
@@ -72,7 +73,7 @@ export function SignupForm({ event, onDone }: Props) {
         <div className="grid grid-cols-2 gap-2">
           {([['under18', t('Under 18')], ['18plus', t('18 or older')]] as const).map(([k, label]) => (
             <label key={k} className={`flex min-h-11 cursor-pointer items-center justify-center rounded-xl border-2 px-3 text-sm font-bold ${age === k ? 'border-fun-green-dark bg-fun-green/20' : 'border-border'}`}>
-              <input type="radio" name="age" value={k} checked={age === k} onChange={() => setAge(k)} className="sr-only" />{label}
+              <input type="radio" name="age" value={k} checked={age === k} onChange={() => setAge(k)} className="sr-only" /><T>{label}</T>
             </label>
           ))}
         </div>

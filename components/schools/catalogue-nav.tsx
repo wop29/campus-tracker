@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { aiEnabled } from '@/lib/features';
@@ -18,7 +19,7 @@ export function CatalogueNav({ active }: { active: SchoolsView }) {
       {VIEWS.filter((v) => v.key !== 'research' || aiEnabled()).map((v) => (
         <Link key={v.key} href={v.href} aria-current={active === v.key ? 'page' : undefined}
           className={cn('-mb-px inline-flex min-h-11 shrink-0 items-center border-b-2 px-3 text-sm', active === v.key ? 'border-accent font-bold text-primary' : 'border-transparent text-secondary hover:text-primary')}>
-          {v.label}
+          <T>{v.label}</T>
         </Link>
       ))}
     </nav>

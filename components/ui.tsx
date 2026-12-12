@@ -1,4 +1,6 @@
 'use client';
+import { T } from '@/components/t';
+import { useT } from '@/components/lang';
 import { askConfirm } from '@/components/confirm';
 import { cn } from '@/lib/utils';
 import { X } from 'lucide-react';
@@ -6,6 +8,10 @@ import { useEffect, type ButtonHTMLAttributes, type InputHTMLAttributes, type Re
 import { Mascot, type MascotMood, type MascotPose } from '@/components/mascot';
 import { ArtImg } from '@/components/art';
 import { EMPTY_ART, type EmptyArt } from '@/lib/art';
+import { Children, isValidElement, cloneElement } from 'react';
+
+/** Fixed interface text passed as a prop shows in the student's language; anything else is left as it is. */
+const S = (v: ReactNode) => (typeof v === 'string' && v ? <T>{v}</T> : v);
 
 type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger';
 /** Chunky "3D" button: the thick bottom border shrinks and the button drops 2px while pressed. */
@@ -22,14 +28,25 @@ export function Button({ variant = 'primary', size = 'md', className, ...p }: Bu
 const field = 'w-full rounded-xl border-2 border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-secondary/70 transition focus:border-accent focus:ring-4 focus:ring-accent/25';
 export const Input = (p: InputHTMLAttributes<HTMLInputElement>) => <input {...p} className={cn(field, p.className)} />;
 export const Textarea = (p: TextareaHTMLAttributes<HTMLTextAreaElement>) => <textarea {...p} className={cn(field, 'min-h-[88px]', p.className)} />;
-export const Select = (p: SelectHTMLAttributes<HTMLSelectElement>) => <select {...p} className={cn(field, p.className)} />;
+export function Select(p: SelectHTMLAttributes<HTMLSelectElement>) {
+  const t = useT();
+  // <option> can only hold text, so plain-text options are translated here rather than with <T>.
+  const tr = (nodes: ReactNode): ReactNode => Children.map(nodes, (c) => {
+    if (!isValidElement<{ children?: ReactNode }>(c)) return c;
+    const kids = c.props.children;
+    if (c.type === 'option' && typeof kids === 'string') return cloneElement(c, undefined, t(kids));
+    if (c.type === 'optgroup') return cloneElement(c, undefined, tr(kids));
+    return c;
+  });
+  return <select {...p} className={cn(field, p.className)}>{tr(p.children)}</select>;
+}
 export function Field({ label, hint, error, children, className }: { label: string; hint?: string; error?: string | null; children: ReactNode; className?: string }) {
   return (
     <label className={cn('block space-y-1', className)}>
-      <span className="text-xs font-bold text-secondary">{label}</span>
+      <span className="text-xs font-bold text-secondary">{S(label)}</span>
       {children}
-      {hint && !error && <span className="block text-xs text-secondary">{hint}</span>}
-      {error && <span className="block text-xs font-medium text-danger" role="alert">{error}</span>}
+      {hint && !error && <span className="block text-xs text-secondary">{S(hint)}</span>}
+      {error && <span className="block text-xs font-medium text-danger" role="alert">{S(error)}</span>}
     </label>
   );
 }
@@ -55,11 +72,11 @@ export function Pill({ tone = 'green', icon, children, className }: { tone?: Pil
   }[tone];
   return <span className={cn('inline-flex items-center gap-1 rounded-full border-b-2 px-2.5 py-0.5 text-xs font-extrabold', tone === 'neutral' ? 'text-ink' : 'text-on-fun', t, className)}>{icon}{children}</span>;
 }
-export const RiskBadge = ({ risk }: { risk: 'green' | 'yellow' | 'red' }) => <Badge tone={{ green: 'success', yellow: 'warning', red: 'danger' }[risk] as 'success'}>{{ green: 'On track', yellow: 'Attention', red: 'At risk' }[risk]}</Badge>;
+export const RiskBadge = ({ risk }: { risk: 'green' | 'yellow' | 'red' }) => <Badge tone={{ green: 'success', yellow: 'warning', red: 'danger' }[risk] as 'success'}>{S({ green: 'On track', yellow: 'Attention', red: 'At risk' }[risk])}</Badge>;
 export function PageHeader({ title, subtitle, actions }: { title: string; subtitle?: string; actions?: ReactNode }) {
   return (
     <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
-      <div><h1 className="font-display text-3xl font-bold text-heading sm:text-4xl">{title}</h1>{subtitle && <p className="mt-1 text-base text-secondary">{subtitle}</p>}</div>
+      <div><h1 className="font-display text-3xl font-bold text-heading sm:text-4xl">{S(title)}</h1>{subtitle && <p className="mt-1 text-base text-secondary">{S(subtitle)}</p>}</div>
       <div className="flex gap-2">{actions}</div>
     </div>
   );
@@ -70,12 +87,12 @@ export const EmptyState = ({ title, hint, action, mascot, pose, art }: { title: 
     {art ? <div className="mb-3 flex justify-center"><ArtImg src={EMPTY_ART[art].src} alt={EMPTY_ART[art].alt} size={140} priority /></div>
       : pose ? <div className="mb-2 flex justify-center"><Mascot pose={pose} size={104} priority /></div>
       : mascot && <div className="mb-2 flex justify-center"><Mascot mood={mascot === true ? 'happy' : mascot} size={88} /></div>}
-    <p className="font-bold text-ink">{title}</p>{hint && <p className="mt-1 text-sm text-secondary">{hint}</p>}{action && <div className="mt-3">{action}</div>}
+    <p className="font-bold text-ink">{S(title)}</p>{hint && <p className="mt-1 text-sm text-secondary">{S(hint)}</p>}{action && <div className="mt-3">{action}</div>}
   </div>
 );
-export const Loading = ({ label = 'Loading...' }: { label?: string }) => <div className="p-6 text-sm text-secondary" role="status">{label}</div>;
+export const Loading = ({ label = 'Loading...' }: { label?: string }) => <div className="p-6 text-sm text-secondary" role="status">{S(label)}</div>;
 export const ErrorBox = ({ message, onRetry }: { message: string; onRetry?: () => void }) => (
-  <div className="rounded-2xl border-2 border-danger/40 bg-danger/10 p-3 text-sm font-medium text-danger-ink" role="alert">{message}{onRetry && <button onClick={onRetry} className="ml-3 font-bold underline">Retry</button>}</div>
+  <div className="rounded-2xl border-2 border-danger/40 bg-danger/10 p-3 text-sm font-medium text-danger-ink" role="alert">{S(message)}{onRetry && <button onClick={onRetry} className="ml-3 font-bold underline"><T>{"Retry"}</T></button>}</div>
 );
 export function Modal({ open, onClose, title, children, wide }: { open: boolean; onClose: () => void; title: string; children: ReactNode; wide?: boolean }) {
   useEffect(() => {
@@ -88,13 +105,13 @@ export function Modal({ open, onClose, title, children, wide }: { open: boolean;
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-4" onMouseDown={onClose} role="dialog" aria-modal="true" aria-label={title}>
       <div className={cn('pop-in max-h-[90vh] w-full overflow-auto rounded-3xl border-2 bg-surface p-6 shadow-[0_6px_0_var(--color-border)]', wide ? 'max-w-3xl' : 'max-w-lg')} onMouseDown={(e) => e.stopPropagation()}>
-        <div className="mb-4 flex items-center justify-between"><h2 className="text-lg font-extrabold text-ink">{title}</h2><button onClick={onClose} aria-label="Close" className="rounded-xl p-1.5 text-secondary hover:bg-bg hover:text-ink"><X size={18} /></button></div>
+        <div className="mb-4 flex items-center justify-between"><h2 className="text-lg font-extrabold text-ink">{S(title)}</h2><button onClick={onClose} aria-label="Close" className="rounded-xl p-1.5 text-secondary hover:bg-bg hover:text-ink"><X size={18} /></button></div>
         {children}
       </div>
     </div>
   );
 }
-export const AiLabel = () => <Badge tone="accent">AI-generated, not verified</Badge>;
+export const AiLabel = () => <Badge tone="accent"><T>{"AI-generated, not verified"}</T></Badge>;
 
 const BAR = {
   accent: 'bg-fun-blue', success: 'bg-fun-green', warning: 'bg-fun-orange', danger: 'bg-danger',
@@ -131,7 +148,7 @@ export function StatTile({ label, value, hint, icon, tone = 'green', className }
   return (
     <div className={cn('flex items-center gap-3 rounded-2xl border-2 bg-surface p-3 shadow-[0_3px_0_var(--color-border)]', className)}>
       {icon && <span className={cn('flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-on-fun', t)} aria-hidden>{icon}</span>}
-      <div className="min-w-0"><p className="truncate text-xs font-bold text-secondary">{label}</p><p className="text-xl font-extrabold leading-tight text-ink">{value}</p>{hint && <p className="truncate text-xs text-secondary">{hint}</p>}</div>
+      <div className="min-w-0"><p className="truncate text-xs font-bold text-secondary">{S(label)}</p><p className="text-xl font-extrabold leading-tight text-ink">{value}</p>{hint && <p className="truncate text-xs text-secondary">{S(hint)}</p>}</div>
     </div>
   );
 }

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { CalendarPlus, CheckCircle2, Download, ExternalLink, Video } from 'lucide-react';

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { BadgeCheck, Briefcase, CalendarClock, ChevronDown, ExternalLink, GraduationCap, Rocket, Users, Wallet } from 'lucide-react';
@@ -18,22 +19,22 @@ type Loaded = { programs: Program[]; ob: Onboarding; started: Map<string, string
 
 /** Source link. When the link is not the school's own site, an amber tag says who reported the figure. */
 function Source({ url, label = 'Source', official }: { url: string | null; label?: string; official: Set<string> }) {
-  if (!url) return <span className="text-xs text-secondary">No source link</span>;
+  if (!url) return <span className="text-xs text-secondary"><T>{"No source link"}</T></span>;
   const site = thirdPartySite(url, official);
   return (
     <span className="inline-flex flex-wrap items-center gap-1.5">
-      {site && <span className="rounded-full bg-warning/15 px-2 py-0.5 text-[11px] font-bold text-warning-ink">Reported by {site}, not the school</span>}
-      <a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-0.5 text-xs font-bold text-accent hover:underline">{label} <ExternalLink size={11} aria-hidden /></a>
+      {site && <span className="rounded-full bg-warning/15 px-2 py-0.5 text-[11px] font-bold text-warning-ink"><T>{"Reported by"}</T>{" "}{site}<T>{", not the school"}</T></span>}
+      <a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-0.5 text-xs font-bold text-accent hover:underline"><T>{label}</T> <ExternalLink size={11} aria-hidden /></a>
     </span>
   );
 }
-const ParaphraseTag = () => <span className="rounded-full bg-warning/15 px-2 py-0.5 text-[11px] font-bold text-warning-ink">Paraphrased, check the official wording</span>;
+const ParaphraseTag = () => <span className="rounded-full bg-warning/15 px-2 py-0.5 text-[11px] font-bold text-warning-ink"><T>{"Paraphrased, check the official wording"}</T></span>;
 
 const fmtNum = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(n < 10 ? 2 : 1).replace(/0+$/, '').replace(/\.$/, ''));
 
 function Stat({ label, value }: { label: string; value: string | null }) {
   if (!value) return null;
-  return <div className="min-w-0"><dt className="text-xs font-bold text-secondary">{label}</dt><dd className="break-words text-sm text-ink">{value}</dd></div>;
+  return <div className="min-w-0"><dt className="text-xs font-bold text-secondary"><T>{label}</T></dt><dd className="break-words text-sm text-ink">{value}</dd></div>;
 }
 
 function WhoGetsIn({ cp, official }: { cp: ClassProfile; official: Set<string> }) {
@@ -46,7 +47,7 @@ function WhoGetsIn({ cp, official }: { cp: ClassProfile; official: Set<string> }
   return (
     <section className="rounded-2xl border-2 bg-bg/60 p-3" aria-label="Who gets in">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-        <h4 className="flex items-center gap-1.5 text-sm font-extrabold text-ink"><Users size={15} aria-hidden /> Who gets in{cp.class_label && <span className="font-medium text-secondary">· {cp.class_label}</span>}</h4>
+        <h4 className="flex items-center gap-1.5 text-sm font-extrabold text-ink"><Users size={15} aria-hidden /> <T>{"Who gets in"}</T>{cp.class_label && <span className="font-medium text-secondary">· <T>{cp.class_label}</T></span>}</h4>
         <Source url={cp.source_url} label={cp.source_name ? 'Class profile' : 'Source'} official={official} />
       </div>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-2">
@@ -62,7 +63,7 @@ function WhereTheyGo({ em, official }: { em: Employment; official: Set<string> }
   return (
     <section className="rounded-2xl border-2 bg-bg/60 p-3" aria-label="Where they go">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-        <h4 className="flex items-center gap-1.5 text-sm font-extrabold text-ink"><Briefcase size={15} aria-hidden /> Where they go{em.report_label && <span className="font-medium text-secondary">· {em.report_label}</span>}</h4>
+        <h4 className="flex items-center gap-1.5 text-sm font-extrabold text-ink"><Briefcase size={15} aria-hidden /> <T>{"Where they go"}</T>{em.report_label && <span className="font-medium text-secondary">· <T>{em.report_label}</T></span>}</h4>
         <Source url={em.source_url} label="Employment report" official={official} />
       </div>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-2">
@@ -88,9 +89,9 @@ function RoundsList({ rounds }: { rounds: Round[] }) {
         return (
           <li key={`${r.label}-${r.date}`} className={cn('flex flex-wrap items-center justify-between gap-2 rounded-xl px-3 py-1.5 text-sm',
             r.closed ? 'bg-bg text-secondary' : isNext ? 'border-2 border-fun-green-dark bg-fun-green/15 font-bold text-ink' : 'text-ink')}>
-            <span className={cn(r.closed && 'line-through decoration-1')}>{r.label}: {formatRoundDate(r.date)}</span>
-            {r.closed ? <span className="text-xs font-bold">Closed</span>
-              : isNext ? <span className="text-xs font-extrabold">Next open round · {daysLeftText(r.daysLeft)}</span>
+            <span className={cn(r.closed && 'line-through decoration-1')}><T>{r.label}</T>: {formatRoundDate(r.date)}</span>
+            {r.closed ? <span className="text-xs font-bold"><T>{"Closed"}</T></span>
+              : isNext ? <span className="text-xs font-extrabold"><T>{"Next open round ·"}</T>{" "}{daysLeftText(r.daysLeft)}</span>
               : <span className="text-xs text-secondary">{daysLeftText(r.daysLeft)}</span>}
           </li>
         );
@@ -103,10 +104,10 @@ function MoneyLine({ label, m, official }: { label: string; m: Money; official: 
   const idr = toIdr(m.amount, m.currency);
   return (
     <div className="min-w-0">
-      <dt className="text-xs font-bold text-secondary">{label}{m.year && <span className="font-medium"> · {m.year}</span>}</dt>
+      <dt className="text-xs font-bold text-secondary"><T>{label}</T>{m.year && <span className="font-medium"> · {m.year}</span>}</dt>
       <dd className="text-sm text-ink">
         <span className="font-bold">{formatMoney(m)}</span>{m.basis && <span className="text-secondary"> {m.basis}</span>}
-        {idr != null && m.currency !== 'IDR' && <span className="block text-xs text-secondary">About {formatIdr(idr)} ({IDR_RATE_NOTE.charAt(0).toLowerCase() + IDR_RATE_NOTE.slice(1, -1)})</span>}
+        {idr != null && m.currency !== 'IDR' && <span className="block text-xs text-secondary"><T>{"About"}</T>{" "}{formatIdr(idr)} ({IDR_RATE_NOTE.charAt(0).toLowerCase() + IDR_RATE_NOTE.slice(1, -1)})</span>}
         {m.source_url && <span className="mt-0.5 block"><Source url={m.source_url} official={official} /></span>}
       </dd>
     </div>
@@ -119,12 +120,12 @@ function MoneySection({ p, official }: { p: Program; official: Set<string> }) {
   if (!cost && !waiver && scholarships.length === 0 && !lpdp) return null;
   return (
     <section className="space-y-3 rounded-2xl border-2 bg-bg/60 p-3" aria-label="Cost and funding">
-      <h4 className="flex items-center gap-1.5 text-sm font-extrabold text-ink"><Wallet size={15} aria-hidden /> Cost and funding</h4>
+      <h4 className="flex items-center gap-1.5 text-sm font-extrabold text-ink"><Wallet size={15} aria-hidden /> <T>{"Cost and funding"}</T></h4>
       {lpdp && lpdp.on_list != null && (
         <div className="flex flex-wrap items-center gap-2">
           {lpdp.on_list
-            ? <Pill tone="green" icon={<BadgeCheck size={13} aria-hidden />}>On the LPDP list</Pill>
-            : <Pill tone="neutral">Not on the LPDP list</Pill>}
+            ? <Pill tone="green" icon={<BadgeCheck size={13} aria-hidden />}><T>{"On the LPDP list"}</T></Pill>
+            : <Pill tone="neutral"><T>{"Not on the LPDP list"}</T></Pill>}
           {lpdp.list_name && <span className="text-xs text-secondary">{lpdp.list_name}</span>}
           {lpdp.source_url && <Source url={lpdp.source_url} official={official} />}
         </div>
@@ -138,11 +139,11 @@ function MoneySection({ p, official }: { p: Program; official: Set<string> }) {
       )}
       {cost?.notes && <p className="text-sm text-secondary">{cost.notes}</p>}
       {waiver && (
-        <div><p className="text-xs font-bold text-secondary">Application fee waiver</p><p className="text-sm text-ink">{waiver.value}</p>{waiver.source_url && <Source url={waiver.source_url} official={official} />}</div>
+        <div><p className="text-xs font-bold text-secondary"><T>{"Application fee waiver"}</T></p><p className="text-sm text-ink">{waiver.value}</p>{waiver.source_url && <Source url={waiver.source_url} official={official} />}</div>
       )}
       {scholarships.length > 0 && (
         <div>
-          <p className="text-xs font-bold text-secondary">Scholarships</p>
+          <p className="text-xs font-bold text-secondary"><T>{"Scholarships"}</T></p>
           <ul className="mt-1 space-y-1.5">
             {scholarships.map((s) => (
               <li key={s.name} className="rounded-xl border-2 bg-surface p-2 text-sm">
@@ -150,8 +151,8 @@ function MoneySection({ p, official }: { p: Program; official: Set<string> }) {
                   <span className="font-bold text-ink">{s.name}{s.amount && <span className="font-medium text-secondary"> · {s.amount}</span>}</span>
                   {s.source_url && <Source url={s.source_url} official={official} />}
                 </div>
-                {s.international_ok === true && <span className="text-xs font-bold text-success-ink">Open to international students</span>}
-                {s.international_ok === false && <span className="text-xs font-bold text-secondary">Not open to international students</span>}
+                {s.international_ok === true && <span className="text-xs font-bold text-success-ink"><T>{"Open to international students"}</T></span>}
+                {s.international_ok === false && <span className="text-xs font-bold text-secondary"><T>{"Not open to international students"}</T></span>}
                 {s.eligibility && <p className="text-secondary">{s.eligibility}</p>}
               </li>
             ))}
@@ -167,11 +168,11 @@ function UndergradSection({ p, official }: { p: Program; official: Set<string> }
   if (!p.application_system && !p.aid_policy) return null;
   return (
     <section className="rounded-2xl border-2 bg-bg/60 p-3" aria-label="How to apply">
-      <h4 className="mb-2 text-sm font-extrabold text-ink">How to apply</h4>
+      <h4 className="mb-2 text-sm font-extrabold text-ink"><T>{"How to apply"}</T></h4>
       <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-2">
         <Stat label="Apply through" value={p.application_system} />
         {p.aid_policy && (
-          <div className="min-w-0"><dt className="text-xs font-bold text-secondary">Financial aid for international students</dt>
+          <div className="min-w-0"><dt className="text-xs font-bold text-secondary"><T>{"Financial aid for international students"}</T></dt>
             <dd className="break-words text-sm text-ink">{p.aid_policy.value}{p.aid_policy.source_url && <span className="mt-0.5 block"><Source url={p.aid_policy.source_url} official={official} /></span>}</dd></div>
         )}
       </dl>
@@ -203,16 +204,16 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
         <span className="min-w-0 flex-1 space-y-1.5">
           <span className="block font-extrabold text-ink">{p.program_name}</span>
           <span className="flex flex-wrap gap-1.5 text-xs text-secondary">
-            <Pill tone="purple">{DEGREE_LABEL[p.degree_type]}</Pill>
-            {p.lpdp?.on_list === true && <Pill tone="green">On the LPDP list</Pill>}
-            {noVisa && <span className="inline-flex items-center rounded-full bg-danger/15 px-2.5 py-0.5 text-xs font-extrabold text-danger-ink">No student visa</span>}
+            <Pill tone="purple"><T>{DEGREE_LABEL[p.degree_type]}</T></Pill>
+            {p.lpdp?.on_list === true && <Pill tone="green"><T>{"On the LPDP list"}</T></Pill>}
+            {noVisa && <span className="inline-flex items-center rounded-full bg-danger/15 px-2.5 py-0.5 text-xs font-extrabold text-danger-ink"><T>{"No student visa"}</T></span>}
             {[p.format, p.duration, p.intake].filter(Boolean).map((x) => <span key={x} className="rounded-full border-2 px-2 py-0.5 font-medium">{x}</span>)}
           </span>
           <span className="flex flex-wrap gap-1.5">{chips.map((c) => <span key={c.text} title={c.title}><Pill tone={c.tone}>{c.text}</Pill></span>)}</span>
           {rounds.length > 0 && (
             <span className="flex items-center gap-1.5 text-xs font-bold text-ink">
               <CalendarClock size={14} aria-hidden />
-              {next ? <>Next open round: {next.label}, {formatRoundDate(next.date)} <span className="text-secondary">({daysLeftText(next.daysLeft)})</span></> : <span className="text-secondary">All rounds listed for this cycle have closed</span>}
+              {next ? <><T>{"Next open round:"}</T>{" "}<T>{next.label}</T>, {formatRoundDate(next.date)} <span className="text-secondary">({daysLeftText(next.daysLeft)})</span></> : <span className="text-secondary"><T>{"All rounds listed for this cycle have closed"}</T></span>}
             </span>
           )}
         </span>
@@ -221,7 +222,7 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
       {open && (
         <div id={bodyId} className="space-y-4 border-t-2 p-4">
           {noVisa && p.notes && (
-            <p className="rounded-2xl border-2 border-danger/40 bg-danger/10 p-3 text-sm text-danger-ink" role="note"><span className="font-extrabold">No student visa: </span>{p.notes}</p>
+            <p className="rounded-2xl border-2 border-danger/40 bg-danger/10 p-3 text-sm text-danger-ink" role="note"><span className="font-extrabold"><T>{"No student visa:"}</T>{" "}</span>{p.notes}</p>
           )}
           {ug && <UndergradSection p={p} official={official} />}
           {((p.class_profile && !ug) || p.employment) && (
@@ -233,24 +234,24 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
           <MoneySection p={p} official={official} />
           {compare.length > 0 && (
             <section className="rounded-2xl border-2 border-fun-yellow-dark/40 bg-fun-yellow/15 p-3" aria-label="How you compare">
-              <h4 className="text-sm font-extrabold text-ink">How you compare</h4>
+              <h4 className="text-sm font-extrabold text-ink"><T>{"How you compare"}</T></h4>
               <ul className="mt-1 space-y-0.5 text-sm text-ink">{compare.map((c) => <li key={c.test}>{c.text}</li>)}</ul>
-              <p className="mt-1 text-xs text-secondary">This only shows where your saved score sits next to the published numbers. Scores are one part of the picture, and it is not a prediction of your result.</p>
+              <p className="mt-1 text-xs text-secondary"><T>{"This only shows where your saved score sits next to the published numbers. Scores are one part of the picture, and it is not a prediction of your result."}</T></p>
             </section>
           )}
           {groups.map((g) => (
             <section key={g.group} aria-label={g.label}>
-              <h4 className="mb-1.5 text-xs font-extrabold uppercase tracking-wide text-secondary">{g.label}</h4>
+              <h4 className="mb-1.5 text-xs font-extrabold uppercase tracking-wide text-secondary"><T>{g.label}</T></h4>
               <ul className="space-y-2">
                 {g.items.map((i) => (
                   <li key={i.key} className="rounded-xl border-2 p-3">
                     <div className="flex flex-wrap items-start justify-between gap-2">
-                      <p className="min-w-0 flex-1 text-sm font-bold text-ink">{i.name}{!i.mandatory && <span className="ml-1.5 text-xs font-medium text-secondary">(if it applies to you)</span>}</p>
+                      <p className="min-w-0 flex-1 text-sm font-bold text-ink">{i.name}{!i.mandatory && <span className="ml-1.5 text-xs font-medium text-secondary"><T>{"(if it applies to you)"}</T></span>}</p>
                       <Source url={i.source_url} official={official} />
                     </div>
                     {(i.essay ? isParaphrased(i.essay.prompt) || essayNotesParaphrased : i.key === 'transcripts' ? paraphrasedNotes : isParaphrased(i.detail)) && <div className="mt-1"><ParaphraseTag /></div>}
                     {i.key === 'deadline' && rounds.length > 0 && <RoundsList rounds={rounds} />}
-                    {i.key === 'deadline' && rounds.length === 0 && p.deadlines && <p className="mt-1 text-xs font-bold text-secondary">The school has not published round dates where we could find them. Check its admissions calendar for exact dates.</p>}
+                    {i.key === 'deadline' && rounds.length === 0 && p.deadlines && <p className="mt-1 text-xs font-bold text-secondary"><T>{"The school has not published round dates where we could find them. Check its admissions calendar for exact dates."}</T></p>}
                     <p className="mt-1 whitespace-pre-wrap break-words text-sm text-secondary">{i.detail}</p>
                   </li>
                 ))}
@@ -259,8 +260,8 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
           ))}
           <div className="flex flex-wrap items-center gap-3 border-t-2 pt-3">
             {startedId
-              ? <Link href={`/applications?a=${startedId}`} className="inline-flex items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-blue-dark bg-fun-blue px-4 py-2.5 text-sm font-bold text-on-fun">Open your application</Link>
-              : <Button onClick={() => setStarting(true)}><Rocket size={15} aria-hidden /> Start this application</Button>}
+              ? <Link href={`/applications?a=${startedId}`} className="inline-flex items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-blue-dark bg-fun-blue px-4 py-2.5 text-sm font-bold text-on-fun"><T>{"Open your application"}</T></Link>
+              : <Button onClick={() => setStarting(true)}><Rocket size={15} aria-hidden /> <T>{"Start this application"}</T></Button>}
             {p.program_url && <Source url={p.program_url} label="Program page" official={official} />}
             <p className="w-full text-xs text-secondary">{startedId ? 'You already started an application for this program.' : `Starting adds this checklist${essays ? ` and ${essays} essay prompt${essays === 1 ? '' : 's'}` : ''} to a new application, so you can tick things off as you go.`}</p>
           </div>
@@ -305,8 +306,8 @@ export function ProgramsSection({ schoolId, schoolName, shortName, onLoaded }: {
   return (
     <Card className="space-y-3">
       <div>
-        <h2 className="text-lg font-extrabold text-ink">Programs and what you need</h2>
-        {shown.length > 0 && <p className="text-xs text-secondary">Collected from the school&apos;s official site on {COLLECTED_ON_LABEL}. Always confirm on the school&apos;s page before you submit.</p>}
+        <h2 className="text-lg font-extrabold text-ink"><T>{"Programs and what you need"}</T></h2>
+        {shown.length > 0 && <p className="text-xs text-secondary"><T>{"Collected from the school's official site on"}</T>{" "}<T>{COLLECTED_ON_LABEL}</T><T>{". Always confirm on the school's page before you submit."}</T></p>}
       </div>
       {error && <ErrorBox message={error} onRetry={() => void load()} />}
       {!st && !error && <Loading label="Loading programs..." />}
@@ -337,16 +338,16 @@ function UndergradNeeds() {
   return (
     <section className="space-y-3 rounded-2xl border-2 bg-bg/60 p-4" aria-label="What undergrads usually need">
       <div>
-        <h3 className="font-extrabold text-ink">What undergrads usually need</h3>
-        <p className="text-sm text-secondary">We have not collected this school&apos;s undergraduate requirements yet. Most universities ask for these, so you can start gathering them now.</p>
+        <h3 className="font-extrabold text-ink"><T>{"What undergrads usually need"}</T></h3>
+        <p className="text-sm text-secondary"><T>{"We have not collected this school's undergraduate requirements yet. Most universities ask for these, so you can start gathering them now."}</T></p>
       </div>
       <ul className="space-y-1.5">
         {UNDERGRAD_NEEDS.map(([t, d]) => (
           <li key={t} className="rounded-xl border-2 bg-surface p-2.5 text-sm"><span className="font-bold text-ink">{t}</span><span className="block text-secondary">{d}</span></li>
         ))}
       </ul>
-      <p className="text-xs text-secondary">Always check the university&apos;s own admissions page for its exact rules.</p>
-      <Link href="/schools?view=find" className="inline-flex min-h-11 items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-blue-dark bg-fun-blue px-4 py-2.5 text-sm font-bold text-on-fun">Search other universities</Link>
+      <p className="text-xs text-secondary"><T>{"Always check the university's own admissions page for its exact rules."}</T></p>
+      <Link href="/schools?view=find" className="inline-flex min-h-11 items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-blue-dark bg-fun-blue px-4 py-2.5 text-sm font-bold text-on-fun"><T>{"Search other universities"}</T></Link>
     </section>
   );
 }

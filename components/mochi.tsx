@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useRef, useState } from 'react';
 import { Mascot, type MascotPose } from '@/components/mascot';
 import { dailyPep, dailyTip, pokeLine } from '@/lib/pep';
@@ -62,9 +63,9 @@ export function MochiSays({ className }: { className?: string }) {
     <aside aria-label="Mochi says" className={cn('flex flex-wrap items-start gap-3 rounded-3xl border-2 border-fun-yellow/50 bg-fun-yellow/20 p-4 sm:p-5', className)}>
       <PokeMochi pose="cheer" size={76} side="below" />
       <div className="min-w-[200px] flex-1">
-        <h2 className="font-display text-xl font-bold text-heading">Mochi says</h2>
+        <h2 className="font-display text-xl font-bold text-heading"><T>{"Mochi says"}</T></h2>
         <p className="mt-0.5 font-display text-lg font-bold text-heading">{dailyPep(now)}</p>
-        <p className="mt-2 text-sm text-ink"><b>Tip of the day:</b> {dailyTip(now)}</p>
+        <p className="mt-2 text-sm text-ink"><b><T>{"Tip of the day:"}</T></b> {dailyTip(now)}</p>
       </div>
     </aside>
   );

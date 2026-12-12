@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import { Plus, Trash2 } from 'lucide-react';
 import { Button, Input, Select } from '@/components/ui';
@@ -61,10 +62,10 @@ export function RecommendersPanel({ v }: { v: AppView }) {
   const askBy = due ? new Date(due.getTime() - ASK_WEEKS * 7 * 86_400_000) : null;
   return (
     <details open className="rounded-2xl border-2 bg-surface px-5 py-3">
-      <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink">Recommenders{rows.length ? ` · ${rows.length - open} of ${rows.length} letters in` : ''}</summary>
+      <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink"><T>{"Recommenders"}</T>{rows.length ? ` · ${rows.length - open} of ${rows.length} letters in` : ''}</summary>
       <p className="mb-2 text-sm text-secondary">{askBy && askBy.getTime() < Date.now()
-        ? <>It is less than {ASK_WEEKS} weeks to the deadline, so ask anyone you still need <b>this week</b>. Give them the deadline and a short brief about you.</>
-        : <>Ask about {ASK_WEEKS} weeks before the deadline{askBy ? <>, so by <b>{fmtDate(askBy)}</b></> : ''}. Give them the deadline and a short brief about you.</>}</p>
+        ? <><T>{"It is less than"}</T>{" "}{ASK_WEEKS} <T>{"weeks to the deadline, so ask anyone you still need"}</T>{" "}<b><T>{"this week"}</T></b><T>{". Give them the deadline and a short brief about you."}</T></>
+        : <><T>{"Ask about"}</T>{" "}{ASK_WEEKS} <T>{"weeks before the deadline"}</T>{askBy ? <><T>{", so by"}</T>{" "}<b>{fmtDate(askBy)}</b></> : ''}<T>{". Give them the deadline and a short brief about you."}</T></>}</p>
       {q.error && <p className="text-sm text-danger">{q.error}</p>}
       <ul className="divide-y divide-line">
         {rows.map((r) => {
@@ -73,7 +74,7 @@ export function RecommendersPanel({ v }: { v: AppView }) {
             <li key={r.id} className="flex flex-wrap items-center gap-2 py-2">
               <span className="min-w-0 flex-1 text-sm font-bold text-ink">{nameOf(r)}
                 {r.status !== 'not_contacted' && r.status !== 'submitted' && (() => { const d = daysSince(r.last_contact_at ?? r.created_at); return d != null ? <span className="ml-2 text-xs font-medium text-secondary">{d === 0 ? 'updated today' : `${d} ${d === 1 ? 'day' : 'days'} since you last checked in`}</span> : null; })()}
-                {risk === 'overdue' && <span className="ml-2 text-xs font-bold text-danger">Overdue</span>}{risk === 'at_risk' && <span className="ml-2 text-xs font-bold text-warning-ink">Due soon</span>}</span>
+                {risk === 'overdue' && <span className="ml-2 text-xs font-bold text-danger"><T>{"Overdue"}</T></span>}{risk === 'at_risk' && <span className="ml-2 text-xs font-bold text-warning-ink"><T>{"Due soon"}</T></span>}</span>
               <Select aria-label={`Status for ${nameOf(r)}`} value={SIMPLE.some((s) => s.value === r.status) ? r.status : 'contacted'} disabled={busy} onChange={(e) => void setStatus(r, e.target.value as RecStatus)} className={cn('w-40')}>
                 {SIMPLE.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
               </Select>
@@ -93,14 +94,14 @@ export function RecommendersPanel({ v }: { v: AppView }) {
         const reuse = (people.data ?? []).filter((p) => !here.has(p.id));
         return reuse.length ? (
           <div className="mt-2 flex flex-wrap items-center gap-2 text-sm">
-            <span className="text-secondary">Already asked for another school:</span>
+            <span className="text-secondary"><T>{"Already asked for another school:"}</T></span>
             {reuse.map((p) => <button key={p.id} type="button" disabled={busy} onClick={() => void add(p.id)} className="min-h-9 rounded-full border-2 px-3 font-bold text-ink hover:border-accent">+ {p.name}</button>)}
           </div>
         ) : null;
       })()}
       <form className="mt-2 flex gap-2" onSubmit={(e) => { e.preventDefault(); void add(); }}>
         <Input aria-label="Recommender name" placeholder="Add a recommender, for example Pak Budi, my manager" value={name} onChange={(e) => setName(e.target.value)} maxLength={200} />
-        <Button type="submit" disabled={busy || !name.trim()}><Plus size={14} /> Add</Button>
+        <Button type="submit" disabled={busy || !name.trim()}><Plus size={14} /> <T>{"Add"}</T></Button>
       </form>
     </details>
   );

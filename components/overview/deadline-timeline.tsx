@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import Link from 'next/link';
 import { Pencil } from 'lucide-react';
@@ -34,11 +35,11 @@ export function DeadlineTimeline({ rows, now, onChanged, totalDeadlines }: { row
     setSaving(false);
   };
 
-  if (!rows.length) return <EmptyState title={totalDeadlines ? 'No deadlines in the next 30 days. Breathe.' : 'No deadlines yet'} hint={totalDeadlines ? 'Deadlines for unsubmitted applications appear here when they are within 30 days.' : 'Add deadlines to your applications to track them here.'} action={<Link href="/applications" className="text-sm text-accent underline">Open Applications</Link>} />;
+  if (!rows.length) return <EmptyState title={totalDeadlines ? 'No deadlines in the next 30 days. Breathe.' : 'No deadlines yet'} hint={totalDeadlines ? 'Deadlines for unsubmitted applications appear here when they are within 30 days.' : 'Add deadlines to your applications to track them here.'} action={<Link href="/applications" className="text-sm text-accent underline"><T>{"Open Applications"}</T></Link>} />;
   return (
     <Card className="overflow-x-auto p-0">
       <table className="w-full min-w-[56rem] text-left text-sm">
-        <caption className="sr-only">Deadlines in the next 30 days</caption>
+        <caption className="sr-only"><T>{"Deadlines in the next 30 days"}</T></caption>
         <thead className="border-b bg-bg text-xs text-secondary"><tr>
           {['School', 'Deadline', 'Date and time', 'Time remaining', 'Requirements', 'Risk', ''].map((h) => <th key={h} scope="col" className="px-3 py-2 font-medium">{h}</th>)}
         </tr></thead>
@@ -53,16 +54,16 @@ export function DeadlineTimeline({ rows, now, onChanged, totalDeadlines }: { row
                   {editing === id ? (
                     <div className="space-y-1">
                       <Input type="datetime-local" aria-label={`New date and time for ${r.deadline.name}`} value={value} onChange={(e) => setValue(e.target.value)} className="w-52" />
-                      <p className="text-xs text-secondary">Time zone: {r.deadline.timezone}</p>
+                      <p className="text-xs text-secondary"><T>{"Time zone:"}</T>{" "}{r.deadline.timezone}</p>
                       {err && <p className="text-xs text-danger" role="alert">{err}</p>}
-                      <div className="flex gap-1"><Button size="sm" disabled={saving} onClick={() => save(r)}>{saving ? 'Saving...' : 'Save'}</Button><Button size="sm" variant="secondary" disabled={saving} onClick={() => setEditing(null)}>Cancel</Button></div>
+                      <div className="flex gap-1"><Button size="sm" disabled={saving} onClick={() => save(r)}>{saving ? 'Saving...' : 'Save'}</Button><Button size="sm" variant="secondary" disabled={saving} onClick={() => setEditing(null)}><T>{"Cancel"}</T></Button></div>
                     </div>
                   ) : formatInZone(r.deadline.due_at, r.deadline.timezone)}
                 </td>
                 <td className={`px-3 py-2 ${r.overdue ? 'text-danger' : ''}`}>{timeRemaining(r.deadline.due_at, now)}</td>
-                <td className="px-3 py-2 text-xs"><span className="text-success">{r.done} done</span>, <span className={r.total - r.done ? 'text-warning' : 'text-secondary'}>{r.total - r.done} outstanding</span>{r.total === 0 && <span className="block text-secondary">No requirements</span>}</td>
-                <td className="px-3 py-2"><RiskBadge risk={r.risk} /><span className="mt-0.5 block max-w-[14rem] text-xs text-secondary">{r.reason}</span></td>
-                <td className="px-3 py-2">{editing !== id && <Button variant="ghost" size="sm" onClick={() => start(r)} aria-label={`Edit date and time for ${r.school?.name ?? 'school'} ${r.deadline.name}`}><Pencil size={12} /> Edit</Button>}</td>
+                <td className="px-3 py-2 text-xs"><span className="text-success">{r.done} done</span>, <span className={r.total - r.done ? 'text-warning' : 'text-secondary'}>{r.total - r.done} outstanding</span>{r.total === 0 && <span className="block text-secondary"><T>{"No requirements"}</T></span>}</td>
+                <td className="px-3 py-2"><RiskBadge risk={r.risk} /><span className="mt-0.5 block max-w-[14rem] text-xs text-secondary"><T>{r.reason}</T></span></td>
+                <td className="px-3 py-2">{editing !== id && <Button variant="ghost" size="sm" onClick={() => start(r)} aria-label={`Edit date and time for ${r.school?.name ?? 'school'} ${r.deadline.name}`}><Pencil size={12} /> <T>{"Edit"}</T></Button>}</td>
               </tr>
             );
           })}

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useRef, useState } from 'react';
 import { AlertTriangle } from 'lucide-react';
 import { Button, Modal } from '@/components/ui';
@@ -31,11 +32,11 @@ export function ConfirmHost() {
     <Modal open onClose={() => done(false)} title={p.title ?? (p.danger ? 'Are you sure?' : 'Please confirm')}>
       <div className="flex gap-3">
         {p.danger && <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-danger/10 text-danger" aria-hidden><AlertTriangle size={20} /></span>}
-        <p className="text-sm text-ink">{p.message}</p>
+        <p className="text-sm text-ink"><T>{p.message}</T></p>
       </div>
       <div className="mt-5 flex justify-end gap-2">
-        <Button variant="secondary" onClick={() => done(false)} className="min-h-11">{p.cancelLabel ?? 'Cancel'}</Button>
-        <Button ref={ok} variant={p.danger ? 'danger' : 'primary'} onClick={() => done(true)} className="min-h-11">{p.confirmLabel ?? (p.danger ? 'Yes, delete' : 'Confirm')}</Button>
+        <Button variant="secondary" onClick={() => done(false)} className="min-h-11"><T>{p.cancelLabel ?? 'Cancel'}</T></Button>
+        <Button ref={ok} variant={p.danger ? 'danger' : 'primary'} onClick={() => done(true)} className="min-h-11"><T>{p.confirmLabel ?? (p.danger ? 'Yes, delete' : 'Confirm')}</T></Button>
       </div>
     </Modal>
   );

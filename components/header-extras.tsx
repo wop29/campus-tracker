@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
@@ -79,8 +80,8 @@ function Bell_() {
             {items.map((n) => (
               <li key={n.id} className={n.read_at ? '' : 'bg-accent/5'}>
                 <Link href={n.link || '/notifications'} onClick={() => { setOpen(false); if (!n.read_at) void markOne(n.id); }} className="block px-3 py-2 hover:bg-bg">
-                  <span className={`block text-sm ${n.read_at ? '' : 'font-medium'}`}>{n.title}</span>
-                  {n.body && <span className="block truncate text-xs text-secondary">{n.body}</span>}
+                  <span className={`block text-sm ${n.read_at ? '' : 'font-medium'}`}><T>{n.title}</T></span>
+                  {n.body && <span className="block truncate text-xs text-secondary"><T>{n.body}</T></span>}
                   <span className="block text-[11px] text-secondary/70">{fmtDateTime(n.created_at)}</span>
                 </Link>
               </li>

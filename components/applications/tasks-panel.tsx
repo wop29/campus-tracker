@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import { Check, Pencil, Plus, Trash2 } from 'lucide-react';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -52,7 +53,7 @@ export function TasksPanel({ tasks, apps, fixedApplicationId, reload }: { tasks:
           </Select>
         )}
         <div className="flex-1" />
-        <Button onClick={openNew}><Plus size={14} /> New task</Button>
+        <Button onClick={openNew}><Plus size={14} /> <T>{"New task"}</T></Button>
       </div>
       {!shown.length ? <EmptyState title={tasks.length ? 'No tasks match this filter' : 'No tasks yet'} hint="Tasks are separate from the application stage. Add one for anything you need to do." /> : (
         <ul className="divide-y rounded-lg border bg-white">
@@ -61,13 +62,13 @@ export function TasksPanel({ tasks, apps, fixedApplicationId, reload }: { tasks:
               <button aria-label={t.status === 'done' ? `Reopen ${t.title}` : `Complete ${t.title}`} disabled={busy} onClick={() => void setStatus(t, t.status === 'done' ? 'todo' : 'done')}
                 className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border ${t.status === 'done' ? 'border-success bg-success text-white' : 'hover:border-success'}`}>{t.status === 'done' && <Check size={12} />}</button>
               <div className="min-w-0 flex-1">
-                <p className={`text-sm font-medium ${t.status === 'done' ? 'text-secondary line-through' : ''}`}>{t.title}</p>
+                <p className={`text-sm font-medium ${t.status === 'done' ? 'text-secondary line-through' : ''}`}><T>{t.title}</T></p>
                 <p className="text-xs text-secondary">
-                  {!fixedApplicationId && <>{label(t.application_id)} · </>}Priority {t.priority}{t.due_date ? ` · Due ${fmtDate(t.due_date)}` : ''}{t.estimated_minutes ? ` · ${t.estimated_minutes} min` : ''}
+                  {!fixedApplicationId && <>{label(t.application_id)} · </>}<T>{"Priority"}</T>{" "}{t.priority}{t.due_date ? ` · Due ${fmtDate(t.due_date)}` : ''}{t.estimated_minutes ? ` · ${t.estimated_minutes} min` : ''}
                 </p>
                 {t.description && <p className="mt-0.5 text-xs text-secondary">{t.description}</p>}
               </div>
-              {isOverdue(t) && <Badge tone="danger">Overdue</Badge>}
+              {isOverdue(t) && <Badge tone="danger"><T>{"Overdue"}</T></Badge>}
               <Select aria-label={`Status of ${t.title}`} className="w-32 !py-1 text-xs" value={t.status} disabled={busy} onChange={(e) => void setStatus(t, e.target.value as Task['status'])}>
                 {(['todo', 'in_progress', 'done'] as const).map((s) => <option key={s} value={s}>{titleCase(s)}</option>)}
               </Select>
@@ -89,7 +90,7 @@ export function TasksPanel({ tasks, apps, fixedApplicationId, reload }: { tasks:
             <Field label="Estimated minutes" error={errs.estimated_minutes}><Input inputMode="numeric" value={f.estimated_minutes} onChange={(e) => setF({ ...f, estimated_minutes: e.target.value })} /></Field>
             <Field label="Priority" error={errs.priority}><Select value={f.priority} onChange={(e) => setF({ ...f, priority: e.target.value })}>{[1, 2, 3, 4, 5].map((n) => <option key={n}>{n}</option>)}</Select></Field>
           </div>
-          <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={() => setOpen(false)}>Cancel</Button><Button type="submit" disabled={busy}>{busy ? 'Saving...' : 'Save task'}</Button></div>
+          <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={() => setOpen(false)}><T>{"Cancel"}</T></Button><Button type="submit" disabled={busy}>{busy ? 'Saving...' : 'Save task'}</Button></div>
         </form>
       </Modal>
     </div>

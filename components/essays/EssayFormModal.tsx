@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import { Button, Field, Input, Modal, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
@@ -35,7 +36,7 @@ export function EssayFormModal({ open, onClose, schools, apps, source, onDone }:
   return (
     <Modal open={open} onClose={onClose} title={source ? `Duplicate "${source.title}" for another school` : 'New essay'} wide>
       <form onSubmit={submit} className="space-y-3" noValidate>
-        {source && <p className="rounded-md bg-bg p-2 text-xs text-secondary">The draft and prompt are copied into a new essay with its own version history. Edit the prompt below so it matches the new school.</p>}
+        {source && <p className="rounded-md bg-bg p-2 text-xs text-secondary"><T>{"The draft and prompt are copied into a new essay with its own version history. Edit the prompt below so it matches the new school."}</T></p>}
         <Field label="Title" error={errors.title}><Input value={v.title} onChange={(e) => set('title', e.target.value)} maxLength={200} autoFocus /></Field>
         <div className="grid gap-3 sm:grid-cols-2">
           <Field label="School" error={errors.school_id}>
@@ -53,11 +54,11 @@ export function EssayFormModal({ open, onClose, schools, apps, source, onDone }:
         <div className="grid gap-3 sm:grid-cols-2">
           <Field label="Word limit" error={errors.word_limit}><Input inputMode="numeric" value={v.word_limit} onChange={(e) => set('word_limit', e.target.value)} placeholder="e.g. 500" /></Field>
 <div className="rounded-xl border-2 bg-bg p-3 text-sm">
-            <p className="font-semibold">Deadline</p>
+            <p className="font-semibold"><T>{"Deadline"}</T></p>
             <p className="mt-0.5 text-secondary">{essayDeadlineNote(v.application_id ? appDeadline(apps.find((a) => a.id === v.application_id)) : undefined)}</p>
           </div>
         </div>
-        <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}>Cancel</Button><Button type="submit" disabled={busy}>{busy ? 'Saving...' : source ? 'Duplicate' : 'Create essay'}</Button></div>
+        <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}><T>{"Cancel"}</T></Button><Button type="submit" disabled={busy}>{busy ? 'Saving...' : source ? 'Duplicate' : 'Create essay'}</Button></div>
       </form>
     </Modal>
   );

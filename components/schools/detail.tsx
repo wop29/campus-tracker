@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ExternalLink, Plus } from 'lucide-react';
@@ -50,21 +51,21 @@ export function SchoolDetail({ id }: { id: string }) {
   if (error) return <ErrorBox message={error} onRetry={() => void load()} />;
   if (!st) return <Loading />;
   const { school, program, data } = st;
-  if (!school) return <div className="space-y-3"><ErrorBox message="This school was not found or has been removed." /><Link href="/schools?view=saved" className="text-sm text-accent underline">Back to your saved schools</Link></div>;
+  if (!school) return <div className="space-y-3"><ErrorBox message="This school was not found or has been removed." /><Link href="/schools?view=saved" className="text-sm text-accent underline"><T>{"Back to your saved schools"}</T></Link></div>;
   const byField = new Map(data.map((d) => [d.field, d]));
   const unknown = data.filter((d) => !FIELD_BY_KEY[d.field]);
 
   const Row = ({ def, r }: { def: FieldDef | undefined; r: DataRow | undefined }) => (
     <tr className="align-top">
-      <td className="w-48 p-2 font-medium">{def?.label}</td>
+      <td className="w-48 p-2 font-medium"><T>{def?.label}</T></td>
       <td className="p-2">
         {r ? (<div className="space-y-1"><div className="whitespace-pre-wrap">{formatValue(def, r) || '-'}</div><DataBadges row={r} />
-          <div className="text-xs text-secondary"><SourceLink name={r.source_name} url={r.source_url} /> | accessed {fmtDate(r.date_accessed)} | published {r.publication_year ?? 'year unknown'}</div></div>)
-          : <span className="text-secondary">Not added yet</span>}
+          <div className="text-xs text-secondary"><SourceLink name={r.source_name} url={r.source_url} /> <T>{"| accessed"}</T>{" "}{fmtDate(r.date_accessed)} <T>{"| published"}</T>{" "}{r.publication_year ?? 'year unknown'}</div></div>)
+          : <span className="text-secondary"><T>{"Not added yet"}</T></span>}
       </td>
       <td className="w-40 p-2 text-right">
-        {def && (r ? <div className="flex justify-end gap-1"><Button size="sm" variant="secondary" onClick={() => openPoint(def.key, r)}>Edit</Button><ConfirmButton size="sm" variant="ghost" message="Delete this data point?" onConfirm={() => delPoint(r)}>Delete</ConfirmButton></div> : <Button size="sm" variant="secondary" onClick={() => openPoint(def.key, null)}>Add data</Button>)}
-        {!def && r && <ConfirmButton size="sm" variant="ghost" message="Delete this data point?" onConfirm={() => delPoint(r)}>Delete</ConfirmButton>}
+        {def && (r ? <div className="flex justify-end gap-1"><Button size="sm" variant="secondary" onClick={() => openPoint(def.key, r)}><T>{"Edit"}</T></Button><ConfirmButton size="sm" variant="ghost" message="Delete this data point?" onConfirm={() => delPoint(r)}><T>{"Delete"}</T></ConfirmButton></div> : <Button size="sm" variant="secondary" onClick={() => openPoint(def.key, null)}><T>{"Add data"}</T></Button>)}
+        {!def && r && <ConfirmButton size="sm" variant="ghost" message="Delete this data point?" onConfirm={() => delPoint(r)}><T>{"Delete"}</T></ConfirmButton>}
       </td>
     </tr>
   );
@@ -72,46 +73,46 @@ export function SchoolDetail({ id }: { id: string }) {
   const catalogue = (
     <>
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <p className="text-sm text-secondary">{data.length > 0 ? `You have added ${data.length} of ${FIELD_CATALOGUE.length} details.` : 'Add what you know about this school.'} Every value needs a source link, so you can check it later.</p>
-        <Button size="sm" onClick={() => openPoint('', null)}><Plus size={14} /> Add data point</Button>
+        <p className="text-sm text-secondary">{data.length > 0 ? `You have added ${data.length} of ${FIELD_CATALOGUE.length} details.` : 'Add what you know about this school.'} <T>{"Every value needs a source link, so you can check it later."}</T></p>
+        <Button size="sm" onClick={() => openPoint('', null)}><Plus size={14} /> <T>{"Add data point"}</T></Button>
       </div>
       {GROUP_ORDER.map((g) => (
-        <Card key={g} className="space-y-2 p-0"><h2 className="border-b px-4 py-3 font-semibold">{GROUP_LABEL[g]}</h2>
+        <Card key={g} className="space-y-2 p-0"><h2 className="border-b px-4 py-3 font-semibold"><T>{GROUP_LABEL[g]}</T></h2>
           <table className="w-full text-sm"><tbody className="divide-y">{FIELD_CATALOGUE.filter((f) => f.group === g).map((f) => <Row key={f.key} def={f} r={byField.get(f.key)} />)}</tbody></table></Card>
       ))}
-      {unknown.length > 0 && <Card className="space-y-2 p-0"><h2 className="border-b px-4 py-3 font-semibold">Other data</h2><table className="w-full text-sm"><tbody className="divide-y">{unknown.map((r) => <Row key={r.id} def={undefined} r={r} />)}</tbody></table></Card>}
-      <p className="text-xs text-secondary"><Badge tone="warning">Unverified</Badge> means you have not confirmed the figure against its source. Data published more than 2 years ago is flagged as possibly outdated. Check the source before relying on any figure.</p>
+      {unknown.length > 0 && <Card className="space-y-2 p-0"><h2 className="border-b px-4 py-3 font-semibold"><T>{"Other data"}</T></h2><table className="w-full text-sm"><tbody className="divide-y">{unknown.map((r) => <Row key={r.id} def={undefined} r={r} />)}</tbody></table></Card>}
+      <p className="text-xs text-secondary"><Badge tone="warning"><T>{"Unverified"}</T></Badge> <T>{"means you have not confirmed the figure against its source. Data published more than 2 years ago is flagged as possibly outdated. Check the source before relying on any figure."}</T></p>
     </>
   );
 
   return (
     <div className="space-y-5">
-      <Link href="/schools?view=saved" className="inline-flex min-h-11 items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} aria-hidden /> Saved schools</Link>
+      <Link href="/schools?view=saved" className="inline-flex min-h-11 items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} aria-hidden /> <T>{"Saved schools"}</T></Link>
       <PageHeader title={school.name} subtitle={[school.location, school.country].filter(Boolean).join(', ') || 'Location not set'}
-        actions={<><Button variant="secondary" onClick={() => setEditing(true)}>Edit general info</Button><Link href={`/applications?new=${school.id}`} className="inline-flex items-center rounded-md bg-primary px-3.5 py-2 text-sm font-medium text-white hover:bg-secondary">Create application</Link></>} />
+        actions={<><Button variant="secondary" onClick={() => setEditing(true)}><T>{"Edit general info"}</T></Button><Link href={`/applications?new=${school.id}`} className="inline-flex items-center rounded-md bg-primary px-3.5 py-2 text-sm font-medium text-white hover:bg-secondary"><T>{"Create application"}</T></Link></>} />
 
       <ProgramsSection schoolId={school.id} schoolName={school.name} shortName={school.short_name ?? null} onLoaded={onProgramsLoaded} />
 
       <Card className="space-y-3">
-        <h2 className="font-semibold">General information</h2>
+        <h2 className="font-semibold"><T>{"General information"}</T></h2>
         <dl className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
-          <div><dt className="text-xs text-secondary">Program</dt><dd>{program?.name ?? <span className="text-secondary">Not added yet</span>}</dd></div>
-          <div><dt className="text-xs text-secondary">Duration</dt><dd>{program?.duration_months ? `${program.duration_months} months (entered by you)` : <span className="text-secondary">Not added yet</span>}</dd></div>
-          <div><dt className="text-xs text-secondary">Format</dt><dd>{program?.format ?? <span className="text-secondary">Not added yet</span>}</dd></div>
-          <div><dt className="text-xs text-secondary">Links</dt><dd className="flex flex-wrap gap-3">{school.website_url ? <a className="inline-flex items-center gap-1 text-accent hover:underline" href={school.website_url} target="_blank" rel="noopener noreferrer">Website <ExternalLink size={12} /></a> : null}{school.admissions_url ? <a className="inline-flex items-center gap-1 text-accent hover:underline" href={school.admissions_url} target="_blank" rel="noopener noreferrer">Admissions <ExternalLink size={12} /></a> : null}{!school.website_url && !school.admissions_url && <span className="text-secondary">No links saved</span>}</dd></div>
-          {school.notes && <div className="sm:col-span-2"><dt className="text-xs text-secondary">Notes</dt><dd className="whitespace-pre-wrap">{school.notes}</dd></div>}
+          <div><dt className="text-xs text-secondary"><T>{"Program"}</T></dt><dd>{program?.name ?? <span className="text-secondary"><T>{"Not added yet"}</T></span>}</dd></div>
+          <div><dt className="text-xs text-secondary"><T>{"Duration"}</T></dt><dd>{program?.duration_months ? `${program.duration_months} months (entered by you)` : <span className="text-secondary"><T>{"Not added yet"}</T></span>}</dd></div>
+          <div><dt className="text-xs text-secondary"><T>{"Format"}</T></dt><dd>{program?.format ?? <span className="text-secondary"><T>{"Not added yet"}</T></span>}</dd></div>
+          <div><dt className="text-xs text-secondary"><T>{"Links"}</T></dt><dd className="flex flex-wrap gap-3">{school.website_url ? <a className="inline-flex items-center gap-1 text-accent hover:underline" href={school.website_url} target="_blank" rel="noopener noreferrer"><T>{"Website"}</T>{" "}<ExternalLink size={12} /></a> : null}{school.admissions_url ? <a className="inline-flex items-center gap-1 text-accent hover:underline" href={school.admissions_url} target="_blank" rel="noopener noreferrer"><T>{"Admissions"}</T>{" "}<ExternalLink size={12} /></a> : null}{!school.website_url && !school.admissions_url && <span className="text-secondary"><T>{"No links saved"}</T></span>}</dd></div>
+          {school.notes && <div className="sm:col-span-2"><dt className="text-xs text-secondary"><T>{"Notes"}</T></dt><dd className="whitespace-pre-wrap">{school.notes}</dd></div>}
         </dl>
         <div className="flex flex-wrap items-end gap-4 border-t pt-3">
-          <label className="space-y-1 text-xs font-medium text-secondary">Your tier<Select value={school.tier ?? ''} disabled={busy} onChange={(e) => void patch({ tier: e.target.value || null })} className="w-44 text-primary"><option value="">Unclassified</option>{TIERS.map((t) => <option key={t} value={t}>{TIER_LABEL[t]}</option>)}</Select></label>
-          <label className="space-y-1 text-xs font-medium text-secondary">Priority<Select value={school.priority} disabled={busy} onChange={(e) => void patch({ priority: Number(e.target.value) })} className="w-24 text-primary">{[1, 2, 3, 4, 5].map((n) => <option key={n}>{n}</option>)}</Select></label>
-          <label className="flex items-center gap-2 pb-2 text-sm"><input type="checkbox" checked={school.in_portfolio} disabled={busy} onChange={(e) => void patch({ in_portfolio: e.target.checked })} /> In my portfolio</label>
+          <label className="space-y-1 text-xs font-medium text-secondary"><T>{"Your tier"}</T><Select value={school.tier ?? ''} disabled={busy} onChange={(e) => void patch({ tier: e.target.value || null })} className="w-44 text-primary"><option value="">Unclassified</option>{TIERS.map((t) => <option key={t} value={t}>{TIER_LABEL[t]}</option>)}</Select></label>
+          <label className="space-y-1 text-xs font-medium text-secondary"><T>{"Priority"}</T><Select value={school.priority} disabled={busy} onChange={(e) => void patch({ priority: Number(e.target.value) })} className="w-24 text-primary">{[1, 2, 3, 4, 5].map((n) => <option key={n}>{n}</option>)}</Select></label>
+          <label className="flex items-center gap-2 pb-2 text-sm"><input type="checkbox" checked={school.in_portfolio} disabled={busy} onChange={(e) => void patch({ in_portfolio: e.target.checked })} /> <T>{"In my portfolio"}</T></label>
         </div>
         <p className="text-xs text-secondary">{TIER_NOTE}</p>
       </Card>
 
       {programCount != null && programCount > 0 ? (
         <details className="rounded-2xl border-2 bg-surface p-4">
-          <summary className="flex min-h-11 cursor-pointer items-center font-semibold">Your own notes{data.length > 0 && <span className="ml-1.5 text-sm font-medium text-secondary">({data.length} saved)</span>}</summary>
+          <summary className="flex min-h-11 cursor-pointer items-center font-semibold"><T>{"Your own notes"}</T>{data.length > 0 && <span className="ml-1.5 text-sm font-medium text-secondary">({data.length} saved)</span>}</summary>
           <div className="mt-3 space-y-4">{catalogue}</div>
         </details>
       ) : programCount === 0 ? (

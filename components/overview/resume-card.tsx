@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Button, Card, Textarea } from '@/components/ui';
@@ -38,32 +39,32 @@ export function ResumeCardPanel({ data, now }: { data: OverviewData; now: Date }
   if (!c.last && !c.next && !note) return null;
   return (
     <Card className="mb-4 border-fun-blue-dark/40">
-      <h2 className="text-base font-extrabold">Pick up where you left off</h2>
+      <h2 className="text-base font-extrabold"><T>{"Pick up where you left off"}</T></h2>
       <p className="mt-0.5 text-sm text-secondary">{welcomeBack(c.awayDays)}</p>
       <dl className="mt-3 grid gap-3 sm:grid-cols-3">
         <div>
-          <dt className="text-xs font-extrabold uppercase tracking-wide text-secondary">Last thing you did</dt>
-          <dd className="mt-0.5 text-sm">{c.last ? <Link href={c.last.href} className="font-bold text-accent hover:underline">{c.last.title}</Link> : 'Nothing yet'}{c.last && <span className="block text-xs text-secondary">{c.last.school}, {fmtDate(c.last.at)}</span>}</dd>
+          <dt className="text-xs font-extrabold uppercase tracking-wide text-secondary"><T>{"Last thing you did"}</T></dt>
+          <dd className="mt-0.5 text-sm">{c.last ? <Link href={c.last.href} className="font-bold text-accent hover:underline"><T>{c.last.title}</T></Link> : 'Nothing yet'}{c.last && <span className="block text-xs text-secondary">{c.last.school}, {fmtDate(c.last.at)}</span>}</dd>
         </div>
         <div>
-          <dt className="text-xs font-extrabold uppercase tracking-wide text-secondary">Your note to yourself</dt>
+          <dt className="text-xs font-extrabold uppercase tracking-wide text-secondary"><T>{"Your note to yourself"}</T></dt>
           <dd className="mt-0.5 text-sm">
             {editing ? (
               <span className="flex flex-col gap-2">
                 <Textarea aria-label="Note for next time" rows={3} maxLength={500} value={draft} onChange={(e) => setDraft(e.target.value)} placeholder="For example: intro of HBS essay 1 feels flat, try the story about the Jakarta pitch." />
-                <span className="flex gap-2"><Button size="sm" disabled={busy} onClick={() => void save(draft)}>Save note</Button><Button size="sm" variant="ghost" disabled={busy} onClick={() => setEditing(false)}>Cancel</Button></span>
+                <span className="flex gap-2"><Button size="sm" disabled={busy} onClick={() => void save(draft)}><T>{"Save note"}</T></Button><Button size="sm" variant="ghost" disabled={busy} onClick={() => setEditing(false)}><T>{"Cancel"}</T></Button></span>
               </span>
             ) : note ? (
-              <><span className="whitespace-pre-wrap break-words">{note.text}</span><span className="block text-xs text-secondary">Written {fmtDate(note.at)}</span>
-                <span className="mt-1 flex gap-3 text-xs font-bold"><button type="button" className="min-h-9 text-accent underline" onClick={() => { setDraft(note.text); setEditing(true); }}>Edit</button><button type="button" className="min-h-9 text-secondary underline" disabled={busy} onClick={() => void save('')}>Clear</button></span></>
+              <><span className="whitespace-pre-wrap break-words">{note.text}</span><span className="block text-xs text-secondary"><T>{"Written"}</T>{" "}{fmtDate(note.at)}</span>
+                <span className="mt-1 flex gap-3 text-xs font-bold"><button type="button" className="min-h-9 text-accent underline" onClick={() => { setDraft(note.text); setEditing(true); }}><T>{"Edit"}</T></button><button type="button" className="min-h-9 text-secondary underline" disabled={busy} onClick={() => void save('')}><T>{"Clear"}</T></button></span></>
             ) : (
-              <button type="button" className="min-h-9 text-left font-bold text-accent underline" onClick={() => { setDraft(''); setEditing(true); }}>Leave a note for next time</button>
+              <button type="button" className="min-h-9 text-left font-bold text-accent underline" onClick={() => { setDraft(''); setEditing(true); }}><T>{"Leave a note for next time"}</T></button>
             )}
           </dd>
         </div>
         <div>
-          <dt className="text-xs font-extrabold uppercase tracking-wide text-secondary">One small next step</dt>
-          <dd className="mt-0.5 text-sm">{c.next ? <><Link href={c.next.href} className="font-bold text-accent hover:underline">{c.next.title}</Link><span className="block text-xs text-secondary">{c.next.school}</span></> : 'Everything required is done. Nice.'}</dd>
+          <dt className="text-xs font-extrabold uppercase tracking-wide text-secondary"><T>{"One small next step"}</T></dt>
+          <dd className="mt-0.5 text-sm">{c.next ? <><Link href={c.next.href} className="font-bold text-accent hover:underline"><T>{c.next.title}</T></Link><span className="block text-xs text-secondary">{c.next.school}</span></> : 'Everything required is done. Nice.'}</dd>
         </div>
       </dl>
     </Card>

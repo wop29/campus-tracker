@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useMemo, useState } from 'react';
 import { GraduationCap, School } from 'lucide-react';
 import { Button, Card } from '@/components/ui';
@@ -31,8 +32,8 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
 function Row({ label, hint, children }: { label: string; hint?: string; children: React.ReactNode }) {
   return (
     <fieldset className="mt-4">
-      <legend className="text-sm font-semibold">{label}</legend>
-      {hint && <p className="text-xs text-secondary">{hint}</p>}
+      <legend className="text-sm font-semibold"><T>{label}</T></legend>
+      {hint && <p className="text-xs text-secondary"><T>{hint}</T></p>}
       <div className="mt-2 flex flex-wrap gap-2">{children}</div>
     </fieldset>
   );
@@ -58,7 +59,7 @@ export function PlanSection() {
   const countryChoices = useMemo<Choice[]>(() => countryNames().map((c) => ({ value: c, label: c })), []);
   const country = ob?.about?.country;
   const cityChoices = useMemo<Choice[]>(() => citiesFor(country).map((c) => ({ value: c, label: c })), [country]);
-  if (!ob || !saved) return <Card className="mb-4"><h2 className="text-base font-semibold">Your plan</h2><p className="mt-2 text-sm text-secondary">Loading...</p></Card>;
+  if (!ob || !saved) return <Card className="mb-4"><h2 className="text-base font-semibold"><T>{"Your plan"}</T></h2><p className="mt-2 text-sm text-secondary">Loading...</p></Card>;
 
   const set = (patch: Partial<Onboarding>) => setOb({ ...ob, ...patch });
   // Keep raw text while typing; parseAbout trims on save.
@@ -87,22 +88,22 @@ export function PlanSection() {
 
   return (
     <Card className="mb-4">
-      <h2 className="text-base font-semibold">Your plan</h2>
-      <p className="mt-0.5 text-xs text-secondary">Change this any time. Find universities, your checklists, Journey and Profile all follow it. Nothing you already added is deleted.</p>
+      <h2 className="text-base font-semibold"><T>{"Your plan"}</T></h2>
+      <p className="mt-0.5 text-xs text-secondary"><T>{"Change this any time. Find universities, your checklists, Journey and Profile all follow it. Nothing you already added is deleted."}</T></p>
 
       <Row label="I'm applying for">
         <button type="button" aria-pressed={ob.track === 'undergrad'} onClick={() => setTrack('undergrad')}
           className={cn('flex min-h-11 items-center gap-2 rounded-2xl border-2 px-4 py-2 text-sm', ob.track === 'undergrad' ? 'border-accent bg-accent/10 font-semibold' : 'bg-surface text-secondary')}>
-          <School size={16} aria-hidden /> Undergraduate (S1)
+          <School size={16} aria-hidden /> <T>{"Undergraduate (S1)"}</T>
         </button>
         <button type="button" aria-pressed={ob.track === 'grad'} onClick={() => setTrack('grad')}
           className={cn('flex min-h-11 items-center gap-2 rounded-2xl border-2 px-4 py-2 text-sm', ob.track === 'grad' ? 'border-accent bg-accent/10 font-semibold' : 'bg-surface text-secondary')}>
-          <GraduationCap size={16} aria-hidden /> Graduate school (S2/S3)
+          <GraduationCap size={16} aria-hidden /> <T>{"Graduate school (S2/S3)"}</T>
         </button>
       </Row>
 
       <Row label="What are you doing now?">
-        {STATUS_FOR_TRACK[ob.track].map((st) => <Chip key={st} on={ob.about?.status === st} onClick={() => setAbout({ status: ob.about?.status === st ? undefined : st })}>{STATUS_LABEL[st]}</Chip>)}
+        {STATUS_FOR_TRACK[ob.track].map((st) => <Chip key={st} on={ob.about?.status === st} onClick={() => setAbout({ status: ob.about?.status === st ? undefined : st })}><T>{STATUS_LABEL[st]}</T></Chip>)}
       </Row>
       <div className="mt-4">
         <Combobox label={ob.track === 'undergrad' ? 'Your school' : 'Your university (current or most recent)'} labelClassName="font-semibold"
@@ -110,7 +111,7 @@ export function PlanSection() {
           placeholder="Start typing to search. Not listed? Type the name." />
       </div>
       <fieldset className="mt-4">
-        <legend className="text-sm font-semibold">Where do you live now?</legend>
+        <legend className="text-sm font-semibold"><T>{"Where do you live now?"}</T></legend>
         <div className="mt-1 grid gap-3 sm:grid-cols-2">
           <Combobox label="Country" labelClassName="text-xs" value={ob.about?.country ?? ''} choices={countryChoices} placeholder="Search a country"
             onChange={(v) => setAbout(v !== ob.about?.country ? { country: v, city: '' } : { country: v })} />
@@ -120,39 +121,39 @@ export function PlanSection() {
       </fieldset>
 
       <Row label={FUNDING_QUESTION} hint={FUNDING_HINT}>
-        {FUNDINGS_ORDER.map((f) => <Chip key={f} on={ob.about?.funding === f} onClick={() => setAbout({ funding: ob.about?.funding === f ? undefined : f })}>{FUNDING_LABEL[f]}</Chip>)}
+        {FUNDINGS_ORDER.map((f) => <Chip key={f} on={ob.about?.funding === f} onClick={() => setAbout({ funding: ob.about?.funding === f ? undefined : f })}><T>{FUNDING_LABEL[f]}</T></Chip>)}
       </Row>
       {ob.about?.funding === 'lpdp' && (
         <Row label="Where are you with LPDP?">
-          {LPDP_STATUSES.map((l) => <Chip key={l} on={ob.about?.lpdp === l} onClick={() => setAbout({ lpdp: ob.about?.lpdp === l ? undefined : l })}>{LPDP_LABEL[l]}</Chip>)}
+          {LPDP_STATUSES.map((l) => <Chip key={l} on={ob.about?.lpdp === l} onClick={() => setAbout({ lpdp: ob.about?.lpdp === l ? undefined : l })}><T>{LPDP_LABEL[l]}</T></Chip>)}
         </Row>
       )}
       <Row label={ENGLISH_QUESTION}>
-        {ENGLISH_STATUSES.map((x) => <Chip key={x} on={ob.about?.english === x} onClick={() => setAbout({ english: ob.about?.english === x ? undefined : x })}>{ENGLISH_LABEL[x]}</Chip>)}
+        {ENGLISH_STATUSES.map((x) => <Chip key={x} on={ob.about?.english === x} onClick={() => setAbout({ english: ob.about?.english === x ? undefined : x })}><T>{ENGLISH_LABEL[x]}</T></Chip>)}
       </Row>
       {ob.about?.english && ob.about.english !== 'not_yet' && (
         <Row label="Which test?">
-          {ENGLISH_TESTS.map((t) => <Chip key={t} on={ob.about?.englishTest === t} onClick={() => setAbout({ englishTest: ob.about?.englishTest === t ? undefined : t })}>{ENGLISH_TEST_LABEL[t]}</Chip>)}
+          {ENGLISH_TESTS.map((t) => <Chip key={t} on={ob.about?.englishTest === t} onClick={() => setAbout({ englishTest: ob.about?.englishTest === t ? undefined : t })}><T>{ENGLISH_TEST_LABEL[t]}</T></Chip>)}
         </Row>
       )}
       <Row label="What worries you most right now?">
-        {WORRIES.map((w) => <Chip key={w} on={ob.about?.worry === w} onClick={() => setAbout({ worry: ob.about?.worry === w ? undefined : w })}>{WORRY_LABEL[w]}</Chip>)}
+        {WORRIES.map((w) => <Chip key={w} on={ob.about?.worry === w} onClick={() => setAbout({ worry: ob.about?.worry === w ? undefined : w })}><T>{WORRY_LABEL[w]}</T></Chip>)}
       </Row>
 
       {ob.track === 'grad' && (
         <Row label="Programs" hint="Pick one or more. The first one is your main choice.">
-          {PROGRAMS.map((p) => <Chip key={p} on={programs.includes(p)} onClick={() => setPrograms(toggle(programs, p))}>{PROGRAM_LABEL[p]}{programs[0] === p && programs.length > 1 ? ' (main)' : ''}</Chip>)}
+          {PROGRAMS.map((p) => <Chip key={p} on={programs.includes(p)} onClick={() => setPrograms(toggle(programs, p))}><T>{PROGRAM_LABEL[p]}</T>{programs[0] === p && programs.length > 1 ? ' (main)' : ''}</Chip>)}
         </Row>
       )}
 
       <Row label="Where do you want to study?">
-        {DESTINATIONS.map((d) => <Chip key={d} on={ob.destinations.includes(d)} onClick={() => set({ destinations: toggle<Destination>(ob.destinations, d) })}>{DESTINATION_LABEL[d]}{COMING_SOON_DESTINATIONS.includes(d) ? ' (coming soon)' : ''}</Chip>)}
+        {DESTINATIONS.map((d) => <Chip key={d} on={ob.destinations.includes(d)} onClick={() => set({ destinations: toggle<Destination>(ob.destinations, d) })}><T>{DESTINATION_LABEL[d]}</T>{COMING_SOON_DESTINATIONS.includes(d) ? ' (coming soon)' : ''}</Chip>)}
       </Row>
 
       <Row label="What do you want to study?" hint="Optional. Used to filter Find universities.">
         {FIELDS.map((f) => {
           const fields = ob.fields ?? [];
-          return <Chip key={f} on={fields.includes(f)} onClick={() => { const next = toggle<Field>(fields, f); set({ fields: next.length ? next : undefined }); }}>{FIELD_LABEL[f]}</Chip>;
+          return <Chip key={f} on={fields.includes(f)} onClick={() => { const next = toggle<Field>(fields, f); set({ fields: next.length ? next : undefined }); }}><T>{FIELD_LABEL[f]}</T></Chip>;
         })}
       </Row>
 
@@ -161,12 +162,12 @@ export function PlanSection() {
       </Row>
 
       <Row label="Where are you right now?" hint="The app also works this out from your schools and applications, so you rarely need to change it.">
-        {STAGES.map((s) => <Chip key={s} on={ob.stage === s} onClick={() => set({ stage: s })}>{STAGE_LABEL[s]}</Chip>)}
+        {STAGES.map((s) => <Chip key={s} on={ob.stage === s} onClick={() => set({ stage: s })}><T>{STAGE_LABEL[s]}</T></Chip>)}
       </Row>
 
       <div className="mt-5 flex flex-wrap items-center gap-3">
         <Button onClick={() => void save()} disabled={!dirty || saving}>{saving ? 'Saving...' : 'Save my plan'}</Button>
-        {dirty && <Button variant="secondary" onClick={() => setOb(saved)}>Undo changes</Button>}
+        {dirty && <Button variant="secondary" onClick={() => setOb(saved)}><T>{"Undo changes"}</T></Button>}
       </div>
     </Card>
   );

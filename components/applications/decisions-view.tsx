@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -94,29 +95,28 @@ export function DecisionsView() {
   return (
     <div className="space-y-3">
       <Card className="text-sm text-secondary">
-        Rate each offer from 1 (weak) to 5 (strong) on each criterion and set how much each criterion matters to you. Weights default to 1 for every criterion until you change them. Unrated criteria are left out of the total, not counted as zero.
-        Dollar figures come from the decision record, your entries, or sourced school data, and are never estimated.
+        <T>{"Rate each offer from 1 (weak) to 5 (strong) on each criterion and set how much each criterion matters to you. Weights default to 1 for every criterion until you change them. Unrated criteria are left out of the total, not counted as zero. Dollar figures come from the decision record, your entries, or sourced school data, and are never estimated."}</T>
       </Card>
       <div className="overflow-x-auto rounded-lg border bg-white">
         <table className="w-full min-w-[720px] text-left text-sm">
           <thead className="border-b bg-bg text-xs">
-            <tr><th scope="col" className="px-3 py-2 font-medium text-secondary">Criterion</th><th scope="col" className="w-24 px-3 py-2 font-medium text-secondary">Weight</th>
+            <tr><th scope="col" className="px-3 py-2 font-medium text-secondary"><T>{"Criterion"}</T></th><th scope="col" className="w-24 px-3 py-2 font-medium text-secondary"><T>{"Weight"}</T></th>
               {rows.map((r) => <th key={r.o.id} scope="col" className="px-3 py-2 font-semibold"><Link className="hover:underline" href={`/applications?a=${r.o.application_id}?tab=decision`}>{r.name}</Link><div className="font-normal text-secondary">{r.app?.program}</div></th>)}</tr>
           </thead>
           <tbody>
-            <tr className="border-b bg-bg/50"><th scope="row" className="px-3 py-2 text-xs font-medium text-secondary" colSpan={2}>Facts (from your records)</th>{rows.map((r) => <td key={r.o.id} />)}</tr>
-            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}>Scholarship awarded</th>{rows.map((r) => <td key={r.o.id} className="px-3 py-2">{r.o.scholarship_amount == null ? <span className="text-secondary">Not recorded</span> : fmtMoney(r.o.scholarship_amount, r.o.scholarship_currency ?? 'USD')}</td>)}</tr>
-            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}>Duration</th>{rows.map((r) => <td key={r.o.id} className="px-3 py-2">{r.duration ? `${r.duration} months` : <span className="text-secondary">Not recorded</span>}</td>)}</tr>
-            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}>Total cost</th>{rows.map((r) => (
+            <tr className="border-b bg-bg/50"><th scope="row" className="px-3 py-2 text-xs font-medium text-secondary" colSpan={2}><T>{"Facts (from your records)"}</T></th>{rows.map((r) => <td key={r.o.id} />)}</tr>
+            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}><T>{"Scholarship awarded"}</T></th>{rows.map((r) => <td key={r.o.id} className="px-3 py-2">{r.o.scholarship_amount == null ? <span className="text-secondary"><T>{"Not recorded"}</T></span> : fmtMoney(r.o.scholarship_amount, r.o.scholarship_currency ?? 'USD')}</td>)}</tr>
+            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}><T>{"Duration"}</T></th>{rows.map((r) => <td key={r.o.id} className="px-3 py-2">{r.duration ? `${r.duration} months` : <span className="text-secondary"><T>{"Not recorded"}</T></span>}</td>)}</tr>
+            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}><T>{"Total cost"}</T></th>{rows.map((r) => (
               <td key={r.o.id} className="px-3 py-2"><div className="flex gap-1"><Input aria-label={`Total cost for ${r.name}`} inputMode="decimal" className="!py-1 text-xs" placeholder="Enter total" value={inputs[r.o.application_id]?.cost ?? ''} onChange={(e) => setInput(r.o.application_id, 'cost', e.target.value)} /></div><div className="mt-1 text-xs">{money(r.cost)}</div><div className="text-xs text-secondary">{r.cost.note}</div></td>))}</tr>
-            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}>Expected salary</th>{rows.map((r) => (
+            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}><T>{"Expected salary"}</T></th>{rows.map((r) => (
               <td key={r.o.id} className="px-3 py-2"><Input aria-label={`Expected salary for ${r.name}`} inputMode="decimal" className="!py-1 text-xs" placeholder="Enter salary" value={inputs[r.o.application_id]?.salary ?? ''} onChange={(e) => setInput(r.o.application_id, 'salary', e.target.value)} /><div className="mt-1 text-xs">{money(r.salary)}</div><div className="text-xs text-secondary">{r.salary.note}</div></td>))}</tr>
-            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}>Currency for entered amounts</th>{rows.map((r) => (
+            <tr className="border-b"><th scope="row" className="px-3 py-2 text-xs font-medium" colSpan={2}><T>{"Currency for entered amounts"}</T></th>{rows.map((r) => (
               <td key={r.o.id} className="px-3 py-2"><Select aria-label={`Currency for ${r.name}`} className="!py-1 text-xs" value={inputs[r.o.application_id]?.currency ?? 'USD'} onChange={(e) => setInput(r.o.application_id, 'currency', e.target.value)}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</Select></td>))}</tr>
-            <tr className="border-b bg-bg/50"><th scope="row" className="px-3 py-2 text-xs font-medium text-secondary" colSpan={2}>Your ratings (1 to 5)</th>{rows.map((r) => <td key={r.o.id} />)}</tr>
+            <tr className="border-b bg-bg/50"><th scope="row" className="px-3 py-2 text-xs font-medium text-secondary" colSpan={2}><T>{"Your ratings (1 to 5)"}</T></th>{rows.map((r) => <td key={r.o.id} />)}</tr>
             {CRITERIA.map((c) => (
               <tr key={c.key} className="border-b">
-                <th scope="row" className="px-3 py-2 text-xs font-medium">{c.label}</th>
+                <th scope="row" className="px-3 py-2 text-xs font-medium"><T>{c.label}</T></th>
                 <td className="px-3 py-2"><Input aria-label={`Weight for ${c.label}`} type="number" min={0} max={100} step="0.5" className="!py-1 text-xs" value={weights[c.key] ?? 1} onChange={(e) => { setWeights((s) => ({ ...s, [c.key]: e.target.value === '' ? 0 : Number(e.target.value) })); setDirty(true); }} /></td>
                 {rows.map((r) => (
                   <td key={r.o.id} className="px-3 py-2"><Select aria-label={`${c.label} rating for ${r.name}`} className="!py-1 text-xs" value={ratings[r.o.application_id]?.[c.key] ?? ''} onChange={(e) => setRating(r.o.application_id, c.key, e.target.value)}>
@@ -125,16 +125,16 @@ export function DecisionsView() {
               </tr>
             ))}
             <tr className="bg-bg font-semibold">
-              <th scope="row" className="px-3 py-3" colSpan={2}>Weighted total (out of 5)</th>
-              {rows.map((r) => <td key={r.o.id} className="px-3 py-3">{r.score == null ? <span className="font-normal text-secondary">Rate to compute</span> : <>{r.score.toFixed(2)} {r.rank === 1 && <Badge tone="success">Top</Badge>}</>}<div className="text-xs font-normal text-secondary">{r.rated} of {CRITERIA.length} rated{r.rank ? ` · rank ${r.rank}` : ''}</div></td>)}
+              <th scope="row" className="px-3 py-3" colSpan={2}><T>{"Weighted total (out of 5)"}</T></th>
+              {rows.map((r) => <td key={r.o.id} className="px-3 py-3">{r.score == null ? <span className="font-normal text-secondary"><T>{"Rate to compute"}</T></span> : <>{r.score.toFixed(2)} {r.rank === 1 && <Badge tone="success"><T>{"Top"}</T></Badge>}</>}<div className="text-xs font-normal text-secondary">{r.rated} of {CRITERIA.length} rated{r.rank ? ` · rank ${r.rank}` : ''}</div></td>)}
             </tr>
           </tbody>
         </table>
       </div>
       <div className="flex items-center gap-3">
         <Button onClick={() => void save()} disabled={busy || !dirty || wInvalid}>{busy ? 'Saving...' : 'Save matrix'}</Button>
-        {dirty && <span className="text-xs text-secondary">Unsaved changes</span>}
-        <span className="text-xs text-secondary">Offers with fewer ratings are not directly comparable: check the "rated" count.</span>
+        {dirty && <span className="text-xs text-secondary"><T>{"Unsaved changes"}</T></span>}
+        <span className="text-xs text-secondary"><T>{"Offers with fewer ratings are not directly comparable: check the \"rated\" count."}</T></span>
       </div>
     </div>
   );

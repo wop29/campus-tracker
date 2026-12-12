@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -177,29 +178,29 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
           <FilterSelect label="Tuition a year" value={tuitionMax} onChange={setTuitionMax} options={[{ value: '30000', label: 'Up to USD 30,000' }, { value: '50000', label: 'Up to USD 50,000' }, { value: '75000', label: 'Up to USD 75,000' }, { value: '100000', label: 'Up to USD 100,000' }]} />
           <button type="button" aria-expanded={showMore} onClick={() => setShowMore((v) => !v)}
             className={cn('inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl px-3 text-sm font-extrabold text-heading transition hover:bg-lavender', moreOn && 'bg-lavender')}>
-            <SlidersHorizontal size={16} aria-hidden />More filters{moreOn ? ' (on)' : ''}
+            <SlidersHorizontal size={16} aria-hidden /><T>{"More filters"}</T>{moreOn ? ' (on)' : ''}
           </button>
         </div>
         {track === 'grad' && types.includes('mba-dual') && summarizeTypes(types) == null && (
           <div role="group" aria-label="Dual degree paired with" className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-extrabold text-secondary">MBA dual degree with:</span>
+            <span className="text-xs font-extrabold text-secondary"><T>{"MBA dual degree with:"}</T></span>
             {(Object.keys(DUAL_LABEL) as DualWith[]).filter((k) => presentDual.has(k)).map((k) => (
-              <Toggle key={k} on={dualWith.includes(k)} onClick={() => setDualWith((d) => toggle(d, k))}>{DUAL_LABEL[k]}</Toggle>
+              <Toggle key={k} on={dualWith.includes(k)} onClick={() => setDualWith((d) => toggle(d, k))}><T>{DUAL_LABEL[k]}</T></Toggle>
             ))}
-            {dualWith.length > 0 && <button type="button" onClick={() => setDualWith([])} className="min-h-11 px-2 text-xs font-extrabold text-accent hover:underline">Any pairing</button>}
+            {dualWith.length > 0 && <button type="button" onClick={() => setDualWith([])} className="min-h-11 px-2 text-xs font-extrabold text-accent hover:underline"><T>{"Any pairing"}</T></button>}
           </div>
         )}
         {showMore && (
           <div className="pop-in flex flex-wrap items-center gap-2 rounded-2xl bg-bg/70 p-3">
-            <Toggle on={!!more.lpdpOnly} onClick={() => setMore((m) => ({ ...m, lpdpOnly: !m.lpdpOnly }))}>LPDP partner schools</Toggle>
-            <Toggle on={!!more.openOnly} onClick={() => setMore((m) => ({ ...m, openOnly: !m.openOnly }))}>Deadline still open</Toggle>
-            {track === 'grad' && <Toggle on={!!more.withData} onClick={() => setMore((m) => ({ ...m, withData: !m.withData }))}>Has class and salary numbers</Toggle>}
-            <p className="basis-full text-xs text-secondary">GMAT is the class median on the classic scale (GMAT Focus uses a different scale). Salary is the median base salary in the school&apos;s latest employment report.</p>
+            <Toggle on={!!more.lpdpOnly} onClick={() => setMore((m) => ({ ...m, lpdpOnly: !m.lpdpOnly }))}><T>{"LPDP partner schools"}</T></Toggle>
+            <Toggle on={!!more.openOnly} onClick={() => setMore((m) => ({ ...m, openOnly: !m.openOnly }))}><T>{"Deadline still open"}</T></Toggle>
+            {track === 'grad' && <Toggle on={!!more.withData} onClick={() => setMore((m) => ({ ...m, withData: !m.withData }))}><T>{"Has class and salary numbers"}</T></Toggle>}
+            <p className="basis-full text-xs text-secondary"><T>{"GMAT is the class median on the classic scale (GMAT Focus uses a different scale). Salary is the median base salary in the school's latest employment report."}</T></p>
           </div>
         )}
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-secondary">
-          <p>Showing <span className="font-bold text-ink">{track === 'undergrad' ? 'undergraduate' : 'graduate'}</span> universities, from your plan. <Link href="/settings#plan" className="font-bold text-accent underline">Change your plan</Link></p>
-          {filtersOn && <button type="button" onClick={clearAll} className="min-h-9 font-extrabold text-accent underline">Clear all filters</button>}
+          <p><T>{"Showing"}</T>{" "}<span className="font-bold text-ink">{track === 'undergrad' ? 'undergraduate' : 'graduate'}</span> <T>{"universities, from your plan."}</T>{" "}<Link href="/settings#plan" className="font-bold text-accent underline"><T>{"Change your plan"}</T></Link></p>
+          {filtersOn && <button type="button" onClick={clearAll} className="min-h-9 font-extrabold text-accent underline"><T>{"Clear all filters"}</T></button>}
         </div>
       </Card>
 
@@ -208,19 +209,19 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
           <div role="group" aria-label="Which universities" className="inline-flex rounded-2xl border-2 bg-surface p-1">
             {([['all', 'All'], ['saved', `Saved (${savedCount})`]] as const).map(([k, label]) => (
               <button key={k} type="button" aria-pressed={(k === 'saved') === savedOnly} onClick={() => setSavedOnly(k === 'saved')}
-                className={cn('min-h-10 rounded-xl px-4 text-sm font-extrabold transition', (k === 'saved') === savedOnly ? 'bg-lavender text-heading' : 'text-secondary hover:text-ink')}>{label}</button>
+                className={cn('min-h-10 rounded-xl px-4 text-sm font-extrabold transition', (k === 'saved') === savedOnly ? 'bg-lavender text-heading' : 'text-secondary hover:text-ink')}><T>{label}</T></button>
             ))}
           </div>
           <p className="text-base text-ink" role="status">{filtered.length} {filtered.length === 1 ? 'university matches' : 'universities match'}</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          {savedOnly && onList.size > 1 && <Link href="/schools?view=compare" className="inline-flex min-h-11 items-center gap-1.5 rounded-2xl border-2 bg-surface px-3 text-sm font-extrabold text-heading hover:bg-lavender"><Columns3 size={16} aria-hidden />Compare saved</Link>}
-          <label className="flex items-center gap-2 text-sm font-bold text-secondary">Costs in
+          {savedOnly && onList.size > 1 && <Link href="/schools?view=compare" className="inline-flex min-h-11 items-center gap-1.5 rounded-2xl border-2 bg-surface px-3 text-sm font-extrabold text-heading hover:bg-lavender"><Columns3 size={16} aria-hidden /><T>{"Compare saved"}</T></Link>}
+          <label className="flex items-center gap-2 text-sm font-bold text-secondary"><T>{"Costs in"}</T>
             <select value={home} onChange={(e) => setHome(e.target.value)} aria-label="Currency for cost estimates" className="min-h-11 rounded-2xl border-2 border-line/40 bg-surface px-2 text-sm font-bold text-ink">
               {[...new Set([home, ...COST_CURRENCIES])].map((c) => <option key={c} value={c}>{c}</option>)}
             </select>
           </label>
-          <label className="flex items-center gap-2 text-sm font-bold text-secondary">Sort by
+          <label className="flex items-center gap-2 text-sm font-bold text-secondary"><T>{"Sort by"}</T>
             <select value={sortBy} onChange={(e) => setSortBy(e.target.value as SortBy)} aria-label="Sort universities" className="min-h-11 rounded-2xl border-2 border-line/40 bg-surface px-2 text-sm font-bold text-ink">
               {(Object.keys(SORT_LABEL) as SortBy[]).map((k) => <option key={k} value={k}>{SORT_LABEL[k]}</option>)}
             </select>
@@ -232,8 +233,8 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
         <EmptyState art={savedOnly ? 'saved-schools' : undefined} pose="search" title={savedOnly ? 'No saved universities yet' : track === 'undergrad' ? 'Add the university you have in mind' : "We haven't researched universities for this filter yet"}
           hint={savedOnly ? 'Tap Save on any university to keep it here. Saved schools feed your scholarships and Compare.' : track === 'undergrad' ? UNDERGRAD_COMING_SOON : filtersOn ? 'Try another country or field, or add a university you like. You can still track it here.' : 'More universities are on the way. You can add a university you like in the meantime.'}
           action={<div className="flex flex-wrap justify-center gap-2">
-            {savedOnly ? <Button onClick={() => setSavedOnly(false)} className="min-h-11">Browse all universities</Button> : <Button onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> Add a university yourself</Button>}
-            {filtersOn && <Button variant="secondary" onClick={clearAll} className="min-h-11">Clear filters</Button>}
+            {savedOnly ? <Button onClick={() => setSavedOnly(false)} className="min-h-11"><T>{"Browse all universities"}</T></Button> : <Button onClick={() => setAdding(true)} className="min-h-11"><Plus size={14} aria-hidden /> <T>{"Add a university yourself"}</T></Button>}
+            {filtersOn && <Button variant="secondary" onClick={clearAll} className="min-h-11"><T>{"Clear filters"}</T></Button>}
           </div>} />
       ) : (
         <>
@@ -265,11 +266,11 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
             })}
           </ul>
           {filtered.length > limit && (
-            <div className="mt-4 flex justify-center"><Button variant="secondary" onClick={() => setLimit((n) => n + PAGE)} className="min-h-11">Show more ({filtered.length - limit} more)</Button></div>
+            <div className="mt-4 flex justify-center"><Button variant="secondary" onClick={() => setLimit((n) => n + PAGE)} className="min-h-11"><T>{"Show more ("}</T>{filtered.length - limit} more)</Button></div>
           )}
           {savedOnly && customSaved.length > 0 && (
             <section aria-labelledby="own-h" className="mt-6">
-              <h2 id="own-h" className="mb-2 font-display text-xl font-bold text-heading">Universities you added yourself</h2>
+              <h2 id="own-h" className="mb-2 font-display text-xl font-bold text-heading"><T>{"Universities you added yourself"}</T></h2>
               <ul className="grid gap-3 sm:grid-cols-2">
                 {customSaved.map((c) => (
                   <li key={c.id}>
@@ -290,10 +291,10 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
 
       {sel.size > 0 && (
         <div className="pop-in sticky bottom-3 z-20 mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border-2 border-accent bg-surface p-3 shadow-lg">
-          <p className="text-sm font-bold text-ink">{sel.size} {sel.size === 1 ? 'program' : 'programs'} picked at {new Set(picks.map((p) => p.school)).size} {new Set(picks.map((p) => p.school)).size === 1 ? 'university' : 'universities'}</p>
+          <p className="text-sm font-bold text-ink">{sel.size} {sel.size === 1 ? 'program' : 'programs'} <T>{"picked at"}</T>{" "}{new Set(picks.map((p) => p.school)).size} {new Set(picks.map((p) => p.school)).size === 1 ? 'university' : 'universities'}</p>
           <div className="flex gap-2">
-            <Button variant="ghost" onClick={() => setSel(new Set())} className="min-h-11">Clear</Button>
-            <Button onClick={() => setConfirming(true)} className="min-h-11">Save and start applications ({sel.size})</Button>
+            <Button variant="ghost" onClick={() => setSel(new Set())} className="min-h-11"><T>{"Clear"}</T></Button>
+            <Button onClick={() => setConfirming(true)} className="min-h-11"><T>{"Save and start applications ("}</T>{sel.size})</Button>
           </div>
         </div>
       )}
@@ -323,7 +324,7 @@ function ShelfPicker({ tier, name, onPick }: { tier: string | null; name: string
     <div className="mt-2 flex flex-wrap items-center gap-1.5" role="group" aria-label={`How ${name} feels to you`}>
       {SHELVES.map((x) => (
         <button key={x.key} type="button" aria-pressed={cur === x.key} title={x.hint} onClick={() => onPick(cur === x.key ? null : x.key)}
-          className={cn('min-h-9 rounded-full border-2 px-3 text-xs font-extrabold transition', cur === x.key ? SHELF_ON[x.key] : 'border-line/30 bg-surface text-secondary hover:text-ink')}>{x.title}</button>
+          className={cn('min-h-9 rounded-full border-2 px-3 text-xs font-extrabold transition', cur === x.key ? SHELF_ON[x.key] : 'border-line/30 bg-surface text-secondary hover:text-ink')}><T>{x.title}</T></button>
       ))}
     </div>
   );
@@ -360,7 +361,7 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
         </label>
         {cols.map((c) => (
           <div key={c.label} className="min-w-0 @4xl:border-l-2 @4xl:border-border @4xl:pl-3">
-            <p className="text-xs font-bold text-secondary">{c.label}</p>
+            <p className="text-xs font-bold text-secondary"><T>{c.label}</T></p>
             <p className={cn('text-sm font-extrabold', c.value === 'Not published' ? 'font-bold text-secondary' : 'text-ink')}>{c.value}</p>
           </div>
         ))}
@@ -369,13 +370,13 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
       </div>
       {open && (
         <div className="pop-in space-y-2 border-t-2 border-border px-3 pb-3 pt-2 text-sm">
-          {stats.salaryText && <p><b>Median salary after graduating:</b> {stats.salaryText}</p>}
-          {stats.workYears != null && <p><b>Work experience in the class:</b> {stats.workYears} years on average</p>}
-          {(() => { const line = costLine(cost, home); return line ? <p className="text-secondary">{line}. Estimate: rates are rough and living costs are the school&apos;s own figure.</p> : null; })()}
+          {stats.salaryText && <p><b><T>{"Median salary after graduating:"}</T></b> {stats.salaryText}</p>}
+          {stats.workYears != null && <p><b><T>{"Work experience in the class:"}</T></b> {stats.workYears} <T>{"years on average"}</T></p>}
+          {(() => { const line = costLine(cost, home); return line ? <p className="text-secondary"><T>{line}</T><T>{". Estimate: rates are rough and living costs are the school's own figure."}</T></p> : null; })()}
           {(fit || chips.length > 0) && <div className="flex flex-wrap gap-1.5">{fit && <span title={`${fit.basis}. A rough guide from the class profile, not a prediction.`}><Pill tone={fit.tag === 'reach' ? 'orange' : fit.tag === 'safe' ? 'green' : 'blue'}>{fit.text}</Pill></span>}{chips.map((c) => <Pill key={c.key} tone={c.tone}>{c.text}</Pill>)}</div>}
-          {p.noVisa && <p className="flex items-start gap-1.5 text-xs font-bold text-warning-ink"><AlertTriangle size={14} className="mt-px shrink-0" aria-hidden /> No student visa: this program does not sponsor a student visa, so check before you apply from Indonesia.</p>}
-          {v && <p className="text-xs text-secondary"><b className="text-ink">Visa:</b> {v.visa} <b className="text-ink">After study:</b> {v.work} Last reviewed {VISA_REVIEWED}.{v.link && <> <a href={v.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{v.linkLabel}</a></>}</p>}
-          {p.program.program_url && <a href={p.program.program_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-accent hover:underline">Official page <ExternalLink size={12} aria-hidden /><span className="sr-only">(opens in a new tab)</span></a>}
+          {p.noVisa && <p className="flex items-start gap-1.5 text-xs font-bold text-warning-ink"><AlertTriangle size={14} className="mt-px shrink-0" aria-hidden /> <T>{"No student visa: this program does not sponsor a student visa, so check before you apply from Indonesia."}</T></p>}
+          {v && <p className="text-xs text-secondary"><b className="text-ink">Visa:</b> {v.visa} <b className="text-ink"><T>{"After study:"}</T></b> {v.work} <T>{"Last reviewed"}</T>{" "}{VISA_REVIEWED}.{v.link && <> <a href={v.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{v.linkLabel}</a></>}</p>}
+          {p.program.program_url && <a href={p.program.program_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-accent hover:underline"><T>{"Official page"}</T>{" "}<ExternalLink size={12} aria-hidden /><span className="sr-only"><T>{"(opens in a new tab)"}</T></span></a>}
         </div>
       )}
     </li>
@@ -385,7 +386,7 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
 function Header({ onAdd }: { onAdd: () => void }) {
   return (
     <>
-      <PageHero title="Find universities" subtitle="Universities we have researched for you, from their official pages. Save the ones you like." pose="magnifier" scene="city-park" actions={<Button variant="secondary" onClick={onAdd} className="min-h-11"><Plus size={14} aria-hidden /> Add your own</Button>} />
+      <PageHero title="Find universities" subtitle="Universities we have researched for you, from their official pages. Save the ones you like." pose="magnifier" scene="city-park" actions={<Button variant="secondary" onClick={onAdd} className="min-h-11"><Plus size={14} aria-hidden /> <T>{"Add your own"}</T></Button>} />
     </>
   );
 }

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Check, ChevronDown, X } from 'lucide-react';
 import { filterChoices, normalize, type Choice } from '@/lib/places';
@@ -51,8 +52,8 @@ export function Combobox({ label, hint, value, onChange, choices, placeholder, a
 
   return (
     <div className="relative">
-      <label htmlFor={`${id}-input`} className={cn('block text-sm font-extrabold', labelClassName)}>{label}</label>
-      {hint && <p id={`${id}-hint`} className="text-xs text-secondary">{hint}</p>}
+      <label htmlFor={`${id}-input`} className={cn('block text-sm font-extrabold', labelClassName)}><T>{label}</T></label>
+      {hint && <p id={`${id}-hint`} className="text-xs text-secondary"><T>{hint}</T></p>}
       <div className="relative mt-1">
         <input ref={input} id={`${id}-input`} role="combobox" aria-expanded={open} aria-controls={`${id}-list`} aria-autocomplete="list"
           aria-activedescendant={open && options[active] ? `${id}-opt-${active}` : undefined} aria-describedby={hint ? `${id}-hint` : undefined}
@@ -75,7 +76,7 @@ export function Combobox({ label, hint, value, onChange, choices, placeholder, a
             <li key={`${o.custom ? 'custom:' : ''}${o.value}`} id={`${id}-opt-${i}`} role="option" aria-selected={o.value === value && !o.custom}
               onMouseDown={(e) => e.preventDefault()} onClick={() => pick(o.value)} onMouseEnter={() => setActive(i)}
               className={cn('flex min-h-10 cursor-pointer items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm', i === active ? 'bg-bg' : '', o.custom ? 'font-extrabold text-accent' : 'font-bold text-ink')}>
-              <span>{o.label}</span>
+              <span><T>{o.label}</T></span>
               {o.value === value && !o.custom && <Check size={14} strokeWidth={3} aria-hidden />}
             </li>
           ))}

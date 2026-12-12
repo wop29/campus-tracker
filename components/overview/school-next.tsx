@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpDown, CalendarClock, CalendarDays, CheckCircle2, ChevronRight, Landmark, Lightbulb, ListChecks, RefreshCw } from 'lucide-react';
@@ -29,7 +30,7 @@ export function NextDeadlineBanner({ rows, className }: { rows: SchoolNext[]; cl
       <div className="flex min-w-0 items-start gap-3">
         <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface text-fun-purple-dark shadow-sm" aria-hidden><CalendarClock size={26} /></span>
         <div className="min-w-0">
-          {n && <p className="text-xs font-extrabold uppercase tracking-wide text-fun-purple-dark">Next deadline · {fmtDate(n.dueAt!)}</p>}
+          {n && <p className="text-xs font-extrabold uppercase tracking-wide text-fun-purple-dark"><T>{"Next deadline ·"}</T>{" "}{fmtDate(n.dueAt!)}</p>}
           <p className="text-lg font-extrabold text-heading sm:text-xl">{head}{rest.length ? '.' : ''}</p>
           {rest.length > 0 && <p className="text-sm text-secondary">{rest.join('. ')}</p>}
         </div>
@@ -38,13 +39,13 @@ export function NextDeadlineBanner({ rows, className }: { rows: SchoolNext[]; cl
         {stats.map((s) => (
           <div key={s.label} className="flex items-center gap-2 px-3">
             <span className="hidden text-fun-purple-dark sm:block">{s.icon}</span>
-            <div><dd className="text-lg font-extrabold tabular-nums text-heading">{s.value}</dd><dt className="text-xs text-secondary">{s.label}</dt></div>
+            <div><dd className="text-lg font-extrabold tabular-nums text-heading">{s.value}</dd><dt className="text-xs text-secondary"><T>{s.label}</T></dt></div>
           </div>
         ))}
       </dl>
       {n && (
         <Link href={`/applications?a=${n.appId}`} className="btn-3d inline-flex min-h-12 items-center justify-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-yellow-dark bg-fun-yellow px-5 text-base font-extrabold text-on-fun transition hover:-translate-y-0.5 active:translate-y-[2px] active:border-b-2">
-          Open {n.school}<ArrowRight size={18} aria-hidden />
+          <T>{"Open"}</T>{" "}{n.school}<ArrowRight size={18} aria-hidden />
         </Link>
       )}
     </section>
@@ -61,8 +62,8 @@ export function WhatNextCard({ rows }: { rows: SchoolNext[] }) {
         {/* eslint-disable-next-line @next/next/no-img-element -- painted flag on a hill */}
         <img src={SPOT_ART['flag-hill'].src} alt="" aria-hidden className="h-16 w-16 shrink-0 object-contain" />
         <div>
-          <h2 id="whatnext-h" className="font-display text-2xl font-bold text-heading">What to do next</h2>
-          <p className="text-sm text-secondary">Nearest deadline first. Tap a school to see its full checklist.</p>
+          <h2 id="whatnext-h" className="font-display text-2xl font-bold text-heading"><T>{"What to do next"}</T></h2>
+          <p className="text-sm text-secondary"><T>{"Nearest deadline first. Tap a school to see its full checklist."}</T></p>
         </div>
       </div>
       <ul className="space-y-2 px-3 pb-3">
@@ -79,12 +80,12 @@ export function WhatNextCard({ rows }: { rows: SchoolNext[] }) {
           <li>
             <a href="#next-actions" className="lift flex items-center gap-3 rounded-2xl border-2 border-fun-yellow/40 bg-fun-yellow/15 px-3 py-2.5">
               <ListChecks size={22} className="shrink-0 text-fun-orange-dark" aria-hidden />
-              <span className="min-w-0 flex-1"><span className="block font-extrabold text-heading">Other schools ({others})</span><span className="block text-sm text-secondary">Keep filling in required items</span></span>
+              <span className="min-w-0 flex-1"><span className="block font-extrabold text-heading"><T>{"Other schools ("}</T>{others})</span><span className="block text-sm text-secondary"><T>{"Keep filling in required items"}</T></span></span>
               <ChevronRight size={18} aria-hidden className="shrink-0 text-heading" />
             </a>
           </li>
         )}
-        {!rows.length && <li className="px-1 pb-2 text-sm text-secondary">No open applications yet. <Link href="/schools?view=find" className="font-bold text-accent underline">Find universities</Link></li>}
+        {!rows.length && <li className="px-1 pb-2 text-sm text-secondary"><T>{"No open applications yet."}</T>{" "}<Link href="/schools?view=find" className="font-bold text-accent underline"><T>{"Find universities"}</T></Link></li>}
       </ul>
     </section>
   );
@@ -96,7 +97,7 @@ export function MochiTipCard({ rows }: { rows: SchoolNext[] }) {
     <section aria-label="Mochi's tip" className="flex items-center gap-3 rounded-3xl border-2 border-fun-yellow/50 bg-fun-yellow/20 p-4">
       <Mascot pose="pointing" size={84} decorative className="mochi-idle shrink-0" />
       <div>
-        <h2 className="font-display text-xl font-bold text-heading">Mochi&apos;s tip</h2>
+        <h2 className="font-display text-xl font-bold text-heading"><T>{"Mochi's tip"}</T></h2>
         <p className="mt-0.5 text-sm text-ink">{mochiTip(rows)}</p>
       </div>
     </section>
@@ -119,22 +120,22 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
   const chip = (on: boolean) => cn('inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 px-4 text-sm font-extrabold transition', on ? 'border-fun-purple-dark/40 bg-lavender text-heading' : 'border-line/30 bg-surface text-ink hover:bg-bg');
   return (
     <section id="next-actions" aria-labelledby="actions-h" className="scroll-mt-4">
-      <h2 id="actions-h" className="mb-3 font-display text-2xl font-bold text-heading">Next actions, school by school</h2>
+      <h2 id="actions-h" className="mb-3 font-display text-2xl font-bold text-heading"><T>{"Next actions, school by school"}</T></h2>
       <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
         <div className="flex flex-wrap items-end gap-2">
           <FilterSelect label="School" anyLabel="All schools" className="min-w-[180px]" value={school} onChange={setSchool} options={rows.map((r) => ({ value: r.appId, label: r.school }))} />
-          <button type="button" aria-pressed={soon} onClick={() => setSoon((v) => !v)} className={chip(soon)}><CalendarDays size={16} aria-hidden />Due soon</button>
-          <button type="button" aria-pressed={going} onClick={() => setGoing((v) => !v)} className={chip(going)}><RefreshCw size={16} aria-hidden />In progress</button>
+          <button type="button" aria-pressed={soon} onClick={() => setSoon((v) => !v)} className={chip(soon)}><CalendarDays size={16} aria-hidden /><T>{"Due soon"}</T></button>
+          <button type="button" aria-pressed={going} onClick={() => setGoing((v) => !v)} className={chip(going)}><RefreshCw size={16} aria-hidden /><T>{"In progress"}</T></button>
         </div>
         <label className="inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 border-line/30 bg-surface px-3 text-sm font-extrabold text-ink">
-          <ArrowUpDown size={16} aria-hidden /><span className="sr-only">Sort</span>
+          <ArrowUpDown size={16} aria-hidden /><span className="sr-only"><T>{"Sort"}</T></span>
           <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="bg-transparent font-extrabold outline-none">
             <option value="deadline">Nearest deadline</option><option value="left">Most left to do</option><option value="name">School A to Z</option>
           </select>
         </label>
       </div>
       {shown.length === 0 ? (
-        rows.length ? <p className="rounded-2xl border-2 border-dashed bg-surface p-6 text-center text-sm text-secondary">Nothing matches these filters.</p>
+        rows.length ? <p className="rounded-2xl border-2 border-dashed bg-surface p-6 text-center text-sm text-secondary"><T>{"Nothing matches these filters."}</T></p>
           : <EmptyState art="nothing-due" title="Nothing to do right now" hint="No open applications. Save a few schools in Find universities and start one when you are ready." />
       ) : (
         <ul className="space-y-3">
@@ -154,7 +155,7 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-display text-lg font-bold italic text-heading">Next actions</h3>
+                  <h3 className="font-display text-lg font-bold italic text-heading"><T>{"Next actions"}</T></h3>
                   {r.next.length ? (
                     <ul className="mt-1 divide-y-2 divide-border/60">
                       {r.next.map((i) => {
@@ -162,7 +163,7 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
                         return (
                           <li key={i.id} className="flex items-start justify-between gap-3 py-2">
                             <Link href={`/applications?a=${r.appId}`} className="min-w-0 break-words text-sm text-ink hover:text-accent">
-                              {i.name}{i.optional && <span className="ml-1 text-xs font-bold text-secondary">(optional)</span>}{i.inProgress && <span className="ml-1 text-xs font-bold text-accent-ink">· in progress</span>}
+                              {i.name}{i.optional && <span className="ml-1 text-xs font-bold text-secondary">(optional)</span>}{i.inProgress && <span className="ml-1 text-xs font-bold text-accent-ink"><T>{"· in progress"}</T></span>}
                             </Link>
                             <span className={cn('shrink-0 rounded-xl px-2.5 py-1 text-xs font-extrabold', dueTone(d))}>{dueText(d)}</span>
                           </li>
@@ -170,7 +171,7 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
                       })}
                     </ul>
                   ) : (
-                    <p className="mt-2 flex items-center gap-2 text-sm font-bold text-success-ink"><CheckCircle2 size={16} aria-hidden />All ready. Submit on the school&apos;s site, then mark it submitted.</p>
+                    <p className="mt-2 flex items-center gap-2 text-sm font-bold text-success-ink"><CheckCircle2 size={16} aria-hidden /><T>{"All ready. Submit on the school's site, then mark it submitted."}</T></p>
                   )}
                 </div>
               </li>
@@ -188,8 +189,8 @@ export function AdviceCard({ rows, className }: { rows: SchoolNext[]; className?
   const a = adviceForNow(n?.daysLeft ?? null);
   return (
     <section aria-labelledby="advice-h" className={cn('rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5', className)}>
-      <h2 id="advice-h" className="flex items-center gap-2 font-display text-xl font-bold text-heading"><Lightbulb size={22} className="text-fun-orange-dark" aria-hidden />Good to know right now</h2>
-      <p className="mt-1 text-sm font-extrabold text-ink">{a.title}{n && n.daysLeft !== null && n.daysLeft >= 0 ? ` (${n.school} is due ${whenLabel(n.daysLeft)})` : ''}</p>
+      <h2 id="advice-h" className="flex items-center gap-2 font-display text-xl font-bold text-heading"><Lightbulb size={22} className="text-fun-orange-dark" aria-hidden /><T>{"Good to know right now"}</T></h2>
+      <p className="mt-1 text-sm font-extrabold text-ink"><T>{a.title}</T>{n && n.daysLeft !== null && n.daysLeft >= 0 ? ` (${n.school} is due ${whenLabel(n.daysLeft)})` : ''}</p>
       <ul className="mt-2 space-y-1.5">
         {a.points.map((p) => <li key={p} className="flex items-start gap-2 text-sm"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-fun-green-dark" aria-hidden />{p}</li>)}
       </ul>

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { readSettingsRow } from '@/lib/settings-read';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
@@ -107,8 +108,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   const onWelcome = pathname === WELCOME;
   if (!configured) {
     return (
-      <div className="mx-auto max-w-xl p-10"><ThemeLoader fromDb={false} /><Mascot pose="thinking" size={96} priority /><h1 className="text-2xl font-extrabold">Setup required</h1>
-        <p className="mt-2 text-sm text-secondary">Supabase is not configured. Copy <code>.env.example</code> to <code>.env.local</code>, set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code>, run the SQL in <code>supabase/migrations</code>, then restart. See README.md.</p></div>
+      <div className="mx-auto max-w-xl p-10"><ThemeLoader fromDb={false} /><Mascot pose="thinking" size={96} priority /><h1 className="text-2xl font-extrabold"><T>{"Setup required"}</T></h1>
+        <p className="mt-2 text-sm text-secondary"><T>{"Supabase is not configured. Copy"}</T>{" "}<code>.env.example</code> to <code>.env.local</code><T>{", set"}</T>{" "}<code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code><T>{", run the SQL in"}</T>{" "}<code>supabase/migrations</code><T>{", then restart. See README.md."}</T></p></div>
     );
   }
   if (onWelcome) {

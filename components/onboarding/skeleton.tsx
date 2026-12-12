@@ -1,9 +1,10 @@
+import { T } from '@/components/t';
 /** Placeholder shown while saved answers load, so the wizard never flashes an empty "nothing picked" state. */
 export function OnboardingSkeleton() {
   const bar = 'animate-pulse rounded-2xl bg-border/60 motion-reduce:animate-none';
   return (
     <div className="w-full" role="status" aria-live="polite" aria-busy="true">
-      <span className="sr-only">Loading your answers...</span>
+      <span className="sr-only"><T>{"Loading your answers..."}</T></span>
       <div className="mb-5 flex items-center justify-between gap-3" aria-hidden>
         <div className="flex gap-2">{[32, 12, 12, 12].map((w, i) => <span key={i} className={`h-3 rounded-full bg-border/60`} style={{ width: w }} />)}</div>
         <span className={`${bar} h-5 w-24`} />

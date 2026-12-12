@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useRef, useState } from 'react';
 import { supabaseBrowser } from '@/lib/supabase/client';
 import { must } from '@/lib/hooks';
@@ -235,7 +236,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
                   <option value={OTHER}>Another round...</option>
                 </Select>
                 {editing && roundOpts.some((r) => r.round === f.round) && f.round !== (editing.round ?? '') && (
-                  <label className="mt-1 flex items-center gap-2 text-xs text-secondary"><input type="checkbox" checked={syncDeadline} onChange={(e) => setSyncDeadline(e.target.checked)} /> Also move my submission deadline to {fmtDay(roundOpts.find((r) => r.round === f.round)!.deadline)}</label>
+                  <label className="mt-1 flex items-center gap-2 text-xs text-secondary"><input type="checkbox" checked={syncDeadline} onChange={(e) => setSyncDeadline(e.target.checked)} /> <T>{"Also move my submission deadline to"}</T>{" "}{fmtDay(roundOpts.find((r) => r.round === f.round)!.deadline)}</label>
                 )}
               </Field>
             )
@@ -251,7 +252,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
           </>
         )}
         <details className="rounded-xl border-2 px-3 py-1 sm:col-span-2" open={!!(errs.application_fee || errs.notes || f.application_fee || f.notes)}>
-          <summary className="min-h-11 cursor-pointer py-2.5 text-sm font-bold text-ink">More details (fee and notes)</summary>
+          <summary className="min-h-11 cursor-pointer py-2.5 text-sm font-bold text-ink"><T>{"More details (fee and notes)"}</T></summary>
           <div className="grid gap-3 pb-2 sm:grid-cols-2">
           <Field label="Application fee" error={errs.application_fee}><Input inputMode="decimal" value={f.application_fee} onChange={(e) => set('application_fee', e.target.value)} placeholder="Leave blank if unknown" /></Field>
           <Field label="Fee currency"><Select value={f.fee_currency} onChange={(e) => set('fee_currency', e.target.value)}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</Select></Field>
@@ -259,7 +260,7 @@ export function ApplicationDialog({ open, onClose, schools, presetSchoolId, edit
           </div>
         </details>
         <div className="flex justify-end gap-2 sm:col-span-2">
-          <Button type="button" variant="secondary" onClick={onClose}>Cancel</Button>
+          <Button type="button" variant="secondary" onClick={onClose}><T>{"Cancel"}</T></Button>
           <Button type="submit" disabled={busy}>{busy ? 'Saving...' : editing ? 'Save changes' : 'Create application'}</Button>
         </div>
       </form>

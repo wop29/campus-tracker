@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import { Button, Field, Input, Modal, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
@@ -80,7 +81,7 @@ export function SchoolFormModal({ open, onClose, school, program, onSaved }: { o
         <Field label="Website URL" error={errors.website_url}><Input type="url" placeholder="https://" value={v.website_url} onChange={set('website_url')} /></Field>
         <Field label="Admissions URL" error={errors.admissions_url}><Input type="url" placeholder="https://" value={v.admissions_url} onChange={set('admissions_url')} /></Field>
         <Field label="Notes" className="sm:col-span-2" error={errors.notes}><Textarea value={v.notes} onChange={set('notes')} /></Field>
-        <div className="flex justify-end gap-2 sm:col-span-2"><Button type="button" variant="secondary" disabled={saving} onClick={onClose}>Cancel</Button><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save'}</Button></div>
+        <div className="flex justify-end gap-2 sm:col-span-2"><Button type="button" variant="secondary" disabled={saving} onClick={onClose}><T>{"Cancel"}</T></Button><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save'}</Button></div>
       </form>
     </Modal>
   );

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import { Bell, Mail } from 'lucide-react';
 import { Button, Card, ErrorBox, Field, Select } from '@/components/ui';
@@ -146,15 +147,15 @@ export function RemindersSection() {
   return (
     <Card className="my-4 space-y-4">
       <div>
-        <h2 className="flex items-center gap-2 text-lg font-extrabold">{/* eslint-disable-next-line @next/next/no-img-element -- painted envelope */}<img src="/art/spot/envelope.webp" alt="" aria-hidden className="h-10 w-10 object-contain" /> Email reminders</h2>
+        <h2 className="flex items-center gap-2 text-lg font-extrabold">{/* eslint-disable-next-line @next/next/no-img-element -- painted envelope */}<img src="/art/spot/envelope.webp" alt="" aria-hidden className="h-10 w-10 object-contain" /> <T>{"Email reminders"}</T></h2>
         <p className="text-sm text-secondary">{EMAIL_PROMISE}</p>
-        {emailReady === false && <p className="mt-2 rounded-lg bg-fun-yellow/20 p-2 text-sm" role="status">{EMAIL_NOT_CONNECTED} Your choices below are saved and will be used then.</p>}
+        {emailReady === false && <p className="mt-2 rounded-lg bg-fun-yellow/20 p-2 text-sm" role="status">{EMAIL_NOT_CONNECTED} <T>{"Your choices below are saved and will be used then."}</T></p>}
       </div>
       {error && <ErrorBox message={error} />}
       {!prefs ? <p className="text-sm text-secondary" role="status">Loading...</p> : (
         <>
           <div className="flex min-h-11 items-center justify-between gap-3">
-            <span className="text-sm font-semibold" id="reminder-toggle-label">Gentle email reminders (only when it helps, never daily)</span>
+            <span className="text-sm font-semibold" id="reminder-toggle-label"><T>{"Gentle email reminders (only when it helps, never daily)"}</T></span>
             <button type="button" role="switch" aria-checked={on} aria-labelledby="reminder-toggle-label" disabled={saving} onClick={() => void save({ email: !on })}
               className="relative flex h-11 w-14 shrink-0 items-center justify-center disabled:cursor-wait">
               <span className={`relative block h-7 w-12 rounded-full border-2 transition ${on ? 'border-fun-green-dark bg-fun-green' : 'border-border bg-bg'}`}>
@@ -162,17 +163,17 @@ export function RemindersSection() {
               </span>
             </button>
           </div>
-          {!prefs.onboarded && on && <p className="text-xs text-secondary">Emails start once you finish the quick setup.</p>}
+          {!prefs.onboarded && on && <p className="text-xs text-secondary"><T>{"Emails start once you finish the quick setup."}</T></p>}
 
           <div>
-            <p className="mb-1.5 text-sm font-semibold" id="reminder-freq-label">How often</p>
+            <p className="mb-1.5 text-sm font-semibold" id="reminder-freq-label"><T>{"How often"}</T></p>
             <div role="radiogroup" aria-labelledby="reminder-freq-label" className="grid max-w-xl gap-2">
               {(['helpful', 'important'] as const).map((f) => {
                 const sel = (prefs.importantOnly ? 'important' : 'helpful') === f;
                 return (
                   <button key={f} type="button" role="radio" aria-checked={sel} disabled={saving || !on} onClick={() => void save({ frequency: f })}
                     className={`min-h-11 rounded-xl border-2 border-b-4 px-3 py-2 text-left text-sm font-bold transition disabled:opacity-50 ${sel ? 'border-fun-green-dark bg-fun-green/15' : 'border-border bg-bg hover:border-line'}`}>
-                    {REMINDER_FREQUENCY_LABEL[f]}
+                    <T>{REMINDER_FREQUENCY_LABEL[f]}</T>
                   </button>
                 );
               })}
@@ -180,7 +181,7 @@ export function RemindersSection() {
           </div>
 
           <div>
-            <p className="mb-1.5 text-sm font-semibold" id="reminder-hour-label">Preferred time</p>
+            <p className="mb-1.5 text-sm font-semibold" id="reminder-hour-label"><T>{"Preferred time"}</T></p>
             <div role="radiogroup" aria-labelledby="reminder-hour-label" className="flex flex-wrap gap-2">
               {REMINDER_HOURS.map((h) => (
                 <button key={h} type="button" role="radio" aria-checked={prefs.hourLocal === h} disabled={saving || !on} onClick={() => void save({ hourLocal: h })}
@@ -189,7 +190,7 @@ export function RemindersSection() {
                 </button>
               ))}
             </div>
-            <p className="mt-1.5 text-xs text-secondary">For now, on a day we do write, the email arrives at about {cronTimeIn(prefs.timezone)} your time. We will switch to your preferred time soon.</p>
+            <p className="mt-1.5 text-xs text-secondary"><T>{"For now, on a day we do write, the email arrives at about"}</T>{" "}{cronTimeIn(prefs.timezone)} <T>{"your time. We will switch to your preferred time soon."}</T></p>
           </div>
 
           <Field label="Time zone" hint="Used for reminder times and for counting days to your deadlines." className="max-w-md">
@@ -219,7 +220,7 @@ export function RemindersSection() {
             <Button variant="secondary" className="min-h-11" onClick={() => void showPreview()} disabled={previewing}>{previewing ? 'Building preview...' : preview ? 'Refresh preview' : 'Preview my next email'}</Button>
             {preview && (
               <div className="mt-3 rounded-xl border-2 bg-bg p-3" aria-live="polite">
-                <p className="text-xs text-secondary"><span className="font-bold">{preview.label}{preview.today ? '' : ' (example)'}. </span>{preview.note}</p>
+                <p className="text-xs text-secondary"><span className="font-bold"><T>{preview.label}</T>{preview.today ? '' : ' (example)'}. </span>{preview.note}</p>
                 <p className="mt-2 text-sm"><span className="font-semibold">Subject: </span>{preview.subject}</p>
                 {/* Sandboxed: the email's own HTML, so the preview looks exactly like the real thing, buttons included. */}
                 <iframe title={`Email preview: ${preview.subject}`} srcDoc={preview.html} sandbox="" className="mt-2 h-[560px] w-full rounded-lg border bg-white" />

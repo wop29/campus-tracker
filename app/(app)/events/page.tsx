@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { CheckCircle2, Settings2, Star, Video } from 'lucide-react';

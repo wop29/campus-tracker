@@ -1,4 +1,5 @@
 'use client';
+import { T as Tx } from '@/components/t';
 import type { ReactNode } from 'react';
 import { Badge, Card } from '@/components/ui';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -11,7 +12,7 @@ import { AchievementSchema, EducationSchema, GoalsSchema, UndergradGoalsSchema, 
 
 interface TabProps { data: ProfileData; ver: Verification; reload: () => Promise<void> }
 const T = ({ children }: { children: ReactNode }) => <span className="text-sm text-secondary">{children}</span>;
-const Line = ({ label, v }: { label: string; v?: string | number | null }) => (v == null || v === '' ? null : <p className="text-sm"><span className="text-secondary">{label}: </span>{v}</p>);
+const Line = ({ label, v }: { label: string; v?: string | number | null }) => (v == null || v === '' ? null : <p className="text-sm"><span className="text-secondary"><Tx>{label}</Tx>: </span>{v}</p>);
 const range = (a?: string | null, b?: string | null) => (a || b ? `${a ? fmtMonthYear(a) : '?'} to ${b ? fmtMonthYear(b) : 'present'}` : null);
 const YEAR = new Date().getFullYear();
 
@@ -98,15 +99,15 @@ export function TestsTab({ data, ver, reload }: TabProps) {
     emptyHint={ug ? 'Add your IELTS, TOEFL, PTE or Duolingo score, or the test you plan to take. SAT or ACT only if your universities ask for it.' : 'Add your test results, or a test you plan to take. Validity is worked out from the test date.'}
     extraValidate={(p) => ({ ...validateTestScore(p as Partial<TestRow>), ...(p.test_type === 'GMAT' && p.status !== 'planned' && !p.exam_version ? { exam_version: 'Choose the GMAT version so ranges can be checked' } : {}) })}
     intro={latest.length > 0 && (
-      <Card className="space-y-2"><h3 className="text-sm font-medium">Latest valid score per test</h3>
-        <p className="text-xs text-secondary">English tests (IELTS, TOEFL, PTE, Duolingo) stay valid 2 years and GMAT and GRE 5 years, counted from the test date. SAT and ACT scores do not expire, but some universities prefer recent ones.</p>
+      <Card className="space-y-2"><h3 className="text-sm font-medium"><Tx>{"Latest valid score per test"}</Tx></h3>
+        <p className="text-xs text-secondary"><Tx>{"English tests (IELTS, TOEFL, PTE, Duolingo) stay valid 2 years and GMAT and GRE 5 years, counted from the test date. SAT and ACT scores do not expire, but some universities prefer recent ones."}</Tx></p>
         <ul className="grid gap-2 sm:grid-cols-2">{latest.map((l) => (
-          <li key={l.type} className="rounded-md border bg-white p-2 text-sm"><div className="flex items-center gap-2"><b>{TEST_LABEL[l.type]}</b>{l.latestValid ? <Badge tone="success">Valid</Badge> : <Badge tone="danger">No valid score</Badge>}</div>
+          <li key={l.type} className="rounded-md border bg-white p-2 text-sm"><div className="flex items-center gap-2"><b><T>{TEST_LABEL[l.type]}</T></b>{l.latestValid ? <Badge tone="success"><Tx>{"Valid"}</Tx></Badge> : <Badge tone="danger"><Tx>{"No valid score"}</Tx></Badge>}</div>
             {l.latestValid ? <p className="text-secondary">{scoreLine(l.latestValid)}{l.latestValid.test_date ? `, taken ${fmtDayMonthYear(l.latestValid.test_date)}` : ''}{testExpiry(l.latestValid) ? `, valid until ${fmtDayMonthYear(testExpiry(l.latestValid))}` : ''}</p>
               : <p className="text-secondary">{l.expired.length ? 'All recorded scores have expired.' : 'Records have no scores or no test date.'}</p>}</li>))}</ul></Card>)}
     summary={(r) => { const st = testStatus(r, now); const exp = testExpiry(r); return (
       <div className="space-y-0.5"><div className="flex flex-wrap items-center gap-2"><span className="font-medium">{TEST_LABEL[r.test_type] ?? r.test_type}{r.exam_version ? ` (${r.exam_version})` : ''}</span><T>attempt {r.attempt_number ?? 1}</T>
-        {st === 'planned' && <Badge tone="accent">Planned</Badge>}{st === 'expired' && <Badge tone="danger">Expired</Badge>}{st === 'valid' && <Badge tone="success">Valid</Badge>}{st === 'undated' && <Badge tone="warning">No date</Badge>}</div>
+        {st === 'planned' && <Badge tone="accent"><Tx>{"Planned"}</Tx></Badge>}{st === 'expired' && <Badge tone="danger"><Tx>{"Expired"}</Tx></Badge>}{st === 'valid' && <Badge tone="success"><Tx>{"Valid"}</Tx></Badge>}{st === 'undated' && <Badge tone="warning"><Tx>{"No date"}</Tx></Badge>}</div>
         {st === 'planned' ? <T>{r.test_date ? `Target: ${fmtMonthYear(r.test_date)}` : 'No target date yet. That is fine.'}</T> : <>
           <T>{scoreLine(r) || 'No scores'}</T><Line label="Taken" v={r.test_date ? fmtDayMonthYear(r.test_date) : null} /><Line label={st === 'expired' ? 'Expired on' : 'Valid until'} v={exp ? fmtDayMonthYear(exp) : null} /></>}</div>); }} />;
 }
@@ -172,7 +173,7 @@ function goalsFields(track: ProfileData['track'], program: ProfileData['program'
 export function GoalsTab({ data, ver, reload }: TabProps) {
   const fields = goalsFields(data.track, data.program); const ug = data.track === 'undergrad';
   return <SingleForm key={data.track} section="goals" title={ug ? 'Study goals' : data.program === 'mba' || !data.program ? 'Career objectives' : 'Goals for this degree'} fields={fields} schema={ug ? UndergradGoalsSchema : GoalsSchema} ver={ver} initial={rowToVals(fields, data.goals as Record<string, unknown> | null)}
-    intro={ug ? <p className="text-sm text-secondary">Rough notes are perfect. These become ideas for your personal statement later.</p> : undefined}
+    intro={ug ? <p className="text-sm text-secondary"><Tx>{"Rough notes are perfect. These become ideas for your personal statement later."}</Tx></p> : undefined}
     save={async (payload) => { const sb = supabaseBrowser(); await must(sb.from('career_goals').upsert({ user_id: await currentUserId(sb), ...payload }, { onConflict: 'user_id' }).select('id')); await reload(); }} />;
 }
 
@@ -180,6 +181,6 @@ export function GoalsTab({ data, ver, reload }: TabProps) {
 const NARR: FDef[] = NARRATIVE_KEYS.map((k) => ({ name: k, label: titleCase(k), type: 'textarea' as const }));
 export function NarrativeTab({ data, ver, reload }: TabProps) {
   return <SingleForm section="narrative" title="Personal narrative" fields={NARR} schema={NarrativeSchema} ver={ver} initial={rowToVals(NARR, (data.profile?.personal_narrative ?? null) as Record<string, unknown> | null)}
-    intro={<p className="text-sm text-secondary">Raw material for your essays, written in your own words. Nothing here is shared or generated.</p>}
+    intro={<p className="text-sm text-secondary"><Tx>{"Raw material for your essays, written in your own words. Nothing here is shared or generated."}</Tx></p>}
     save={async (payload) => { const sb = supabaseBrowser(); await must(sb.from('applicant_profiles').upsert({ user_id: await currentUserId(sb), personal_narrative: Object.fromEntries(Object.entries(payload).filter(([, v]) => v)) }, { onConflict: 'user_id' }).select('id')); await reload(); }} />;
 }

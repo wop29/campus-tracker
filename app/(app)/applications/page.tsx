@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { Suspense, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
@@ -16,7 +17,7 @@ import { DecisionsView } from '@/components/applications/decisions-view';
 import { DeleteApplicationDialog, UndoDeleteBar, deleteLabel, type DeleteTarget } from '@/components/applications/app-delete';
 
 const findLink = 'btn-3d inline-flex items-center justify-center rounded-2xl border-2 border-b-4 border-fun-green-dark bg-fun-green px-4 py-2.5 text-sm font-bold text-on-fun';
-const BackLink = () => <Link href="/applications" className="mb-3 inline-flex items-center gap-1 text-sm font-bold text-secondary hover:text-ink"><ArrowLeft size={14} /> My applications</Link>;
+const BackLink = () => <Link href="/applications" className="mb-3 inline-flex items-center gap-1 text-sm font-bold text-secondary hover:text-ink"><ArrowLeft size={14} /> <T>{"My applications"}</T></Link>;
 
 function TasksView() {
   const tasks = useQuery<Task[]>((sb) => sb.from('application_tasks').select('*').order('created_at', { ascending: false }) as never);
@@ -95,7 +96,7 @@ function ApplicationsPage() {
     return (
       <div>
         <EmptyState art="no-applications" title="A blank page. Exciting!" hint="Pick one university you like and I will build its whole checklist for you. One school is plenty to start."
-          action={<Link href="/schools" className={findLink}>Find universities</Link>} />
+          action={<Link href="/schools" className={findLink}><T>{"Find universities"}</T></Link>} />
         {dialogEl}{deleteEls}
       </div>
     );
@@ -112,8 +113,8 @@ function ApplicationsPage() {
         </div>
       ) : (
         <div className="hidden min-w-0 flex-1 rounded-2xl border-2 border-dashed border-line p-8 text-center lg:block">
-          <p className="text-lg font-black text-ink">Pick an application from the list</p>
-          <p className="mt-1 text-[15px] text-secondary">Its checklist and deadline will show here.</p>
+          <p className="text-lg font-black text-ink"><T>{"Pick an application from the list"}</T></p>
+          <p className="mt-1 text-[15px] text-secondary"><T>{"Its checklist and deadline will show here."}</T></p>
         </div>
       )}
       {dialogEl}{deleteEls}

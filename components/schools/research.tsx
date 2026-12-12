@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useMemo, useState } from 'react';
 import { z } from 'zod';
 import { AiLabel, Badge, Button, Card, EmptyState, ErrorBox, Field, Loading, PageHeader, Textarea } from '@/components/ui';
@@ -53,7 +54,7 @@ export function ResearchView() {
       {rows.loading && !rows.data ? <Loading /> : rows.error ? <ErrorBox message={rows.error} onRetry={() => void rows.reload()} /> : all.length === 0 ? <EmptyState title="No researched data yet" hint="The assistant only reads data points you saved with a source. Add some on a school page." /> : (
         <div className="space-y-4">
           <Card className="space-y-3">
-            <p className="text-sm text-secondary">The assistant receives only your {all.length} sourced data point{all.length === 1 ? '' : 's'}{goalText ? ' and your career goals' : ''}. It has been told to say when data is missing and never to present outdated data as current. Verify anything important at the source.</p>
+            <p className="text-sm text-secondary"><T>{"The assistant receives only your"}</T>{" "}{all.length} <T>{"sourced data point"}</T>{all.length === 1 ? '' : 's'}{goalText ? ' and your career goals' : ''}<T>{". It has been told to say when data is missing and never to present outdated data as current. Verify anything important at the source."}</T></p>
             <form onSubmit={(e) => { e.preventDefault(); void ask(); }} className="space-y-2">
               <Field label="Your question" error={qErr}><Textarea value={q} onChange={(e) => setQ(e.target.value)} placeholder="Which of my schools has the lowest tuition, and how old is that data?" maxLength={1500} /></Field>
               <Button type="submit" disabled={busy}>{busy ? 'Thinking...' : 'Ask'}</Button>
@@ -61,11 +62,11 @@ export function ResearchView() {
           </Card>
           {notice && <div className="rounded-md border p-3 text-sm text-secondary" role="status">{notice}</div>}
           {answer && (
-            <Card className="space-y-3"><div className="flex items-center gap-2"><AiLabel /><span className="text-xs text-secondary">Based only on the rows listed below.</span></div>
+            <Card className="space-y-3"><div className="flex items-center gap-2"><AiLabel /><span className="text-xs text-secondary"><T>{"Based only on the rows listed below."}</T></span></div>
               <div className="whitespace-pre-wrap text-sm">{answer}</div>
-              {truncated && <p className="text-xs text-warning">Some rows were left out because the data was too large to send. Narrow your question to a few schools.</p>}
-              <details open><summary className="cursor-pointer text-sm font-medium">Data rows sent to the assistant ({used.length})</summary>
-                <div className="mt-2 overflow-x-auto"><table className="w-full text-xs"><thead className="text-left text-secondary"><tr><th className="p-1">School</th><th className="p-1">Field</th><th className="p-1">Value</th><th className="p-1">Source</th><th className="p-1">Year</th><th className="p-1">Flags</th></tr></thead>
+              {truncated && <p className="text-xs text-warning"><T>{"Some rows were left out because the data was too large to send. Narrow your question to a few schools."}</T></p>}
+              <details open><summary className="cursor-pointer text-sm font-medium"><T>{"Data rows sent to the assistant ("}</T>{used.length})</summary>
+                <div className="mt-2 overflow-x-auto"><table className="w-full text-xs"><thead className="text-left text-secondary"><tr><th className="p-1"><T>{"School"}</T></th><th className="p-1"><T>{"Field"}</T></th><th className="p-1"><T>{"Value"}</T></th><th className="p-1"><T>{"Source"}</T></th><th className="p-1"><T>{"Year"}</T></th><th className="p-1"><T>{"Flags"}</T></th></tr></thead>
                   <tbody className="divide-y">{used.map((r) => { const def = FIELD_BY_KEY[r.field]; const f = flagWords(dataFlags(r)); return (<tr key={r.id}><td className="p-1">{r.school_name}</td><td className="p-1">{def?.label ?? r.field}</td><td className="max-w-xs truncate p-1" title={formatValue(def, r)}>{formatValue(def, r)}</td><td className="p-1"><SourceLink name={r.source_name} url={r.source_url} /></td><td className="p-1">{r.publication_year ?? 'unknown'}</td><td className="p-1">{f.length ? f.map((x) => <Badge key={x} tone={x.includes('outdated') ? 'danger' : 'warning'} className="mr-1">{x}</Badge>) : '-'}</td></tr>); })}</tbody></table></div>
               </details>
             </Card>)}

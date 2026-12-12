@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { mochiReact } from '@/lib/mochi-bus';
 import { askConfirm } from '@/components/confirm';
 import { ReuseDraftPanel } from './ReuseDraftPanel';
@@ -88,37 +89,37 @@ export function EssayEditor({ essayId }: { essayId: string }) {
 
   if (essayQ.loading && !essay) return <Loading />;
   if (essayQ.error) return <ErrorBox message={essayQ.error} onRetry={essayQ.reload} />;
-  if (!essay || !details) return <EmptyState title="Essay not found" hint="It may have been deleted." action={<Link className="text-accent underline" href="/essays">Back to essays</Link>} />;
+  if (!essay || !details) return <EmptyState title="Essay not found" hint="It may have been deleted." action={<Link className="text-accent underline" href="/essays"><T>{"Back to essays"}</T></Link>} />;
 
   const limitMsg = !essay.word_limit ? null : state === 'over' ? `${words - essay.word_limit} words over the limit` : state === 'near' ? `${essay.word_limit - words} words left, near the limit` : `${essay.word_limit - words} words left`;
   return (
     <div className="space-y-4">
-      <Link href="/essays" className="inline-flex items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} /> All essays</Link>
+      <Link href="/essays" className="inline-flex items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} /> <T>{"All essays"}</T></Link>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div><h1 className="text-xl font-semibold">{essay.title}</h1>
-          <p className="text-sm text-secondary">{subtitle}</p></div>
-        <label className="flex items-center gap-2 text-sm">Status<Select aria-label="Essay status" className="w-44" value={essay.status} onChange={(e) => void setStatus(e.target.value as EssayStatus)}>{ESSAY_STATUSES.map((s) => <option key={s} value={s}>{ESSAY_STATUS_LABEL[s]}</option>)}</Select></label>
+          <p className="text-sm text-secondary"><T>{subtitle}</T></p></div>
+        <label className="flex items-center gap-2 text-sm"><T>{"Status"}</T><Select aria-label="Essay status" className="w-44" value={essay.status} onChange={(e) => void setStatus(e.target.value as EssayStatus)}>{ESSAY_STATUSES.map((s) => <option key={s} value={s}>{ESSAY_STATUS_LABEL[s]}</option>)}</Select></label>
       </div>
-      {essay.prompt && <Card className="bg-bg"><p className="text-xs font-medium text-secondary">Prompt</p><p className="whitespace-pre-line text-sm">{essay.prompt}</p></Card>}
+      {essay.prompt && <Card className="bg-bg"><p className="text-xs font-medium text-secondary"><T>{"Prompt"}</T></p><p className="whitespace-pre-line text-sm">{essay.prompt}</p></Card>}
 
       <div className="grid gap-4 @4xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <div className="space-y-3">
           <Card className="space-y-3">
             {!text.trim() && <div className="mb-3"><ReuseDraftPanel essay={{ id: essay.id, title: essay.title, prompt: essay.prompt }} onUse={(t) => setDraft(t)} /></div>}
-            <label htmlFor="draft" className="sr-only">Essay draft</label>
+            <label htmlFor="draft" className="sr-only"><T>{"Essay draft"}</T></label>
             <Textarea id="draft" className="min-h-[360px] leading-relaxed" value={text} onChange={(e) => setDraft(e.target.value)} placeholder="Start writing your draft here." />
             <div className="flex flex-wrap items-center gap-2 text-sm" aria-live="polite">
               <span className={cn('font-medium', state === 'over' && 'text-danger', state === 'near' && 'text-warning')}>{words} word{words === 1 ? '' : 's'}{essay.word_limit ? ` / ${essay.word_limit}` : ''}</span>
               {limitMsg && <Badge tone={state === 'over' ? 'danger' : state === 'near' ? 'warning' : 'neutral'}>{limitMsg}</Badge>}
-              {dirty ? <Badge tone="warning">Unsaved changes</Badge> : <Badge tone="success">Saved</Badge>}
+              {dirty ? <Badge tone="warning"><T>{"Unsaved changes"}</T></Badge> : <Badge tone="success"><T>{"Saved"}</T></Badge>}
             </div>
             <Field label="Change notes (optional)" hint="Stored with the new version, e.g. Tightened the opening"><Input value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={300} /></Field>
             <div className="flex flex-wrap gap-2">
               <Button onClick={() => void saveDraft()} disabled={saving}><Save size={14} /> {saving ? 'Saving...' : 'Save draft'}</Button>
-              {dirty && <Button variant="ghost" onClick={async () => { if (await askConfirm({ message: 'Discard your unsaved edits?', danger: true })) setDraft(essay.draft); }}>Discard edits</Button>}
+              {dirty && <Button variant="ghost" onClick={async () => { if (await askConfirm({ message: 'Discard your unsaved edits?', danger: true })) setDraft(essay.draft); }}><T>{"Discard edits"}</T></Button>}
             </div>
           </Card>
-          <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold">Essay details{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent">Not linked to an application yet: pick one below</span>}</summary>
+          <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold"><T>{"Essay details"}</T>{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent"><T>{"Not linked to an application yet: pick one below"}</T></span>}</summary>
             <form onSubmit={saveDetails} className="mt-3 space-y-3" noValidate>
               <Field label="Title" error={detailErrors.title}><Input value={details.title} onChange={(e) => setDetails({ ...details, title: e.target.value })} /></Field>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -129,7 +130,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
               <div className="grid gap-3 sm:grid-cols-2">
                 <Field label="Word limit" error={detailErrors.word_limit}><Input inputMode="numeric" value={details.word_limit} onChange={(e) => setDetails({ ...details, word_limit: e.target.value })} /></Field>
 <div className="rounded-xl border-2 bg-bg p-3 text-sm">
-            <p className="font-semibold">Deadline</p>
+            <p className="font-semibold"><T>{"Deadline"}</T></p>
             <p className="mt-0.5 text-secondary">{essayDeadlineNote(details.application_id ? appDeadline(apps.find((a) => a.id === details.application_id)) : undefined)}</p>
           </div>
               </div>
@@ -144,7 +145,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
         </div>
       </div>
 
-      <section aria-labelledby="vh"><h2 id="vh" className="mb-2 text-base font-semibold">Version history</h2>
+      <section aria-labelledby="vh"><h2 id="vh" className="mb-2 text-base font-semibold"><T>{"Version history"}</T></h2>
         {versionsQ.loading && !versionsQ.data ? <Loading /> : versionsQ.error ? <ErrorBox message={versionsQ.error} onRetry={versionsQ.reload} /> :
           <VersionHistory versions={versions} currentDraft={text} canRestore={!dirty} onRestore={restore} onChanged={() => { void versionsQ.reload(); void essayQ.reload(); }} essayId={essay.id} schoolLabel={linkedApp ? appLabel(linkedApp) : schools.find((x) => x.id === essay.school_id)?.short_name ?? schools.find((x) => x.id === essay.school_id)?.name} />}
       </section>

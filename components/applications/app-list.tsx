@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
@@ -35,9 +36,9 @@ export function ApplicationList({ views, selectedId, className }: { views: AppVi
   const shown = useMemo(() => sortViews(views, by), [views, by]);
   return (
     <nav aria-label="My applications" className={cn('w-full shrink-0 flex-col gap-3 lg:w-[300px]', className)}>
-      <h2 className="mb-1 flex items-center gap-2 font-display text-2xl font-bold text-heading">{/* eslint-disable-next-line @next/next/no-img-element -- Mochi on a laptop */}<img src="/art/mochi/header-laptop.webp" alt="" aria-hidden className="mochi-idle h-12 w-12 object-contain" />My applications</h2>
+      <h2 className="mb-1 flex items-center gap-2 font-display text-2xl font-bold text-heading">{/* eslint-disable-next-line @next/next/no-img-element -- Mochi on a laptop */}<img src="/art/mochi/header-laptop.webp" alt="" aria-hidden className="mochi-idle h-12 w-12 object-contain" /><T>{"My applications"}</T></h2>
       {views.length > 1 && (
-        <label className="flex items-center gap-2 text-[13px] font-bold text-secondary">Sort by
+        <label className="flex items-center gap-2 text-[13px] font-bold text-secondary"><T>{"Sort by"}</T>
           <select value={by} onChange={(e) => setBy(e.target.value as SortId)} aria-label="Sort applications" className="min-h-9 flex-1 rounded-lg border-2 border-line bg-surface px-2 text-[13px] font-bold text-ink">
             {SORTS.map((o) => <option key={o.id} value={o.id}>{o.label}</option>)}
           </select>
@@ -63,11 +64,11 @@ export function ApplicationList({ views, selectedId, className }: { views: AppVi
           </Link>
         );
       })}
-      <Link href="/schools" className="flex min-h-12 items-center justify-center rounded-2xl border-2 border-dashed border-line px-3 text-[15px] font-extrabold text-primary hover:bg-surface">+ Find a university</Link>
+      <Link href="/schools" className="flex min-h-12 items-center justify-center rounded-2xl border-2 border-dashed border-line px-3 text-[15px] font-extrabold text-primary hover:bg-surface"><T>{"+ Find a university"}</T></Link>
       <p className="flex flex-wrap gap-x-4 gap-y-1 px-1 text-[13px] font-bold">
-        <Link href="/applications?view=tasks" className="text-secondary underline hover:text-ink">My tasks</Link>
-        <Link href="/profile" className="text-secondary underline hover:text-ink">Your story (answers to reuse)</Link>
-        {views.some((v) => v.row.stage === 'admitted') && <Link href="/applications?view=decisions" className="text-secondary underline hover:text-ink">Compare offers</Link>}
+        <Link href="/applications?view=tasks" className="text-secondary underline hover:text-ink"><T>{"My tasks"}</T></Link>
+        <Link href="/profile" className="text-secondary underline hover:text-ink"><T>{"Your story (answers to reuse)"}</T></Link>
+        {views.some((v) => v.row.stage === 'admitted') && <Link href="/applications?view=decisions" className="text-secondary underline hover:text-ink"><T>{"Compare offers"}</T></Link>}
       </p>
     </nav>
   );

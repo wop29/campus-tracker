@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useT } from '@/components/lang';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
@@ -43,7 +44,7 @@ export function FilterSelect(props: Props) {
   }
   return (
     <div ref={box} className={cn('relative min-w-[150px]', className)}>
-      <span id={`${id}-l`} className="mb-1 block text-xs font-extrabold text-secondary">{label}</span>
+      <span id={`${id}-l`} className="mb-1 block text-xs font-extrabold text-secondary"><T>{label}</T></span>
       <button type="button" aria-haspopup="listbox" aria-expanded={open} aria-labelledby={`${id}-l ${id}-b`} id={`${id}-b`} onClick={() => setOpen((o) => !o)}
         className={cn('flex min-h-11 w-full items-center justify-between gap-2 rounded-2xl border-2 px-3 text-left text-sm font-bold transition',
           picked.length ? 'border-fun-purple-dark/50 bg-lavender text-heading' : 'border-line/40 bg-surface text-ink hover:border-line')}>
@@ -54,7 +55,7 @@ export function FilterSelect(props: Props) {
         <ul role="listbox" aria-multiselectable={props.multi || undefined} aria-labelledby={`${id}-l`}
           className="pop-in absolute left-0 z-30 mt-1 max-h-96 w-max min-w-full max-w-[min(24rem,90vw)] overflow-auto rounded-2xl border-2 bg-surface p-1 shadow-lg">
           {props.multi && picked.length > 0 && (
-            <li><button type="button" onClick={() => props.onChange([])} className="w-full rounded-xl px-3 py-2 text-left text-xs font-extrabold text-accent hover:bg-bg">Clear</button></li>
+            <li><button type="button" onClick={() => props.onChange([])} className="w-full rounded-xl px-3 py-2 text-left text-xs font-extrabold text-accent hover:bg-bg"><T>{"Clear"}</T></button></li>
           )}
           {!props.multi && (
             <li role="option" aria-selected={!props.value}><button type="button" onClick={() => { props.onChange(''); setOpen(false); }} className="flex min-h-10 w-full items-center justify-between gap-2 rounded-xl px-3 text-left text-sm hover:bg-bg">{anyLabel}{!props.value && <Check size={14} aria-hidden />}</button></li>
@@ -63,10 +64,10 @@ export function FilterSelect(props: Props) {
             const on = picked.includes(o.value);
             const heading = o.group && o.group !== options[i - 1]?.group ? o.group : null;
             return [
-              heading && <li key={`g-${heading}`} role="presentation" className="px-3 pb-1 pt-3 text-[11px] font-extrabold uppercase tracking-wide text-secondary first:pt-1">{heading}</li>,
+              heading && <li key={`g-${heading}`} role="presentation" className="px-3 pb-1 pt-3 text-[11px] font-extrabold uppercase tracking-wide text-secondary first:pt-1"><T>{heading}</T></li>,
               <li key={o.value} role="option" aria-selected={on}>
                 <button type="button" onClick={() => pick(o.value)} className={cn('flex min-h-10 w-full items-center justify-between gap-3 rounded-xl px-3 py-1.5 text-left text-sm hover:bg-bg', on && 'font-extrabold text-heading')}>
-                  <span className="min-w-0"><span className="block">{o.label}</span>{o.hint && <span className="block text-xs font-normal text-secondary">{o.hint}</span>}</span>{on && <Check size={14} aria-hidden className="shrink-0" />}
+                  <span className="min-w-0"><span className="block"><T>{o.label}</T></span>{o.hint && <span className="block text-xs font-normal text-secondary"><T>{o.hint}</T></span>}</span>{on && <Check size={14} aria-hidden className="shrink-0" />}
                 </button>
               </li>,
             ];

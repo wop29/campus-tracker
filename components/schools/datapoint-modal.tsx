@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import { Button, Field, Input, Modal, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
@@ -38,12 +39,12 @@ export function DataPointModal({ open, onClose, schoolId, field, existing, onSav
             {GROUP_ORDER.map((g) => <optgroup key={g} label={GROUP_LABEL[g]}>{FIELD_CATALOGUE.filter((f) => f.group === g).map((f) => <option key={f.key} value={f.key}>{f.label}</option>)}</optgroup>)}
           </Select>
         </Field>
-        {def && <p className="text-xs text-secondary sm:col-span-2">{def.hint}{existing ? '' : ' Saving a field that already has a value replaces it.'}</p>}
+        {def && <p className="text-xs text-secondary sm:col-span-2"><T>{def.hint}</T>{existing ? '' : ' Saving a field that already has a value replaces it.'}</p>}
         <Field label={`Value *${def?.unit ? ` (${def.unit})` : ''}`} error={errors.value} className={def?.kind === 'text' ? 'sm:col-span-2' : ''}>
           {def?.kind === 'text' ? <Textarea value={v.value} onChange={set('value')} /> : <Input inputMode="decimal" value={v.value} onChange={set('value')} placeholder={def?.min != null && def?.max != null ? `${def.min} to ${def.max}` : undefined} />}
         </Field>
         {def?.money && <Field label="Currency *" error={errors.currency}><Select value={v.currency} onChange={set('currency')}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</Select></Field>}
-        <fieldset className="grid gap-3 rounded-md border p-3 sm:col-span-2 sm:grid-cols-2"><legend className="px-1 text-xs font-medium text-secondary">Source (required)</legend>
+        <fieldset className="grid gap-3 rounded-md border p-3 sm:col-span-2 sm:grid-cols-2"><legend className="px-1 text-xs font-medium text-secondary"><T>{"Source (required)"}</T></legend>
           <Field label="Source name *" error={errors.source_name} hint="For example Class of 2027 profile, Employment report 2025"><Input value={v.source_name} onChange={set('source_name')} /></Field>
           <Field label="Source URL *" error={errors.source_url}><Input type="url" placeholder="https://" value={v.source_url} onChange={set('source_url')} /></Field>
           <Field label="Date accessed *" error={errors.date_accessed}><Input type="date" max={today()} value={v.date_accessed} onChange={set('date_accessed')} /></Field>
@@ -52,7 +53,7 @@ export function DataPointModal({ open, onClose, schoolId, field, existing, onSav
         <Field label="Verification status" error={errors.verification_status} hint="Mark verified only after you have checked the source yourself">
           <Select value={v.verification_status} onChange={set('verification_status')}><option value="unverified">Unverified</option><option value="verified">Verified</option><option value="outdated">Outdated</option></Select>
         </Field>
-        <div className="flex items-end justify-end gap-2"><Button type="button" variant="secondary" disabled={saving} onClick={onClose}>Cancel</Button><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save data point'}</Button></div>
+        <div className="flex items-end justify-end gap-2"><Button type="button" variant="secondary" disabled={saving} onClick={onClose}><T>{"Cancel"}</T></Button><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save data point'}</Button></div>
       </form>
     </Modal>
   );

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
@@ -92,7 +93,7 @@ function Results() {
 
   const box = (
     <form role="search" className="relative mb-4 max-w-xl" onSubmit={(e) => e.preventDefault()}>
-      <label htmlFor="search-page-input" className="sr-only">Search schools, programs, applications and essays</label>
+      <label htmlFor="search-page-input" className="sr-only"><T>{"Search schools, programs, applications and essays"}</T></label>
       <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-secondary" aria-hidden />
       <input id="search-page-input" type="search" value={input} onChange={(e) => setInput(e.target.value)} maxLength={100} autoComplete="off"
         placeholder="Try a school, a subject like finance, or an essay title"
@@ -110,17 +111,17 @@ function Results() {
     if (!total && !programsLoading) body = <EmptyState title={`No results for "${q}"`} hint="Try fewer words or a different spelling. Search covers school names, countries, programs and subjects, your applications and essay titles." />;
     else body = (
       <div className="space-y-6">
-        <p className="text-sm text-secondary" role="status">{total} result{total === 1 ? '' : 's'} for &ldquo;{q}&rdquo;{programsLoading ? '. Still looking through programs...' : ''}</p>
+        <p className="text-sm text-secondary" role="status">{total} result{total === 1 ? '' : 's'} <T>{"for “"}</T>{q}&rdquo;{programsLoading ? '. Still looking through programs...' : ''}</p>
         {res.schools.length > 0 && (
-          <section aria-labelledby="sr-schools"><h2 id="sr-schools" className="mb-2 text-sm font-semibold">Schools ({res.schools.length})</h2>
+          <section aria-labelledby="sr-schools"><h2 id="sr-schools" className="mb-2 text-sm font-semibold"><T>{"Schools ("}</T>{res.schools.length})</h2>
             <ul className="space-y-2">{res.schools.map((s) => (
               <li key={s.id}><Link href={`/schools/${s.id}`}><Card className={card}>
                 <div><p className="text-sm font-medium">{s.name}</p><p className="text-xs text-secondary">{[s.location, s.country].filter(Boolean).join(', ') || 'No location recorded'}</p></div>
-                <div className="flex gap-1.5">{s.tier && <Badge>{TIER_LABEL[s.tier] ?? s.tier}</Badge>}{s.in_portfolio && <Badge tone="accent">In portfolio</Badge>}</div>
+                <div className="flex gap-1.5">{s.tier && <Badge>{TIER_LABEL[s.tier] ?? s.tier}</Badge>}{s.in_portfolio && <Badge tone="accent"><T>{"In portfolio"}</T></Badge>}</div>
               </Card></Link></li>))}</ul></section>
         )}
         {res.programs.length > 0 && (
-          <section aria-labelledby="sr-programs"><h2 id="sr-programs" className="mb-2 text-sm font-semibold">Programs ({res.programsTotal})</h2>
+          <section aria-labelledby="sr-programs"><h2 id="sr-programs" className="mb-2 text-sm font-semibold"><T>{"Programs ("}</T>{res.programsTotal})</h2>
             <ul className="space-y-2">{res.programs.map((p) => (
               <li key={p.id}><Link href={p.schoolId ? `/schools/${p.schoolId}` : '/schools'} aria-label={`${p.program_name} at ${p.school_name}`}><Card className={card}>
                 <div className="min-w-0">
@@ -128,13 +129,13 @@ function Results() {
                   <p className="text-xs text-secondary">{[p.school_name, p.format].filter(Boolean).join(' · ')}</p>
                   {p.subjectList.length > 0 && <p className="mt-1 text-xs text-secondary">Subjects: {p.subjectList.slice(0, 4).join(', ')}</p>}
                 </div>
-                <div className="flex gap-1.5">{p.degreeLabel && <Badge>{p.degreeLabel}</Badge>}{!p.schoolId && <Badge tone="neutral">Not on your list yet</Badge>}</div>
+                <div className="flex gap-1.5">{p.degreeLabel && <Badge>{p.degreeLabel}</Badge>}{!p.schoolId && <Badge tone="neutral"><T>{"Not on your list yet"}</T></Badge>}</div>
               </Card></Link></li>))}</ul>
-            {res.programsTotal > res.programs.length && <p className="mt-2 text-xs text-secondary">Showing the first {res.programs.length}. Add another word to narrow it down.</p>}
+            {res.programsTotal > res.programs.length && <p className="mt-2 text-xs text-secondary"><T>{"Showing the first"}</T>{" "}{res.programs.length}<T>{". Add another word to narrow it down."}</T></p>}
           </section>
         )}
         {res.applications.length > 0 && (
-          <section aria-labelledby="sr-apps"><h2 id="sr-apps" className="mb-2 text-sm font-semibold">Applications ({res.applications.length})</h2>
+          <section aria-labelledby="sr-apps"><h2 id="sr-apps" className="mb-2 text-sm font-semibold"><T>{"Applications ("}</T>{res.applications.length})</h2>
             <ul className="space-y-2">{res.applications.map((a) => (
               <li key={a.id}><Link href={`/applications?a=${a.id}`}><Card className={card}>
                 <div><p className="text-sm font-medium">{a.schoolName}</p><p className="text-xs text-secondary">{[a.program, a.intake, a.round].filter(Boolean).join(' · ')}</p></div>
@@ -142,7 +143,7 @@ function Results() {
               </Card></Link></li>))}</ul></section>
         )}
         {res.essays.length > 0 && (
-          <section aria-labelledby="sr-essays"><h2 id="sr-essays" className="mb-2 text-sm font-semibold">Essays ({res.essays.length})</h2>
+          <section aria-labelledby="sr-essays"><h2 id="sr-essays" className="mb-2 text-sm font-semibold"><T>{"Essays ("}</T>{res.essays.length})</h2>
             <ul className="space-y-2">{res.essays.map((e) => (
               <li key={e.id}><Link href={`/essays/${e.id}`}><Card className={card}>
                 <div><p className="text-sm font-medium">{e.title}</p><p className="text-xs text-secondary">{e.schoolName ?? 'No school linked'}</p></div>
@@ -152,7 +153,7 @@ function Results() {
       </div>
     );
   }
-  return <>{box}{body}</>;
+  return <>{box}<T>{body}</T></>;
 }
 
 export default function SearchPage() {

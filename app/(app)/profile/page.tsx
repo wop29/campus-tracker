@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { Suspense, useCallback, useRef, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { ErrorBox, Loading } from '@/components/ui';
@@ -62,12 +63,12 @@ function ProfileInner() {
         <div className="flex items-center gap-3 @4xl:border-r-2 @4xl:border-fun-purple/15 @4xl:pr-5">
           {/* eslint-disable-next-line @next/next/no-img-element -- painted clipboard */}
           <img src={SPOT_ART.clipboard.src} alt="" aria-hidden className="h-16 w-16 shrink-0 object-contain" />
-          <h2 id="why-h" className="font-display text-2xl font-bold text-heading">Why fill this in?</h2>
+          <h2 id="why-h" className="font-display text-2xl font-bold text-heading"><T>{"Why fill this in?"}</T></h2>
         </div>
         {WHY.map((w) => (
           <div key={w.title} className="flex items-start gap-3 @4xl:border-r-2 @4xl:border-fun-purple/15 @4xl:pr-4 @4xl:last:border-r-0">
             <w.icon size={26} className="mt-0.5 shrink-0 text-fun-purple-dark" aria-hidden />
-            <p className="text-sm text-ink"><b className="block text-base text-heading">{w.title}</b>{w.text}</p>
+            <p className="text-sm text-ink"><b className="block text-base text-heading"><T>{w.title}</T></b>{w.text}</p>
           </div>
         ))}
       </section>
@@ -75,16 +76,16 @@ function ProfileInner() {
         {main.map((t) => { const Icon = TAB_ICON[t.key]; return (
           <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)}
             className={cn('-mb-0.5 inline-flex min-h-12 shrink-0 items-center gap-2 rounded-t-2xl border-b-[3px] px-4 text-base transition', tab === t.key ? 'border-fun-purple-dark bg-lavender font-extrabold text-heading' : 'border-transparent text-ink hover:bg-surface')}>
-            <Icon size={18} aria-hidden />{t.label}
+            <Icon size={18} aria-hidden /><T>{t.label}</T>
           </button>
         ); })}
       </div>
       <div className="mb-5 flex flex-wrap items-center gap-2" role="tablist" aria-label="Optional extras">
-        <span className="mr-1 text-sm text-secondary">Optional extras:</span>
+        <span className="mr-1 text-sm text-secondary"><T>{"Optional extras:"}</T></span>
         {extra.map((t) => (
           <button key={t.key} role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)}
             className={cn('inline-flex min-h-10 items-center gap-1.5 rounded-full border-2 px-3 text-sm font-bold transition', tab === t.key ? 'border-fun-green-dark bg-fun-green/25 text-ink' : 'border-fun-green/40 bg-fun-green/10 text-ink hover:bg-fun-green/20')}>
-            <Plus size={14} aria-hidden />{t.label}
+            <Plus size={14} aria-hidden /><T>{t.label}</T>
           </button>
         ))}
       </div>

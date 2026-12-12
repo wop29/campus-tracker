@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Badge, Button, Card, EmptyState, ErrorBox, Loading, PageHeader, Select, Field } from '@/components/ui';
@@ -45,16 +46,16 @@ export default function NotificationsPage() {
 
   return (
     <div>
-      <PageHeader title="Notifications" subtitle="Everything that needs your attention, in one place." actions={<Button variant="secondary" disabled={busy || unread === 0} onClick={() => mark('all', true)}>Mark all as read</Button>} />
+      <PageHeader title="Notifications" subtitle="Everything that needs your attention, in one place." actions={<Button variant="secondary" disabled={busy || unread === 0} onClick={() => mark('all', true)}><T>{"Mark all as read"}</T></Button>} />
       <p className="mb-4 rounded-xl border-2 bg-bg p-3 text-sm text-secondary">
-        {EMAIL_PROMISE} {emailReady === false ? EMAIL_NOT_CONNECTED : null} <Link href="/settings" className="inline-flex min-h-11 items-center font-semibold text-accent underline sm:min-h-0">Change email reminders</Link>
+        {EMAIL_PROMISE} {emailReady === false ? EMAIL_NOT_CONNECTED : null} <Link href="/settings" className="inline-flex min-h-11 items-center font-semibold text-accent underline sm:min-h-0"><T>{"Change email reminders"}</T></Link>
       </p>
       <div className="mb-4 flex flex-wrap gap-3">
         <Field label="Category" className="w-52"><Select value={category} onChange={(e) => setCategory(e.target.value)}><option value="">All categories</option>{NOTIFICATION_CATEGORIES.map((c) => <option key={c} value={c}>{CATEGORY_LABEL[c]}</option>)}</Select></Field>
         <Field label="Show" className="w-44"><Select value={status} onChange={(e) => setStatus(e.target.value as 'all' | 'unread')}><option value="all">All</option><option value="unread">Unread only ({unread})</option></Select></Field>
       </div>
       {q.loading ? <Loading /> : q.error ? <ErrorBox message={q.error} onRetry={() => void q.reload()} /> : all.length === 0 ? (
-        <EmptyState title="All quiet. Enjoy it." hint="Reminders show up here when a deadline, task or interview needs you. They refresh when you open To-do and deadlines." action={<Link href="/" className="text-sm text-accent underline">Go to To-do and deadlines</Link>} />
+        <EmptyState title="All quiet. Enjoy it." hint="Reminders show up here when a deadline, task or interview needs you. They refresh when you open To-do and deadlines." action={<Link href="/" className="text-sm text-accent underline"><T>{"Go to To-do and deadlines"}</T></Link>} />
       ) : list.length === 0 ? <EmptyState title="Nothing matches these filters" /> : (
         <div className="space-y-5">
           {grouped.map(([cat, items]) => (
@@ -64,12 +65,12 @@ export default function NotificationsPage() {
                 {items.map((n) => (
                   <li key={n.id}><Card className={`flex flex-wrap items-start justify-between gap-3 p-3 ${n.read_at ? '' : 'border-accent/40 bg-accent/5'}`}>
                     <div className="min-w-0 flex-1">
-                      <p className="flex items-center gap-2 text-sm font-medium">{n.title}{!n.read_at && <Badge tone="accent">New</Badge>}</p>
-                      {n.body && <p className="text-sm text-secondary">{n.body}</p>}
+                      <p className="flex items-center gap-2 text-sm font-medium"><T>{n.title}</T>{!n.read_at && <Badge tone="accent"><T>{"New"}</T></Badge>}</p>
+                      {n.body && <p className="text-sm text-secondary"><T>{n.body}</T></p>}
                       <p className="mt-0.5 text-xs text-secondary/70">{fmtDateTime(n.created_at)}</p>
                     </div>
                     <div className="flex gap-1.5">
-                      {n.link && <Link href={n.link} className="inline-flex items-center rounded-md border bg-white px-2.5 py-1 text-xs font-medium hover:bg-bg" onClick={() => { if (!n.read_at) void mark([n.id], true); }}>Open</Link>}
+                      {n.link && <Link href={n.link} className="inline-flex items-center rounded-md border bg-white px-2.5 py-1 text-xs font-medium hover:bg-bg" onClick={() => { if (!n.read_at) void mark([n.id], true); }}><T>{"Open"}</T></Link>}
                       <Button size="sm" variant="ghost" disabled={busy} onClick={() => mark([n.id], !n.read_at)}>{n.read_at ? 'Mark unread' : 'Mark read'}</Button>
                     </div>
                   </Card></li>

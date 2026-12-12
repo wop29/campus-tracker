@@ -1,3 +1,4 @@
+import { T } from '@/components/t';
 import Link from 'next/link';
 import { ThemeLoader } from '@/components/theme/theme-loader';
 import { Mascot } from '@/components/mascot';
@@ -9,7 +10,7 @@ export default function PublicEventLayout({ children }: { children: React.ReactN
     <div className="min-h-dvh bg-bg">
       <ThemeLoader fromDb={false} />
       <header className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-        <Link href="/" className="flex items-center gap-2 font-display text-lg font-bold text-heading"><Mascot pose="wave" size={36} />Campus Quest</Link>
+        <Link href="/" className="flex items-center gap-2 font-display text-lg font-bold text-heading"><Mascot pose="wave" size={36} /><T>{"Campus Quest"}</T></Link>
         <PublicHeaderActions />
       </header>
       <main className="mx-auto max-w-5xl px-4 pb-16">{children}</main>

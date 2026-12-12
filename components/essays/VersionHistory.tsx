@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { askConfirm } from '@/components/confirm';
 import { useMemo, useState } from 'react';
 import { Eye, GitCompare, RotateCcw, Send } from 'lucide-react';
@@ -56,31 +57,31 @@ export function VersionHistory({ versions, currentDraft, canRestore, onRestore, 
       <ul className="space-y-2">{versions.map((v, i) => (
         <li key={v.id}><Card className="space-y-2 p-3">
           <div className="flex flex-wrap items-center gap-2 text-sm">
-            <span className="font-semibold">Version {v.version_number}</span>{i === 0 && <Badge tone="success">Latest</Badge>}{v.submitted_at && <Badge tone="accent">Submitted{schoolLabel ? ` to ${schoolLabel}` : ''} on {fmtDateTime(v.submitted_at)}</Badge>}
+            <span className="font-semibold"><T>{"Version"}</T>{" "}{v.version_number}</span>{i === 0 && <Badge tone="success"><T>{"Latest"}</T></Badge>}{v.submitted_at && <Badge tone="accent"><T>{"Submitted"}</T>{schoolLabel ? ` to ${schoolLabel}` : ''} on {fmtDateTime(v.submitted_at)}</Badge>}
             <span className="text-xs text-secondary">{fmtDateTime(v.created_at)} - {v.word_count} words</span>
-            {v.ai_review && <Badge tone="accent">AI review stored</Badge>}
+            {v.ai_review && <Badge tone="accent"><T>{"AI review stored"}</T></Badge>}
             <div className="ml-auto flex gap-1">
-              <Button size="sm" variant="secondary" onClick={() => setView(v)}><Eye size={12} /> View</Button>
+              <Button size="sm" variant="secondary" onClick={() => setView(v)}><Eye size={12} /> <T>{"View"}</T></Button>
               {essayId && <Button size="sm" variant="secondary" disabled={marking === v.id} onClick={() => void markSubmitted(v, !v.submitted_at)}><Send size={12} /> {v.submitted_at ? 'Unmark' : 'This is the one I submitted'}</Button>}
-              {i > 0 && <Button size="sm" variant="secondary" disabled={!canRestore || restoring === v.id} title={canRestore ? undefined : 'Save or discard your unsaved edits first'} onClick={async () => { if (!(await askConfirm({ title: 'Restore this version?', message: `Restore version ${v.version_number}? It will be saved as a new version. Nothing is deleted.`, confirmLabel: 'Restore' }))) return; setRestoring(v.id); try { await onRestore(v); } finally { setRestoring(null); } }}><RotateCcw size={12} /> Restore</Button>}
+              {i > 0 && <Button size="sm" variant="secondary" disabled={!canRestore || restoring === v.id} title={canRestore ? undefined : 'Save or discard your unsaved edits first'} onClick={async () => { if (!(await askConfirm({ title: 'Restore this version?', message: `Restore version ${v.version_number}? It will be saved as a new version. Nothing is deleted.`, confirmLabel: 'Restore' }))) return; setRestoring(v.id); try { await onRestore(v); } finally { setRestoring(null); } }}><RotateCcw size={12} /> <T>{"Restore"}</T></Button>}
             </div>
           </div>
           <p className="text-xs text-secondary">{v.change_notes ? <>Notes: {v.change_notes}</> : 'No change notes'}</p>
           <div className="space-y-1">
-            <label className="text-xs font-medium text-secondary" htmlFor={`c-${v.id}`}>Your comments</label>
+            <label className="text-xs font-medium text-secondary" htmlFor={`c-${v.id}`}><T>{"Your comments"}</T></label>
             <Textarea id={`c-${v.id}`} rows={2} value={comments[v.id] ?? v.user_comments ?? ''} onChange={(e) => setComments((c) => ({ ...c, [v.id]: e.target.value }))} placeholder="Add a comment about this version" />
             {comments[v.id] !== undefined && comments[v.id] !== (v.user_comments ?? '') && <Button size="sm" disabled={savingId === v.id} onClick={() => void saveComment(v)}>{savingId === v.id ? 'Saving...' : 'Save comment'}</Button>}
           </div>
-          {v.ai_review && <details className="text-xs"><summary className="cursor-pointer text-secondary">AI review for this version <AiLabel /></summary><pre className="mt-1 max-h-48 overflow-auto whitespace-pre-wrap rounded bg-bg p-2">{summariseReview(v.ai_review)}</pre></details>}
+          {v.ai_review && <details className="text-xs"><summary className="cursor-pointer text-secondary"><T>{"AI review for this version"}</T>{" "}<AiLabel /></summary><pre className="mt-1 max-h-48 overflow-auto whitespace-pre-wrap rounded bg-bg p-2">{summariseReview(v.ai_review)}</pre></details>}
         </Card></li>))}
       </ul>
       <Modal open={!!view} onClose={() => setView(null)} title={view ? `Version ${view.version_number} (${view.word_count} words)` : ''} wide>
-        {view && <><p className="mb-2 text-xs text-secondary">{fmtDateTime(view.created_at)}{view.change_notes ? ` - ${view.change_notes}` : ''}</p><div className="max-h-[60vh] overflow-auto whitespace-pre-wrap rounded-md border bg-white p-3 text-sm">{view.text || <em className="text-secondary">Empty draft</em>}</div></>}
+        {view && <><p className="mb-2 text-xs text-secondary">{fmtDateTime(view.created_at)}{view.change_notes ? ` - ${view.change_notes}` : ''}</p><div className="max-h-[60vh] overflow-auto whitespace-pre-wrap rounded-md border bg-white p-3 text-sm">{view.text || <em className="text-secondary"><T>{"Empty draft"}</T></em>}</div></>}
       </Modal>
       <Modal open={!!cmp} onClose={() => setCmp(null)} title={cmp ? `${labelOf(cmp.a)} to ${labelOf(cmp.b)}` : ''} wide>
         {diff && stats && <>
-          <p className="mb-2 text-xs text-secondary"><span className="rounded bg-success/15 px-1">+{stats.added} added</span> <span className="rounded bg-danger/15 px-1 line-through">-{stats.removed} removed</span> {stats.unchanged} unchanged. Word-level comparison; line breaks are shown as spaces.</p>
-          {stats.added + stats.removed === 0 ? <p className="text-sm">These two texts have the same words.</p> :
+          <p className="mb-2 text-xs text-secondary"><span className="rounded bg-success/15 px-1">+{stats.added} added</span> <span className="rounded bg-danger/15 px-1 line-through">-{stats.removed} removed</span> {stats.unchanged} <T>{"unchanged. Word-level comparison; line breaks are shown as spaces."}</T></p>
+          {stats.added + stats.removed === 0 ? <p className="text-sm"><T>{"These two texts have the same words."}</T></p> :
             <div className="max-h-[60vh] overflow-auto rounded-md border bg-white p-3 text-sm leading-7">{diff.map((g, i) => g.type === 'equal' ? <span key={i}>{g.text} </span> : g.type === 'add' ? <ins key={i} className="rounded bg-success/15 px-0.5 no-underline">{g.text} </ins> : <del key={i} className="rounded bg-danger/15 px-0.5 text-danger">{g.text} </del>)}</div>}
         </>}
       </Modal>
@@ -92,9 +93,9 @@ function CompareControls({ versions, onCompare }: { versions: EssayVersionRow[];
   const [a, setA] = useState(versions[1]?.id ?? versions[0].id); const [b, setB] = useState(versions[0].id);
   const opts = <>{versions.map((v) => <option key={v.id} value={v.id}>Version {v.version_number}</option>)}<option value={CURRENT}>Current editor text</option></>;
   return (<>
-    <label className="text-xs text-secondary">From<Select value={a} onChange={(e) => setA(e.target.value)} aria-label="Compare from">{opts}</Select></label>
-    <label className="text-xs text-secondary">To<Select value={b} onChange={(e) => setB(e.target.value)} aria-label="Compare to">{opts}</Select></label>
-    <Button size="sm" onClick={() => onCompare(a, b)} disabled={a === b}>Compare</Button>
+    <label className="text-xs text-secondary"><T>{"From"}</T><Select value={a} onChange={(e) => setA(e.target.value)} aria-label="Compare from">{opts}</Select></label>
+    <label className="text-xs text-secondary"><T>{"To"}</T><Select value={b} onChange={(e) => setB(e.target.value)} aria-label="Compare to">{opts}</Select></label>
+    <Button size="sm" onClick={() => onCompare(a, b)} disabled={a === b}><T>{"Compare"}</T></Button>
   </>);
 }
 function summariseReview(r: NonNullable<EssayVersionRow['ai_review']>) {

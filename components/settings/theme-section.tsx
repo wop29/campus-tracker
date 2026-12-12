@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useState } from 'react';
 import { Check } from 'lucide-react';
 import { Card, ErrorBox } from '@/components/ui';
@@ -48,7 +49,7 @@ export function ThemeSection() {
 
   return (
     <Card className="space-y-4">
-      <div><h2 className="text-lg font-extrabold">Appearance</h2><p className="text-sm text-secondary">Pick a theme. It changes right away and is saved to your profile, so it follows you to any device.</p></div>
+      <div><h2 className="text-lg font-extrabold"><T>{"Appearance"}</T></h2><p className="text-sm text-secondary"><T>{"Pick a theme. It changes right away and is saved to your profile, so it follows you to any device."}</T></p></div>
       {error && <ErrorBox message={error} />}
       <div role="radiogroup" aria-label="Theme" className="grid gap-3 sm:grid-cols-2">
         {THEMES.map((t) => {
@@ -58,22 +59,22 @@ export function ThemeSection() {
               data-theme={t.id}
               className={`rounded-2xl border-2 border-b-4 bg-bg p-3 text-left text-ink transition disabled:cursor-wait ${selected ? 'border-fun-green-dark' : 'border-border hover:border-line'}`}>
               <div className="flex items-center justify-between gap-2">
-                <span className="text-sm font-extrabold">{t.label}</span>
+                <span className="text-sm font-extrabold"><T>{t.label}</T></span>
                 {selected && <span className="inline-flex items-center gap-1 rounded-full bg-fun-green px-2 py-0.5 text-xs font-extrabold text-on-fun"><Check size={12} aria-hidden />{saving === t.id ? 'Saving' : 'Selected'}</span>}
               </div>
-              <p className="mt-0.5 text-xs text-secondary">{t.blurb}</p>
+              <p className="mt-0.5 text-xs text-secondary"><T>{t.blurb}</T></p>
               <div className="mt-2 flex items-center gap-1.5" aria-hidden>
                 {['green', 'blue', 'orange', 'pink', 'yellow', 'purple'].map((c) => <span key={c} className="h-5 w-5 rounded-full border-b-2" style={{ background: `var(--color-fun-${c})`, borderColor: `var(--color-fun-${c}-dark)` }} />)}
               </div>
               <div className="mt-2 rounded-xl border-2 bg-surface p-2" aria-hidden>
                 <div className="h-2 w-2/3 rounded-full bg-ink/80" /><div className="mt-1.5 h-2 w-1/2 rounded-full bg-secondary/50" />
-                <div className="mt-2 inline-block rounded-lg border-b-2 border-fun-green-dark bg-fun-green px-2 py-0.5 text-[10px] font-extrabold text-on-fun">Button</div>
+                <div className="mt-2 inline-block rounded-lg border-b-2 border-fun-green-dark bg-fun-green px-2 py-0.5 text-[10px] font-extrabold text-on-fun"><T>{"Button"}</T></div>
               </div>
             </button>
           );
         })}
       </div>
-      <p className="text-xs text-secondary">Reduce motion: the app already follows your device setting. When it is on, confetti is skipped and the mascot and progress bars stay still.</p>
+      <p className="text-xs text-secondary"><T>{"Reduce motion: the app already follows your device setting. When it is on, confetti is skipped and the mascot and progress bars stay still."}</T></p>
     </Card>
   );
 }

@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import { Button, Field, Input, Modal, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
@@ -48,13 +49,13 @@ export function StoryFormModal({ story, schools, onClose, onDone }: { story: Sto
           <Field label="Competencies" error={errors.competencies} hint="Comma separated, e.g. stakeholder management, analytics"><Input value={v.competencies} onChange={(e) => set('competencies', e.target.value)} /></Field>
         </div>
         {ta('related_prompts', 'Related prompts', 'Prompts or themes this story could answer. Used when recommending stories for an essay.')}
-        <fieldset><legend className="mb-1 text-xs font-medium text-secondary">Related schools</legend>
-          {schools.length === 0 ? <p className="text-xs text-secondary">No schools yet. Add schools in School Portfolio first.</p> : (
+        <fieldset><legend className="mb-1 text-xs font-medium text-secondary"><T>{"Related schools"}</T></legend>
+          {schools.length === 0 ? <p className="text-xs text-secondary"><T>{"No schools yet. Add schools in School Portfolio first."}</T></p> : (
             <div className="grid max-h-36 grid-cols-2 gap-1 overflow-auto rounded-md border p-2 text-sm sm:grid-cols-3">
               {schools.map((s) => <label key={s.id} className="flex items-center gap-1.5"><input type="checkbox" checked={schoolIds.includes(s.id)} onChange={(e) => setSchoolIds((p) => (e.target.checked ? [...p, s.id] : p.filter((x) => x !== s.id)))} />{s.short_name || s.name}</label>)}
             </div>)}
         </fieldset>
-        <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}>Cancel</Button><Button type="submit" disabled={busy}>{busy ? 'Saving...' : 'Save story'}</Button></div>
+        <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}><T>{"Cancel"}</T></Button><Button type="submit" disabled={busy}>{busy ? 'Saving...' : 'Save story'}</Button></div>
       </form>
     </Modal>
   );

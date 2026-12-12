@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { askConfirm } from '@/components/confirm';
 import { Fragment, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -69,15 +70,15 @@ export function EssaysTab() {
           <option value="school">Sort: school, A to Z</option>
           <option value="status">Sort: least finished first</option>
         </Select>
-        <Button className="ml-auto" onClick={() => setCreating(true)}><Plus size={14} /> New essay</Button>
+        <Button className="ml-auto" onClick={() => setCreating(true)}><Plus size={14} /> <T>{"New essay"}</T></Button>
       </div>
       {refErr && <ErrorBox message={`Could not load schools or applications: ${refErr}`} />}
       {loading ? <Loading /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? (
-        <EmptyState art="no-essays" title="No essays yet. No pressure." hint="Add a school and its essay prompts load here by themselves. Or start one now: messy first drafts are welcome, and every save is kept." action={<Button onClick={() => setCreating(true)}>New essay</Button>} />
+        <EmptyState art="no-essays" title="No essays yet. No pressure." hint="Add a school and its essay prompts load here by themselves. Or start one now: messy first drafts are welcome, and every save is kept." action={<Button onClick={() => setCreating(true)}><T>{"New essay"}</T></Button>} />
       ) : !rows.length ? <EmptyState title="No essays match these filters" /> : (
         <div className="overflow-x-auto rounded-lg border bg-surface">
           <table className="w-full text-sm">
-            <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="min-w-[220px] p-2">Essay</th><th className="p-2">Status</th><th className="p-2">Words</th><th className="p-2">Deadline</th><th className="p-2 text-right">Actions</th></tr></thead>
+            <thead className="border-b bg-bg text-left text-xs text-secondary"><tr><th className="min-w-[220px] p-2"><T>{"Essay"}</T></th><th className="p-2"><T>{"Status"}</T></th><th className="p-2"><T>{"Words"}</T></th><th className="p-2"><T>{"Deadline"}</T></th><th className="p-2 text-right"><T>{"Actions"}</T></th></tr></thead>
             <tbody>{rows.map((e, i) => {
               const w = countWords(e.draft); const st = wordLimitState(w, e.word_limit);
               const group = groupOf(e);
@@ -101,8 +102,8 @@ export function EssaysTab() {
                 )}
                 {!shut && (
                 <tr className="border-b last:border-0">
-                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{group === NOT_LINKED && <Link href={`/essays/${e.id}?link=1`} className="ml-2 text-xs font-bold text-accent underline">Link to an application</Link>}</td>
-                  <td className="p-2"><Badge tone={e.status === 'approved' || e.status === 'submitted' ? 'success' : 'neutral'}>{ESSAY_STATUS_LABEL[e.status]}</Badge></td>
+                  <td className="whitespace-normal break-words p-2"><Link href={`/essays/${e.id}`} className="font-medium text-accent hover:underline">{e.title}</Link>{group === NOT_LINKED && <Link href={`/essays/${e.id}?link=1`} className="ml-2 text-xs font-bold text-accent underline"><T>{"Link to an application"}</T></Link>}</td>
+                  <td className="p-2"><Badge tone={e.status === 'approved' || e.status === 'submitted' ? 'success' : 'neutral'}><T>{ESSAY_STATUS_LABEL[e.status]}</T></Badge></td>
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>
                   <td className="p-2">{fmtDate(e.deadline)}</td>
                   <td className="p-2"><div className="flex justify-end gap-1">

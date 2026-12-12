@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState } from 'react';
 import { Sparkles } from 'lucide-react';
 import { AiLabel, Button, Card, ProgressBar } from '@/components/ui';
@@ -50,17 +51,17 @@ function AiEvalPanelInner({ essayId, dirty, hasText, latest, onStored }: { essay
   const scores = shown ? orderScores(shown.scores ?? {}) : [];
   return (
     <Card className="space-y-3">
-      <div className="flex items-center justify-between"><h2 className="flex items-center gap-1.5 text-sm font-semibold"><Sparkles size={14} /> AI evaluation</h2><AiLabel /></div>
-      <p className="text-xs text-secondary">AI feedback is a second opinion about the text you wrote. It does not write your essay or know your history beyond what you saved.</p>
+      <div className="flex items-center justify-between"><h2 className="flex items-center gap-1.5 text-sm font-semibold"><Sparkles size={14} /> <T>{"AI evaluation"}</T></h2><AiLabel /></div>
+      <p className="text-xs text-secondary"><T>{"AI feedback is a second opinion about the text you wrote. It does not write your essay or know your history beyond what you saved."}</T></p>
       <div className="flex flex-wrap gap-1.5">{AI_MODES.map((m) => <Button key={m.mode} size="sm" variant="secondary" title={m.hint} disabled={!!busy} onClick={() => void run(m.mode)}>{busy === m.mode ? 'Working...' : m.label}</Button>)}</div>
       {notice && <p className="rounded-md bg-warning/10 p-2 text-xs" role="status">{notice}</p>}
       {shown && (
         <div className="space-y-3 border-t pt-3">
           <p className="text-xs text-secondary">{shown.mode ? `Mode: ${AI_MODES.find((m) => m.mode === shown.mode)?.label ?? shown.mode}. ` : ''}{fresh ? 'Just now' : latest ? `Stored on version ${latest.version_number}` : ''}</p>
           {scores.length > 0 && <div className="grid gap-x-4 gap-y-2 sm:grid-cols-2">{scores.map((s) => (
-            <div key={s.label}><div className="flex justify-between text-xs"><span>{s.label}</span><span className="font-medium">{s.value}/10</span></div><ProgressBar value={s.value * 10} tone={s.value >= 7 ? 'success' : s.value >= 5 ? 'warning' : 'danger'} /></div>))}</div>}
-          {REVIEW_SECTIONS.map((sec) => { const items = shown.review?.[sec.key] ?? []; return items.length ? <div key={sec.key}><h3 className="text-xs font-semibold">{sec.label}</h3><ul className="ml-4 list-disc text-sm">{items.map((x, i) => <li key={i}>{x}</li>)}</ul></div> : null; })}
-          {shown.suggestions && <div><h3 className="text-xs font-semibold">Suggestions</h3><p className="whitespace-pre-line text-sm">{shown.suggestions}</p></div>}
+            <div key={s.label}><div className="flex justify-between text-xs"><span><T>{s.label}</T></span><span className="font-medium">{s.value}/10</span></div><ProgressBar value={s.value * 10} tone={s.value >= 7 ? 'success' : s.value >= 5 ? 'warning' : 'danger'} /></div>))}</div>}
+          {REVIEW_SECTIONS.map((sec) => { const items = shown.review?.[sec.key] ?? []; return items.length ? <div key={sec.key}><h3 className="text-xs font-semibold"><T>{sec.label}</T></h3><ul className="ml-4 list-disc text-sm">{items.map((x, i) => <li key={i}>{x}</li>)}</ul></div> : null; })}
+          {shown.suggestions && <div><h3 className="text-xs font-semibold"><T>{"Suggestions"}</T></h3><p className="whitespace-pre-line text-sm">{shown.suggestions}</p></div>}
         </div>
       )}
     </Card>

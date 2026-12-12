@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useEffect, useMemo, useState } from 'react';
 import { CheckCircle2, ChevronRight, Download, XCircle } from 'lucide-react';
 import { z } from 'zod';
@@ -35,7 +36,7 @@ function useSave() {
   return { saving, run };
 }
 const Section = ({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) => (
-  <Card className="mb-4"><h2 className="text-base font-semibold">{title}</h2>{hint && <p className="mb-3 mt-0.5 text-xs text-secondary">{hint}</p>}<div className={hint ? '' : 'mt-3'}>{children}</div></Card>
+  <Card className="mb-4"><h2 className="text-base font-semibold"><T>{title}</T></h2>{hint && <p className="mb-3 mt-0.5 text-xs text-secondary"><T>{hint}</T></p>}<div className={hint ? '' : 'mt-3'}>{children}</div></Card>
 );
 
 export default function SettingsPage() {
@@ -60,17 +61,17 @@ export default function SettingsPage() {
       <ImportSection />
       <Section title="How Next Best Actions are scored" hint="A rules engine, not AI. The same data always gives the same result.">
         <ul className="list-disc space-y-1 pl-5 text-sm text-secondary">
-          <li>Deadline proximity, up to 40 points: overdue 40, within 3 days 38, 7 days 32, 14 days 24, 21 days 16, 30 days 10, 60 days 5.</li>
-          <li>Mandatory item, 15 points. Low readiness, up to 10 points. Known weakness (missing test score, no recommender, no measurable impact, over word limit), 8 points.</li>
-          <li>Rule impact, up to 15 points. Quick wins, up to 10 points (less effort scores higher). Effort minutes are planning estimates.</li>
-          <li>{HIGH_AT} or more is high priority, {MEDIUM_AT} or more is medium, below that is low.</li>
-          <li>Deadline risk: red if overdue, or too little time for the open mandatory items (assumed half a day each), or 3 days or less with any open; yellow within 14 days with open items.</li>
+          <li><T>{"Deadline proximity, up to 40 points: overdue 40, within 3 days 38, 7 days 32, 14 days 24, 21 days 16, 30 days 10, 60 days 5."}</T></li>
+          <li><T>{"Mandatory item, 15 points. Low readiness, up to 10 points. Known weakness (missing test score, no recommender, no measurable impact, over word limit), 8 points."}</T></li>
+          <li><T>{"Rule impact, up to 15 points. Quick wins, up to 10 points (less effort scores higher). Effort minutes are planning estimates."}</T></li>
+          <li>{HIGH_AT} <T>{"or more is high priority,"}</T>{" "}{MEDIUM_AT} <T>{"or more is medium, below that is low."}</T></li>
+          <li><T>{"Deadline risk: red if overdue, or too little time for the open mandatory items (assumed half a day each), or 3 days or less with any open; yellow within 14 days with open items."}</T></li>
         </ul>
       </Section>
       <Section title="Owner docs" hint="Setup guides in the project repository.">
         <ul className="list-disc space-y-1 pl-5 text-sm text-secondary">
-          <li>Email reminders: docs/REMINDERS.md</li>
-          <li>Moving data between projects: docs/MIGRATING.md</li>
+          <li><T>{"Email reminders: docs/REMINDERS.md"}</T></li>
+          <li><T>{"Moving data between projects: docs/MIGRATING.md"}</T></li>
         </ul>
       </Section>
       </AdvancedSection>
@@ -83,9 +84,9 @@ function AdvancedSection({ children }: { children: React.ReactNode }) {
   return (
     <details className="group mt-8 rounded-xl border-2 bg-bg p-3">
       <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 text-sm font-semibold text-secondary [&::-webkit-details-marker]:hidden">
-        <ChevronRight size={16} aria-hidden className="transition group-open:rotate-90" /> Advanced (for the app owner)
+        <ChevronRight size={16} aria-hidden className="transition group-open:rotate-90" /> <T>{"Advanced (for the app owner)"}</T>
       </summary>
-      <p className="mb-3 mt-1 text-xs text-secondary">Planning numbers, scoring, service status, and backup and restore. You do not need anything here to use the app.</p>
+      <p className="mb-3 mt-1 text-xs text-secondary"><T>{"Planning numbers, scoring, service status, and backup and restore. You do not need anything here to use the app."}</T></p>
       {children}
     </details>
   );
@@ -170,7 +171,7 @@ function WeightsSection({ weights, onSaved }: { weights: Weights; onSaved: () =>
       {err && <p className="text-xs text-danger" role="alert">{err}</p>}
       <div className="mt-3 flex gap-2">
         <Button onClick={save} disabled={saving}>{saving ? 'Saving...' : 'Save weights'}</Button>
-        <Button variant="secondary" onClick={() => { setW(Object.fromEntries(WEIGHT_KEYS.map((k) => [k, String(DEFAULT_WEIGHTS[k])]))); setErr(null); }}>Reset to defaults</Button>
+        <Button variant="secondary" onClick={() => { setW(Object.fromEntries(WEIGHT_KEYS.map((k) => [k, String(DEFAULT_WEIGHTS[k])]))); setErr(null); }}><T>{"Reset to defaults"}</T></Button>
       </div>
     </Section>
   );
@@ -183,7 +184,7 @@ function IntegrationSection() {
   const row = (label: string, ok: boolean | null, okText: string, offText: string) => (
     <li className="flex items-start gap-2 py-2 text-sm">
       {ok ? <CheckCircle2 size={16} className="mt-0.5 text-success" aria-hidden /> : <XCircle size={16} className="mt-0.5 text-secondary" aria-hidden />}
-      <span><span className="font-medium">{label}: </span>{ok === null ? 'Checking...' : ok ? okText : offText}</span>
+      <span><span className="font-medium"><T>{label}</T>: </span>{ok === null ? 'Checking...' : ok ? okText : offText}</span>
     </li>
   );
   const ok = st && !('error' in st) ? st : null;
@@ -196,7 +197,7 @@ function IntegrationSection() {
         {row('Email reminders', emailReady, 'Connected. Reminder emails go out as described in Email reminders above.', `${emailReady === null ? 'Checking...' : 'Not connected. Students see: "Email reminders will start once the app owner connects an email service." See docs/REMINDERS.md.'}`)}
         {row('Google Calendar', false, '', 'Not connected. No events are created or synced.')}
       </ul>
-      <p className="mt-2 text-xs text-secondary">In-app notifications always work: they appear in the bell menu and on the Notifications page.</p>
+      <p className="mt-2 text-xs text-secondary"><T>{"In-app notifications always work: they appear in the bell menu and on the Notifications page."}</T></p>
     </Section>
   );
 }
@@ -220,7 +221,7 @@ function BackupSection() {
     <Section title="Data backup" hint="Downloads all of your data as one JSON file, including soft-deleted records. Uploaded files are not included, only their storage paths.">
       <Button variant="secondary" onClick={run} disabled={busy}><Download size={14} /> {busy ? 'Exporting...' : 'Download full backup (JSON)'}</Button>
       {progress && <p className="mt-2 text-xs text-secondary" role="status">{progress}</p>}
-      <p className="mt-2 text-xs text-secondary">The file contains personal information. Store it somewhere private.</p>
+      <p className="mt-2 text-xs text-secondary"><T>{"The file contains personal information. Store it somewhere private."}</T></p>
     </Section>
   );
 }

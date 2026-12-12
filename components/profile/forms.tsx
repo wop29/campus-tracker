@@ -1,4 +1,5 @@
 'use client';
+import { T } from '@/components/t';
 import { useState, type ReactNode } from 'react';
 import type { z } from 'zod';
 import { Award, BookOpen, Briefcase, Building2, CalendarClock, Compass, Flag, Globe2, GraduationCap, Heart, Lightbulb, Plus, Sparkles, Target, TrendingUp, Users, type LucideIcon } from 'lucide-react';
@@ -47,7 +48,7 @@ export function VerifyToggle({ k, ver }: { k: string; ver: Verification }) {
   return (
     <label className="inline-flex items-center gap-1.5 text-xs text-secondary">
       <input type="checkbox" disabled={busy} checked={!!ver.map[k]} onChange={async (e) => { setBusy(true); try { await ver.toggle(k, e.target.checked); } catch (er) { toast((er as Error).message, 'err'); } finally { setBusy(false); } }} />
-      Double-check later
+      <T>{"Double-check later"}</T>
     </label>
   );
 }
@@ -69,9 +70,9 @@ function DateParts({ f, v, set, err }: { f: FDef; v: string; set: (k: string, v:
         {withDay && <Select aria-label={`${f.label}: day`} className={cn(tall, 'w-20')} value={cur.d} onChange={(e) => upd('d', e.target.value)} aria-invalid={!!err}><option value="">Day</option>{Array.from({ length: 31 }, (_, i) => String(i + 1).padStart(2, '0')).map((x) => <option key={x} value={x}>{+x}</option>)}</Select>}
         <Select aria-label={`${f.label}: month`} className={tall} value={cur.m} onChange={(e) => upd('m', e.target.value)} aria-invalid={!!err}><option value="">Month</option>{MONTH_NAMES.map((n, i) => <option key={n} value={String(i + 1).padStart(2, '0')}>{n}</option>)}</Select>
         <Select aria-label={`${f.label}: year`} className={cn(tall, 'w-28')} value={cur.y} onChange={(e) => upd('y', e.target.value)} aria-invalid={!!err}><option value="">Year</option>{(cur.y && !years.includes(cur.y) ? [cur.y, ...years] : years).map((x) => <option key={x} value={x}>{x}</option>)}</Select>
-        {v && <button type="button" className={cn(tall, 'rounded-xl px-2 text-xs text-secondary underline')} onClick={() => set(f.name, '')}>Clear</button>}
+        {v && <button type="button" className={cn(tall, 'rounded-xl px-2 text-xs text-secondary underline')} onClick={() => set(f.name, '')}><T>{"Clear"}</T></button>}
       </div>
-      {f.hint && !err && <span id={`${id}-hint`} className="block text-xs text-secondary">{f.hint}</span>}
+      {f.hint && !err && <span id={`${id}-hint`} className="block text-xs text-secondary"><T>{f.hint}</T></span>}
       {err && <span id={`${id}-err`} className="block text-xs font-medium text-danger" role="alert">{err}</span>}
     </fieldset>
   );
@@ -123,16 +124,16 @@ export function RecordCrud<T extends { id: string }>(p: {
   }
   return (
     <div className="space-y-3">
-      <div className="flex items-center justify-between"><h2 className="font-semibold">{p.title}</h2><Button size="sm" onClick={openNew}><Plus size={14} /> Add {p.noun.toLowerCase()}</Button></div>
+      <div className="flex items-center justify-between"><h2 className="font-semibold"><T>{p.title}</T></h2><Button size="sm" onClick={openNew}><Plus size={14} /> <T>{"Add"}</T>{" "}{p.noun.toLowerCase()}</Button></div>
       {p.intro}
-      {p.rows.length === 0 ? <EmptyState title={`No ${p.noun.toLowerCase()} records yet`} hint={p.emptyHint} action={<Button size="sm" onClick={openNew}>Add {p.noun.toLowerCase()}</Button>} /> : (
+      {p.rows.length === 0 ? <EmptyState title={`No ${p.noun.toLowerCase()} records yet`} hint={p.emptyHint} action={<Button size="sm" onClick={openNew}><T>{"Add"}</T>{" "}{p.noun.toLowerCase()}</Button>} /> : (
         <ul className="space-y-2">
           {p.rows.map((r) => (
             <li key={r.id}><Card className="space-y-2">
               <div>{p.summary(r)}</div>
               <div className="flex flex-wrap items-center gap-3 border-t pt-2">
                 <VerifyToggle k={verifyKey(p.section, r.id)} ver={p.ver} />
-                <div className="ml-auto flex gap-2"><Button size="sm" variant="secondary" onClick={() => openEdit(r)}>Edit</Button><ConfirmButton size="sm" variant="ghost" message={`Remove this ${p.noun.toLowerCase()} record?`} onConfirm={() => remove(r)}>Remove</ConfirmButton></div>
+                <div className="ml-auto flex gap-2"><Button size="sm" variant="secondary" onClick={() => openEdit(r)}><T>{"Edit"}</T></Button><ConfirmButton size="sm" variant="ghost" message={`Remove this ${p.noun.toLowerCase()} record?`} onConfirm={() => remove(r)}><T>{"Remove"}</T></ConfirmButton></div>
               </div>
             </Card></li>
           ))}
@@ -143,7 +144,7 @@ export function RecordCrud<T extends { id: string }>(p: {
           <div className="grid gap-3 sm:grid-cols-2">
             {p.fields.filter((f) => !f.showWhen || f.showWhen(vals)).map((f) => <Control key={f.name} f={f} vals={vals} set={set} err={errors[f.name]} />)}
           </div>
-          <div className="flex justify-end gap-2 pt-2"><Button type="button" variant="secondary" disabled={saving} onClick={() => setOpen(false)}>Cancel</Button><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save'}</Button></div>
+          <div className="flex justify-end gap-2 pt-2"><Button type="button" variant="secondary" disabled={saving} onClick={() => setOpen(false)}><T>{"Cancel"}</T></Button><Button type="submit" disabled={saving}>{saving ? 'Saving...' : 'Save'}</Button></div>
         </form>
       </Modal>
     </div>
@@ -187,7 +188,7 @@ export function SingleForm(p: {
     <form onSubmit={(e) => { e.preventDefault(); void submit(); }} className="space-y-5 rounded-3xl border-2 bg-surface p-4 shadow-[0_3px_0_var(--color-border)] sm:p-6" noValidate>
       <div className="flex items-center gap-3">
         <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-lavender text-fun-purple-dark" aria-hidden><SecIcon size={22} /></span>
-        <div><h2 className="font-display text-2xl font-bold text-heading">{p.title}</h2>{p.intro}</div>
+        <div><h2 className="font-display text-2xl font-bold text-heading"><T>{p.title}</T></h2>{p.intro}</div>
       </div>
       <div className="space-y-5">
         {p.fields.filter(long).map((f, i) => {
@@ -195,10 +196,10 @@ export function SingleForm(p: {
           return (
             <div key={f.name} className="grid gap-2 sm:grid-cols-[2.75rem_10rem_minmax(0,1fr)] sm:gap-4">
               <span className={cn('hidden h-11 w-11 items-center justify-center rounded-2xl sm:flex', TILES[i % TILES.length])} aria-hidden><Icon size={20} /></span>
-              <label htmlFor={id} className="pt-2 text-base font-extrabold text-ink">{f.label}{f.required ? ' *' : ''}</label>
+              <label htmlFor={id} className="pt-2 text-base font-extrabold text-ink"><T>{f.label}</T>{f.required ? ' *' : ''}</label>
               <div className="space-y-1">
                 <Textarea id={id} value={vals[f.name] ?? ''} onChange={(e) => set(f.name, e.target.value)} aria-invalid={!!errors[f.name]} placeholder={f.placeholder ?? EXAMPLE[f.name]} className="min-h-[96px] rounded-2xl" />
-                {f.hint && !errors[f.name] && <p className="text-xs text-secondary">{f.hint}</p>}
+                {f.hint && !errors[f.name] && <p className="text-xs text-secondary"><T>{f.hint}</T></p>}
                 {errors[f.name] && <p className="text-xs font-medium text-danger" role="alert">{errors[f.name]}</p>}
                 <VerifyToggle k={verifyKey(p.section, f.name)} ver={p.ver} />
               </div>
@@ -216,7 +217,7 @@ export function SingleForm(p: {
           ))}
         </div>
       )}
-      <div className="flex flex-wrap items-center gap-3"><Button type="submit" disabled={saving} className="min-h-11">{saving ? 'Saving...' : 'Save'}</Button><p className="text-xs text-secondary">Tick &quot;Double-check later&quot; on anything you want to come back to.</p></div>
+      <div className="flex flex-wrap items-center gap-3"><Button type="submit" disabled={saving} className="min-h-11">{saving ? 'Saving...' : 'Save'}</Button><p className="text-xs text-secondary"><T>{"Tick \"Double-check later\" on anything you want to come back to."}</T></p></div>
     </form>
   );
 }
