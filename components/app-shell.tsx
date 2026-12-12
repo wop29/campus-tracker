@@ -129,7 +129,8 @@ export function AppShell({ children }: { children: ReactNode }) {
         <div className="flex min-w-0 flex-1 flex-col">
           <header className="m-2 mb-0 flex h-14 shrink-0 items-center gap-2 rounded-2xl sm:m-3 sm:mb-0 sm:gap-3 border-2 bg-surface px-3 pl-14 shadow-[0_3px_0_var(--color-border)] md:pl-4">
             <HeaderExtras />
-            <AccountMenu email={email} onSignOut={async () => { await supabaseBrowser().auth.signOut(); router.replace('/login'); }} />
+            <AccountMenu email={email} onSignOut={async () => { // Only this device: someone else using the same account elsewhere stays signed in.
+              await supabaseBrowser().auth.signOut({ scope: 'local' }); router.replace('/login'); }} />
           </header>
           <main className="flex-1 overflow-auto px-[clamp(0.75rem,2.2vw,1.5rem)] pb-24 pt-[clamp(0.75rem,2vw,1.5rem)] md:pb-6"><div key={pathname} className="page-in @container mx-auto max-w-[1600px]">{needsOnboarding === true && pathname !== WELCOME ? <Loading label={t('Getting things ready...')} /> : children}</div></main>
           <ConfirmHost />
