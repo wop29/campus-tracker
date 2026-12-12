@@ -7,10 +7,10 @@ import { DAY, governingDeadline, isActiveApp, isoDay, openMandatory } from './ov
 
 /** Browser event fired after notifications change so the header bell can refresh. */
 export const NOTIFICATIONS_CHANGED = 'notifications:changed';
-export const NOTIFICATION_CATEGORIES = ['deadline', 'task', 'recommendation', 'essay', 'risk', 'scholarship', 'interview', 'decision'] as const;
+export const NOTIFICATION_CATEGORIES = ['deadline', 'task', 'recommendation', 'essay', 'risk', 'scholarship', 'interview', 'decision', 'event'] as const;
 export type NotificationCategory = (typeof NOTIFICATION_CATEGORIES)[number];
 export const CATEGORY_LABEL: Record<NotificationCategory, string> = {
-  deadline: 'Deadlines', task: 'Tasks', recommendation: 'Recommended actions', essay: 'Essays', risk: 'At-risk applications', scholarship: 'Scholarships', interview: 'Interviews', decision: 'Decisions',
+  deadline: 'Deadlines', task: 'Tasks', recommendation: 'Recommended actions', essay: 'Essays', risk: 'At-risk applications', scholarship: 'Scholarships', interview: 'Interviews', decision: 'Decisions', event: 'Events',
 };
 export type NewNotification = { category: NotificationCategory; title: string; body: string; link: string; dedupe_key: string };
 export type NotificationInput = Pick<OverviewData, 'schools' | 'applications' | 'deadlines' | 'requirements' | 'tasks' | 'essays' | 'scholarships' | 'interviews' | 'decisions'> & {

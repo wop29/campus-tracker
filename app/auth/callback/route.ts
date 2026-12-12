@@ -12,5 +12,8 @@ export async function GET(req: Request) {
     const { error } = await sb.auth.exchangeCodeForSession(code);
     if (error) return NextResponse.redirect(new URL('/login?error=confirmation_failed', url.origin));
   }
-  return NextResponse.redirect(new URL('/', url.origin));
+  // Only a path on this site, so the link cannot send anyone elsewhere after signing in.
+  const next = url.searchParams.get('next');
+  const safe = next && /^\/(?!\/)[\w\-/?=&%.]*$/.test(next) ? next : '/';
+  return NextResponse.redirect(new URL(safe, url.origin));
 }

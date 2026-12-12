@@ -14,11 +14,16 @@ import { parseOnboarding } from '@/lib/onboarding';
 import { ONBOARDING_DONE_EVENT } from '@/components/onboarding/data';
 import { APP_NAME } from '@/lib/constants';
 import { activeNav } from '@/lib/nav';
+import { useLang } from '@/components/lang';
+import { isLang, LANG_COOKIE } from '@/lib/i18n';
+import { syncEventNotifications } from '@/lib/events-sync';
+import { NOTIFICATIONS_CHANGED } from '@/lib/notifications';
 
 const WELCOME = '/welcome';
 
 /** Email and Sign out live in one small menu, so the header stays about the student's work. */
 function AccountMenu({ email, onSignOut }: { email: string | null; onSignOut: () => void }) {
+  const { t } = useLang();
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -31,13 +36,13 @@ function AccountMenu({ email, onSignOut }: { email: string | null; onSignOut: ()
   const initial = (email ?? '?').trim().charAt(0).toUpperCase() || '?';
   return (
     <div className="relative" ref={box}>
-      <button type="button" onClick={() => setOpen((o) => !o)} aria-haspopup="true" aria-expanded={open} aria-label="Account menu"
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-haspopup="true" aria-expanded={open} aria-label={t('Account menu')}
         className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-fun-green-dark bg-fun-green text-sm font-extrabold text-on-fun">{initial}</button>
       {open && (
-        <div className="absolute right-0 z-40 mt-1 w-64 rounded-2xl border-2 bg-surface p-3 shadow-xl" role="region" aria-label="Account">
-          <p className="truncate text-xs text-secondary">Signed in as</p>
-          <p className="truncate text-sm font-bold">{email ?? 'Your account'}</p>
-          <Button variant="secondary" size="sm" className="mt-3 min-h-11 w-full" onClick={onSignOut}>Sign out</Button>
+        <div className="absolute right-0 z-40 mt-1 w-64 rounded-2xl border-2 bg-surface p-3 shadow-xl" role="region" aria-label={t('Account')}>
+          <p className="truncate text-xs text-secondary">{t('Signed in as')}</p>
+          <p className="truncate text-sm font-bold">{email ?? t('Your account')}</p>
+          <Button variant="secondary" size="sm" className="mt-3 min-h-11 w-full" onClick={onSignOut}>{t('Sign out')}</Button>
         </div>
       )}
     </div>
@@ -51,6 +56,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   // null while we check; true sends the user to the first-run welcome until they finish or skip it.
   const [needsOnboarding, setNeedsOnboarding] = useState<boolean | null>(null);
   const configured = supabaseConfigured();
+  const { t, setLang } = useLang();
   useEffect(() => {
     if (!configured) return;
     const sb = supabaseBrowser();
@@ -63,9 +69,20 @@ export function AppShell({ children }: { children: ReactNode }) {
       // First run: send new users to the short welcome. A failed read never locks anyone out.
       try {
         const { settings, error } = await readSettingsRow(sb);
+        // A language saved on another device applies here too, unless this browser already chose one.
+        const saved = (settings as Record<string, unknown> | null)?.lang;
+        if (isLang(saved) && !document.cookie.includes(`${LANG_COOKIE}=`)) setLang(saved);
         setNeedsOnboarding(error ? false : !parseOnboarding(settings).done);
+        // Event reminders, recordings and feedback requests reach the bell when the app opens, at most every 10 minutes.
+        const lastSync = Number(sessionStorage.getItem('cq-event-sync') ?? 0);
+        if (Date.now() - lastSync > 600_000) {
+          sessionStorage.setItem('cq-event-sync', String(Date.now()));
+          const lang = isLang(saved) ? saved : (document.documentElement.lang === 'id' ? 'id' : 'en');
+          void syncEventNotifications(sb, lang).then((n) => { if (n) window.dispatchEvent(new Event(NOTIFICATIONS_CHANGED)); }).catch(() => {});
+        }
       } catch { setNeedsOnboarding(false); }
     });
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [configured, router]);
   useEffect(() => {
     const done = () => setNeedsOnboarding(false);
@@ -79,14 +96,14 @@ export function AppShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     const titleNow = () => {
       const item = activeNav(pathname, new URLSearchParams(window.location.search).get('view'));
-      return item ? `${item.label} · ${APP_NAME}` : APP_NAME;
+      return item ? `${t(item.label)} · ${APP_NAME}` : APP_NAME;
     };
     const apply = () => { const t = titleNow(); if (document.title !== t) document.title = t; };
     apply();
     const obs = new MutationObserver(apply);
     obs.observe(document.head, { childList: true, subtree: true, characterData: true });
     return () => obs.disconnect();
-  }, [pathname]);
+  }, [pathname, t]);
   const onWelcome = pathname === WELCOME;
   if (!configured) {
     return (
@@ -113,7 +130,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             <HeaderExtras />
             <AccountMenu email={email} onSignOut={async () => { await supabaseBrowser().auth.signOut(); router.replace('/login'); }} />
           </header>
-          <main className="flex-1 overflow-auto px-[clamp(0.75rem,2.2vw,1.5rem)] pb-24 pt-[clamp(0.75rem,2vw,1.5rem)] md:pb-6"><div key={pathname} className="page-in @container mx-auto max-w-[1600px]">{needsOnboarding === true && pathname !== WELCOME ? <Loading label="Getting things ready..." /> : children}</div></main>
+          <main className="flex-1 overflow-auto px-[clamp(0.75rem,2.2vw,1.5rem)] pb-24 pt-[clamp(0.75rem,2vw,1.5rem)] md:pb-6"><div key={pathname} className="page-in @container mx-auto max-w-[1600px]">{needsOnboarding === true && pathname !== WELCOME ? <Loading label={t('Getting things ready...')} /> : children}</div></main>
           <ConfirmHost />
         </div>
         <TabBar />

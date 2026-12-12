@@ -517,6 +517,56 @@ await test('037: fee waiver added once to the fee item', async () => {
   ok(/^USD 250\nFee waiver: Need-based/.test(n) && (n.match(/Fee waiver:/g) || []).length === 1, 'notes: ' + n);
 });
 
+
+// 039: events. A is the organiser, B a student.
+await db.exec(`insert into public.admins(user_id) values ('${A}') on conflict do nothing`);
+let evOpen, evFull, evDraft, regB;
+await test('039: organiser creates events; students see published ones only', async () => {
+  const mk = async (slug, status, startOffset, cap) => (await as(A, `insert into public.events(slug,title_en,starts_at,ends_at,status,capacity) values ($1,'Talk',now()+($2||' hours')::interval,now()+($2||' hours')::interval+interval '1 hour',$3,$4) returning id`, [slug, String(startOffset), status, cap])).rows[0].id;
+  evOpen = await mk('lpdp-101', 'published', 48, null); evFull = await mk('tiny-room', 'published', 48, 1); evDraft = await mk('secret-plan', 'draft', 48, null);
+  await as(A, `insert into public.event_links(event_id, join_url, recording_url) values ($1,'https://zoom.us/j/1',null)`, [evOpen]);
+  const seen = (await as(B, 'select slug from public.events order by slug')).rows.map((r) => r.slug).join(',');
+  ok(seen === 'lpdp-101,tiny-room', 'B sees ' + seen);
+  await rejects(as(B, `insert into public.events(slug,title_en,starts_at,ends_at) values ('hack','Hack',now(),now()+interval '1 hour')`), 'row-level security');
+  ok((await as(B, 'select count(*)::int n from public.event_links')).rows[0].n === 0, 'B read event_links');
+});
+await test('039: under-18 sign-up needs a parent email; student cannot mark attended or self-consent', async () => {
+  await rejects(as(B, `insert into public.event_registrations(event_id, full_name, age_band) values ($1,'Budi','under18')`, [evOpen]), 'check');
+  regB = (await as(B, `insert into public.event_registrations(event_id, full_name, age_band, parent_email, attended) values ($1,'Budi Santoso','under18','ibu@example.com', true) returning id, attended, parent_token`, [evOpen])).rows[0];
+  ok(regB.attended === false, 'attended forced false');
+  await rejects(as(B, `update public.event_registrations set parent_consent_at=now() where id=$1`, [regB.id]), 'organisers');
+  await rejects(as(B, `update public.event_registrations set attended=true where id=$1`, [regB.id]), 'organisers');
+  ok((await as(A, 'select count(*)::int n from public.event_registrations')).rows[0].n === 1, 'organiser sees registrations');
+});
+await test('039: no sign-up for drafts or full events; seats counted', async () => {
+  await rejects(as(B, `insert into public.event_registrations(event_id, full_name, age_band) values ($1,'Budi','18plus')`, [evDraft]), 'not open|row-level');
+  await as(A, `insert into public.event_registrations(event_id, full_name, age_band) values ($1,'Octa','18plus')`, [evFull]);
+  await rejects(as(B, `insert into public.event_registrations(event_id, full_name, age_band) values ($1,'Budi','18plus')`, [evFull]), 'full');
+  ok((await as(B, 'select public.event_seats_taken($1) n', [evFull])).rows[0].n === 1, 'seats');
+});
+await test('039: join link only after parent consent and from 30 minutes before the start', async () => {
+  let l = (await as(B, 'select * from public.event_links_for_me($1)', [evOpen])).rows[0];
+  ok(l.needs_parent === true && l.join_url === null, 'needs parent first');
+  const c = (await db.query('select * from public.confirm_parent_consent($1, $2)', [regB.parent_token, 'Ibu Sari'])).rows[0];
+  ok(c.student_name === 'Budi' && c.already === false, 'consent ' + JSON.stringify(c));
+  l = (await as(B, 'select * from public.event_links_for_me($1)', [evOpen])).rows[0];
+  ok(l.needs_parent === false && l.join_url === null, 'too early still hidden');
+  await db.exec(`update public.events set starts_at=now()-interval '5 minutes', ends_at=now()+interval '1 hour' where id='${evOpen}'`);
+  l = (await as(B, 'select * from public.event_links_for_me($1)', [evOpen])).rows[0];
+  ok(l.join_url === 'https://zoom.us/j/1', 'link shown when live');
+});
+await test('039: only organisers can list registrant emails', async () => {
+  const rows = (await as(A, 'select * from public.event_registrant_emails($1)', [evOpen])).rows;
+  ok(rows.length === 1 && rows[0].email === 'b@test.dev', 'emails ' + JSON.stringify(rows));
+  await rejects(as(B, 'select * from public.event_registrant_emails($1)', [evOpen]), 'organisers only');
+});
+await test('039: feedback only from registered students, once the event has started', async () => {
+  await as(B, `insert into public.event_feedback(event_id, stars, improve) values ($1, 5, 'More Q&A')`, [evOpen]);
+  await rejects(as(B, `insert into public.event_feedback(event_id, stars) values ($1, 4)`, [evFull]), 'row-level security');
+  ok((await as(A, 'select count(*)::int n from public.event_feedback')).rows[0].n === 1, 'organiser reads feedback');
+  ok((await as(B, `select count(*)::int n from public.event_feedback where user_id <> '${B}'`)).rows[0].n === 0, 'B sees only own');
+});
+
 console.table(results.map(([n, s, e]) => ({ test: n, result: s, detail: e || '' })));
 const failed = results.filter((r) => r[1] === 'FAIL').length;
 console.log(`${results.length - failed}/${results.length} passed`);

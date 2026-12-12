@@ -38,6 +38,7 @@ export const NAV_GROUPS = [
   { id: 'home', label: null, step: null, tile: 'bg-fun-green/20 text-fun-green-dark', items: [
     { href: '/journey', label: 'Journey', icon: 'Map' },
     { href: '/', label: 'To-do and deadlines', icon: 'ListChecks' },
+    { href: '/events', label: 'Events', icon: 'CalendarDays' },
   ] },
   { id: 'choose', label: 'Choose schools', step: 1, tile: 'bg-lavender text-fun-purple-dark', items: [
     { href: '/schools?view=find', label: 'Find universities', icon: 'Search' },

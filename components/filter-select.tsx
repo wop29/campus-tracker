@@ -1,4 +1,5 @@
 'use client';
+import { useT } from '@/components/lang';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
 import { cn } from '@/lib/utils';
@@ -18,7 +19,10 @@ type Props = {
  * shows ticks; single mode closes on pick. Closes on Escape or a click outside, and works with the keyboard.
  */
 export function FilterSelect(props: Props) {
-  const { label, options, anyLabel = 'Any', className } = props;
+  const t = useT();
+  const { className } = props;
+  const label = t(props.label), anyLabel = t(props.anyLabel ?? 'Any');
+  const options = props.options.map((o) => ({ ...o, label: t(o.label), group: o.group && t(o.group), hint: o.hint && t(o.hint) }));
   const [open, setOpen] = useState(false);
   const id = useId(); const box = useRef<HTMLDivElement>(null);
   const picked = props.multi ? props.value : props.value ? [props.value] : [];

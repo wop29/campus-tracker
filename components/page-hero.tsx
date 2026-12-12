@@ -20,9 +20,11 @@ export function Sparkle({ className }: { className?: string }) {
  * The storybook header for the main pages: a big display title, one line under it, a painted scene on the
  * right fading into the page, and Mochi, who can be poked and reacts to what you do. `scene={false}` keeps it plain.
  */
+import { useT } from '@/components/lang';
 export function PageHero({ title, subtitle, pose = 'wave', scene = 'campus-lawn', actions, children, className }: {
   title: string; subtitle?: ReactNode; pose?: MascotPose; scene?: HeroScene | false; actions?: ReactNode; children?: ReactNode; className?: string;
 }) {
+  const t = useT();
   return (
     <header className={cn('relative mb-5', className)}>
       <div className="relative overflow-hidden rounded-3xl">
@@ -35,8 +37,8 @@ export function PageHero({ title, subtitle, pose = 'wave', scene = 'campus-lawn'
         )}
         <div className="relative flex min-h-[132px] flex-wrap items-end justify-between gap-4 py-3 sm:min-h-[168px] sm:pr-2">
           <div className="min-w-0 max-w-2xl flex-1">
-            <h1 className="flex items-start gap-1 font-display text-[clamp(2rem,1.3rem+2.4vw,3rem)] font-bold leading-tight text-heading">{title}<Sparkle className="-mt-2" /></h1>
-            {subtitle && <p className="mt-2 text-[clamp(1rem,0.92rem+0.35vw,1.125rem)] text-secondary">{subtitle}</p>}
+            <h1 className="flex items-start gap-1 font-display text-[clamp(2rem,1.3rem+2.4vw,3rem)] font-bold leading-tight text-heading">{t(title)}<Sparkle className="-mt-2" /></h1>
+            {subtitle && <p className="mt-2 text-[clamp(1rem,0.92rem+0.35vw,1.125rem)] text-secondary">{typeof subtitle === 'string' ? t(subtitle) : subtitle}</p>}
             {actions && <div className="mt-3 flex flex-wrap gap-2">{actions}</div>}
           </div>
           <PokeMochi pose={pose} size={120} side="below" className="hidden self-end sm:inline-flex [&_[role=status]]:left-auto [&_[role=status]]:right-0" />
