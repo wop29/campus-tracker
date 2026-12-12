@@ -387,3 +387,13 @@ test('resume and transcripts each get their own points', async () => {
   assert.equal(pickPoints(t, /\b(transcripts?|degrees?|bachelor\w*)\b/i), "transcripts from every institution where a degree was earned (unofficial accepted at application); US bachelor's equivalent required (3-year international bachelor's qualifies)");
   assert.equal(pickPoints('Nothing relevant here', /resume/i), null);
 });
+
+test('essay prompts carry instructions and official wording into the essay and checklist', async () => {
+  const { parseProgram, essayRows, requirementChecklist } = await import('../lib/programs.ts');
+  const p = parseProgram({ id: 'x', school_name: 'Yale SOM', program_name: 'MBA', degree_type: 'mba', format: null, duration: null, intake: 'Fall 2027', program_url: 'https://som.yale.edu', collected_on: '2026-11-01',
+    data: { essays: { items: [{ prompt: '1. Describe the biggest commitment you have ever made.\nWhy is this commitment meaningful to you?', limit: '500 words', required: true, official: true, instructions: 'Choose one of the three prompts.' }], source_url: 'https://som.yale.edu/guide' } } } as never)!;
+  assert.equal(p.essays!.items[0].official, true);
+  const [e] = essayRows(p);
+  assert.match(e.prompt, /Why is this commitment meaningful to you\?\n\nChoose one of the three prompts\.\n\nLimit: 500 words/);
+  assert.match(requirementChecklist(p).find((i) => i.key === 'essay-1')!.detail, /Choose one of the three prompts/);
+});

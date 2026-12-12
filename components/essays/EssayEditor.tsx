@@ -7,7 +7,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useT } from '@/components/lang';
 import { autosaveLabel, localKey, pickStartText, type LocalCopy, type SaveState, type StartFrom } from '@/lib/essay-autosave';
 import Link from 'next/link';
-import { ArrowLeft, Save } from 'lucide-react';
+import { ArrowLeft, ClipboardPaste, ExternalLink, Save } from 'lucide-react';
+import { PROGRAM_COLS, parseProgram, type ProgramRow } from '@/lib/programs';
 import { Badge, Button, Card, EmptyState, ErrorBox, Field, Input, Loading, Select, Textarea } from '@/components/ui';
 import { useToast } from '@/components/toast';
 import { supabaseBrowser } from '@/lib/supabase/client';
@@ -143,6 +144,39 @@ export function EssayEditor({ essayId }: { essayId: string }) {
     }, 1000);
     return () => clearTimeout(id);
   }, [details, essay, toast]);
+  // Where the prompt came from: the school's own wording, our complete summary, or text the student pasted.
+  const [promptRef, setPromptRef] = useState<{ url: string | null; items: { prompt: string; official?: boolean }[] } | null>(null);
+  useEffect(() => {
+    if (!essay) return;
+    let live = true;
+    void (async () => {
+      const sb = supabaseBrowser();
+      let url: string | null = null, items: { prompt: string; official?: boolean }[] = [];
+      if (essay.application_id) {
+        const { data: app } = await sb.from('applications').select('program_requirement_id').eq('id', essay.application_id).maybeSingle();
+        const prId = (app as { program_requirement_id?: string | null } | null)?.program_requirement_id;
+        if (prId) {
+          const { data: row } = await sb.from('program_requirements').select(PROGRAM_COLS).eq('id', prId).maybeSingle();
+          const prog = parseProgram(row as unknown as ProgramRow);
+          url = prog?.essays?.source_url ?? prog?.program_url ?? null;
+          items = prog?.essays?.items ?? [];
+        }
+      }
+      if (live) setPromptRef({ url, items });
+    })();
+    return () => { live = false; };
+  }, [essay?.id, essay?.application_id]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Follows the prompt box, so pasting the official wording turns the summary warning off straight away.
+  const promptSource = useMemo(() => {
+    if (!promptRef) return null;
+    const current = (details?.prompt ?? essay?.prompt ?? '').trim();
+    const hit = promptRef.items.find((i) => current.startsWith(i.prompt.trim()));
+    return { kind: (hit ? (hit.official ? 'official' : 'summary') : 'yours') as 'official' | 'summary' | 'yours', url: promptRef.url };
+  }, [promptRef, details?.prompt, essay?.prompt]);
+  const openPromptEditor = () => {
+    const d = document.getElementById('details') as HTMLDetailsElement | null;
+    if (d) { d.open = true; setTimeout(() => { const ta = document.getElementById('essay-prompt') as HTMLTextAreaElement | null; ta?.focus(); ta?.select(); ta?.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 50); }
+  };
   const schoolApps = useMemo(() => apps.filter((a) => !details?.school_id || a.school_id === details.school_id), [apps, details?.school_id]);
 
   const linkedApp = essay ? apps.find((a) => a.id === essay.application_id) : undefined;
@@ -161,7 +195,31 @@ export function EssayEditor({ essayId }: { essayId: string }) {
           <p className="text-sm text-secondary"><T>{subtitle}</T></p></div>
         <label className="flex items-center gap-2 text-sm"><T>{"Status"}</T><Select aria-label="Essay status" className="w-44" value={essay.status} onChange={(e) => void setStatus(e.target.value as EssayStatus)}>{ESSAY_STATUSES.map((s) => <option key={s} value={s}>{ESSAY_STATUS_LABEL[s]}</option>)}</Select></label>
       </div>
-      {essay.prompt && <Card className="bg-bg"><p className="text-xs font-medium text-secondary"><T>{"Prompt"}</T></p><p className="whitespace-pre-line text-sm">{essay.prompt}</p></Card>}
+      {(details.prompt || essay.prompt) ? (
+        <Card className="space-y-2 bg-bg">
+          <div className="flex flex-wrap items-center gap-2">
+            <p className="text-xs font-extrabold uppercase tracking-wide text-secondary"><T>{"Prompt"}</T></p>
+            {promptSource?.kind === 'official' && <Badge tone="success"><T>{"School's exact wording"}</T></Badge>}
+            {promptSource?.kind === 'summary' && <Badge tone="warning"><T>{"Our summary of the prompt"}</T></Badge>}
+            {promptSource?.kind === 'yours' && <Badge tone="neutral"><T>{"Prompt you saved"}</T></Badge>}
+          </div>
+          <p className="whitespace-pre-line text-sm leading-relaxed">{details.prompt || essay.prompt}</p>
+          {promptSource?.kind === 'summary' && (
+            <p className="rounded-xl border-2 border-warning/40 bg-surface p-3 text-sm">
+              <T>{"This summary covers every part of the question, but the school may word it differently or add instructions. Read the official prompt before you write, and paste it here so you always answer the exact question."}</T>
+            </p>
+          )}
+          <div className="flex flex-wrap gap-2">
+            {promptSource?.url && <a href={promptSource.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 bg-surface px-3 text-sm font-bold hover:bg-bg"><ExternalLink size={14} aria-hidden /><T>{"Open the official prompt"}</T></a>}
+            {promptSource?.kind !== 'official' && <button type="button" onClick={openPromptEditor} className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 bg-surface px-3 text-sm font-bold hover:bg-bg"><ClipboardPaste size={14} aria-hidden /><T>{"Paste the official prompt"}</T></button>}
+          </div>
+        </Card>
+      ) : (
+        <Card className="space-y-2 bg-bg">
+          <p className="text-sm"><T>{"No prompt saved yet. Paste the school's exact prompt and its instructions, so you always write to the right question."}</T></p>
+          <button type="button" onClick={openPromptEditor} className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 bg-surface px-3 text-sm font-bold hover:bg-bg"><ClipboardPaste size={14} aria-hidden /><T>{"Paste the prompt"}</T></button>
+        </Card>
+      )}
 
       <div className="grid gap-4 @4xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <div className="space-y-3">
@@ -194,7 +252,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
                 <Field label="School"><Select value={details.school_id} onChange={(e) => setDetails({ ...details, school_id: e.target.value, application_id: apps.find((a) => a.id === details.application_id)?.school_id === e.target.value ? details.application_id : '' })}><option value="">No school</option>{schools.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select></Field>
                 <Field label="Application"><Select value={details.application_id} onChange={(e) => { const a = apps.find((x) => x.id === e.target.value); setDetails({ ...details, application_id: e.target.value, school_id: a ? a.school_id : details.school_id }); }}><option value="">No application</option>{schoolApps.map((a) => <option key={a.id} value={a.id}>{appLabel(a)}</option>)}</Select></Field>
               </div>
-              <Field label="Original prompt" error={detailErrors.prompt}><Textarea rows={4} value={details.prompt} onChange={(e) => setDetails({ ...details, prompt: e.target.value })} /></Field>
+              <Field label="Original prompt" error={detailErrors.prompt} hint="Paste the full prompt and the instructions around it, exactly as the school writes them."><Textarea id="essay-prompt" rows={8} value={details.prompt} onChange={(e) => setDetails({ ...details, prompt: e.target.value })} /></Field>
               <div className="grid gap-3 sm:grid-cols-2">
                 <Field label="Word limit" error={detailErrors.word_limit}><Input inputMode="numeric" value={details.word_limit} onChange={(e) => setDetails({ ...details, word_limit: e.target.value })} /></Field>
 <div className="rounded-xl border-2 bg-bg p-3 text-sm">

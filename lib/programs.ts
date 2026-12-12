@@ -10,7 +10,7 @@ export type EnglishReq = {
   ielts_min: string | null; toefl_min: string | null; duolingo: string | null; pte_min: string | null;
   other_tests: string | null; waiver: string | null; source_url: string | null;
 };
-export type EssayPrompt = { prompt: string; limit: string | null; required: boolean };
+export type EssayPrompt = { prompt: string; limit: string | null; required: boolean; /** True when the text is the school's own wording; otherwise a complete summary. */ official?: boolean; /** How to answer: choose-one rules, format, what the school stresses. */ instructions?: string | null };
 export type Essays = { items: EssayPrompt[]; source_url: string | null };
 export type ProgramData = {
   school: string; program_name: string; degree_type: DegreeType; format: string | null; duration: string | null; intake: string | null; program_url: string | null;
@@ -155,7 +155,7 @@ function essays(v: unknown): Essays | null {
       if (!isObj(it)) continue;
       const prompt = str(it.prompt);
       if (!prompt) continue;
-      items.push({ prompt, limit: str(it.limit), required: it.required !== false });
+      items.push({ prompt, limit: str(it.limit), required: it.required !== false, official: it.official === true, instructions: str(it.instructions) });
     }
   }
   return { items, source_url: safeUrl(v.source_url) };
@@ -355,7 +355,7 @@ export const GROUP_LABEL: Record<ChecklistGroup, string> = {
 export type ChecklistItem = {
   key: string; name: string; category: ReqCategory; group: ChecklistGroup; detail: string; source_url: string | null; mandatory: boolean;
   /** Only for essay items: the prompt and its parsed word limit, used to create the essay record. */
-  essay?: { prompt: string; limit: string | null; word_limit: number | null; index: number };
+  essay?: { prompt: string; limit: string | null; word_limit: number | null; index: number; instructions?: string | null; official?: boolean };
 };
 
 const FEE_NOT_PUBLISHED = 'Fee not published yet. Check the application portal, where the fee shows before you pay.';
@@ -467,9 +467,9 @@ export function requirementChecklist(p: Program): ChecklistItem[] {
     const n = i + 1;
     items.push({
       key: `essay-${n}`, name: essayTitle(n, e.prompt), category: 'essays', group: 'essays',
-      detail: `${e.prompt}${e.limit ? `\nLimit: ${e.limit}` : ''}${e.required ? '' : '\n(Optional)'}`,
+      detail: `${e.prompt}${e.instructions ? `\n${e.instructions}` : ''}${e.limit ? `\nLimit: ${e.limit}` : ''}${e.required ? '' : '\n(Optional)'}`,
       source_url: p.essays?.source_url ?? fallbackUrl, mandatory: e.required,
-      essay: { prompt: e.prompt, limit: e.limit, word_limit: parseWordLimit(e.limit), index: n },
+      essay: { prompt: e.prompt, limit: e.limit, word_limit: parseWordLimit(e.limit), index: n, instructions: e.instructions ?? null, official: !!e.official },
     });
   });
   // Video assessment, only when the school has one
@@ -530,7 +530,7 @@ export function requirementRows(p: Program): RequirementInsert[] {
 export type EssayInsert = { key: string; title: string; prompt: string; word_limit: number | null };
 export function essayRows(p: Program): EssayInsert[] {
   return requirementChecklist(p).filter((i) => i.essay).map((i) => ({
-    key: i.key, title: i.name.slice(0, 200), prompt: `${i.essay!.prompt}${i.essay!.limit ? `\n\nLimit: ${i.essay!.limit}` : ''}`.slice(0, 5000), word_limit: i.essay!.word_limit,
+    key: i.key, title: i.name.slice(0, 200), prompt: `${i.essay!.prompt}${i.essay!.instructions ? `\n\n${i.essay!.instructions}` : ''}${i.essay!.limit ? `\n\nLimit: ${i.essay!.limit}` : ''}`.slice(0, 5000), word_limit: i.essay!.word_limit,
   }));
 }
 

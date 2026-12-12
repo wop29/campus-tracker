@@ -530,6 +530,18 @@ await test('040: autosave keeps writing without creating a version; Save draft s
   await rejects(as(B, `update public.essays set autosave_text='hack' where id=$1 returning id`, [id]).then((r) => { if (!r.rows.length) throw new Error('row-level security'); }), 'row-level security');
 });
 
+await test('041: essay prompts are complete (Yale official wording, Ross MBAn has no made-up essay)', async () => {
+  const y = (await db.query(`select data->'essays'->'items'->0 as e from public.program_requirements where school_name='Yale SOM' and program_name like 'MBA (full-time%'`)).rows[0].e;
+  ok(y.official === true && y.prompt.includes('most valuable thing you have gained') && y.prompt.includes('how has it shaped you as a person'), 'yale ' + y.prompt.slice(0, 80));
+  ok(/Choose one/.test(y.instructions), 'yale instructions');
+  const r = (await db.query(`select jsonb_array_length(data->'essays'->'items') n from public.program_requirements where school_name='Michigan Ross' and program_name='Master of Business Analytics (MBAn)'`)).rows[0].n;
+  ok(r === 3, 'ross mban items ' + r);
+  const c = (await db.query(`select data->'essays'->'items'->2->>'instructions' i from public.program_requirements where school_name='Columbia Business School' and program_name like 'Full-Time MBA (August%'`)).rows[0].i;
+  ok(c.includes('Mitigating Bias and Prejudice'), 'cbs skills');
+  const left = (await db.query(`select count(*)::int n from public.program_requirements where data::text ilike '%paraphrased%' and school_name in ('Kellogg','MIT Sloan','UCLA Anderson')`)).rows[0].n;
+  ok(left === 0, 'paraphrase notes left ' + left);
+});
+
 // 039: events. A is the organiser, B a student.
 await db.exec(`insert into public.admins(user_id) values ('${A}') on conflict do nothing`);
 let evOpen, evFull, evDraft, regB;

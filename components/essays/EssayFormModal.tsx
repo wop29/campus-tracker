@@ -50,7 +50,7 @@ export function EssayFormModal({ open, onClose, schools, apps, source, onDone }:
             </Select>
           </Field>
         </div>
-        <Field label="Original prompt" error={errors.prompt} hint="Paste the exact prompt from the school."><Textarea value={v.prompt} onChange={(e) => set('prompt', e.target.value)} rows={4} /></Field>
+        <Field label="Original prompt" error={errors.prompt} hint="Paste the full prompt and the instructions around it, exactly as the school writes them."><Textarea value={v.prompt} onChange={(e) => set('prompt', e.target.value)} rows={8} /></Field>
         <div className="grid gap-3 sm:grid-cols-2">
           <Field label="Word limit" error={errors.word_limit}><Input inputMode="numeric" value={v.word_limit} onChange={(e) => set('word_limit', e.target.value)} placeholder="e.g. 500" /></Field>
 <div className="rounded-xl border-2 bg-bg p-3 text-sm">
