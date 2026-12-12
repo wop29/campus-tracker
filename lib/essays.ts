@@ -12,6 +12,8 @@ export type EssayRow = {
   id: string; application_id: string | null; school_id: string | null; title: string; prompt: string | null; word_limit: number | null;
   draft: string; status: EssayStatus; deadline: string | null; change_notes: string | null; duplicated_from: string | null;
   created_at: string; updated_at: string; deleted_at: string | null;
+  /** Latest writing kept by autosave; not a version until "Save draft". Missing before migration 040. */
+  autosave_text?: string | null; autosave_at?: string | null;
 };
 export type EssayVersionRow = {
   id: string; essay_id: string; version_number: number; text: string; word_count: number; change_notes: string | null;

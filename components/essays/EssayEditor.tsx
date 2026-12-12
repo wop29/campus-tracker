@@ -3,7 +3,9 @@ import { T } from '@/components/t';
 import { mochiReact } from '@/lib/mochi-bus';
 import { askConfirm } from '@/components/confirm';
 import { ReuseDraftPanel } from './ReuseDraftPanel';
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useT } from '@/components/lang';
+import { autosaveLabel, localKey, pickStartText, type LocalCopy, type SaveState, type StartFrom } from '@/lib/essay-autosave';
 import Link from 'next/link';
 import { ArrowLeft, Save } from 'lucide-react';
 import { Badge, Button, Card, EmptyState, ErrorBox, Field, Input, Loading, Select, Textarea } from '@/components/ui';
@@ -36,14 +38,62 @@ export function EssayEditor({ essayId }: { essayId: string }) {
   const [detailErrors, setDetailErrors] = useState<Record<string, string>>({});
   const [savingDetails, setSavingDetails] = useState(false);
 
-  useEffect(() => { if (essay && draft === null) setDraft(essay.draft); }, [essay, draft]);
+  const tr = useT();
+  // ---- Autosave -------------------------------------------------------------------------------------------------
+  // Writing is kept on the server a moment after typing stops, and in this browser on every pause, so nothing is lost
+  // if the tab closes or the internet drops. Only "Save draft" makes a version.
+  const [saveState, setSaveState] = useState<SaveState>('idle');
+  const [savedAt, setSavedAt] = useState<Date | null>(null);
+  const [restored, setRestored] = useState<{ from: StartFrom; at: string | null } | null>(null);
+  const serverText = useRef<string | null>(null);   // what the server holds now (autosave or last version)
+  const serverAutosave = useRef(true);              // false until migration 040 exists: then this device only
   useEffect(() => {
-    if (essay) setDetails({ title: essay.title, school_id: essay.school_id ?? '', application_id: essay.application_id ?? '', prompt: essay.prompt ?? '', word_limit: essay.word_limit?.toString() ?? '', deadline: essay.deadline ? essay.deadline.slice(0, 10) : '' });
+    if (!essay || draft !== null) return;
+    let local: LocalCopy | null = null;
+    try { local = JSON.parse(window.localStorage.getItem(localKey(essay.id)) ?? 'null') as LocalCopy | null; } catch { /* private mode */ }
+    const start = pickStartText(essay, local);
+    serverAutosave.current = 'autosave_text' in essay;
+    serverText.current = essay.autosave_text ?? essay.draft;
+    setDraft(start.text);
+    if (start.from !== 'version') setRestored({ from: start.from, at: start.at });
+  }, [essay, draft]);
+  const detailsInit = useRef(false);
+  useEffect(() => {
+    if (essay && !detailsInit.current) { detailsInit.current = true; setDetails({ title: essay.title, school_id: essay.school_id ?? '', application_id: essay.application_id ?? '', prompt: essay.prompt ?? '', word_limit: essay.word_limit?.toString() ?? '', deadline: essay.deadline ? essay.deadline.slice(0, 10) : '' }); }
   }, [essay]);
 
   const text = draft ?? '';
   const dirty = !!essay && draft !== null && draftChanged(essay.draft, text);
-  useUnsavedWarning(dirty);
+
+  const pushAutosave = useCallback(async (value: string) => {
+    if (!essay) return;
+    if (!serverAutosave.current) { setSaveState('device'); return; }
+    setSaveState('saving');
+    const { error } = await supabaseBrowser().from('essays').update({ autosave_text: value === essay.draft ? null : value, autosave_at: new Date().toISOString() }).eq('id', essay.id);
+    if (error) { if (/autosave/i.test(error.message)) serverAutosave.current = false; setSaveState('device'); return; }
+    serverText.current = value; setSavedAt(new Date()); setSaveState('saved');
+    try { window.localStorage.removeItem(localKey(essay.id)); } catch { /* ignore */ }
+  }, [essay]);
+  useEffect(() => {
+    if (!essay || draft === null) return;
+    // Device copy straight away (cheap), server copy after 2 seconds without typing.
+    try {
+      if (text === essay.draft) window.localStorage.removeItem(localKey(essay.id));
+      else window.localStorage.setItem(localKey(essay.id), JSON.stringify({ text, at: new Date().toISOString() }));
+    } catch { /* storage full or private mode */ }
+    if (text === serverText.current) return;
+    setSaveState((s) => (s === 'device' ? 'device' : 'pending'));
+    const id = setTimeout(() => void pushAutosave(text), 2000);
+    return () => clearTimeout(id);
+  }, [text, essay, draft, pushAutosave]);
+  // Back online: send what was kept on this device.
+  useEffect(() => {
+    const on = () => { if (saveState === 'device' && serverAutosave.current) void pushAutosave(text); };
+    window.addEventListener('online', on);
+    return () => window.removeEventListener('online', on);
+  }, [saveState, text, pushAutosave]);
+  // Only warn on leaving when the latest writing has not reached the server yet.
+  useUnsavedWarning(saveState === 'pending' || saveState === 'saving' || (saveState === 'device' && dirty));
   const words = countWords(text); const state = wordLimitState(words, essay?.word_limit);
   const versions = versionsQ.data ?? [];
   const reloadAll = async () => { await Promise.all([essayQ.reload(), versionsQ.reload()]); };
@@ -54,8 +104,10 @@ export function EssayEditor({ essayId }: { essayId: string }) {
     setSaving(true);
     try {
       const nextStatus = statusAfterSave(essay.status, text);
-      const row = await must(supabaseBrowser().from('essays').update({ draft: text, change_notes: notes.trim() || null, ...(nextStatus ? { status: nextStatus } : {}) }).eq('id', essay.id).select('id').maybeSingle());
+      const row = await must(supabaseBrowser().from('essays').update({ draft: text, change_notes: notes.trim() || null, ...(nextStatus ? { status: nextStatus } : {}), ...(serverAutosave.current ? { autosave_text: null, autosave_at: null } : {}) }).eq('id', essay.id).select('id').maybeSingle());
       if (!row) throw new Error('The essay could not be updated. It may have been deleted.');
+      serverText.current = text; setSaveState('idle'); setRestored(null);
+      try { window.localStorage.removeItem(localKey(essay.id)); } catch { /* ignore */ }
       setNotes(''); mochiReact('saved'); toast(nextStatus ? `Draft saved. Nice start, this essay is now "${ESSAY_STATUS_LABEL[nextStatus]}".` : 'Draft saved as a new version'); await reloadAll();
     } catch (e) { toast(errMsg(e), 'err'); } finally { setSaving(false); }
   }
@@ -72,16 +124,25 @@ export function EssayEditor({ essayId }: { essayId: string }) {
       setDraft(v.text); toast(`Version ${v.version_number} restored as a new version`); await reloadAll();
     } catch (e) { toast(errMsg(e), 'err'); }
   }
-  async function saveDetails(e: React.FormEvent) {
-    e.preventDefault(); if (!essay || !details || savingDetails) return;
-    const p = essayFormSchema.safeParse(details); if (!p.success) { setDetailErrors(fieldErrors(p.error)); return; }
-    setDetailErrors({}); setSavingDetails(true);
-    try {
-      const d = p.data;
-      await must(supabaseBrowser().from('essays').update({ title: d.title, school_id: d.school_id ?? null, application_id: d.application_id ?? null, prompt: d.prompt || null, word_limit: d.word_limit ?? null }).eq('id', essay.id));
-      toast('Details saved'); await essayQ.reload();
-    } catch (err) { toast(errMsg(err), 'err'); } finally { setSavingDetails(false); }
-  }
+  // Details save themselves a second after the last change, once they are valid.
+  const [detailsSavedAt, setDetailsSavedAt] = useState<Date | null>(null);
+  const savedDetails = useRef<string | null>(null);
+  useEffect(() => {
+    if (!essay || !details) return;
+    const key = JSON.stringify(details);
+    if (savedDetails.current === null) { savedDetails.current = key; return; }
+    if (key === savedDetails.current) return;
+    const id = setTimeout(async () => {
+      const p = essayFormSchema.safeParse(details); if (!p.success) { setDetailErrors(fieldErrors(p.error)); return; }
+      setDetailErrors({}); setSavingDetails(true);
+      try {
+        const d = p.data;
+        await must(supabaseBrowser().from('essays').update({ title: d.title, school_id: d.school_id ?? null, application_id: d.application_id ?? null, prompt: d.prompt || null, word_limit: d.word_limit ?? null }).eq('id', essay.id));
+        savedDetails.current = key; setDetailsSavedAt(new Date());
+      } catch (err) { toast(errMsg(err), 'err'); } finally { setSavingDetails(false); }
+    }, 1000);
+    return () => clearTimeout(id);
+  }, [details, essay, toast]);
   const schoolApps = useMemo(() => apps.filter((a) => !details?.school_id || a.school_id === details.school_id), [apps, details?.school_id]);
 
   const linkedApp = essay ? apps.find((a) => a.id === essay.application_id) : undefined;
@@ -96,7 +157,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
     <div className="space-y-4">
       <Link href="/essays" className="inline-flex items-center gap-1 text-sm text-secondary hover:text-primary"><ArrowLeft size={14} /> <T>{"All essays"}</T></Link>
       <div className="flex flex-wrap items-start justify-between gap-3">
-        <div><h1 className="text-xl font-semibold">{essay.title}</h1>
+        <div><h1 className="text-xl font-semibold">{details.title || essay.title}</h1>
           <p className="text-sm text-secondary"><T>{subtitle}</T></p></div>
         <label className="flex items-center gap-2 text-sm"><T>{"Status"}</T><Select aria-label="Essay status" className="w-44" value={essay.status} onChange={(e) => void setStatus(e.target.value as EssayStatus)}>{ESSAY_STATUSES.map((s) => <option key={s} value={s}>{ESSAY_STATUS_LABEL[s]}</option>)}</Select></label>
       </div>
@@ -105,22 +166,29 @@ export function EssayEditor({ essayId }: { essayId: string }) {
       <div className="grid gap-4 @4xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <div className="space-y-3">
           <Card className="space-y-3">
+            {restored && dirty && (
+              <p role="status" className="rounded-xl bg-lavender p-3 text-sm">
+                {restored.from === 'device' ? <T>{"We brought back writing you had not saved yet, kept on this device."}</T> : <T>{"We brought back your autosaved writing."}</T>}{' '}
+                <T>{"Press Save draft when you want it as a version."}</T>
+              </p>
+            )}
             {!text.trim() && <div className="mb-3"><ReuseDraftPanel essay={{ id: essay.id, title: essay.title, prompt: essay.prompt }} onUse={(t) => setDraft(t)} /></div>}
             <label htmlFor="draft" className="sr-only"><T>{"Essay draft"}</T></label>
             <Textarea id="draft" className="min-h-[360px] leading-relaxed" value={text} onChange={(e) => setDraft(e.target.value)} placeholder="Start writing your draft here." />
             <div className="flex flex-wrap items-center gap-2 text-sm" aria-live="polite">
               <span className={cn('font-medium', state === 'over' && 'text-danger', state === 'near' && 'text-warning')}>{words} word{words === 1 ? '' : 's'}{essay.word_limit ? ` / ${essay.word_limit}` : ''}</span>
               {limitMsg && <Badge tone={state === 'over' ? 'danger' : state === 'near' ? 'warning' : 'neutral'}>{limitMsg}</Badge>}
-              {dirty ? <Badge tone="warning"><T>{"Unsaved changes"}</T></Badge> : <Badge tone="success"><T>{"Saved"}</T></Badge>}
+              <span className={cn('text-xs font-bold', saveState === 'device' ? 'text-warning' : 'text-secondary')}>{saveState === 'device' && !serverAutosave.current ? tr('Kept on this device until you press Save draft') : saveState === 'saved' && dirty && savedAt ? tr('Autosaved at {time}', { time: savedAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) }) : tr(autosaveLabel(saveState, savedAt, dirty))}</span>
+              {dirty && <Badge tone="neutral"><T>{"Not a version yet"}</T></Badge>}
             </div>
-            <Field label="Change notes (optional)" hint="Stored with the new version, e.g. Tightened the opening"><Input value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={300} /></Field>
+            <Field label="Change notes (optional)" hint="Your writing saves itself. Save draft also keeps this point as a version you can go back to."><Input value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={300} /></Field>
             <div className="flex flex-wrap gap-2">
               <Button onClick={() => void saveDraft()} disabled={saving}><Save size={14} /> {saving ? 'Saving...' : 'Save draft'}</Button>
-              {dirty && <Button variant="ghost" onClick={async () => { if (await askConfirm({ message: 'Discard your unsaved edits?', danger: true })) setDraft(essay.draft); }}><T>{"Discard edits"}</T></Button>}
+              {dirty && <Button variant="ghost" onClick={async () => { if (await askConfirm({ message: 'Go back to your last saved version? Writing since then will be removed.', danger: true, confirmLabel: 'Go back' })) { setDraft(essay.draft); setRestored(null); } }}><T>{"Go back to last version"}</T></Button>}
             </div>
           </Card>
           <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold"><T>{"Essay details"}</T>{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent"><T>{"Not linked to an application yet: pick one below"}</T></span>}</summary>
-            <form onSubmit={saveDetails} className="mt-3 space-y-3" noValidate>
+            <form onSubmit={(e) => e.preventDefault()} className="mt-3 space-y-3" noValidate>
               <Field label="Title" error={detailErrors.title}><Input value={details.title} onChange={(e) => setDetails({ ...details, title: e.target.value })} /></Field>
               <div className="grid gap-3 sm:grid-cols-2">
                 <Field label="School"><Select value={details.school_id} onChange={(e) => setDetails({ ...details, school_id: e.target.value, application_id: apps.find((a) => a.id === details.application_id)?.school_id === e.target.value ? details.application_id : '' })}><option value="">No school</option>{schools.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select></Field>
@@ -134,7 +202,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
             <p className="mt-0.5 text-secondary">{essayDeadlineNote(details.application_id ? appDeadline(apps.find((a) => a.id === details.application_id)) : undefined)}</p>
           </div>
               </div>
-              <Button type="submit" disabled={savingDetails}>{savingDetails ? 'Saving...' : 'Save details'}</Button>
+              <p className="text-xs font-bold text-secondary" aria-live="polite">{savingDetails ? <T>{"Saving..."}</T> : detailsSavedAt ? <T>{"Details saved automatically"}</T> : <T>{"Details save automatically as you type"}</T>}</p>
             </form>
           </details>
         </div>

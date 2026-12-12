@@ -518,6 +518,18 @@ await test('037: fee waiver added once to the fee item', async () => {
 });
 
 
+await test('040: autosave keeps writing without creating a version; Save draft still does', async () => {
+  const id = (await as(A, `insert into public.essays(title,draft) values ('Autosave test','v1') returning id`)).rows[0].id;
+  const n = async () => (await as(A, 'select count(*)::int n from public.essay_versions where essay_id=$1', [id])).rows[0].n;
+  const before = await n();
+  await as(A, `update public.essays set autosave_text='v1 plus more', autosave_at=now() where id=$1`, [id]);
+  await as(A, `update public.essays set autosave_text='v1 plus even more', autosave_at=now() where id=$1`, [id]);
+  ok(await n() === before, 'autosave made a version');
+  await as(A, `update public.essays set draft='v1 plus even more', autosave_text=null where id=$1`, [id]);
+  ok(await n() === before + 1, 'save draft made one version');
+  await rejects(as(B, `update public.essays set autosave_text='hack' where id=$1 returning id`, [id]).then((r) => { if (!r.rows.length) throw new Error('row-level security'); }), 'row-level security');
+});
+
 // 039: events. A is the organiser, B a student.
 await db.exec(`insert into public.admins(user_id) values ('${A}') on conflict do nothing`);
 let evOpen, evFull, evDraft, regB;
