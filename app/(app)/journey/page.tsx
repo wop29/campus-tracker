@@ -1,6 +1,6 @@
 'use client';
 import { T } from '@/components/t';
-import { useT } from '@/components/lang';
+import { useLang, useT } from '@/components/lang';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import * as Icons from 'lucide-react';
@@ -66,6 +66,7 @@ export default function JourneyPage() {
     try { window.localStorage.setItem(TODAY_KEY, JSON.stringify({ d: todayStr(), k })); } catch { /* private mode */ }
   };
   const tr = useT();
+  const { lang } = useLang();
   const plan = useMemo(() => (data && intent ? planFor(intent, data, now) : null), [data, intent, now]);
   const milestone = useMemo(() => (data ? nextMilestone(data, now) : null), [data, now]);
   const stamps = useMemo(() => (data ? buildPassport(data) : []), [data]);
@@ -93,7 +94,7 @@ export default function JourneyPage() {
         <dl className="flex flex-wrap gap-2 text-sm">
           <div className="rounded-2xl bg-lavender px-3 py-2"><dt className="text-xs text-secondary"><T>{"Applying to"}</T></dt><dd className="font-extrabold text-heading">{apps.length} {apps.length === 1 ? 'school' : 'schools'}</dd></div>
           <div className="rounded-2xl bg-fun-green/15 px-3 py-2"><dt className="text-xs text-secondary"><T>{"Submitted"}</T></dt><dd className="font-extrabold text-heading">{sent} of {apps.length}</dd></div>
-          {milestone?.school.daysLeft != null && <div className="rounded-2xl bg-fun-yellow/25 px-3 py-2"><dt className="text-xs text-secondary"><T>{"Next deadline"}</T></dt><dd className="font-extrabold text-heading">{milestone.school.school}, {whenLabel(milestone.school.daysLeft)}</dd></div>}
+          {milestone?.school.daysLeft != null && <div className="rounded-2xl bg-fun-yellow/25 px-3 py-2"><dt className="text-xs text-secondary"><T>{"Next deadline"}</T></dt><dd className="font-extrabold text-heading">{milestone.school.school}, {whenLabel(milestone.school.daysLeft, lang)}</dd></div>}
         </dl>
       </header>
 
@@ -134,7 +135,7 @@ export default function JourneyPage() {
                   <p className="break-words text-base font-extrabold text-ink"><T>{plan.task.title}</T></p>
                   <dl className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink">
                     {plan.task.school && <div className="flex gap-1"><dt className="text-secondary">School:</dt><dd className="font-bold">{plan.task.school}</dd></div>}
-                    {plan.task.dueAt && <div className="flex gap-1"><dt className="text-secondary">Deadline:</dt><dd className="font-bold">{fmtDay(plan.task.dueAt)} ({whenLabel(daysLeft(plan.task.dueAt, now))})</dd></div>}
+                    {plan.task.dueAt && <div className="flex gap-1"><dt className="text-secondary"><T>{"Deadline:"}</T></dt><dd className="font-bold">{fmtDay(plan.task.dueAt)} ({whenLabel(daysLeft(plan.task.dueAt, now), lang)})</dd></div>}
                     {plan.task.status && <div className="flex gap-1"><dt className="text-secondary">Status:</dt><dd className="font-bold">{plan.task.status}</dd></div>}
                   </dl>
                 </div>
@@ -181,7 +182,7 @@ export default function JourneyPage() {
                   <h2 id="milestone-h" className="break-words font-display text-xl font-bold text-heading">{milestone.first} ({milestone.school.school})</h2>
                   <ul className="mt-2 space-y-1 text-sm text-ink">
                     <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-fun-green-dark" aria-hidden />{milestone.school.done} of {milestone.school.total} {milestone.school.school} <T>{"requirements done"}</T></li>
-                    {milestone.school.daysLeft != null && <li className="flex items-center gap-2"><CalendarDays size={16} className="text-fun-orange-dark" aria-hidden />{milestone.school.daysLeft >= 0 ? `${milestone.school.daysLeft} days until the deadline` : `Deadline was ${whenLabel(milestone.school.daysLeft)}`}</li>}
+                    {milestone.school.daysLeft != null && <li className="flex items-center gap-2"><CalendarDays size={16} className="text-fun-orange-dark" aria-hidden />{milestone.school.daysLeft >= 0 ? tr('{n} days until the deadline', { n: milestone.school.daysLeft }) : tr('Deadline was {when}', { when: whenLabel(milestone.school.daysLeft, lang) })}</li>}
                     {milestone.then && <li className="break-words text-secondary"><T>{"After that:"}</T>{" "}{milestone.then}</li>}
                   </ul>
                   <Link href={`/applications?a=${milestone.school.appId}`} className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-extrabold text-accent underline underline-offset-4"><T>{"Open the"}</T>{" "}{milestone.school.school} checklist</Link>
