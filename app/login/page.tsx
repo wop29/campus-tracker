@@ -8,6 +8,7 @@ import { Button, Card, Field, Input } from '@/components/ui';
 import { Mascot } from '@/components/mascot';
 import { ThemeLoader } from '@/components/theme/theme-loader';
 import { LangToggle, useT } from '@/components/lang';
+import { Eye, EyeOff } from 'lucide-react';
 
 /** Where to go after signing in: only a path on this site (an event page, say), never another site. */
 function nextPath(): string {
@@ -19,7 +20,7 @@ export default function LoginPage() {
   const t = useT();
   const router = useRouter();
   const [mode, setMode] = useState<'in' | 'up'>('in');
-  const [email, setEmail] = useState(''); const [password, setPassword] = useState('');
+  const [email, setEmail] = useState(''); const [password, setPassword] = useState(''); const [showPw, setShowPw] = useState(false);
   const [error, setError] = useState<string | null>(null); const [info, setInfo] = useState<string | null>(null); const [busy, setBusy] = useState(false);
   // Google sign-in shows only once it is switched on in Supabase, so nobody hits a "provider is not enabled" page.
   const [google, setGoogle] = useState(false);
@@ -78,7 +79,7 @@ export default function LoginPage() {
         )}
         <form onSubmit={submit} className="space-y-3">
           <Field label={t('Email')}><Input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" /></Field>
-          <Field label={t('Password')} hint={mode === 'up' ? t('At least 8 characters') : undefined}><Input type="password" required minLength={8} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete={mode === 'in' ? 'current-password' : 'new-password'} /></Field>
+          <Field label={t('Password')} hint={mode === 'up' ? t('At least 8 characters') : undefined}><div className="relative"><Input type={showPw ? 'text' : 'password'} required minLength={8} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete={mode === 'in' ? 'current-password' : 'new-password'} autoCapitalize="none" autoCorrect="off" spellCheck={false} className="pr-12!" /><button type="button" onClick={(e) => { e.preventDefault(); setShowPw((v) => !v); }} aria-pressed={showPw} aria-label={showPw ? t('Hide password') : t('Show password')} title={showPw ? t('Hide password') : t('Show password')} className="absolute inset-y-0 right-0 flex w-11 items-center justify-center rounded-r-xl text-secondary hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-current">{showPw ? <EyeOff size={18} aria-hidden /> : <Eye size={18} aria-hidden />}</button></div></Field>
           {error && <p className="text-sm font-medium text-danger" role="alert">{error}</p>}
           {info && <p className="text-sm font-medium text-success">{info}</p>}
           <Button type="submit" className="w-full" disabled={busy}>{t(busy ? 'Please wait...' : mode === 'in' ? 'Sign in' : 'Create account')}</Button>
