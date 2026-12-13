@@ -12,7 +12,7 @@ export default function Page() {
   const [tab, setTab] = useState<(typeof TABS)[number]['id']>('essays');
   return (
     <div>
-      <PageHero title="Essays and documents" subtitle="Draft with full version history, keep your stories, and store your documents." pose="pencil" scene="library-steps" />
+      <PageHero title="Essays and documents" subtitle="Write drafts with full version history, keep your stories, and store your documents." pose="pencil" scene="library-steps" />
       <div role="tablist" aria-label="Essays and documents" className="mb-4 flex gap-1 border-b">
         {TABS.map((t) => (
           <button key={t.id} role="tab" id={`tab-${t.id}`} aria-selected={tab === t.id} aria-controls={`panel-${t.id}`} onClick={() => setTab(t.id)}

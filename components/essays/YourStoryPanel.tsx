@@ -33,7 +33,7 @@ export function YourStoryPanel() {
         <summary className="cursor-pointer text-sm font-semibold"><T>{"Your story: answers to reuse"}</T></summary>
         <p className="mt-2 text-xs text-secondary"><T>{"The things schools ask again and again. Copy what helps. Nothing here is required."}</T></p>
         {loading ? <div className="mt-2"><Loading /></div> : blocks.length === 0 ? (
-          <p className="mt-2 text-sm text-secondary"><T>{"Nothing saved yet. Add your goals, work and scores in"}</T>{" "}<Link href="/profile" className="font-semibold text-accent underline"><T>{"Your story"}</T></Link> <T>{"when you are ready, and they will show up here."}</T></p>
+          <p className="mt-2 text-sm text-secondary"><T>{"Nothing saved yet. Add your goals, work experience and scores in"}</T>{" "}<Link href="/profile" className="font-semibold text-accent underline"><T>{"Your story"}</T></Link> <T>{"when you are ready, and they will show up here."}</T></p>
         ) : (
           <div className="mt-3 space-y-4">
             {blocks.map((b) => (

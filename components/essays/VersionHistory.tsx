@@ -62,7 +62,7 @@ export function VersionHistory({ versions, currentDraft, canRestore, onRestore, 
             {v.ai_review && <Badge tone="accent"><T>{"AI review stored"}</T></Badge>}
             <div className="ml-auto flex gap-1">
               <Button size="sm" variant="secondary" onClick={() => setView(v)}><Eye size={12} /> <T>{"View"}</T></Button>
-              {essayId && <Button size="sm" variant="secondary" disabled={marking === v.id} onClick={() => void markSubmitted(v, !v.submitted_at)}><Send size={12} /> {v.submitted_at ? 'Unmark' : 'This is the one I submitted'}</Button>}
+              {essayId && <Button size="sm" variant="secondary" disabled={marking === v.id} onClick={() => void markSubmitted(v, !v.submitted_at)}><Send size={12} /> {v.submitted_at ? 'Unmark' : 'This is the version I submitted'}</Button>}
               {i > 0 && <Button size="sm" variant="secondary" disabled={!canRestore || restoring === v.id} title={canRestore ? undefined : 'Save or discard your unsaved edits first'} onClick={async () => { if (!(await askConfirm({ title: 'Restore this version?', message: `Restore version ${v.version_number}? It will be saved as a new version. Nothing is deleted.`, confirmLabel: 'Restore' }))) return; setRestoring(v.id); try { await onRestore(v); } finally { setRestoring(null); } }}><RotateCcw size={12} /> <T>{"Restore"}</T></Button>}
             </div>
           </div>

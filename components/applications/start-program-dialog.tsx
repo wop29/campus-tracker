@@ -106,7 +106,7 @@ export function StartProgramDialog({ open, onClose, schoolId, schoolName, progra
             ))}
             <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-2xl border-2 border-line px-3 py-2 text-[15px] hover:bg-bg has-[:checked]:border-fun-green-dark has-[:checked]:bg-fun-green/15">
               <input type="radio" name="start-round" checked={choice === LATER} onChange={() => setChoice(LATER)} className="h-4 w-4" />
-              <span className="flex-1 font-bold text-ink">{openRounds.length ? 'I will decide later' : 'Pick it later from the checklist'}</span>
+              <span className="flex-1 font-bold text-ink">{openRounds.length ? 'I will decide later' : 'Choose a round later from your checklist'}</span>
             </label>
             {rounds.some((r) => r.closed) && <p className="text-xs text-secondary"><T>{"Rounds whose deadline has passed are not shown."}</T></p>}
             {!rounds.length && <p className="text-xs text-secondary"><T>{"We could not find round dates for this program. Check them on the school website."}</T></p>}

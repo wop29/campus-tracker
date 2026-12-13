@@ -54,7 +54,7 @@ export function StoryBankTab() {
       </div>
       <p className="text-xs text-secondary"><T>{"A story used in"}</T>{" "}{OVERUSE_THRESHOLD} <T>{"or more essays is flagged as overused. Usage is counted from the essays it is linked to."}</T></p>
       {stories.loading || links.loading ? <Loading /> : stories.error ? <ErrorBox message={stories.error} onRetry={stories.reload} /> : links.error ? <ErrorBox message={links.error} onRetry={links.reload} /> : !all.length ? (
-        <EmptyState title="Your story bank is empty (for now)" hint="Save the moments you are proud of once, then reuse them across essays. A simple shape works: the situation, what you had to do, what you did, and what happened." action={<Button onClick={() => setEdit('new')}><T>{"Add a story"}</T></Button>} />
+        <EmptyState title="Your story bank is empty (for now)" hint="Save moments you are proud of once, then reuse them across essays. A simple structure is enough: the situation, what you had to do, what you did, and what happened." action={<Button onClick={() => setEdit('new')}><T>{"Add a story"}</T></Button>} />
       ) : !rows.length ? <EmptyState title="No stories match these filters" /> : (
         <div className="grid gap-3 @4xl:grid-cols-2">{rows.map((s) => {
           const n = counts.get(s.id) ?? 0; const u = usageState(n);
@@ -75,7 +75,7 @@ export function StoryBankTab() {
               {used.length > 0 && <p className="text-xs text-secondary"><T>{"Used in:"}</T>{" "}{used.map((l, i) => <span key={l.essay_id}>{i > 0 && ', '}<Link className="text-accent hover:underline" href={`/essays/${l.essay_id}`}><T>{l.essays!.title}</T></Link></span>)}</p>}
               {u === 'overused' && (
                 <div className="rounded-md bg-warning/10 p-2 text-xs"><p className="flex items-center gap-1 font-medium"><TriangleAlert size={12} /> <T>{"Overused: this story appears in"}</T>{" "}{n} essays.</p>
-                  {alts.length ? <p className="mt-1">Consider: {alts.map((a) => `${a.title} (${counts.get(a.id) ?? 0} use${(counts.get(a.id) ?? 0) === 1 ? '' : 's'})`).join(', ')}.</p> : <p className="mt-1"><T>{"No less-used story in this category yet. Add another"}</T>{" "}{STORY_CATEGORY_LABEL[s.category].toLowerCase()} story.</p>}</div>)}
+                  {alts.length ? <p className="mt-1">Consider: {alts.map((a) => `${a.title} (${counts.get(a.id) ?? 0} use${(counts.get(a.id) ?? 0) === 1 ? '' : 's'})`).join(', ')}.</p> : <p className="mt-1"><T>{"No less-used story in this category yet. Add another story."}</T>{" "}{STORY_CATEGORY_LABEL[s.category].toLowerCase()} story.</p>}</div>)}
             </Card>
           );
         })}</div>

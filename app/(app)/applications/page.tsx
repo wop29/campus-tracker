@@ -125,7 +125,7 @@ function ApplicationsPage() {
 function Switch() {
   const view = useSearchParams().get('view');
   if (view === 'tasks') return <TasksView />;
-  if (view === 'decisions') return <div><BackLink /><PageHeader title="Compare your offers" subtitle="Weigh the schools that said yes, side by side." /><DecisionsView /></div>;
+  if (view === 'decisions') return <div><BackLink /><PageHeader title="Compare your offers" subtitle="Compare the schools that admitted you, side by side." /><DecisionsView /></div>;
   return <ApplicationsPage />;
 }
 export default function Page() { return <Suspense fallback={<Loading />}><Switch /></Suspense>; }

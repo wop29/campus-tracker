@@ -99,13 +99,13 @@ export function adviceForNow(days: number | null): { title: string; points: stri
   ] };
   if (days > 14) return { title: 'Two to four weeks to go', points: [
     'Revise essays against the exact question each one asks.',
-    'Check with recommenders that they have started, kindly.',
+    'Kindly check with your recommenders to see whether they have started.',
     'Fill in the online form: it always takes longer than it looks.',
   ] };
   if (days > 7) return { title: 'The last two weeks', points: [
     'Proofread everything out loud once.',
     'Check the application fee and whether a fee waiver applies.',
-    'Make sure each recommender has submitted, or has a firm date.',
+    'Make sure each recommender has submitted their letter or confirmed when they will send it.',
   ] };
   if (days >= 0) return { title: 'Deadline week', points: [
     'Aim to submit a day or two early. Portals get slow on the last day.',

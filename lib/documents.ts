@@ -50,7 +50,7 @@ export type DocumentVersionRow = { id: string; document_id: string; version_numb
 
 const opt = z.preprocess((v) => (typeof v === 'string' && v.trim() === '' ? undefined : v), z.string().uuid().optional());
 export const documentMetaSchema = z.object({
-  name: z.string().trim().min(1, 'Name is required').max(200, 'Keep the name under 200 characters'),
+  name: z.string().trim().min(1, 'Name is required').max(200, 'Keep the file name under 200 characters'),
   category: z.enum(DOC_CATEGORIES, { error: 'Choose a category' }),
   school_id: opt, application_id: opt,
 });

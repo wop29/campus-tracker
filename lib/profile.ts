@@ -171,7 +171,7 @@ export function validateTestScore(t: Partial<TestRow>, now: Date = new Date()): 
     default: if (t.overall != null && t.overall < 0) e.overall = 'Score cannot be negative';
   }
   if (!hasScore(t as TestRow)) e.overall = e.overall ?? 'Enter at least one score';
-  if (t.test_type === 'GRE' && t.overall != null) e.overall = 'GRE has no overall score, use Verbal, Quant and Writing';
+  if (t.test_type === 'GRE' && t.overall != null) e.overall = 'GRE has no overall score. Enter your Verbal, Quant and Writing scores.';
   if (!t.test_date) e.test_date = 'Add the test date so we can check how long the score stays valid';
   else if (t.test_date > today) e.test_date = 'This date is in the future. Switch to "Planned" if you have not taken it yet.';
   return e;

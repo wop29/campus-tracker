@@ -175,7 +175,7 @@ test('nudge: one tiny step from a real open item, on the application with the ne
   const b = fApp({ id: 'sooner', label: 'Sooner U', deadlineOn: day(12) });
   const { app, step } = pickTinyStep(facts({ apps: [a, b] }));
   assert.equal(app?.id, 'sooner'); assert.equal(step.href, '/applications?a=sooner');
-  assert.equal(step.text, 'Open "Essay 1" and write one rough sentence. It does not need to be good.');
+  assert.equal(step.text, 'Open "Essay 1" and write one quick sentence. It does not need to be polished.');
   assert.match(tinyStepFor(open('Letter from manager', 'recommendations')), /name of one person/);
   assert.match(tinyStepFor(open('Letter from manager', 'recommendations', 'in_progress')), /where it stands/);
   const done = pickTinyStep(facts({ apps: [fApp({ remaining: [], ready: 9 })] }));
@@ -325,11 +325,11 @@ test('result, nudge, final and celebration emails say the right thing', () => {
   for (let i = 0; i < 12; i++) assert.match(mail(DECISIONS.result_tomorrow, `s${i}`).text, /you did the work/i);
   const n = mail(DECISIONS.nudge, 'x', null);
   assert.match(n.text, /^Hi there,/); assert.match(n.text, /4 of 9 ready/); assert.match(n.text, /2 minutes/);
-  assert.match(n.text, /> Open "Essay 1" and write one rough sentence\./); assert.match(n.text, /Do this one step: https:\/\/app\.example\.com\/applications\?a=a1/);
+  assert.match(n.text, /> Open "Essay 1" and write one quick sentence\./); assert.match(n.text, /Do this one step: https:\/\/app\.example\.com\/applications\?a=a1/);
   assert.match(mail(DECISIONS.nudge_no_apps).text, /Add one school you are curious about/);
   const f = mail(DECISIONS.nudge_final);
   assert.match(f.text, /last email until you come back/); assert.match(f.text, /we will be here/i); assert.match(f.text, /We will not write again until you are back\./);
-  assert.match(mail(DECISIONS.half_way).text, /half way mark for Harbor University \(5 of 9 ready\)/);
+  assert.match(mail(DECISIONS.half_way).text, /halfway mark for Harbor University \(5 of 9 ready\)/);
   assert.match(mail(DECISIONS.submitted).text, /submitted your Harbor University application/);
   assert.match(mail(DECISIONS.all_ready).text, /every item ready/); assert.match(mail(DECISIONS.first_item).text, /first item/);
 });
@@ -438,7 +438,7 @@ test('firstName, timezone patch and the one email promise', () => {
   assert.deepEqual([s.theme, s.onboarding.done, s.onboarding.timezone], ['night', true, 'Australia/Melbourne']);
   assert.deepEqual(s.onboarding.reminders, { email: true, hourLocal: 8 });
   assert.equal((withTimezonePatch(null, 'Not/AZone').onboarding as { timezone: string }).timezone, 'Asia/Jakarta');
-  assert.match(EMAIL_PROMISE, /Never daily\.$/);
+  assert.match(EMAIL_PROMISE, /We never send emails daily\.$/);
   assert.ok(!/daily email|This app does not send email/i.test(EMAIL_NOT_CONNECTED));
 });
 

@@ -22,7 +22,7 @@ export const PRODUCT_NAME = 'Campus Quest';
 
 // ---------------------------------------------------------------------------------------------------------------
 // The one promise about email. Settings and Notifications show exactly these lines, so the app never disagrees with itself.
-export const EMAIL_PROMISE = "We send a short email only when it helps: a deadline is a week away, a result is due, or you've been away for a couple of days. Never daily.";
+export const EMAIL_PROMISE = "We send a short email only when it helps: a deadline is a week away, a result is due, or you have been away for a couple of days. We never send emails daily.";
 /** Shown instead of the toggle's promise when the server has no email service connected yet. */
 export const EMAIL_NOT_CONNECTED = 'Email reminders will start once the app owner connects an email service.';
 
@@ -256,7 +256,7 @@ const byDeadline = (today: string) => (a: FactApp, b: FactApp) => {
 export function tinyStepFor(item: OpenItem): string {
   const n = `"${item.name}"`;
   switch (item.category) {
-    case 'essays': return `Open ${n} and write one rough sentence. It does not need to be good.`;
+    case 'essays': return `Open ${n} and write one quick sentence. It does not need to be polished.`;
     case 'recommendations': return item.status === 'in_progress' ? `Open ${n} and check where it stands with your recommender.` : `For ${n}, write down the name of one person you could ask.`;
     case 'tests': return `Open ${n} and add your test date or your latest score.`;
     case 'resume': return `For ${n}, open your resume and improve one line.`;
@@ -388,10 +388,10 @@ export const TEMPLATES: { deadline_week: Variants<DeadlineCtx>; result_soon: Var
     ],
     openings: [
       (c) => `You have ${c.when} until your ${c.school} deadline on ${c.date}. ${c.pace}`,
-      (c) => `Your ${c.school} application is due in ${c.when}, on ${c.date}. ${c.pace}`,
-      (c) => `A quick, calm check-in: ${c.school} is due on ${c.date}, ${c.when} from now. ${c.pace}`,
+      (c) => `Your ${c.school} application is due on ${c.date}, in ${c.when}. ${c.pace}`,
+      (c) => `A quick reminder: ${c.school} is due on ${c.date}, in ${c.when}. ${c.pace}`,
       (c) => `${c.date} is the ${c.school} deadline, which gives you ${c.when}. ${c.pace}`,
-      (c) => `Just so it is on your radar: ${c.when} to go for ${c.school} (${c.date}). ${c.pace}`,
+      (c) => `A quick heads-up: ${c.when} left for ${c.school} (${c.date}). ${c.pace}`,
     ],
   },
   result_soon: {
@@ -405,9 +405,9 @@ export const TEMPLATES: { deadline_week: Variants<DeadlineCtx>; result_soon: Var
     openings: [
       (c) => `${c.school} is expected to share its decision ${c.when}. A small note before it arrives: we are in your corner.`,
       (c) => `Your ${c.school} result is expected ${c.when}. You put real effort into this application, and nothing in the result changes that.`,
-      (c) => `A small note of support: ${c.school} may send its decision ${c.when}. You showed up and finished something hard.`,
+      (c) => `A small note of support: ${c.school} may send its decision ${c.when}. You kept going and finished something difficult.`,
       (c) => `${cap(c.when)} is the day ${c.school} expects to share results. However it goes, you gave this a proper try, and we are proud of that.`,
-      (c) => `The ${c.school} decision is expected ${c.when}. Whatever the outcome, the stories you wrote and the work you did go with you to every next step.`,
+      (c) => `The ${c.school} decision is expected ${c.when}. Whatever the outcome, the stories you wrote and the work you did will stay with you as you take your next steps.`,
     ],
   },
   nudge: {
@@ -461,7 +461,7 @@ export const TEMPLATES: { deadline_week: Variants<DeadlineCtx>; result_soon: Var
 
 const MILESTONE_COPY: Record<Milestone, { headline: (s: string) => string; done: (s: string, p: string) => string; next: string; button: string }> = {
   first_item: { headline: () => 'your first item is done', done: (s) => `finished your first item for ${s}`, next: 'The first one is the hardest to start, and it is behind you now.', button: 'See my progress' },
-  half_way: { headline: (s) => `you are half way for ${s}`, done: (s, p) => `reached the half way mark for ${s} (${p})`, next: 'The second half tends to go faster, because you know the routine now.', button: 'See my progress' },
+  half_way: { headline: (s) => `you are halfway for ${s}`, done: (s, p) => `reached the halfway mark for ${s} (${p})`, next: 'The second half tends to go faster, because you know the routine now.', button: 'See my progress' },
   all_ready: { headline: (s) => `everything for ${s} is ready`, done: (s) => `got every item ready for ${s}`, next: 'All that is left is to submit, whenever you feel ready.', button: 'Open my application' },
   submitted: { headline: (s) => `${s} is submitted`, done: (s) => `submitted your ${s} application`, next: 'That took real work. Take the evening off, you earned it.', button: 'See my application' },
 };

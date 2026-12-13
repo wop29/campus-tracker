@@ -128,7 +128,7 @@ function DeadlineDialog({ v, open, onClose, onSaved }: { v: AppView; open: boole
             {v.rounds.some((r) => r.closed) && <p className="text-xs text-secondary"><T>{"Rounds whose deadline has passed are not shown."}</T></p>}
           </fieldset>
         )}
-        <Field label="Deadline date" hint={openRounds.length ? 'Filled in from the round you pick. Check it on the school website.' : 'Copy the date from the school website.'}><Input type="date" required value={date} onChange={(e) => setDate(e.target.value)} /></Field>
+        <Field label="Deadline date" hint={openRounds.length ? 'It’s filled in based on the round you choose. Check the date on the school website.' : 'Copy the date from the school website.'}><Input type="date" required value={date} onChange={(e) => setDate(e.target.value)} /></Field>
         <Field label="Round (optional)" hint="For example Round 2. Leave blank if the school has a single deadline."><Input value={round} maxLength={40} onChange={(e) => setRound(e.target.value)} /></Field>
         <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose}><T>{"Cancel"}</T></Button><Button type="submit" disabled={busy || !date}>{busy ? 'Saving...' : 'Save deadline'}</Button></div>
       </form>
@@ -289,15 +289,15 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
       <DocsReady v={v} />
       <div className={cn(panel, 'flex flex-wrap items-center justify-between gap-4 px-5 py-4')}>
         <p className="text-[15px] text-secondary">{finishText(p)}</p>
-        <Button className="min-h-12 px-6 text-base font-black" disabled={busy} onClick={() => (p.mandatoryOpen.length ? setConfirm(true) : void submit())}><T>{"I have submitted"}</T></Button>
+        <Button className="min-h-12 px-6 text-base font-black" disabled={busy} onClick={() => (p.mandatoryOpen.length ? setConfirm(true) : void submit())}><T>{"I have submitted my application"}</T></Button>
       </div>
       <Modal open={confirm} onClose={() => setConfirm(false)} title="Some items are not ticked off yet">
-        <p className="text-[15px] text-secondary">{p.mandatoryOpen.length === 1 ? 'This required item is still open:' : `These ${p.mandatoryOpen.length} required items are still open:`}</p>
+        <p className="text-[15px] text-secondary">{p.mandatoryOpen.length === 1 ? 'This required item is still incomplete:' : `These ${p.mandatoryOpen.length} required items are still incomplete:`}</p>
         <ul className="my-3 list-disc space-y-1 pl-5 text-[15px] font-bold text-ink">{p.mandatoryOpen.map((r) => <li key={r.id}>{r.name}</li>)}</ul>
         <p className="text-sm text-secondary"><T>{"If you have already sent your application to the school, you can still mark it as submitted."}</T></p>
         <div className="mt-5 flex flex-wrap justify-end gap-2">
           <Button variant="secondary" onClick={() => setConfirm(false)}><T>{"Go back"}</T></Button>
-          <Button disabled={busy} onClick={() => void submit()}>{busy ? 'Saving...' : 'Submit anyway'}</Button>
+          <Button disabled={busy} onClick={() => void submit()}>{busy ? 'Saving...' : 'Mark as submitted anyway'}</Button>
         </div>
       </Modal>
     </>
@@ -313,7 +313,7 @@ function DocsReady({ v }: { v: AppView }) {
   return (
     <details className={cn(panel, 'px-5 py-3')}>
       <summary className="min-h-11 cursor-pointer py-2 text-base font-black text-ink"><T>{"Documents to get ready"}</T></summary>
-      <p className="mb-2 text-sm text-secondary"><T>{"A general guide. Your school's own list comes first."}</T>{due ? ' Start dates are counted back from your deadline.' : ''}</p>
+      <p className="mb-2 text-sm text-secondary"><T>{"A general guide. Your school's own list comes first."}</T>{due ? ' Suggested start dates are calculated by counting back from your deadline.' : ''}</p>
       <ul className="divide-y divide-line">
         {list.map((d) => {
           const start = due ? startBy(due, d.weeks) : null;

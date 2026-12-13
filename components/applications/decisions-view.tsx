@@ -71,7 +71,7 @@ export function DecisionsView() {
 
   if (q.loading && !q.data) return <Loading />;
   if (q.error) return <ErrorBox message={q.error} onRetry={q.reload} />;
-  if (!rows.length) return <EmptyState title="No offers to compare yet" hint="When you mark an application as admitted, it lands here so you can compare offers side by side. Keep going, this page is patient." />;
+  if (!rows.length) return <EmptyState title="No offers to compare yet" hint="When you mark an application as admitted, it appears here so you can compare offers side by side. Take your time." />;
 
   const setRating = (appId: string, k: CriterionKey, v: string) => { setRatings((s) => ({ ...s, [appId]: { ...s[appId], [k]: v ? Number(v) : undefined } })); setDirty(true); };
   const setInput = (appId: string, k: 'cost' | 'salary' | 'currency', v: string) => { setInputs((s) => ({ ...s, [appId]: { ...s[appId], [k]: v } })); setDirty(true); };

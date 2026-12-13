@@ -64,7 +64,7 @@ export function resumeCard(d: OverviewData, now: Date, actions: ActionEvent[] = 
 /** A kind line for coming back, with no guilt: the longer the gap, the gentler it gets. */
 export function welcomeBack(awayDays: number | null): string {
   if (awayDays == null) return 'Start anywhere. One small step is enough today.';
-  if (awayDays <= 1) return 'You were here recently. Pick up right where you stopped.';
-  if (awayDays <= 6) return `Welcome back. It has been ${awayDays} days, and nothing is lost.`;
-  return `Welcome back. ${awayDays} days away is normal in application season. Here is exactly where you were.`;
+  if (awayDays <= 1) return 'You were here recently. Pick up where you left off.';
+  if (awayDays <= 6) return `Welcome back. It's been ${awayDays} days, and your progress is still here.`;
+  return `Welcome back. Taking ${awayDays} days off during application season is normal. Here's where you left off.`;
 }

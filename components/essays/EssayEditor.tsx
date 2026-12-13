@@ -245,7 +245,7 @@ export function EssayEditor({ essayId }: { essayId: string }) {
               {dirty && <Button variant="ghost" onClick={async () => { if (await askConfirm({ message: 'Go back to your last saved version? Writing since then will be removed.', danger: true, confirmLabel: 'Go back' })) { setDraft(essay.draft); setRestored(null); } }}><T>{"Go back to last version"}</T></Button>}
             </div>
           </Card>
-          <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold"><T>{"Essay details"}</T>{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent"><T>{"Not linked to an application yet: pick one below"}</T></span>}</summary>
+          <details id="details" open={linkMode || !essay.application_id ? true : undefined} className="rounded-lg border bg-surface p-4"><summary className="cursor-pointer text-sm font-semibold"><T>{"Essay details"}</T>{!essay.application_id && <span className="ml-2 text-xs font-bold text-accent"><T>{"Not linked to an application yet. Choose one below."}</T></span>}</summary>
             <form onSubmit={(e) => e.preventDefault()} className="mt-3 space-y-3" noValidate>
               <Field label="Title" error={detailErrors.title}><Input value={details.title} onChange={(e) => setDetails({ ...details, title: e.target.value })} /></Field>
               <div className="grid gap-3 sm:grid-cols-2">

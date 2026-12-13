@@ -5,8 +5,8 @@
  */
 export type ShelfKey = 'dream' | 'target' | 'safer';
 export const SHELVES: { key: ShelfKey; title: string; hint: string }[] = [
-  { key: 'dream', title: 'Dream', hint: 'The ones you would say yes to tomorrow.' },
-  { key: 'target', title: 'Target', hint: 'A good match for where you are now.' },
+  { key: 'dream', title: 'Dream', hint: 'Schools you\'d say yes to tomorrow.' },
+  { key: 'target', title: 'Target', hint: 'A good fit for your current profile.' },
   { key: 'safer', title: 'Safer', hint: 'Schools you feel confident about.' },
 ];
 

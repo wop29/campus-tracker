@@ -34,7 +34,7 @@ export type Task = {
 };
 export const DECISION_STATUSES = ['awaiting', 'interview_invited', 'waitlisted', 'admitted', 'rejected', 'withdrawn'] as const;
 export type DecisionStatus = (typeof DECISION_STATUSES)[number];
-export const DECISION_LABEL: Record<DecisionStatus, string> = { awaiting: 'Awaiting decision', interview_invited: 'Interview invited', waitlisted: 'Waitlisted', admitted: 'Admitted', rejected: 'Rejected', withdrawn: 'Withdrawn' };
+export const DECISION_LABEL: Record<DecisionStatus, string> = { awaiting: 'Awaiting decision', interview_invited: 'Invited to interview', waitlisted: 'Waitlisted', admitted: 'Admitted', rejected: 'Rejected', withdrawn: 'Withdrawn' };
 
 /* ------------------------------------------------------------------ errors and validation */
 /** Turns a database/trigger error into text for the user. Trigger messages are kept verbatim. */
@@ -108,7 +108,7 @@ export const TaskSchema = z.object({
   estimated_minutes: z.union([z.string(), z.number()]).optional().transform((v, ctx) => {
     if (v === '' || v == null) return null;
     const n = Number(v);
-    if (!Number.isInteger(n) || n <= 0 || n > 100000) { ctx.addIssue({ code: 'custom', message: 'Enter whole minutes above 0' }); return z.NEVER; }
+    if (!Number.isInteger(n) || n <= 0 || n > 100000) { ctx.addIssue({ code: 'custom', message: 'Enter a whole number of minutes greater than 0.' }); return z.NEVER; }
     return n;
   }),
   priority: z.coerce.number().int().min(1).max(5),
@@ -405,7 +405,7 @@ export function buildChecklist(i: {
   const req = (pred: (r: R) => boolean) => i.requirements.filter(pred);
   const doneReq = (r: R) => r.status === 'complete' || r.status === 'waived';
   const items: Omit<ChecklistItem, 'manual' | 'satisfied'>[] = [];
-  items.push({ id: 'school_program', label: 'Correct school, program and round', auto: 'unknown', detail: 'Check these against the school portal. This cannot be verified from your data.', canOverride: true });
+  items.push({ id: 'school_program', label: 'Correct school, program and round', auto: 'unknown', detail: 'Compare these details with the school portal. We can\'t verify them using the information you\'ve entered.', canOverride: true });
   const es = essayWordStates(i.essays);
   if (!es.length) items.push({ id: 'essays', label: 'Essays within word limits', auto: 'unknown', detail: 'No essays are linked to this application yet.', canOverride: true });
   else {

@@ -38,11 +38,11 @@ const STAGE_OPTIONS: { id: Stage; title: string; subtitle: string; icon: React.R
 const HOUR_OPTIONS: { hour: (typeof REMINDER_HOURS)[number]; label: string }[] = [{ hour: 8, label: 'Morning (8:00)' }, { hour: 12, label: 'Lunch (12:00)' }, { hour: 19, label: 'Evening (19:00)' }];
 const NOT_SURE = 'not-sure';
 const WORRY_TIP: Record<Exclude<Worry, 'none'>, string> = {
-  schools: 'Choosing schools gets easier with Find universities: everything is already researched.',
+  schools: 'Choosing schools gets easier with Find universities. We’ve already researched the options for you.',
   essays: 'Essays feel big, so we break them into small drafts.',
   tests: 'We will remind you to book your test early, so the dates never sneak up on you.',
   money: 'You will see costs and scholarships on every program, so there are no surprises.',
-  deadlines: 'Every application shows the next open round and a countdown, so nothing slips.',
+  deadlines: 'Every application shows the next open round and a countdown, so you don’t miss a deadline.',
 };
 
 export function OnboardingWizard() {
@@ -165,7 +165,7 @@ export function OnboardingWizard() {
         <Confetti fire={fire} intense />
         <Mascot pose="party" size={140} priority />
         <h1 className="mt-4 text-3xl font-extrabold"><T>{"You are all set!"}</T></h1>
-        <p className="mt-2 max-w-sm text-secondary"><T>{"Your path is ready. It is short, and every step is one small action."}</T>{worry && worry !== 'none' ? ` ${WORRY_TIP[worry]}` : ''} <T>{"Taking you there now..."}</T></p>
+        <p className="mt-2 max-w-sm text-secondary"><T>{"Your plan is ready. It’s short, and each step has just one small action."}</T>{worry && worry !== 'none' ? ` ${WORRY_TIP[worry]}` : ''} <T>{"Taking you there now..."}</T></p>
       </div>
     );
   }

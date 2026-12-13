@@ -74,7 +74,7 @@ export function EssaysTab() {
       </div>
       {refErr && <ErrorBox message={`Could not load schools or applications: ${refErr}`} />}
       {loading ? <Loading /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? (
-        <EmptyState art="no-essays" title="No essays yet. No pressure." hint="Add a school and its essay prompts load here by themselves. Or start one now: messy first drafts are welcome, and every save is kept." action={<Button onClick={() => setCreating(true)}><T>{"New essay"}</T></Button>} />
+        <EmptyState art="no-essays" title="No essays yet. No pressure." hint="Add a school and its essay prompts will appear here automatically. Or start one now. Rough first drafts are welcome, and each version is saved." action={<Button onClick={() => setCreating(true)}><T>{"New essay"}</T></Button>} />
       ) : !rows.length ? <EmptyState title="No essays match these filters" /> : (
         <div className="overflow-x-auto rounded-lg border bg-surface">
           <table className="w-full text-sm">
@@ -107,7 +107,7 @@ export function EssaysTab() {
                   <td className="p-2"><span className={st === 'over' ? 'text-danger' : st === 'near' ? 'text-warning' : ''}>{w}{e.word_limit ? ` / ${e.word_limit}` : ''}</span></td>
                   <td className="p-2">{fmtDate(e.deadline)}</td>
                   <td className="p-2"><div className="flex justify-end gap-1">
-                    <Button size="sm" variant="ghost" disabled={busyId === e.id} aria-label={`Delete ${e.title}`} onClick={async () => { if (await askConfirm({ message: `Delete "${e.title}"? It is hidden but its versions are kept.`, danger: true })) void remove(e); }}><Trash2 size={12} /></Button>
+                    <Button size="sm" variant="ghost" disabled={busyId === e.id} aria-label={`Delete ${e.title}`} onClick={async () => { if (await askConfirm({ message: `Remove "${e.title}"? It will be hidden, but its versions will be kept.`, danger: true })) void remove(e); }}><Trash2 size={12} /></Button>
                   </div></td>
                 </tr>
                 )}

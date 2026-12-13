@@ -124,7 +124,7 @@ test('clearlyOptional only when nothing says required', () => {
 });
 test('groupChecklist follows the display order and drops empty groups', () => {
   const g = groupChecklist(requirementChecklist(stanford));
-  assert.deepEqual(g.map((x) => x.label), ['Tests and English', 'Essays', 'Interview and video', 'Recommendations', 'Other', 'Deadlines and fee']);
+  assert.deepEqual(g.map((x) => x.label), ['Tests and English proficiency', 'Essays', 'Interview and video', 'Recommendations', 'Other', 'Deadlines and fees']);
   const noInterview = parseProgram(row({ ...kelloggData, video_assessment: null }))!;
   assert.ok(!groupChecklist(requirementChecklist(noInterview)).some((x) => x.group === 'interview'));
 });

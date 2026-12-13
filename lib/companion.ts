@@ -55,7 +55,7 @@ export function planFor(intent: Intent, d: Data, now: Date): Plan {
       .map((e) => ({ e, due: e.deadline ?? appDue(e.application_id) }))
       .sort((a, b) => (a.due ?? '9999').localeCompare(b.due ?? '9999') || order(a.e.application_id) - order(b.e.application_id) || (/optional/i.test(a.e.title) ? 1 : 0) - (/optional/i.test(b.e.title) ? 1 : 0) || a.e.title.localeCompare(b.e.title, undefined, { numeric: true }));
     const top = open[0];
-    if (!top) return { headline: 'Every essay is approved or submitted.', task: null, start: 'Lovely work. Read your submitted essays once more to remember your stories for interviews.', more: [{ title: 'Open Essays', href: '/essays' }] };
+    if (!top) return { headline: 'Every essay is approved or submitted.', task: null, start: 'Nice work. Read your submitted essays once more so you can remember your stories for interviews.', more: [{ title: 'Open Essays', href: '/essays' }] };
     const school = schoolOf(top.e.application_id);
     return {
       headline: school ? `Let's work on your ${school} application.` : "Let's work on an essay.",
@@ -80,7 +80,7 @@ export function planFor(intent: Intent, d: Data, now: Date): Plan {
   if (intent === 'goals') {
     const goalEssays = d.essays.filter((e) => !DONE_ESSAY.includes(e.status) && /goal|aspiration|post-mba|career/i.test(e.title));
     return {
-      headline: 'Let’s make your goals clear. Every essay leans on them.',
+      headline: 'Let\'s clarify your goals. They\'ll shape every essay.',
       task: { title: 'Career objectives in Your story', school: null, dueAt: null, status: null, href: '/profile?tab=goals', cta: 'Write my goals' },
       start: 'Write one sentence for the role you want right after your degree, and one for where you hope to be in ten years. Rough is perfect; you will reuse it in every goals essay.',
       more: goalEssays.slice(0, 3).map((e) => ({ title: e.title, href: `/essays/${e.id}`, meta: schoolOf(e.application_id) ?? undefined })),
@@ -148,7 +148,7 @@ export function planFor(intent: Intent, d: Data, now: Date): Plan {
   const item = first.next[0];
   return {
     headline: `Let's do one small thing for ${first.school}.`,
-    task: { title: item.name, school: first.school, dueAt: item.dueAt ?? first.dueAt, status: item.inProgress ? 'In progress' : 'Not started', href: `/applications?a=${first.appId}`, cta: 'Start this' },
+    task: { title: item.name, school: first.school, dueAt: item.dueAt ?? first.dueAt, status: item.inProgress ? 'In progress' : 'Not started', href: `/applications?a=${first.appId}`, cta: 'Start' },
     start: /essay/i.test(item.category) || /^essay/i.test(item.name) ? essayStarter(item.name) : 'This is the next open item on your nearest deadline. Small and near beats big and far: give it twenty minutes, then stop if you want to.',
     more: first.next.slice(1, 3).map((i) => ({ title: i.name, href: `/applications?a=${first.appId}`, meta: first.school })),
   };

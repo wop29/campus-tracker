@@ -194,12 +194,12 @@ export function CatalogueView({ saved = false }: { saved?: boolean }) {
           <div className="pop-in flex flex-wrap items-center gap-2 rounded-2xl bg-bg/70 p-3">
             <Toggle on={!!more.lpdpOnly} onClick={() => setMore((m) => ({ ...m, lpdpOnly: !m.lpdpOnly }))}><T>{"LPDP partner schools"}</T></Toggle>
             <Toggle on={!!more.openOnly} onClick={() => setMore((m) => ({ ...m, openOnly: !m.openOnly }))}><T>{"Deadline still open"}</T></Toggle>
-            {track === 'grad' && <Toggle on={!!more.withData} onClick={() => setMore((m) => ({ ...m, withData: !m.withData }))}><T>{"Has class and salary numbers"}</T></Toggle>}
-            <p className="basis-full text-xs text-secondary"><T>{"GMAT is the class median on the classic scale (GMAT Focus uses a different scale). Salary is the median base salary in the school's latest employment report."}</T></p>
+            {track === 'grad' && <Toggle on={!!more.withData} onClick={() => setMore((m) => ({ ...m, withData: !m.withData }))}><T>{"Includes class and salary data"}</T></Toggle>}
+            <p className="basis-full text-xs text-secondary"><T>{"GMAT is the median score for the class on the classic scale (GMAT Focus uses a different scale). Salary is the median base salary reported in the school’s latest employment report."}</T></p>
           </div>
         )}
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-secondary">
-          <p><T>{"Showing"}</T>{" "}<span className="font-bold text-ink">{track === 'undergrad' ? 'undergraduate' : 'graduate'}</span> <T>{"universities, from your plan."}</T>{" "}<Link href="/settings#plan" className="font-bold text-accent underline"><T>{"Change your plan"}</T></Link></p>
+          <p><T>{"Showing"}</T>{" "}<span className="font-bold text-ink">{track === 'undergrad' ? 'undergraduate' : 'graduate'}</span> <T>{"universities from your plan."}</T>{" "}<Link href="/settings#plan" className="font-bold text-accent underline"><T>{"Change your plan"}</T></Link></p>
           {filtersOn && <button type="button" onClick={clearAll} className="min-h-9 font-extrabold text-accent underline"><T>{"Clear all filters"}</T></button>}
         </div>
       </Card>

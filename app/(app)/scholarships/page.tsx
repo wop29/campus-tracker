@@ -43,7 +43,7 @@ function WhoList({ e, max }: { e: AidEntry; max?: number }) {
   return (
     <ul className="space-y-1">
       {list.map((w) => <li key={w.label + w.text} className="flex gap-1.5 text-sm"><span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-current opacity-60" /><span><b className={cn('font-extrabold', WHO_TONE[w.label])}><T>{w.label}</T>:</b> {w.text}</span></li>)}
-      {max && all.length > max && <li className="text-xs font-bold text-secondary">+{all.length - max} <T>{"more in details"}</T></li>}
+      {max && all.length > max && <li className="text-xs font-bold text-secondary">+{all.length - max} <T>{"More details"}</T></li>}
     </ul>
   );
 }
@@ -216,8 +216,8 @@ export default function ScholarshipsPage() {
                             <td colSpan={5} className="pop-in space-y-2 px-4 pb-4 pt-1">
                               <div className="grid gap-4 md:hidden"><div><p className="mb-1 text-xs font-extrabold uppercase text-secondary"><T>{"What it covers"}</T></p><Covers e={e} /></div></div>
                               <div><p className="mb-1 text-xs font-extrabold uppercase text-secondary"><T>{"Who can get it"}</T></p><WhoList e={e} /></div>
-                              <p><b><T>{"In the school's words, amount:"}</T></b> {e.amount ?? 'Not published. The school decides case by case.'}</p>
-                              {e.eligibility && <p><b><T>{"In the school's words, who can apply:"}</T></b> {e.eligibility}</p>}
+                              <p><b><T>{"Amount, as stated by the university:"}</T></b> {e.amount ?? 'Not published. The university decides on a case-by-case basis.'}</p>
+                              {e.eligibility && <p><b><T>{"Eligibility, as stated by the university:"}</T></b> {e.eligibility}</p>}
                               {e.programs.length > 0 && <p className="text-secondary"><b className="text-ink">For:</b> {e.programs.join(', ')}</p>}
                               {e.reasons.length > 0 && <ul className="flex flex-wrap gap-1.5" aria-label="Why">{e.reasons.map((r) => <li key={r} className="rounded-full bg-surface px-2 py-0.5 text-xs text-secondary">{r}</li>)}</ul>}
                               {e.sourceUrl && <a href={e.sourceUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-bold text-accent underline underline-offset-4"><T>{"Official page"}</T>{" "}<ExternalLink size={13} aria-hidden /></a>}

@@ -128,7 +128,7 @@ function UploadModal({ schools, apps, onClose, onDone }: { schools: SchoolLite[]
     <Modal open onClose={busy ? () => {} : onClose} title="Upload document">
       <form onSubmit={submit} className="space-y-3" noValidate>
         <FilePicker file={file} setFile={setFile} error={fileErr} setError={setFileErr} />
-        <Field label="Name" error={errors.name} hint="Defaults to the file name"><Input value={v.name} onChange={(e) => setV({ ...v, name: e.target.value })} placeholder={file ? stripExt(file.name) : ''} /></Field>
+        <Field label="Name" error={errors.name} hint="Uses the file name by default"><Input value={v.name} onChange={(e) => setV({ ...v, name: e.target.value })} placeholder={file ? stripExt(file.name) : ''} /></Field>
         <MetaFields v={v} setV={setV} errors={errors} schools={schools} apps={apps} />
         <div className="flex justify-end gap-2"><Button type="button" variant="secondary" onClick={onClose} disabled={busy}><T>{"Cancel"}</T></Button><Button type="submit" disabled={busy}>{busy ? 'Uploading...' : 'Upload'}</Button></div>
       </form>

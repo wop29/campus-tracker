@@ -29,7 +29,7 @@ function tabsFor(track: 'grad' | 'undergrad', program?: 'mba' | 'masters' | 'phd
 const TAB_ICON: Record<SectionKey, LucideIcon> = { goals: Target, work: Briefcase, education: GraduationCap, tests: BarChart3, personal: User, leadership: Users, achievements: Award, narrative: BookOpen };
 const WHY: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: RefreshCw, title: 'Write once, reuse everywhere.', text: 'Your answers sit next to every essay you open, ready to copy.' },
-  { icon: BarChart3, title: 'See where you stand.', text: 'Add your GMAT or GRE and Find universities compares it with each class.' },
+  { icon: BarChart3, title: 'See how your scores compare.', text: 'Add your GMAT or GRE score, and Find universities will compare it with each class profile.' },
   { icon: Layers, title: 'Be ready for the forms.', text: 'Key dates, titles and scores in one place, no digging through old files.' },
 ];
 const TAB_KEYS: Tab[] = ['personal', 'education', 'tests', 'work', 'leadership', 'achievements', 'goals', 'narrative'];
@@ -58,7 +58,7 @@ function ProfileInner() {
   const props = { data, ver, reload: reloadAll };
   return (
     <div>
-      <PageHero title="Your story" subtitle="The answers schools ask for again and again, in one place. Optional: fill in what you like." pose="book" scene="library-steps" />
+      <PageHero title="Your story" subtitle="Keep answers to common university questions in one place. Fill in only what you want." pose="book" scene="library-steps" />
       <section aria-labelledby="why-h" className="mb-5 grid gap-4 rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5 @4xl:grid-cols-[auto_repeat(3,minmax(0,1fr))] @4xl:items-center">
         <div className="flex items-center gap-3 @4xl:border-r-2 @4xl:border-fun-purple/15 @4xl:pr-5">
           {/* eslint-disable-next-line @next/next/no-img-element -- painted clipboard */}

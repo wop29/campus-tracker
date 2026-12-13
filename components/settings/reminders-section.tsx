@@ -131,12 +131,12 @@ export function RemindersSection() {
       const decision = decideReminder(facts, { importantOnly: prefs.importantOnly });
       const todays = composeReminder(decision, facts, opts);
       if (todays && decision.kind) {
-        setPreview({ today: true, label: KIND_LABEL[decision.kind], note: 'This is the email planned for you today.', subject: todays.subject, html: todays.html });
+        setPreview({ today: true, label: KIND_LABEL[decision.kind], note: 'This is the email scheduled for you today.', subject: todays.subject, html: todays.html });
       } else {
         // Nothing is planned today. Show what a gentle check-in would look like, so there is still something to see.
         const sample: Decision = { kind: 'nudge', logKind: 'nudge', final: false, silentDays: 2, reason: 'example', ...pickTinyStep(facts) };
         const email = composeReminder(sample, facts, opts)!;
-        setPreview({ today: false, label: KIND_LABEL.nudge, note: 'No email is planned for you today. Here is what a check-in would look like, built from your own list.', subject: email.subject, html: email.html });
+        setPreview({ today: false, label: KIND_LABEL.nudge, note: 'No email is scheduled for you today. Here is an example of a check-in email, based on your own list.', subject: email.subject, html: email.html });
       }
     } catch (e) { setError(`We could not build the preview. ${(e as Error).message}`); }
     finally { setPreviewing(false); }
@@ -190,7 +190,7 @@ export function RemindersSection() {
                 </button>
               ))}
             </div>
-            <p className="mt-1.5 text-xs text-secondary"><T>{"For now, on a day we do write, the email arrives at about"}</T>{" "}{cronTimeIn(prefs.timezone)} <T>{"your time. We will switch to your preferred time soon."}</T></p>
+            <p className="mt-1.5 text-xs text-secondary"><T>{"For now, on days when we send an email, it will arrive at around"}</T>{" "}{cronTimeIn(prefs.timezone)} <T>{"your local time. We will switch to your preferred time soon."}</T></p>
           </div>
 
           <Field label="Time zone" hint="Used for reminder times and for counting days to your deadlines." className="max-w-md">

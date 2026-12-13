@@ -3,12 +3,12 @@
 
 /** A small motivating thought, one per day. */
 export const DAILY_PEP = [
-  'Nobody finishes an application in one sitting. They finish it in twenty small ones.',
+  'Nobody finishes an application in one sitting. It gets done in twenty small sessions.',
   'A messy first draft beats a perfect blank page every single time.',
-  'You do not have to feel ready. You only have to do the next small thing.',
-  'The admissions office is not looking for a perfect person. It is looking for a real one.',
+  'You don’t have to feel ready. You just have to do the next small thing.',
+  'The admissions office isn’t looking for someone perfect. It wants to get to know the real you.',
   'Future you is already grateful for whatever you get done today.',
-  'Tired is allowed. Ten minutes still counts.',
+  'It’s okay to be tired. Ten minutes still counts.',
   'Every person who got in once stared at this exact kind of checklist, feeling exactly like this.',
   'Being nervous means you care. Caring is half the essay.',
   'One ticked box is not small. It is the whole method.',
@@ -45,7 +45,7 @@ export const TIPS = [
   'Ask recommenders about six weeks before the deadline, and send them the date plus a short brief about you.',
   'Order official transcripts early. Registrars are rarely fast near deadlines.',
   'Deadlines are in the school\'s time zone, not yours. Submitting a day early removes the maths.',
-  'Answer the question the essay asks. A lovely answer to a different question does not count.',
+  'Answer the essay prompt directly. A lovely answer to a different question does not count.',
   'Read each essay out loud once. Your ear catches what your eyes skip.',
   'Keep one master CV and trim it per school. Do not rewrite it from scratch each time.',
   'Check the test policy on the school\'s own page every year. Required, optional and waived change often.',

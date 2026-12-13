@@ -46,7 +46,7 @@ export default function SettingsPage() {
   const s = parseSettings(data.settings);
   return (
     <div className="max-w-3xl">
-      <PageHeader title="Settings" subtitle="Your choices are saved to your account, so they follow you to any device." />
+      <PageHeader title="Settings" subtitle="Your choices are saved to your account, so you can access them on any device." />
       <div id="plan"><PlanSection /></div>
       <ProfileSection onSaved={reload} />
       <ThemeSection />
@@ -59,16 +59,16 @@ export default function SettingsPage() {
       <IntegrationSection />
       <BackupSection />
       <ImportSection />
-      <Section title="How Next Best Actions are scored" hint="A rules engine, not AI. The same data always gives the same result.">
+      <Section title="How Next Best Actions are scored" hint="A rules-based system, not AI. The same data always produces the same result.">
         <ul className="list-disc space-y-1 pl-5 text-sm text-secondary">
           <li><T>{"Deadline proximity, up to 40 points: overdue 40, within 3 days 38, 7 days 32, 14 days 24, 21 days 16, 30 days 10, 60 days 5."}</T></li>
           <li><T>{"Mandatory item, 15 points. Low readiness, up to 10 points. Known weakness (missing test score, no recommender, no measurable impact, over word limit), 8 points."}</T></li>
           <li><T>{"Rule impact, up to 15 points. Quick wins, up to 10 points (less effort scores higher). Effort minutes are planning estimates."}</T></li>
           <li>{HIGH_AT} <T>{"or more is high priority,"}</T>{" "}{MEDIUM_AT} <T>{"or more is medium, below that is low."}</T></li>
-          <li><T>{"Deadline risk: red if overdue, or too little time for the open mandatory items (assumed half a day each), or 3 days or less with any open; yellow within 14 days with open items."}</T></li>
+          <li><T>{"Deadline risk is red if the deadline has passed; there is too little time to complete the open mandatory items (allow half a day per item); or 3 days or fewer remain and any items are still open. It is yellow if 14 days or fewer remain and any items are still open."}</T></li>
         </ul>
       </Section>
-      <Section title="Owner docs" hint="Setup guides in the project repository.">
+      <Section title="App owner documentation" hint="Setup guides in the project repository.">
         <ul className="list-disc space-y-1 pl-5 text-sm text-secondary">
           <li><T>{"Email reminders: docs/REMINDERS.md"}</T></li>
           <li><T>{"Moving data between projects: docs/MIGRATING.md"}</T></li>
@@ -86,7 +86,7 @@ function AdvancedSection({ children }: { children: React.ReactNode }) {
       <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 text-sm font-semibold text-secondary [&::-webkit-details-marker]:hidden">
         <ChevronRight size={16} aria-hidden className="transition group-open:rotate-90" /> <T>{"Advanced (for the app owner)"}</T>
       </summary>
-      <p className="mb-3 mt-1 text-xs text-secondary"><T>{"Planning numbers, scoring, service status, and backup and restore. You do not need anything here to use the app."}</T></p>
+      <p className="mb-3 mt-1 text-xs text-secondary"><T>{"Planning figures, scoring, service status, backups and restores. You do not need this section to use the app."}</T></p>
       {children}
     </details>
   );
@@ -117,7 +117,7 @@ function ProfileSection({ onSaved }: { onSaved: () => void }) {
     <Section title="Profile" hint="The name we use to greet you in the app and in emails.">
       <div className="grid gap-3 sm:grid-cols-2">
         <Field label="Your name" error={err}><Input value={name} onChange={(e) => setName(e.target.value)} disabled={!ready} maxLength={80} /></Field>
-        <Field label="Email" hint="Managed by your sign-in account"><Input value={email} readOnly aria-readonly="true" className="bg-bg" /></Field>
+        <Field label="Email" hint="Managed through your sign-in account"><Input value={email} readOnly aria-readonly="true" className="bg-bg" /></Field>
       </div>
       <Button className="mt-3" onClick={save} disabled={saving || !ready}>{saving ? 'Saving...' : 'Save profile'}</Button>
     </Section>
@@ -143,7 +143,7 @@ function PlanningSection({ hours, days, currency, onSaved }: { hours: number | n
     <Section title="Planning and reminders">
       <div className="grid gap-3 sm:grid-cols-3">
         <Field label="Working hours per day" error={errs.h} hint="Used by the daily action plan"><Input type="number" step="0.5" min="0.5" max="16" value={h} onChange={(x) => setH(x.target.value)} /></Field>
-        <Field label="Reminder days before a deadline" error={errs.d} hint={`Comma separated. Default ${DEFAULT_REMINDER_DAYS.join(', ')}`}><Input value={d} onChange={(x) => setD(x.target.value)} /></Field>
+        <Field label="Days before a deadline to send a reminder" error={errs.d} hint={`Comma-separated. Default: ${DEFAULT_REMINDER_DAYS.join(', ')}`}><Input value={d} onChange={(x) => setD(x.target.value)} /></Field>
         <Field label="Base currency" error={errs.c} hint="Budget and spending totals are converted to this"><Input value={c} onChange={(x) => setC(x.target.value.toUpperCase())} maxLength={3} /></Field>
       </div>
       <Button className="mt-3" onClick={save} disabled={saving}>{saving ? 'Saving...' : 'Save'}</Button>
@@ -158,12 +158,12 @@ function WeightsSection({ weights, onSaved }: { weights: Weights; onSaved: () =>
   const sum = useMemo(() => WEIGHT_KEYS.reduce((a, k) => a + (Number(w[k]) || 0), 0), [w]);
   const save = async () => {
     const parsed = weightsSchema.safeParse(Object.fromEntries(WEIGHT_KEYS.map((k) => [k, w[k].trim() === '' ? NaN : Number(w[k])])));
-    if (!parsed.success) { setErr(sum !== 100 ? `Weights add up to ${sum}, they must add up to 100` : 'Each weight must be a whole number from 0 to 100'); return; }
+    if (!parsed.success) { setErr(sum !== 100 ? `Current weight total: ${sum}. Weights must add up to 100.` : 'Each weight must be a whole number from 0 to 100'); return; }
     setErr(null);
     if (await run(() => saveSettingsPatch(supabaseBrowser(), { readiness_weights: parsed.data }), 'Readiness weights saved')) onSaved();
   };
   return (
-    <Section title="Readiness weights" hint="How much each requirement category counts toward an application's readiness percentage. Categories an application does not have are left out automatically.">
+    <Section title="Readiness weights" hint="How much each requirement category contributes to an application's readiness percentage. Categories that don't apply to an application are automatically excluded.">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {WEIGHT_KEYS.map((k) => <Field key={k} label={titleCase(k)}><Input type="number" min="0" max="100" step="1" value={w[k]} onChange={(e) => setW({ ...w, [k]: e.target.value })} /></Field>)}
       </div>
@@ -193,7 +193,7 @@ function IntegrationSection() {
       {st && 'error' in st && <ErrorBox message={st.error} />}
       <ul className="divide-y">
         {row('Database and sign-in (Supabase)', ok ? ok.supabase : st ? false : null, 'Connected', 'Not reachable')}
-        {row('AI features (Anthropic)', ok ? ok.anthropic && aiEnabled() : st ? false : null, 'On', ok?.anthropic ? 'Key found, but AI buttons are hidden. Set NEXT_PUBLIC_AI_ENABLED=1 to show them.' : 'Off. AI buttons are hidden from students. Needs ANTHROPIC_API_KEY and NEXT_PUBLIC_AI_ENABLED=1.')}
+        {row('AI features (Anthropic)', ok ? ok.anthropic && aiEnabled() : st ? false : null, 'On', ok?.anthropic ? 'Key found, but AI buttons are hidden. Set NEXT_PUBLIC_AI_ENABLED=1 to show them.' : 'Off. AI buttons are hidden from students. Both ANTHROPIC_API_KEY and NEXT_PUBLIC_AI_ENABLED=1 are required.')}
         {row('Email reminders', emailReady, 'Connected. Reminder emails go out as described in Email reminders above.', `${emailReady === null ? 'Checking...' : 'Not connected. Students see: "Email reminders will start once the app owner connects an email service." See docs/REMINDERS.md.'}`)}
         {row('Google Calendar', false, '', 'Not connected. No events are created or synced.')}
       </ul>

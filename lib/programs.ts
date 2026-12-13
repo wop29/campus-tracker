@@ -350,7 +350,7 @@ export function englishSummary(p: Pick<Program, 'english'>): string[] {
 export type ChecklistGroup = 'tests' | 'essays' | 'interview' | 'recommendations' | 'other' | 'deadlines';
 export const GROUP_ORDER: ChecklistGroup[] = ['tests', 'essays', 'interview', 'recommendations', 'other', 'deadlines'];
 export const GROUP_LABEL: Record<ChecklistGroup, string> = {
-  tests: 'Tests and English', essays: 'Essays', interview: 'Interview and video', recommendations: 'Recommendations', other: 'Other', deadlines: 'Deadlines and fee',
+  tests: 'Tests and English proficiency', essays: 'Essays', interview: 'Interview and video', recommendations: 'Recommendations', other: 'Other', deadlines: 'Deadlines and fees',
 };
 export type ChecklistItem = {
   key: string; name: string; category: ReqCategory; group: ChecklistGroup; detail: string; source_url: string | null; mandatory: boolean;

@@ -49,7 +49,7 @@ export function ThemeSection() {
 
   return (
     <Card className="space-y-4">
-      <div><h2 className="text-lg font-extrabold"><T>{"Appearance"}</T></h2><p className="text-sm text-secondary"><T>{"Pick a theme. It changes right away and is saved to your profile, so it follows you to any device."}</T></p></div>
+      <div><h2 className="text-lg font-extrabold"><T>{"Appearance"}</T></h2><p className="text-sm text-secondary"><T>{"Pick a theme. It changes right away and is saved to your profile, so it appears on any device you use."}</T></p></div>
       {error && <ErrorBox message={error} />}
       <div role="radiogroup" aria-label="Theme" className="grid gap-3 sm:grid-cols-2">
         {THEMES.map((t) => {

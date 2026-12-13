@@ -251,7 +251,7 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
                     </div>
                     {(i.essay ? isParaphrased(i.essay.prompt) || essayNotesParaphrased : i.key === 'transcripts' ? paraphrasedNotes : isParaphrased(i.detail)) && <div className="mt-1"><ParaphraseTag /></div>}
                     {i.key === 'deadline' && rounds.length > 0 && <RoundsList rounds={rounds} />}
-                    {i.key === 'deadline' && rounds.length === 0 && p.deadlines && <p className="mt-1 text-xs font-bold text-secondary"><T>{"The school has not published round dates where we could find them. Check its admissions calendar for exact dates."}</T></p>}
+                    {i.key === 'deadline' && rounds.length === 0 && p.deadlines && <p className="mt-1 text-xs font-bold text-secondary"><T>{"We couldn't find published dates for this school's application rounds. Check its admissions calendar for exact dates."}</T></p>}
                     <p className="mt-1 whitespace-pre-wrap break-words text-sm text-secondary">{i.detail}</p>
                   </li>
                 ))}

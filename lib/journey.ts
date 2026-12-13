@@ -114,7 +114,7 @@ export function buildUnits(p: JourneyProfile = DEFAULT_JOURNEY_PROFILE, data: Jo
       { id: 'add-schools', title: 'Add 3 schools to your list', hint: c.schoolsHint, href: '/schools', measure: (d) => atLeast(d.schools.inPortfolio, 3) },
       { id: 'mark-tier', title: 'Mark a dream or target school', hint: 'Just pick one. It helps you plan.', href: '/schools?view=saved', measure: (d) => atLeast(d.schools.withTier, 1) },
     ] },
-    { id: 'plan', title: 'Plan', blurb: 'Turn one school into a plan.', color: 'orange', lessons: [
+    { id: 'plan', title: 'Plan', blurb: 'Turn one school into an application plan.', color: 'orange', lessons: [
       { id: 'create-app', title: 'Create one application', hint: 'Pick a school and a round or intake.', href: '/applications', measure: (d) => atLeast(d.applications.total, 1) },
       { id: 'set-deadline', title: deadlineTitle(data), hint: 'Copy the date from the school website.', href: '/applications', measure: (d) => atLeast(d.applications.withDeadline, 1) },
     ] },

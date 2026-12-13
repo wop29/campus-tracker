@@ -26,7 +26,7 @@ function AiEvalPanelInner({ essayId, dirty, hasText, latest, onStored }: { essay
     if (busy) return;
     setNotice(null);
     if (dirty) { setNotice('Save your draft first. The AI reads the saved version, not the text in the editor.'); return; }
-    if (!hasText) { setNotice('Write something and save it before asking for a review.'); return; }
+    if (!hasText) { setNotice('Write and save a draft before asking for a review.'); return; }
     setBusy(mode);
     try {
       const res = await fetch('/api/ai/essay-review', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ essayId, mode }) });
@@ -41,7 +41,7 @@ function AiEvalPanelInner({ essayId, dirty, hasText, latest, onStored }: { essay
       // Attach to the newest version row (the one that was just reviewed).
       const sb = supabaseBrowser();
       const { data: lv, error: e1 } = await sb.from('essay_versions').select('id').eq('essay_id', essayId).order('version_number', { ascending: false }).limit(1).maybeSingle();
-      if (e1 || !lv) throw new Error(e1?.message ?? 'Could not find the version to attach the review to');
+      if (e1 || !lv) throw new Error(e1?.message ?? 'Could not find the version to attach this review to.');
       const { error: e2 } = await sb.from('essay_versions').update({ ai_review: stored }).eq('id', lv.id);
       if (e2) throw new Error(`Review shown but not saved: ${e2.message}`);
       toast('Review saved on the latest version'); onStored();
@@ -52,7 +52,7 @@ function AiEvalPanelInner({ essayId, dirty, hasText, latest, onStored }: { essay
   return (
     <Card className="space-y-3">
       <div className="flex items-center justify-between"><h2 className="flex items-center gap-1.5 text-sm font-semibold"><Sparkles size={14} /> <T>{"AI evaluation"}</T></h2><AiLabel /></div>
-      <p className="text-xs text-secondary"><T>{"AI feedback is a second opinion about the text you wrote. It does not write your essay or know your history beyond what you saved."}</T></p>
+      <p className="text-xs text-secondary"><T>{"AI feedback offers a second opinion on your writing. It does not write your essay or know anything about your background beyond what you have saved."}</T></p>
       <div className="flex flex-wrap gap-1.5">{AI_MODES.map((m) => <Button key={m.mode} size="sm" variant="secondary" title={m.hint} disabled={!!busy} onClick={() => void run(m.mode)}>{busy === m.mode ? 'Working...' : m.label}</Button>)}</div>
       {notice && <p className="rounded-md bg-warning/10 p-2 text-xs" role="status">{notice}</p>}
       {shown && (

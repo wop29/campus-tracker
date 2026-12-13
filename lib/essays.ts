@@ -95,7 +95,7 @@ export const AI_MODES = [
   { mode: 'critique', label: 'Critique', hint: 'Overall strengths, weaknesses and scores' },
   { mode: 'structural', label: 'Structural review', hint: 'Flow, order and paragraph roles' },
   { mode: 'sentence', label: 'Sentence-level feedback', hint: 'Clarity and wording' },
-  { mode: 'full_revision', label: 'Full revision notes', hint: 'Suggestions for a complete rewrite pass' },
+  { mode: 'full_revision', label: 'Full revision notes', hint: 'Suggestions for a full rewrite' },
   { mode: 'reduce_words', label: 'Reduce word count', hint: 'Where to cut to meet the limit' },
   { mode: 'school_positioning', label: 'School positioning', hint: 'Fit with the target school' },
 ] as const;
@@ -161,12 +161,12 @@ export function essaySubtitle(schoolName: string | null | undefined, app: { scho
 /** What the essay form says about the deadline. Essay deadlines come from the linked application, never typed by hand.
  *  undefined = no application linked; null = application has no deadline yet. */
 export function essayDeadlineNote(appDue: string | null | undefined, now: Date = new Date()): string {
-  if (appDue === undefined) return 'Link an application and the deadline will come from its real round date.';
+  if (appDue === undefined) return 'Link an application to use its actual application-round deadline.';
   if (appDue === null) return "This application has no deadline yet. Pick its round on the Applications page and the date shows up here.";
   const d = new Date(appDue);
   const days = Math.ceil((d.getTime() - now.getTime()) / 86_400_000);
   const date = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-  return days < 0 ? `Due with your application on ${date} (passed).` : `Due with your application on ${date} (${days} day${days === 1 ? '' : 's'} left).`;
+  return days < 0 ? `Due on the same date as your application: ${date} (past due).` : `Due on the same date as your application: ${date} (${days} day${days === 1 ? '' : 's'} left).`;
 }
 
 /** Name for a copy: "Copy of X" once, never "Copy of Copy of X" or "X (copy) (copy)". */

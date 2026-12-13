@@ -150,7 +150,7 @@ export function PlanSection() {
         {DESTINATIONS.map((d) => <Chip key={d} on={ob.destinations.includes(d)} onClick={() => set({ destinations: toggle<Destination>(ob.destinations, d) })}><T>{DESTINATION_LABEL[d]}</T>{COMING_SOON_DESTINATIONS.includes(d) ? ' (coming soon)' : ''}</Chip>)}
       </Row>
 
-      <Row label="What do you want to study?" hint="Optional. Used to filter Find universities.">
+      <Row label="What do you want to study?" hint="Optional. Helps filter results in Find universities.">
         {FIELDS.map((f) => {
           const fields = ob.fields ?? [];
           return <Chip key={f} on={fields.includes(f)} onClick={() => { const next = toggle<Field>(fields, f); set({ fields: next.length ? next : undefined }); }}><T>{FIELD_LABEL[f]}</T></Chip>;
@@ -161,7 +161,7 @@ export function PlanSection() {
         {[...intakeChoices, NOT_SURE].map((i) => <Chip key={i} on={(ob.intake ?? NOT_SURE) === i} onClick={() => set({ intake: i === NOT_SURE ? undefined : i })}>{i === NOT_SURE ? i : intakeLabel(i)}</Chip>)}
       </Row>
 
-      <Row label="Where are you right now?" hint="The app also works this out from your schools and applications, so you rarely need to change it.">
+      <Row label="Where are you right now?" hint="The app also calculates this based on your schools and applications, so you rarely need to change it.">
         {STAGES.map((s) => <Chip key={s} on={ob.stage === s} onClick={() => set({ stage: s })}><T>{STAGE_LABEL[s]}</T></Chip>)}
       </Row>
 

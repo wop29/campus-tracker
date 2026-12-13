@@ -27,6 +27,6 @@ test('resume card finds the last real edit and an in-progress next step on the s
   assert.equal(withAction.last?.title, 'Resume'); assert.equal(withAction.awayDays, 2);
 });
 test('welcome back is gentle, and notes are validated', () => {
-  assert.match(welcomeBack(8), /normal in application season/); assert.match(welcomeBack(0), /recently/);
+  assert.match(welcomeBack(8), /during application season is normal/); assert.match(welcomeBack(0), /recently/);
   assert.equal(parseResumeNote({ text: '  ', at: 'x' }), null); assert.deepEqual(parseResumeNote({ text: 'Fix intro', at: '2026-12-01' }), { text: 'Fix intro', at: '2026-12-01' });
 });

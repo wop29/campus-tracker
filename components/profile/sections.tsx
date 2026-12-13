@@ -45,7 +45,7 @@ function eduFields(track: ProfileData['track']): FDef[] {
     ug ? { name: 'major', label: 'Stream or focus', type: 'select', options: opts(SCHOOL_STREAMS) } : { name: 'major', label: 'Major / field', type: 'text', placeholder: 'e.g. Civil Engineering' },
     { name: 'country', label: 'Country', type: 'select', options: opts(EDU_COUNTRIES) },
     { name: 'enrollment_status', label: 'Status', type: 'select', required: true, options: STATUS_OPTS },
-    { name: 'graduation_date', label: 'Graduation (or expected)', type: 'month', years: [YEAR - 40, YEAR + 8] },
+    { name: 'graduation_date', label: 'Graduation date (or expected)', type: 'month', years: [YEAR - 40, YEAR + 8] },
     { name: 'gpa', label: ug ? 'Grade average' : 'GPA', type: 'number', step: '0.01', hint: ug ? 'Indonesian high school? Use your rapor average so far, for example 88.5.' : undefined },
     { name: 'gpa_scale', label: ug ? 'Out of' : 'GPA scale', type: 'select', asNumber: true, options: GPA_SCALES.map((g) => ({ value: String(g.value), label: g.label })), hint: ug ? 'Rapor averages are out of 100. A university GPA (IPK) is out of 4.0.' : 'The maximum possible GPA. An Indonesian IPK is out of 4.0.' },
     { name: 'honors', label: ug ? 'Class rank or honors' : 'Honors', type: 'text' }, { name: 'additional_qualifications', label: 'Additional qualifications', type: 'textarea' },
@@ -73,7 +73,7 @@ const OVERALL: [string[], string, string][] = [
 function testFields(track: ProfileData['track'], program: ProfileData['program']): FDef[] {
   return [
     { name: 'test_type', label: 'Test', type: 'select', required: true, resets: ['exam_version'], options: testTypesFor(track, program).map((t) => ({ value: t, label: TEST_LABEL[t] })) },
-    { name: 'status', label: 'Status', type: 'select', required: true, options: [{ value: 'taken', label: 'Taken, I have a score' }, { value: 'planned', label: 'Planned, not taken yet' }] },
+    { name: 'status', label: 'Status', type: 'select', required: true, options: [{ value: 'taken', label: 'Taken, with a score' }, { value: 'planned', label: 'Planned, not taken yet' }] },
     { name: 'exam_version', label: 'Version', type: 'select', options: GMAT_VERSIONS.map((v) => ({ value: v, label: v })), showWhen: both(is('GMAT')) },
     { name: 'exam_version', label: 'Version or module', type: 'text', placeholder: 'e.g. Academic, iBT', showWhen: is('IELTS', 'TOEFL', 'PTE', 'OTHER') },
     ...OVERALL.map(([types, label]) => ({ name: 'overall', label, type: 'number' as const, step: types[0] === 'IELTS' ? '0.5' : 'any', showWhen: both(is(...types)) })),
@@ -82,7 +82,7 @@ function testFields(track: ProfileData['track'], program: ProfileData['program']
     { name: 'data_insights', label: 'Data Insights', type: 'number', showWhen: (v) => taken(v) && v.test_type === 'GMAT' && v.exam_version !== 'Classic (10th Edition)' },
     { name: 'analytical_writing', label: 'Analytical Writing', type: 'number', step: '0.5', showWhen: (v) => taken(v) && (v.test_type === 'GRE' || (v.test_type === 'GMAT' && v.exam_version === 'Classic (10th Edition)')) },
     { name: 'test_date', label: 'Test date', type: 'date', required: true, years: [YEAR - 12, YEAR], showWhen: taken },
-    { name: 'test_date', label: 'Target month (optional)', type: 'month', years: [YEAR, YEAR + 3], hint: 'Not booked yet? Leave it empty.', showWhen: (v) => !taken(v) },
+    { name: 'test_date', label: 'Target month (optional)', type: 'month', years: [YEAR, YEAR + 3], hint: 'Haven’t booked the test yet? Leave this blank.', showWhen: (v) => !taken(v) },
     { name: 'attempt_number', label: 'Attempt number', type: 'number', step: '1' },
     { name: 'notes', label: 'Notes', type: 'textarea' },
   ];
@@ -104,7 +104,7 @@ export function TestsTab({ data, ver, reload }: TabProps) {
         <ul className="grid gap-2 sm:grid-cols-2">{latest.map((l) => (
           <li key={l.type} className="rounded-md border bg-white p-2 text-sm"><div className="flex items-center gap-2"><b><T>{TEST_LABEL[l.type]}</T></b>{l.latestValid ? <Badge tone="success"><Tx>{"Valid"}</Tx></Badge> : <Badge tone="danger"><Tx>{"No valid score"}</Tx></Badge>}</div>
             {l.latestValid ? <p className="text-secondary">{scoreLine(l.latestValid)}{l.latestValid.test_date ? `, taken ${fmtDayMonthYear(l.latestValid.test_date)}` : ''}{testExpiry(l.latestValid) ? `, valid until ${fmtDayMonthYear(testExpiry(l.latestValid))}` : ''}</p>
-              : <p className="text-secondary">{l.expired.length ? 'All recorded scores have expired.' : 'Records have no scores or no test date.'}</p>}</li>))}</ul></Card>)}
+              : <p className="text-secondary">{l.expired.length ? 'All recorded scores have expired.' : 'No score or test date has been recorded.'}</p>}</li>))}</ul></Card>)}
     summary={(r) => { const st = testStatus(r, now); const exp = testExpiry(r); return (
       <div className="space-y-0.5"><div className="flex flex-wrap items-center gap-2"><span className="font-medium">{TEST_LABEL[r.test_type] ?? r.test_type}{r.exam_version ? ` (${r.exam_version})` : ''}</span><T>attempt {r.attempt_number ?? 1}</T>
         {st === 'planned' && <Badge tone="accent"><Tx>{"Planned"}</Tx></Badge>}{st === 'expired' && <Badge tone="danger"><Tx>{"Expired"}</Tx></Badge>}{st === 'valid' && <Badge tone="success"><Tx>{"Valid"}</Tx></Badge>}{st === 'undated' && <Badge tone="warning"><Tx>{"No date"}</Tx></Badge>}</div>
@@ -124,7 +124,7 @@ const WORK: FDef[] = [
   { name: 'measurable_impact', label: 'Measurable impact', type: 'textarea', hint: 'Numbers and outcomes you can back up' },
 ];
 export function WorkTab({ data, ver, reload }: TabProps) {
-  return <RecordCrud table="work_experiences" section="work" title="Work experience" noun="Role" rows={data.work} fields={WORK} schema={WorkSchema} ver={ver} reload={reload} emptyHint="Add each role with dates, scope and measurable impact."
+  return <RecordCrud table="work_experiences" section="work" title="Work experience" noun="Role" rows={data.work} fields={WORK} schema={WorkSchema} ver={ver} reload={reload} emptyHint="For each role, add the dates, scope and measurable impact."
     summary={(r) => (<div className="space-y-0.5"><span className="font-medium">{r.position}</span> <T>at {r.company}</T><div><T>{[r.industry, r.location, range(r.start_date, r.end_date)].filter(Boolean).join(' | ')}</T></div>
       <Line label="Team size" v={r.team_size} /><Line label="Budget" v={r.budget_ownership} /><Line label="Promotions" v={r.promotions} /><Line label="Impact" v={r.measurable_impact} /></div>)} />;
 }
@@ -155,7 +155,7 @@ export function AchievementsTab({ data, ver, reload }: TabProps) {
 function goalsFields(track: ProfileData['track'], program: ProfileData['program']): FDef[] {
   if (track === 'undergrad') {
     const hints: Partial<Record<keyof GoalsRow, string>> = {
-      why_mba: 'For example computer science or business, and what pulls you toward it. Not sure yet? Write what you enjoy.',
+      why_mba: 'For example, computer science or business, and what interests you about it. Not sure yet? Write about what you enjoy.',
       short_term_goal: 'Topics, problems or projects you keep coming back to, in or out of school.',
       long_term_goal: 'A few possibilities are fine. You do not need a fixed plan.',
     };
@@ -166,7 +166,7 @@ function goalsFields(track: ProfileData['track'], program: ProfileData['program'
     { name: 'why_mba', label: nonMba ? 'Why this degree' : 'Why an MBA', type: 'textarea' }, { name: 'why_now', label: 'Why now', type: 'textarea' },
     { name: 'short_term_goal', label: 'Short-term goal', type: 'textarea' }, { name: 'long_term_goal', label: 'Long-term goal', type: 'textarea' },
     { name: 'target_industry', label: nonMba ? 'Target field or industry' : 'Target industry', type: 'text', hint: 'Separate several with commas' }, { name: 'target_function', label: nonMba ? 'Target role or research area' : 'Target function', type: 'text', hint: 'Separate several with commas' },
-    { name: 'target_geography', label: 'Target geography', type: 'text' }, { name: 'career_transition', label: nonMba ? 'How this degree connects your past and your goals' : 'Career transition', type: 'textarea', hint: nonMba ? undefined : 'How you move from your current field to the target' },
+    { name: 'target_geography', label: 'Target geography', type: 'text' }, { name: 'career_transition', label: nonMba ? 'How this degree connects your experience so far with your goals' : 'Career transition', type: 'textarea', hint: nonMba ? undefined : 'How you plan to move from your current field into your target field' },
     { name: 'target_companies', label: nonMba ? 'Target employers, labs or supervisors' : 'Target companies', type: 'list', hint: 'One per line or separated by commas' },
   ];
 }
@@ -181,6 +181,6 @@ export function GoalsTab({ data, ver, reload }: TabProps) {
 const NARR: FDef[] = NARRATIVE_KEYS.map((k) => ({ name: k, label: titleCase(k), type: 'textarea' as const }));
 export function NarrativeTab({ data, ver, reload }: TabProps) {
   return <SingleForm section="narrative" title="Personal narrative" fields={NARR} schema={NarrativeSchema} ver={ver} initial={rowToVals(NARR, (data.profile?.personal_narrative ?? null) as Record<string, unknown> | null)}
-    intro={<p className="text-sm text-secondary"><Tx>{"Raw material for your essays, written in your own words. Nothing here is shared or generated."}</Tx></p>}
+    intro={<p className="text-sm text-secondary"><Tx>{"A starting point for your essays, written in your own words. Nothing here is shared or generated."}</Tx></p>}
     save={async (payload) => { const sb = supabaseBrowser(); await must(sb.from('applicant_profiles').upsert({ user_id: await currentUserId(sb), personal_narrative: Object.fromEntries(Object.entries(payload).filter(([, v]) => v)) }, { onConflict: 'user_id' }).select('id')); await reload(); }} />;
 }

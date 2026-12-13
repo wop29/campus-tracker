@@ -41,7 +41,7 @@ export function buildNotifications(input: NotificationInput): NewNotification[] 
     if (!app || !isActiveApp(app)) continue;
     const left = daysUntil(d.due_at, now), who = sname(app.school_id);
     if (left < 0) {
-      out.push({ category: 'deadline', title: `${who}: ${d.name} has passed`, body: 'This deadline is overdue and the application is not submitted. Check whether it is still open or update the date.', link: '/', dedupe_key: `deadline-overdue:${d.id}:${d.due_at}` });
+      out.push({ category: 'deadline', title: `${who}: ${d.name} has passed`, body: 'This deadline is overdue, and the application has not been submitted. Check whether it is still open or update the date.', link: '/', dedupe_key: `deadline-overdue:${d.id}:${d.due_at}` });
       continue;
     }
     const tier = reminderTier(left, tiers);

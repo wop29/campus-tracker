@@ -85,7 +85,7 @@ export function eligibilityOf(e: AidEntry): Who[] {
   for (const [re, label] of fields) if (re.test(both) && !out.some((o) => o.text === label)) out.push({ label: 'Field or background', text: label });
   if (/mfe-specific|msqf|master in finance|mfin/.test(both)) out.push({ label: 'Field or background', text: 'Only for the finance master’s program' });
   // How it is chosen
-  if (/automatic|no separate application|no application required|considered automatically|auto-considered/.test(t)) out.push({ label: 'How it is chosen', text: e.kind === 'fee_waiver' ? 'Automatic for some groups, others ask on a form' : 'Automatic: every admitted student is considered' });
+  if (/automatic|no separate application|no application required|considered automatically|auto-considered/.test(t)) out.push({ label: 'How it is chosen', text: e.kind === 'fee_waiver' ? 'Automatic for some groups; others must apply using a form' : 'Automatic: every admitted student is considered' });
   if (/need|financial means|financial constraints|hardship|afford/.test(t)) out.push({ label: 'How it is chosen', text: 'Based on financial need' });
   if (/merit|excellence|achievement|leadership|outstanding/.test(both) && e.kind !== 'fee_waiver') out.push({ label: 'How it is chosen', text: 'Based on merit and leadership' });
   if (/essay|separate form|optional form|indicate interest|apply to both|complete the|request/.test(t)) out.push({ label: 'How it is chosen', text: 'Needs its own form, essay or request' });

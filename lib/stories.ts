@@ -78,7 +78,7 @@ export function rankStories<T extends RankableStory>(prompt: string | null | und
       if (ctoks.length && ctoks.every((t) => ptoks.has(t))) { score += WEIGHTS.competency; reasons.push(`Competency "${c}" appears in the prompt (+${WEIGHTS.competency})`); }
     }
     const rp = Array.from(new Set(tokenize(story.related_prompts))).filter((t) => ptoks.has(t));
-    if (rp.length) { const n = Math.min(rp.length, WEIGHTS.relatedPromptMax); score += n * WEIGHTS.relatedPromptPerWord; reasons.push(`Related prompts you noted share words with this prompt: ${rp.slice(0, 6).join(', ')} (+${n * WEIGHTS.relatedPromptPerWord})`); }
+    if (rp.length) { const n = Math.min(rp.length, WEIGHTS.relatedPromptMax); score += n * WEIGHTS.relatedPromptPerWord; reasons.push(`Related prompts you saved share keywords with this one: ${rp.slice(0, 6).join(', ')} (+${n * WEIGHTS.relatedPromptPerWord})`); }
     const tt = Array.from(new Set(tokenize(story.title))).filter((t) => ptoks.has(t));
     if (tt.length) { const n = Math.min(tt.length, WEIGHTS.titleMax); score += n * WEIGHTS.titlePerWord; reasons.push(`Title shares words with the prompt: ${tt.join(', ')} (+${n})`); }
     if (opts.schoolId && story.related_school_ids?.includes(opts.schoolId)) { score += WEIGHTS.school; reasons.push(`Marked as relevant to this school (+${WEIGHTS.school})`); }

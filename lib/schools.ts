@@ -11,7 +11,7 @@ export interface FieldDef {
   min?: number; max?: number; hint: string;
 }
 export const FIELD_CATALOGUE: FieldDef[] = [
-  { key: 'ranking', label: 'Ranking', group: 'general', kind: 'num', min: 1, max: 1000, hint: 'Rank position. Put the ranking name and year in the source name, for example the publisher and list year.' },
+  { key: 'ranking', label: 'Ranking', group: 'general', kind: 'num', min: 1, max: 1000, hint: 'Rank position. Include the ranking organisation and year in the source name, for example the publisher and year of the list.' },
   { key: 'duration_months', label: 'Program duration', group: 'general', kind: 'num', unit: 'months', min: 1, max: 120, hint: 'Length of the full-time program in months.' },
   { key: 'application_rounds', label: 'Application rounds', group: 'admissions', kind: 'text', hint: 'Round names for the intake you target.' },
   { key: 'application_deadlines', label: 'Application deadlines', group: 'admissions', kind: 'text', hint: 'Deadline dates exactly as published, with the intake year.' },
@@ -187,14 +187,14 @@ export function buildComparison(inp: { schools: CompareSchool[]; data: DataRow[]
     const ds = inp.deadlines.filter((d) => d.school_id === s.id && new Date(d.due_at) >= now).sort((a, b) => a.due_at.localeCompare(b.due_at));
     if (!ds.length) return { text: 'No upcoming deadline recorded', missing: true, flags: [] };
     return { text: `${new Date(ds[0].due_at).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })} (${ds[0].name})`, missing: false, flags: [] }; }) });
-  rows.push({ key: 'competitiveness', label: 'You vs sourced averages', better: null, best: [], cells: inp.schools.map((s) => {
+  rows.push({ key: 'competitiveness', label: 'Your profile vs. sourced averages', better: null, best: [], cells: inp.schools.map((s) => {
     const parts: string[] = []; const flags = new Set<string>();
     const g = get(s.id, 'avg_gmat'); const p = get(s.id, 'avg_gpa'); const a = inp.applicant;
     if (g && isSourced(g) && g.value_num != null && a.gmat != null) { const d = a.gmat - g.value_num; parts.push(`GMAT ${d > 0 ? '+' : ''}${d} (yours ${a.gmat} vs ${g.value_num})`); flagWords(dataFlags(g, now)).forEach((f) => flags.add(f)); }
     if (p && isSourced(p) && p.value_num != null && a.gpa != null && a.gpaScale === 4) { const d = Math.round((a.gpa - p.value_num) * 100) / 100; parts.push(`GPA ${d > 0 ? '+' : ''}${d} (yours ${a.gpa} vs ${p.value_num})`); flagWords(dataFlags(p, now)).forEach((f) => flags.add(f)); }
     if (parts.length) return { text: parts.join('; '), missing: false, flags: [...flags] };
     const schoolHas = (g && isSourced(g)) || (p && isSourced(p));
-    return { text: schoolHas ? 'Add a GMAT score in Your story to see this' : 'Not researched', missing: true, flags: [] }; }) });
+    return { text: schoolHas ? 'Add a GMAT score to Your story to see this comparison' : 'Not researched', missing: true, flags: [] }; }) });
   for (const r of rows) r.best = bestFlags(r);
   return rows;
 }

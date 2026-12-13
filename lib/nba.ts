@@ -120,7 +120,7 @@ export function generateRecommendations(input: NbaInput): Recommendation[] {
     add('no_recommender', {
       key: `no-recommender:${app.id}`, title: `Assign recommenders for ${sn}`, appId: app.id, due: dueDate(dl.get(app.id)?.due_at), daysLeft: daysFor(app.id), mandatory: true, weakness: true,
       description: `No recommender is linked to your ${sn} application.`, reason: `Application is in stage "${humanStatus(app.stage)}" with zero recommenders assigned.`,
-      effort: EFFORT_MIN.add_recommender, benefit: 'Gets recommenders briefed early and unblocks the recommendation requirements.',
+      effort: EFFORT_MIN.add_recommender, benefit: 'Brief recommenders early so they have time to prepare and recommendation requirements can move forward.',
     });
   }
   // Rule: mandatory_open. Open mandatory requirements on applications with a deadline within 30 days.
@@ -160,7 +160,7 @@ export function generateRecommendations(input: NbaInput): Recommendation[] {
     }
     if ((e.status === 'final_review' || e.status === 'approved') && !reviewed.has(e.id)) {
       add('essay_unreviewed', { ...base, key: `essay-review:${e.id}`, title: `Get a review of "${e.title}"`,
-        description: `The essay is marked "${humanStatus(e.status)}" but has no saved AI review. A review needs AI to be configured; a human reader works too.`,
+        description: `The essay is marked "${humanStatus(e.status)}" but has no saved AI review. Set up AI to generate a review, or ask someone to read it.`,
         reason: 'Essay is complete or in final review and there is no saved essay assessment.', effort: EFFORT_MIN.essay_review, benefit: 'A second pair of eyes before submission catches gaps you may no longer see.' });
     }
   }
@@ -178,7 +178,7 @@ export function generateRecommendations(input: NbaInput): Recommendation[] {
   if (!hasTest('IELTS', 'TOEFL', 'PTE', 'DUOLINGO', 'DET')) {
     add('profile_missing_english', { key: 'profile-english', title: 'Add your IELTS or TOEFL score', weakness: true, daysLeft: nearest,
       description: undergrad ? 'Most universities abroad ask for an English test. A practice score or a planned test date is fine for now.' : 'Most programs ask international applicants for an English test. Check whether yours do, and add a score or a planned date.',
-      reason: 'Profile has no English test (IELTS, TOEFL, PTE or Duolingo).', effort: EFFORT_MIN.test, benefit: 'Knowing your English score early shows which schools you already meet.' });
+      reason: 'Profile has no English test (IELTS, TOEFL, PTE or Duolingo).', effort: EFFORT_MIN.test, benefit: 'Knowing your English score early helps you see which schools\' English requirements you already meet.' });
   }
   if (undergrad) {
     const satSchools = [...new Set(input.satSchools ?? [])];
@@ -245,7 +245,7 @@ export function generateRecommendations(input: NbaInput): Recommendation[] {
     add('overdue_task', { key: `task-overdue:${t.id}`, title: `Overdue: ${t.title}`, appId: t.application_id && activeById.has(t.application_id) ? t.application_id : null, due: t.due_date, daysLeft: Math.min(days, -0.01),
       schoolId: t.application_id ? input.applications.find((a) => a.id === t.application_id)?.school_id ?? null : null,
       description: `This task was due on ${t.due_date} and is still ${humanStatus(t.status)}.`, reason: `Task due date ${t.due_date} has passed.`,
-      effort: t.estimated_minutes ?? EFFORT_MIN.task_default, benefit: 'Clears a slipped commitment before it blocks other work.' });
+      effort: t.estimated_minutes ?? EFFORT_MIN.task_default, benefit: 'Resolves an overdue task before it holds up other work.' });
   }
   return out.sort((a, b) => b.score - a.score || a.dedupe_key.localeCompare(b.dedupe_key));
 }

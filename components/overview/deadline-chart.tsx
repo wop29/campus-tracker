@@ -42,7 +42,7 @@ export function DeadlineChart({ rows, now, undated, totalDeadlines }: { rows: De
     return (
       <div className="space-y-3">
         <EmptyState pose="reading" title={totalDeadlines ? 'Nothing due in the next two months. Breathe.' : 'Your deadlines will show up here'}
-          hint={totalDeadlines ? 'Deadlines appear on this timeline when they are less than two months away.' : 'Start an application and pick a round, and its deadline lands on this timeline.'}
+          hint={totalDeadlines ? 'Deadlines appear on this timeline when they are less than two months away.' : 'Create an application and choose a round. Its deadline will appear on this timeline.'}
           action={<Link href="/applications" className="text-sm font-bold text-accent underline"><T>{"Open Applications"}</T></Link>} />
         <Undated list={undated} />
       </div>
