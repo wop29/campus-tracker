@@ -9,28 +9,30 @@ import { SPOT_ART } from '@/lib/art';
 import { FilterSelect } from '@/components/filter-select';
 import { adviceForNow, daysLeft, mochiTip, nextDeadlineLine, overallCounts, whenLabel, type SchoolNext } from '@/lib/school-next';
 import { cn } from '@/lib/utils';
+import { useLang } from '@/components/lang';
 
-const fmtDate = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const fmtDate = (iso: string, lang: 'en' | 'id' = 'en') => new Date(iso).toLocaleDateString(lang === 'id' ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 const dueTone = (days: number | null) => days === null ? 'bg-bg text-secondary' : days < 0 ? 'bg-danger/15 text-danger-ink' : days <= 14 ? 'bg-fun-pink/20 text-danger-ink' : days <= 30 ? 'bg-fun-yellow/35 text-ink' : 'bg-fun-green/20 text-ink';
-const dueText = (days: number | null) => days === null ? 'No date yet' : days < 0 ? `Due ${whenLabel(days)}` : `Due ${whenLabel(days)}`;
+const dueText = (days: number | null, lang: 'en' | 'id' = 'en') => days === null ? (lang === 'id' ? 'Belum ada tanggal' : 'No date yet') : lang === 'id' ? `Deadline ${whenLabel(days, lang)}` : `Due ${whenLabel(days)}`;
 
 /** The lavender banner at the top of To-do: the next deadline in words, three real counts, and a way in. */
 export function NextDeadlineBanner({ rows, className }: { rows: SchoolNext[]; className?: string }) {
   const n = rows.find((r) => r.daysLeft !== null && r.daysLeft >= 0);
   const c = overallCounts(rows);
-  const line = nextDeadlineLine(rows);
+  const { lang } = useLang();
+  const line = nextDeadlineLine(rows, lang);
   const [head, ...rest] = line.split('. ');
   const stats = [
     { icon: <Landmark size={20} aria-hidden />, value: String(c.schools), label: c.schools === 1 ? 'school' : 'schools' },
     { icon: <ListChecks size={20} aria-hidden />, value: `${c.done} / ${c.total}`, label: 'items done' },
-    { icon: <CalendarDays size={20} aria-hidden />, value: c.nextDays === null ? 'None' : `${c.nextDays} ${c.nextDays === 1 ? 'day' : 'days'}`, label: 'until next deadline' },
+    { icon: <CalendarDays size={20} aria-hidden />, value: c.nextDays === null ? (lang === 'id' ? 'Belum ada' : 'None') : lang === 'id' ? `${c.nextDays} hari` : `${c.nextDays} ${c.nextDays === 1 ? 'day' : 'days'}`, label: 'until next deadline' },
   ];
   return (
     <section aria-label="Next deadline" className={cn('grid gap-4 rounded-3xl border-2 border-fun-purple/30 bg-lavender p-4 sm:p-5 @4xl:grid-cols-[minmax(0,1.3fr)_auto_auto] @4xl:items-center', className)}>
       <div className="flex min-w-0 items-start gap-3">
         <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-surface text-fun-purple-dark shadow-sm" aria-hidden><CalendarClock size={26} /></span>
         <div className="min-w-0">
-          {n && <p className="text-xs font-extrabold uppercase tracking-wide text-fun-purple-dark"><T>{"Next deadline ·"}</T>{" "}{fmtDate(n.dueAt!)}</p>}
+          {n && <p className="text-xs font-extrabold uppercase tracking-wide text-fun-purple-dark"><T>{"Next deadline ·"}</T>{" "}{fmtDate(n.dueAt!, lang)}</p>}
           <p className="text-lg font-extrabold text-heading sm:text-xl">{head}{rest.length ? '.' : ''}</p>
           {rest.length > 0 && <p className="text-sm text-secondary">{rest.join('. ')}</p>}
         </div>
@@ -93,12 +95,13 @@ export function WhatNextCard({ rows }: { rows: SchoolNext[] }) {
 
 /** Mochi's tip, worked out from the student's own list. */
 export function MochiTipCard({ rows }: { rows: SchoolNext[] }) {
+  const { lang } = useLang();
   return (
     <section aria-label="Mochi's tip" className="flex items-center gap-3 rounded-3xl border-2 border-fun-yellow/50 bg-fun-yellow/20 p-4">
       <Mascot pose="pointing" size={84} decorative className="mochi-idle shrink-0" />
       <div>
         <h2 className="font-display text-xl font-bold text-heading"><T>{"Mochi's tip"}</T></h2>
-        <p className="mt-0.5 text-sm text-ink">{mochiTip(rows)}</p>
+        <p className="mt-0.5 text-sm text-ink">{mochiTip(rows, lang)}</p>
       </div>
     </section>
   );
@@ -107,6 +110,7 @@ export function MochiTipCard({ rows }: { rows: SchoolNext[] }) {
 type SortKey = 'deadline' | 'left' | 'name';
 /** Every open school with its next actions, filterable and sortable. Each action shows when it is due. */
 export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
+  const { lang, t } = useLang();
   const [school, setSchool] = useState('');
   const [soon, setSoon] = useState(false);
   const [going, setGoing] = useState(false);
@@ -130,7 +134,7 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
         <label className="inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 border-line/30 bg-surface px-3 text-sm font-extrabold text-ink">
           <ArrowUpDown size={16} aria-hidden /><span className="sr-only"><T>{"Sort"}</T></span>
           <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)} className="bg-transparent font-extrabold outline-none">
-            <option value="deadline">Nearest deadline</option><option value="left">Most left to do</option><option value="name">School A to Z</option>
+            <option value="deadline">{t('Nearest deadline')}</option><option value="left">{t('Most left to do')}</option><option value="name">{t('School A to Z')}</option>
           </select>
         </label>
       </div>
@@ -147,11 +151,11 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
                   <Link href={`/applications?a=${r.appId}`} className="font-display text-xl font-bold leading-tight text-heading hover:underline">{r.fullName}</Link>
                   <div className="mt-2 flex flex-wrap gap-1.5">
                     {r.round && <span className="rounded-xl bg-lavender px-2.5 py-1 text-sm font-extrabold text-heading">{r.round}</span>}
-                    <span className={cn('inline-flex items-center gap-1 rounded-xl px-2.5 py-1 text-sm font-extrabold', dueTone(r.daysLeft))}><CalendarDays size={14} aria-hidden />{dueText(r.daysLeft)}</span>
+                    <span className={cn('inline-flex items-center gap-1 rounded-xl px-2.5 py-1 text-sm font-extrabold', dueTone(r.daysLeft))}><CalendarDays size={14} aria-hidden />{dueText(r.daysLeft, lang)}</span>
                   </div>
                   <div className="mt-3 flex items-center gap-2" aria-label={`${r.done} of ${r.total} required items ready`}>
                     <div className="h-2 flex-1 overflow-hidden rounded-full bg-border"><div className="bar-grow h-full rounded-full bg-fun-green" style={{ width: `${pct}%` }} /></div>
-                    <span className="text-xs font-bold tabular-nums text-secondary">{r.done} of {r.total}</span>
+                    <span className="text-xs font-bold tabular-nums text-secondary">{t('{done} of {total}', { done: r.done, total: r.total })}</span>
                   </div>
                 </div>
                 <div>
@@ -163,9 +167,9 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
                         return (
                           <li key={i.id} className="flex items-start justify-between gap-3 py-2">
                             <Link href={`/applications?a=${r.appId}`} className="min-w-0 break-words text-sm text-ink hover:text-accent">
-                              {i.name}{i.optional && <span className="ml-1 text-xs font-bold text-secondary">(optional)</span>}{i.inProgress && <span className="ml-1 text-xs font-bold text-accent-ink"><T>{"· in progress"}</T></span>}
+                              {i.name}{i.optional && <span className="ml-1 text-xs font-bold text-secondary">{t('(optional)')}</span>}{i.inProgress && <span className="ml-1 text-xs font-bold text-accent-ink"><T>{"· in progress"}</T></span>}
                             </Link>
-                            <span className={cn('shrink-0 rounded-xl px-2.5 py-1 text-xs font-extrabold', dueTone(d))}>{dueText(d)}</span>
+                            <span className={cn('shrink-0 rounded-xl px-2.5 py-1 text-xs font-extrabold', dueTone(d))}>{dueText(d, lang)}</span>
                           </li>
                         );
                       })}
@@ -187,12 +191,14 @@ export function NextActions({ rows, now }: { rows: SchoolNext[]; now: Date }) {
 export function AdviceCard({ rows, className }: { rows: SchoolNext[]; className?: string }) {
   const n = rows.find((r) => r.daysLeft !== null && r.daysLeft >= 0) ?? rows.find((r) => r.daysLeft !== null) ?? null;
   const a = adviceForNow(n?.daysLeft ?? null);
+  const { lang, t } = useLang();
+  const due = n && n.daysLeft !== null && n.daysLeft >= 0 ? ` (${lang === 'id' ? `deadline ${n.school} ${whenLabel(n.daysLeft, lang)}` : `${n.school} is due ${whenLabel(n.daysLeft)}`})` : '';
   return (
     <section aria-labelledby="advice-h" className={cn('rounded-3xl border-2 border-fun-purple/25 bg-lavender p-4 sm:p-5', className)}>
       <h2 id="advice-h" className="flex items-center gap-2 font-display text-xl font-bold text-heading"><Lightbulb size={22} className="text-fun-orange-dark" aria-hidden /><T>{"Good to know right now"}</T></h2>
-      <p className="mt-1 text-sm font-extrabold text-ink"><T>{a.title}</T>{n && n.daysLeft !== null && n.daysLeft >= 0 ? ` (${n.school} is due ${whenLabel(n.daysLeft)})` : ''}</p>
+      <p className="mt-1 text-sm font-extrabold text-ink">{t(a.title)}{due}</p>
       <ul className="mt-2 space-y-1.5">
-        {a.points.map((p) => <li key={p} className="flex items-start gap-2 text-sm"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-fun-green-dark" aria-hidden />{p}</li>)}
+        {a.points.map((p) => <li key={p} className="flex items-start gap-2 text-sm"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-fun-green-dark" aria-hidden />{t(p)}</li>)}
       </ul>
     </section>
   );

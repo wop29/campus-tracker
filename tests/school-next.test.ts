@@ -55,3 +55,10 @@ test('banner counts and Mochi tip come from the real list', async () => {
   assert.match(mochiTip([]), /Save a few schools/);
   assert.equal(rows[1].next[0].dueAt, '2027-01-05T17:00:00Z');
 });
+
+test('To-do lines in Bahasa', async () => {
+  const { mochiTip } = await import('../lib/school-next.ts');
+  assert.equal(whenLabel(0, 'id'), 'hari ini'); assert.equal(whenLabel(1, 'id'), 'besok'); assert.equal(whenLabel(23, 'id'), '23 hari lagi'); assert.equal(whenLabel(-2, 'id'), '2 hari yang lalu');
+  assert.match(nextDeadlineLine([], 'id'), /Tambahkan kampus/);
+  assert.match(mochiTip([], 'id'), /Cari kampus/);
+});

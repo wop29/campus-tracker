@@ -54,7 +54,8 @@ export function schoolNextSteps(d: Pick<OverviewData, 'applications' | 'schools'
 }
 
 /** "today", "tomorrow", "in 12 days", "3 days ago". */
-export function whenLabel(days: number): string {
+export function whenLabel(days: number, lang: 'en' | 'id' = 'en'): string {
+  if (lang === 'id') return days === 0 ? 'hari ini' : days === 1 ? 'besok' : days < 0 ? `${-days} hari yang lalu` : `${days} hari lagi`;
   if (days === 0) return 'today';
   if (days === 1) return 'tomorrow';
   if (days < 0) return `${-days} ${days === -1 ? 'day' : 'days'} ago`;
@@ -62,18 +63,26 @@ export function whenLabel(days: number): string {
 }
 
 /** The headline for the top of To-do and Journey. */
-export function nextDeadlineLine(rows: SchoolNext[]): string {
+export function nextDeadlineLine(rows: SchoolNext[], lang: 'en' | 'id' = 'en'): string {
+  const id = lang === 'id';
   const n = rows.find((r) => r.daysLeft !== null && r.daysLeft >= 0);
-  if (!n) return rows.length ? 'No upcoming deadlines are set. Pick a round on each application to see them here.' : 'Add a school to see your deadlines here.';
+  if (!n) {
+    if (id) return rows.length ? 'Belum ada deadline. Pilih gelombang di setiap lamaran supaya deadline-nya muncul di sini.' : 'Tambahkan kampus untuk melihat deadline-mu di sini.';
+    return rows.length ? 'No upcoming deadlines are set. Pick a round on each application to see them here.' : 'Add a school to see your deadlines here.';
+  }
+  const ready = id ? ' Semua item wajib sudah siap, jadi kamu bisa mengirim lamaran.' : ' Everything required is ready, so you can submit.';
   // Several schools due the same day are named together, so the line never picks one of them at random.
   const same = rows.filter((r) => r.daysLeft === n.daysLeft);
   if (same.length > 1) {
     const names = same.map((r) => r.school);
-    const list = names.length === 2 ? names.join(' and ') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+    const and = id ? ' dan ' : ' and ';
+    const list = names.length === 2 ? names.join(and) : `${names.slice(0, -1).join(', ')}${and}${names[names.length - 1]}`;
     const open = same.reduce((t, r) => t + r.left, 0);
-    return `Your next deadlines are ${list}, ${names.length === 2 ? 'both' : 'all'} ${whenLabel(n.daysLeft!)}.${open ? ` ${open} required ${open === 1 ? 'item is' : 'items are'} still open across them.` : ' Everything required is ready, so you can submit.'}`;
+    if (id) return `Deadline terdekatmu: ${list}, ${whenLabel(n.daysLeft!, lang)}.${open ? ` Masih ada ${open} item wajib yang belum selesai di semuanya.` : ready}`;
+    return `Your next deadlines are ${list}, ${names.length === 2 ? 'both' : 'all'} ${whenLabel(n.daysLeft!)}.${open ? ` ${open} required ${open === 1 ? 'item is' : 'items are'} still open across them.` : ready}`;
   }
-  const left = n.left ? ` ${n.left} required ${n.left === 1 ? 'item is' : 'items are'} still open.` : ' Everything required is ready, so you can submit.';
+  if (id) return `Deadline terdekatmu: ${n.school}${n.round ? ` (${n.round})` : ''}, ${whenLabel(n.daysLeft!, lang)}.${n.left ? ` Masih ada ${n.left} item wajib yang belum selesai.` : ready}`;
+  const left = n.left ? ` ${n.left} required ${n.left === 1 ? 'item is' : 'items are'} still open.` : ready;
   return `Your next deadline is ${n.school}${n.round ? ` (${n.round})` : ''} ${whenLabel(n.daysLeft!)}.${left}`;
 }
 
@@ -128,15 +137,17 @@ export function overallCounts(rows: SchoolNext[]): { schools: number; done: numb
  * Mochi's tip for the To-do page, from the student's own list: which schools to work on first and why.
  * Essays get named because they take the longest; otherwise the next item is named.
  */
-export function mochiTip(rows: SchoolNext[]): string {
+export function mochiTip(rows: SchoolNext[], lang: 'en' | 'id' = 'en'): string {
+  const id = lang === 'id';
   const open = rows.filter((r) => r.left > 0 && r.daysLeft !== null && r.daysLeft >= 0);
-  if (!rows.length) return 'Save a few schools in Find universities, then start an application. I will build the checklist for you.';
-  if (!open.length) return 'Everything required is ready or submitted. Lovely. Check your recommenders and enjoy a breather.';
+  if (!rows.length) return id ? 'Simpan beberapa kampus di Cari kampus, lalu mulai lamaran. Aku akan menyusun checklist-nya untukmu.' : 'Save a few schools in Find universities, then start an application. I will build the checklist for you.';
+  if (!open.length) return id ? 'Semua item wajib sudah siap atau terkirim. Keren! Cek pemberi rekomendasimu, lalu istirahat sebentar.' : 'Everything required is ready or submitted. Lovely. Check your recommenders and enjoy a breather.';
   const first = open[0];
   const same = open.filter((r) => r.daysLeft === first.daysLeft).slice(0, 2);
-  const names = same.map((r) => r.school).join(' and ');
+  const names = same.map((r) => r.school).join(id ? ' dan ' : ' and ');
   const essays = same.some((r) => r.next.some((i) => /essay/i.test(i.category) || /^essay/i.test(i.name)));
-  if (essays) return `Tackle the essays for ${names} first. ${same.length > 1 ? 'They are' : 'It is'} due soonest and essays take the most time.`;
+  if (essays) return id ? `Kerjakan esai untuk ${names} dulu. Deadline-nya paling dekat, dan esai butuh waktu paling lama.` : `Tackle the essays for ${names} first. ${same.length > 1 ? 'They are' : 'It is'} due soonest and essays take the most time.`;
   const item = first.next[0];
+  if (id) return item ? `Mulai dari "${item.name}" untuk ${first.school}. Langkah kecil untuk deadline terdekat bikin semuanya tetap tenang.` : `Lanjutkan ${names}: deadline-nya ${whenLabel(first.daysLeft!, lang)}.`;
   return item ? `Start with "${item.name}" for ${first.school}. Small steps on the nearest deadline keep everything calm.` : `Keep going on ${names}: it is due ${whenLabel(first.daysLeft!)}.`;
 }
