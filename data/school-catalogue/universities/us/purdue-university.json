@@ -1,0 +1,767 @@
+{
+  "school": "Purdue University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-purdue-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.purdue.edu/become-student/international/",
+        "source_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": "2027-01-15",
+            "applies_to_international": true,
+            "note": "Also the deadline for merit scholarships, Honors College and priority deadline for competitive majors. Page gives month/day only; year inferred for Fall 2027 entry."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Competitive majors considered after Nov 1 only if space remains."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applicants apply to a specific major. Application opens Aug 1 via Common App. Deadlines page (last modified Aug 2026) shows month/day without a year.",
+        "source_url": "https://admissions.purdue.edu/deadlines/first-year-college-student/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "At least three consecutive years of secondary courses and grades plus proof of graduation before enrolling. Indonesia is not on the country list; submit all secondary and post-secondary transcripts/diplomas with certified English translations.",
+        "source_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS and Duolingo accepted; minimum scores could not be read from the official page (collapsed sections).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Alternatives listed: SAT/ACT scores, demonstrated academic success in an English-speaking curriculum, transfer credit. Scores must be from the past two years and sent directly by the testing agency.",
+        "source_url": "https://admissions.purdue.edu/become-student/english-proficiency/"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "Purdue expects an SAT, ACT or CLT score; applications without one allowed only in exceptional cases. Superscores accepted; scores within 5 years. In 2026, 90% of applicants submitted scores.",
+        "source_url": "https://admissions.purdue.edu/become-student/guide/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay (650 words) plus Purdue-specific 'Why Purdue?' questions",
+        "note": "Purdue-specific prompt text not readable on the official page; Honors College applicants answer four extra prompts.",
+        "source_url": "https://admissions.purdue.edu/become-student/guide/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Recommendations are not listed among first-year application requirements on the Guide to Applying page.",
+        "source_url": "https://admissions.purdue.edu/become-student/guide/"
+      },
+      "other_documents": [
+        "Common App application",
+        "self-reported high school grades",
+        "transcripts with certified English translations",
+        "proof of graduation/diploma",
+        "English test scores",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned in first-year criteria.",
+        "source_url": "https://admissions.purdue.edu/become-student/first-year-criteria/"
+      },
+      "costs": {
+        "application_fee": 60,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$60 nonrefundable fee listed on the first-year deadlines page; a separate international fee is not shown there.",
+        "tuition_per_year": 32104,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International undergraduate tuition and fees, West Lafayette ($16,052 per semester x2). Engineering/CS/Data Science add $2,025 per semester (total $36,154/yr); Daniels School of Business adds $1,718 per semester (total $35,540/yr).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/undergraduate-tuition-and-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Trustees Scholarship",
+            "amount_text": "$16,000/year (nonresident)",
+            "international_eligible": false,
+            "auto_considered": true,
+            "deadline": "2026-11-01",
+            "url": "https://admissions.purdue.edu/cost-financial-aid/scholarships/"
+          },
+          {
+            "name": "Presidential Scholarship",
+            "amount_text": "$10,000/year (nonresident)",
+            "international_eligible": false,
+            "auto_considered": true,
+            "deadline": "2026-11-01",
+            "url": "https://admissions.purdue.edu/cost-financial-aid/scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Purdue's first-year merit scholarships are limited to US citizens, nationals, permanent residents and certain lawfully present noncitizens; F and J visa holders are not eligible."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Fall 2026: 82,160 applicants; class of 10,818 first-years, 746 international (6.9%).",
+          "source_url": "https://admissions.purdue.edu/become-student/class-profile/"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Chemistry expected in high school."
+        },
+        {
+          "faculty": "Nursing, Pharmacy, Veterinary Nursing",
+          "note": "One year of chemistry and one year of biology required."
+        },
+        {
+          "faculty": "Competitive majors",
+          "note": "Apply by Nov 1 (Early Action) for priority; later applications only if space remains."
+        }
+      ],
+      "notes": "Since 2026, Indiana law requires extra review for some citizens of specified countries (not Indonesia).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: minimum TOEFL/IELTS/Duolingo scores not readable on official page (collapsed content)",
+          "essays: Purdue-specific prompt text and word limits not readable",
+          "application_fee: $60 shown on deadlines page; international fee amount not confirmed",
+          "living_cost_per_year: no official dollar estimate found",
+          "ijazah_sma_accepted: Indonesia not listed on country credential table",
+          "recommendations: not listed as required; not confirmed whether optional",
+          "class_profile: admit rate and test ranges not readable"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MS in Business Analytics and Information Management (MSBAIM)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://business.purdue.edu/masters/business-analytics-and-information-management",
+        "source_url": "https://business.purdue.edu/masters/business-analytics-and-information-management"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling decisions."
+          },
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for international applicants; rolling decisions."
+          }
+        ],
+        "rolling": true,
+        "notes": "Page dated Nov 2026 lists month/day only; years inferred for Fall 2027 start. Domestic deadline July 1.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree; GMAT/GRE waived with cumulative GPA 3.0+. Class average GPA 3.4.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "Program page lists TOEFL iBT 4.5 in each section and total (new 1-6 scale); scores under 24 months old.",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for a degree earned within 36 months at an English-medium institution in an English-speaking country.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT/GRE not required with cumulative GPA 3.0 or higher (waiver form requested after submitting); encouraged for scholarship consideration.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic Statement of Purpose (max 500 words) and Personal History Statement (max 500 words; 2 required prompts + 1 optional)",
+        "note": "Statement of purpose covers career goals, interests, preparation and fit. Personal History covers persistence/resourcefulness and contributing to a diverse academic community.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional preferred (ideally direct supervisor)",
+        "note": "Submitted online only.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts from all institutions (unofficial to apply)",
+        "certified English translations",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interview possible if selected; may be waived for well-qualified applicants.",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 fee for international applicants; waived for US permanent residents, current/former Purdue students, military/veterans and some programs.",
+        "tuition_per_year": 56700,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "unspecified (current page)",
+        "tuition_note": "Total program estimate: 36 credits x $1,575 per credit (international rate). Computed from published per-credit rate; fees beyond tuition not included.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/tuition.php"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSBAIM merit scholarships and assistantships",
+            "amount_text": "Not specified",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/tuition.php"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All applicants automatically considered for merit scholarships and assistantships at admission review."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average GPA 3.4; 1-3 years average work experience; 64% male / 36% female (cohort year not stated).",
+          "source_url": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/class-profile.php"
+        },
+        "employment": {
+          "note": "92% employed within 6 months of graduation (three-year average).",
+          "source_url": "https://business.purdue.edu/masters/business-analytics-and-information-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "36 credit hours over 12 months.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: TOEFL total stated on new 1-6 scale only (4.5); old-scale equivalent not given",
+          "essays: no verbatim program-specific prompts beyond Purdue standard statements",
+          "living_cost_per_year: no dollar estimate on official page",
+          "tuition_academic_year: per-credit rate page does not state year",
+          "indonesian_bachelor_accepted: not addressed on official page"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MS in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.cs.purdue.edu/graduate/admission/index.html",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall cohort",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Spring cohort deadline Oct 1. Page gives month/day only."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via gradapply.purdue.edu.",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/faq-application.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year bachelor's or equivalent required. No minimum GPA; competitive applicants usually above 3.5/4.0 (or 85/100).",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/requirements.html"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended (not minimum) scores from past competitive applicants: TOEFL 100 with no section below 22 (tests before Jan 21, 2026); new scale no section below 4.5.",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Graduate School may waive for a degree within 36 months from an English-medium school in an English-speaking country.",
+        "source_url": "https://cs.purdue.edu/graduate/admission/english.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE is not required.",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/requirements.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose plus Personal History Statement",
+        "note": "",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/requirements.html"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic",
+        "note": "Letters of recommendation required; number not stated on CS pages.",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/faq-application.html"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 international graduate application fee (from Purdue Civil Engineering application page). Waiver programs listed by the Graduate School.",
+        "tuition_per_year": 30318,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International full-time graduate rate for Computer Science & Engineering ($15,159 per semester incl. $200 international fee) x2.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "MS applicants are considered for funding but typically do not get an offer at admission; many find assistantships after arriving."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months: not stated on accessible pages",
+          "recommendations: number not stated",
+          "english: department gives recommended scores, Graduate School minimums not readable",
+          "application_fee: taken from another Purdue department page ($75 international)",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MS in Civil Engineering (MSCE)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://engineering.purdue.edu/CE/Academics/Graduate/Admissions",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Future/FAQ"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall review begins",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Review for August admission begins Dec 1; over 90% apply Oct-Dec."
+          },
+          {
+            "name": "Fall final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted until May 15 for fall; Oct 15 for spring."
+          }
+        ],
+        "rolling": true,
+        "notes": "Month/day only on pages.",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Future/FAQ"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Earned four-year bachelor's degree; minimum GPA 3.0/4.0 or equivalent.",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Application-Requirements"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL minimums: W18, S18, L14, R19 (before Jan 21, 2026); new scale overall 4.5. Scores 86-90 may be reviewed conditionally. Duolingo not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "IELTS bands: Reading 6.5, Listening 6.0, Speaking 6.5, Writing 5.5. TOEFL Essentials 8.",
+        "waiver_note": "Degree within last 36 months from English-medium institution in English-native country.",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Application-Requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required; may be submitted.",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Future/FAQ"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic Statement of Purpose plus Personal History Statement (2 required prompts, 1 optional)",
+        "note": "",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Application-Requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Application-Requirements"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$60 domestic / $75 international.",
+        "tuition_per_year": 30318,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International full-time graduate rate for Computer Science & Engineering ($15,159 per semester incl. $200 international fee) x2. 30 credits typically 3-4 semesters.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Funding mostly for PhD and thesis-track MS (about 25%). Non-thesis/professional MS students are not eligible for graduate assistantships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Professional master's concentrations include Construction Engineering & Business and Smart Cities & Urban Informatics. 30 credit hours.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "deadlines: pages give month/day without year",
+          "living_cost_per_year: not found",
+          "duration_months: estimated from '3 to 4 semesters' (set 18)"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), residential",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.purdue.edu/hhs/public-health/mph/tracks.php",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Dates from the April 2025 application procedures document (likely Fall 2026 cycle); years inferred for Fall 2027. Spring start deadline Oct 1. Standalone applicants submit via SOPHAS plus a Purdue supplemental application.",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Minimum cumulative GPA 3.0 on most recent degree.",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted; must meet Purdue Graduate School minimums (numbers not stated in document).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE not mentioned in the procedures document.",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic Statement of Purpose (no length limit) plus Personal History Statement (2 required prompts, 1 optional)",
+        "note": "",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic preferred (two academic for recent graduates)",
+        "note": "",
+        "source_url": "https://hhs.purdue.edu/wp-content/uploads/2025/06/MPH-Residential-Application-Procedures.pdf"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 29194,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Purdue general graduate nonresident rate $14,397 per semester plus $200 international fee, x2 (no public-health differential listed). Derived from bursar table.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Funding not described."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Standalone MPH is 2 years.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "deadlines: only 2025 document found; 2027 cycle dates not confirmed",
+          "english: numeric minimums not stated",
+          "gmat_gre: not mentioned",
+          "application_fee: SOPHAS and Purdue fees not stated",
+          "tuition: derived from general graduate rate",
+          "living_cost_per_year: not found"
+        ]
+      }
+    }
+  ]
+}

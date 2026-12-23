@@ -1,0 +1,757 @@
+{
+  "school": "University of Reading",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-reading-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Reading",
+        "country": "United Kingdom",
+        "city": "Reading",
+        "control": "public",
+        "website": "https://www.reading.ac.uk",
+        "international_page_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/entry-requirements-ug",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Main deadline for most courses for 2027 entry. Oxford/Cambridge and most medicine/dentistry/vet courses close 15 October."
+          },
+          {
+            "name": "UCAS final deadline (late applications, subject to places)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-09-23",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last date UCAS accepts 2027 entry applications; universities may already be full."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UCAS. Many courses have a 'with Foundation' or International Foundation Year version (4 years); some IFP routes also start in January.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "International Foundation Programme (Year 12 SMA average 6.5/65%; Year 11 average 7.5/75%)",
+          "Diploma II or III (case by case direct entry)",
+          "A-levels",
+          "IB Diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesian school leavers enter via the International Foundation Programme; SMA year 12 overall average GPA 6.5 (65%) required for IFP.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 (L17 R18 W17 S20); new score scale 4.5 overall, no element below 4",
+        "duolingo": 125,
+        "pte": 69,
+        "other": "Duolingo subscores 100+; PTE no area below 59; Cambridge C1 Advanced 176 (no element below 162)",
+        "waiver_note": "Level shown is for BSc Business and Management (IELTS 6.5, no element below 5.5); requirement varies by course. Equivalents from Reading accepted-tests page.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/Subject-area/business-and-management-accounting-and-finance-ug/bsc-business-and-management"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests for typical courses.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer; one statement for all 5 choices",
+        "note": "Prompts set by UCAS, apply to all UK universities",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school) via UCAS reference",
+        "note": "UCAS requires one reference.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on central UG entry page or BSc Business and Management page.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/Subject-area/business-and-management-accounting-and-finance-ug/bsc-business-and-management"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS 2027 fee, up to 5 choices.",
+        "tuition_per_year": 26850,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, non-lab courses, 2027/28. Lab/workshop courses £31,800; integrated foundation year £23,850 then standard fees. Henley courses may differ. Annual rise capped at CPI, max 4%.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27: £214.66/week for living costs excl. rent over 40 weeks; accommodation about £188-£365/week extra. No annual total published.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Undergraduate Excellence Scholarship (2027)",
+            "amount_text": "£5,000 per year tuition reduction",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": "2026-12-31",
+            "url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/international-scholarships"
+          },
+          {
+            "name": "Global Sustainability Leaders Scholarship (2027)",
+            "amount_text": "£6,000 per year for living costs, up to 4 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-18",
+            "url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/international-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship rounds close 31 Dec 2026, 31 Mar, 30 Jun, 20 Aug 2027. Sustainability Leaders rounds close 18 Jan, 22 Mar, 25 Jun, 27 Aug 2027. Indonesia not named; awards open to international fee-payers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Henley Business School",
+          "note": "Some Henley courses may have premium fees; check course page."
+        },
+        {
+          "faculty": "Henley Business School (BSc Business and Management)",
+          "note": "UCAS N100; ABB / IB 32 with Maths and English SL 4; GCSE Maths and English grade B/5; £26,850 (2027/28)."
+        }
+      ],
+      "notes": "Reading's Indonesia page routes school leavers through the International Foundation Programme (Global Academy).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "faculty-specific offers beyond Business and Management not captured",
+          "living_cost_per_year: no annual total published",
+          "Undergraduate Excellence Scholarship: automatic vs application not stated",
+          "english: per-course levels vary; only Business and Management level captured"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-reading-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Reading",
+        "country": "United Kingdom",
+        "city": "Reading",
+        "control": "public",
+        "website": "https://www.reading.ac.uk",
+        "international_page_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "program": {
+        "name": "MSc International Business (Henley Business School)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business",
+        "source_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended international deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International (visa) applicants should apply by 1 July 2027; later applications still considered."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee for master's programmes.",
+        "source_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (4 years) with GPA 2.5 to 3.0/4.0 (or C+ to B), per Indonesia page. Good second-class degree (any discipline) from a recognised university.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 (L17 R18 W17 S20); new score scale 4.5 overall, no element below 4",
+        "duolingo": 125,
+        "pte": 69,
+        "other": "Duolingo subscores 100+; PTE no area below 59; Cambridge C1 Advanced 176 (no element below 162)",
+        "waiver_note": "IELTS level from course page; equivalents from Reading accepted-tests page (https://www.reading.ac.uk/admissions/acceptable-english-language-proficiency-tests/score-of-65-with-no-element-less-than-55-in-ielts)",
+        "source_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose",
+        "note": "",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Contact details for two referees in the application.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "other_documents": [
+        "transcripts (certified translation if not English)",
+        "passport",
+        "English test certificate (can follow later)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for master's.",
+        "tuition_per_year": 30250,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027/28 entry page. Annual rise with inflation up to 4%.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27: £214.66/week for living costs excl. rent over 40 weeks; accommodation about £188-£365/week extra. No annual total published.",
+        "source_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Master's Excellence Scholarship 2027/28",
+            "amount_text": "£4,000 to £10,000 tuition reduction, based on academic achievement",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/international-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Henley Business School has its own scholarships (2027 details not yet published). Felix Scholarship (India and other developing countries) closes 28 Jan 2027; Indonesian eligibility not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "2024 graduates: 88% employed or in further study one year after; average salary £37K one year after; 93% would recommend",
+          "source_url": "https://www.henley.ac.uk/postgraduate/course/msc-international-business"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Henley rolling admissions; recommended international date 1 July. Referees email references directly.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: no annual total",
+          "documents: Henley page does not mention personal statement or CV; central Reading master's page lists statement of purpose and 2 references",
+          "funding: Henley 2027 scholarships not yet published; Master's Excellence Scholarship applicability to Henley not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-reading-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Reading",
+        "country": "United Kingdom",
+        "city": "Reading",
+        "control": "public",
+        "website": "https://www.reading.ac.uk",
+        "international_page_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "program": {
+        "name": "MSc Data Science and Advanced Computing",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-pg/msc-data-science-and-advanced-computing",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-pg/msc-data-science-and-advanced-computing"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended international deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International (visa) applicants should apply by 1 July 2027; later applications still considered."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee for master's programmes.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (4 years) with GPA 2.5 to 3.0/4.0 (or C+ to B), per Indonesia page. High 2:2 in computing or related (maths, engineering, physics, chemistry, economics) or relevant work experience; some programming experience required.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 (L17 R18 W17 S20); new score scale 4.5 overall, no element below 4",
+        "duolingo": 125,
+        "pte": 69,
+        "other": "Duolingo subscores 100+; PTE no area below 59; Cambridge C1 Advanced 176 (no element below 162)",
+        "waiver_note": "IELTS level from course page; equivalents from Reading accepted-tests page (https://www.reading.ac.uk/admissions/acceptable-english-language-proficiency-tests/score-of-65-with-no-element-less-than-55-in-ielts)",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-pg/msc-data-science-and-advanced-computing"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-pg/msc-data-science-and-advanced-computing"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose",
+        "note": "",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Contact details for two referees in the application.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "other_documents": [
+        "transcripts (certified translation if not English)",
+        "passport",
+        "English test certificate (can follow later)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for master's.",
+        "tuition_per_year": 32850,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027/28 entry page. Annual rise with inflation up to 4%.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27: £214.66/week for living costs excl. rent over 40 weeks; accommodation about £188-£365/week extra. No annual total published.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/computer-science-pg/msc-data-science-and-advanced-computing"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Master's Excellence Scholarship 2027/28",
+            "amount_text": "£4,000 to £10,000 tuition reduction, based on academic achievement",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/international-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Henley Business School has its own scholarships (2027 details not yet published). Felix Scholarship (India and other developing countries) closes 28 Jan 2027; Indonesian eligibility not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Band 2 (lab) fee.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no annual total"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-reading-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Reading",
+        "country": "United Kingdom",
+        "city": "Reading",
+        "control": "public",
+        "website": "https://www.reading.ac.uk",
+        "international_page_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "program": {
+        "name": "MSc Construction Management",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://reading.ac.uk/ready-to-study/study/Subject-area/construction-management-and-engineering-pg/msc-construction-management",
+        "source_url": "https://reading.ac.uk/ready-to-study/study/Subject-area/construction-management-and-engineering-pg/msc-construction-management"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended international deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International (visa) applicants should apply by 1 July 2027; later applications still considered."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee for master's programmes.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (4 years) with GPA 2.5 to 3.0/4.0 (or C+ to B), per Indonesia page. 2:2 in any discipline; other qualifications with several years' relevant work experience welcome.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 (L17 R18 W17 S20); new score scale 4.5 overall, no element below 4",
+        "duolingo": 125,
+        "pte": 69,
+        "other": "Duolingo subscores 100+; PTE no area below 59; Cambridge C1 Advanced 176 (no element below 162)",
+        "waiver_note": "IELTS level from course page; equivalents from Reading accepted-tests page (https://www.reading.ac.uk/admissions/acceptable-english-language-proficiency-tests/score-of-65-with-no-element-less-than-55-in-ielts)",
+        "source_url": "https://reading.ac.uk/ready-to-study/study/Subject-area/construction-management-and-engineering-pg/msc-construction-management"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://reading.ac.uk/ready-to-study/study/Subject-area/construction-management-and-engineering-pg/msc-construction-management"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose",
+        "note": "",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Contact details for two referees in the application.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "other_documents": [
+        "transcripts (certified translation if not English)",
+        "passport",
+        "English test certificate (can follow later)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for master's.",
+        "tuition_per_year": 27450,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027/28 entry page. Annual rise with inflation up to 4%.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27: £214.66/week for living costs excl. rent over 40 weeks; accommodation about £188-£365/week extra. No annual total published.",
+        "source_url": "https://reading.ac.uk/ready-to-study/study/Subject-area/construction-management-and-engineering-pg/msc-construction-management"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Master's Excellence Scholarship 2027/28",
+            "amount_text": "£4,000 to £10,000 tuition reduction, based on academic achievement",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/international-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Henley Business School has its own scholarships (2027 details not yet published). Felix Scholarship (India and other developing countries) closes 28 Jan 2027; Indonesian eligibility not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Construction management rather than design engineering; Reading has no taught civil engineering MSc in our search. 2-year version with industry placement also offered. February start also possible.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no annual total",
+          "program choice: management-focused, not a core engineering design MSc"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-reading-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Reading",
+        "country": "United Kingdom",
+        "city": "Reading",
+        "control": "public",
+        "website": "https://www.reading.ac.uk",
+        "international_page_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "program": {
+        "name": "MA Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/education-pg/ma-education",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/education-pg/ma-education"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended international deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International (visa) applicants should apply by 1 July 2027; later applications still considered."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee for master's programmes.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (4 years) with GPA 2.5 to 3.0/4.0 (or C+ to B), per Indonesia page. 2:2 normally in Education Studies; other subjects if personal statement shows relevant experience or interest in education.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/international-and-eu/country-specific-information/country-specific-indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 (L17 R18 W17 S20); new score scale 4.5 overall, no element below 4",
+        "duolingo": 125,
+        "pte": 69,
+        "other": "Duolingo subscores 100+; PTE no area below 59; Cambridge C1 Advanced 176 (no element below 162)",
+        "waiver_note": "IELTS level from course page; equivalents from Reading accepted-tests page (https://www.reading.ac.uk/admissions/acceptable-english-language-proficiency-tests/score-of-65-with-no-element-less-than-55-in-ielts)",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/education-pg/ma-education"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/education-pg/ma-education"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement explaining reasons for applying (and education experience if degree is in another subject)",
+        "note": "",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Contact details for two referees in the application.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "other_documents": [
+        "transcripts (certified translation if not English)",
+        "passport",
+        "English test certificate (can follow later)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/how-to-apply/masters-how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for master's.",
+        "tuition_per_year": 27450,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027/28 entry page. Annual rise with inflation up to 4%.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27: £214.66/week for living costs excl. rent over 40 weeks; accommodation about £188-£365/week extra. No annual total published.",
+        "source_url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/education-pg/ma-education"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Master's Excellence Scholarship 2027/28",
+            "amount_text": "£4,000 to £10,000 tuition reduction, based on academic achievement",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.reading.ac.uk/ready-to-study/study/fees-and-funding/scholarships/international-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Henley Business School has its own scholarships (2027 details not yet published). Felix Scholarship (India and other developing countries) closes 28 Jan 2027; Indonesian eligibility not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Personal statement should explain reasons for applying and any education experience.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no annual total",
+          "tuition year not stated explicitly on page (presented on 2027/28 page)"
+        ]
+      }
+    }
+  ]
+}

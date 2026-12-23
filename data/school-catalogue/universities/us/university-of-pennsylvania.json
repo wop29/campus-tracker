@@ -1,0 +1,801 @@
+{
+  "school": "University of Pennsylvania",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-pennsylvania-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Pennsylvania",
+        "country": "United States",
+        "city": "Philadelphia",
+        "control": "private",
+        "website": "https://www.upenn.edu",
+        "international_page_url": "https://admissions.upenn.edu/affording-penn/international-aid"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Coalition",
+          "QuestBridge"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions released in December (exact date announced a week ahead). ED Agreement due Nov 1. Aid documents due 2026-11-06. Last tests: SAT Nov 7 2026, ACT Oct 17 2026."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions released in April. Aid documents due 2027-02-05 (financial aid office checklist; admissions page says Feb 1). Last tests: SAT Dec 5 2026, ACT Dec 12 2026."
+          }
+        ],
+        "rolling": false,
+        "notes": "Submit only one platform per cycle. Applicants apply to one of four undergraduate schools (College, Engineering, Nursing, Wharton) or a coordinated dual-degree program.",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/application-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific guidance found; first-year applicants apply directly from secondary school with transcript and counselor report.",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/application-requirements"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS Academic or Duolingo accepted; no minimum published. MyBest TOEFL and IELTS One Skill Retake not accepted. Tests must be taken on/after 2025-04-01 and sent by the agency.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if native English speaker or 3+ years of English-medium instruction.",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/preparing-your-application/testing"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required for 2026-27 cycle; hardship waiver available. Superscored; self-reporting allowed, official scores if admitted. No minimum.",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/preparing-your-application/testing"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Write a short thank-you note to someone you have not yet thanked",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "How will you explore community at Penn? (followed by: how Penn will shape your perspective and how you will shape Penn)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "School-specific prompt for the undergraduate school you apply to (College, Engineering, Nursing, Wharton)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App or Coalition personal essay (650 words)",
+        "note": "Penn essays are 50-200 words. Prompt 2 and the school-specific prompts are summarized; check the full wording on the source page. Coordinated dual-degree programs have extra essays.",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/application-requirements"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "One counselor recommendation and one core-subject teacher (math, science, history, English or foreign language); one optional extra letter.",
+        "source_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/application-requirements"
+      },
+      "other_documents": [
+        "secondary school transcript",
+        "school report",
+        "mid-year report",
+        "CSS Profile and parent income documents (translated, in USD) if applying for aid"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Interview policy not found on pages read.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Request in the fee waiver section of the Common App/Coalition.",
+        "tuition_per_year": 73978,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition 65,670 + fees 8,308. On-campus total cost of attendance USD 99,082.",
+        "living_cost_per_year": 25104,
+        "living_currency": "USD",
+        "living_source_note": "Penn estimate 2026-27 on campus: housing 13,644, dining 6,960, books 1,412, personal 2,008, transport 1,080",
+        "source_url": "https://srfs.upenn.edu/costs-budgeting/undergraduate-cost-attendance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Penn need-based grant aid",
+            "amount_text": "100% of demonstrated need for admitted international aid applicants, for all four years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-06",
+            "url": "https://admissions.upenn.edu/affording-penn/international-aid"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Need-aware admission for international applicants. Must apply for aid with the admission application (CSS Profile, code 2933, plus parent 2025 tax/income documents); cannot apply after admission. Aid deadlines: ED 2026-11-06, RD 2027-02-05."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "All four schools",
+          "note": "Each school (College, Engineering, Nursing, Wharton) has its own school-specific essay; dual-degree programs (e.g. M&T, Huntsman) add essays."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english: no minimum scores published; PTE not listed",
+          "eligibility_indonesia.ijazah_sma_accepted: no Indonesia guidance",
+          "interview: policy not found",
+          "essays: school-specific prompt texts not captured",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-pennsylvania-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Pennsylvania",
+        "country": "United States",
+        "city": "Philadelphia",
+        "control": "private",
+        "website": "https://www.upenn.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Wharton MBA (full-time, two-year)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mba.wharton.upenn.edu/",
+        "source_url": "https://mba.wharton.upenn.edu/application-guide/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-08",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-17",
+            "applies_to_international": true,
+            "note": "Interview invitations 2026-10-28; deposit due 2027-02-24."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Interview invitations 2027-02-19; deposit due 2027-04-29."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-05-11",
+            "applies_to_international": true,
+            "note": "Interview invitations 2027-04-16; deposit due 2027-06-02. No applications after R3."
+          },
+          {
+            "name": "Deferred Admission (Moelis Advance Access)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-04-21",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-07-01",
+            "applies_to_international": null,
+            "note": "For current students/recent grads; deferred entry. Fee USD 100."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications after R1/R2 deadline roll to next round. Duration 21 months is approximate (two academic years plus summer internship).",
+        "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate degree from an accredited US college or equivalent foreign institution. Non-English records need a literal English translation showing courses, credits, marks and grading scale. No minimum work experience set.",
+        "source_url": "https://mba.wharton.upenn.edu/application-guide/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT, PTE, IELTS or Duolingo required if you did not study at an English-instruction institution; no minimum published. TOEFL code D810-99.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if you earned a degree from an institution where English is the language of instruction.",
+        "source_url": "https://mba.wharton.upenn.edu/application-guide/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT or GRE required (at-home accepted); self-report allowed, official after offer. Executive Assessment not mentioned. GMAT G56-97-73, GRE 6802.",
+        "source_url": "https://mba.wharton.upenn.edu/application-guide/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What is your immediate post-MBA professional goal?",
+            "word_limit": 50,
+            "required": true
+          },
+          {
+            "prompt": "Medium- and long-term career goals (short answer)",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "…how do you plan to add meaningful value to the Wharton community? (drawing on your personal, professional and/or academic background)",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "Reapplicant essay: how you have reflected and grown since your last application",
+            "word_limit": 250,
+            "required": false
+          },
+          {
+            "prompt": "Additional information (optional): context such as employment gaps or academic weaknesses",
+            "word_limit": 500,
+            "required": false
+          }
+        ],
+        "personal_statement": "No separate statement; Essays 1 and 2 above",
+        "note": "Only the 50-word prompt is fully verbatim; others summarized. Reapplicant essay required only for reapplicants.",
+        "source_url": "https://mba.wharton.upenn.edu/application-guide/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "One letter, ideally from a current or former supervisor, on the GMAC Common Letter of Recommendation form.",
+        "source_url": "https://mba.wharton.upenn.edu/application-guide/"
+      },
+      "other_documents": [
+        "one-page resume (PDF)",
+        "unofficial transcripts or self-report template",
+        "official transcripts after admission"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Format described on a separate Interview Process page (not read).",
+        "source_url": "https://mba.wharton.upenn.edu/application-timeline-deadlines/"
+      },
+      "costs": {
+        "application_fee": 275,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for US active-duty military and veterans only.",
+        "tuition_per_year": 93008,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "First-year tuition 87,970 + university fees 5,038. Total first-year cost USD 135,441.",
+        "living_cost_per_year": 42433,
+        "living_currency": "USD",
+        "living_source_note": "Wharton estimate incl. housing 21,258, food 9,287, health insurance 5,018",
+        "source_url": "https://mba.wharton.upenn.edu/tuition-financial-aid/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Wharton fellowships",
+            "amount_text": null,
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://mba.wharton.upenn.edu/tuition-financial-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Fellowship eligibility and process not stated on the page read."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english: no minimum score published",
+          "essays: Essay 2 and short answer 2 wording summarized",
+          "funding: fellowship details not confirmed",
+          "interview: format not read",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "University of Pennsylvania",
+        "country": "United States",
+        "city": "Philadelphia",
+        "control": "private",
+        "website": "https://www.upenn.edu",
+        "international_page_url": null
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling review."
+          },
+          {
+            "name": "Regular deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Decisions released by April 1."
+          }
+        ],
+        "rolling": true,
+        "notes": "Penn Engineering master's applications open Sept 15; same deadlines for all MSE programs; rolling review.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Strong academic background in computer science expected (MSE shares core courses with the PhD). No minimum GPA published.",
+        "source_url": "https://www.cis.upenn.edu/graduate/how-to-apply/"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended (not required) minimums: TOEFL 100 legacy scale (5.0 on new scale), IELTS 7.5, DET 135. At-home TOEFL/IELTS accepted. TOEFL code 2888.",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for US degree holders, schooling in an English-official country, or graduation from an English-medium institution noted on the transcript.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional this cycle (Fall 2027). Code 2888.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, max 2 pages, answering six set questions (interest, qualifications, benefits, contributions, likelihood of success, post-program plans)",
+        "note": "",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "At least one from a faculty member who knows your scholarly abilities.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts in English with grading key (official after admission)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned for MSE applicants.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers mostly for low-income US citizens/PRs, Penn or US military affiliation.",
+        "tuition_per_year": 76448,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "USD 8,825 per course unit; figure = 4 CU per term x 2 terms incl. fees (38,224/term). Total program cost depends on CUs required.",
+        "living_cost_per_year": 28484,
+        "living_currency": "USD",
+        "living_source_note": "Penn on-campus estimate Fall 2026-Spring 2027",
+        "source_url": "https://srfs.upenn.edu/costs-budgeting/seas"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "No departmental funding for CIS master's students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "record_id": "us-university-of-pennsylvania-grad-cs_data_ai",
+      "program": {
+        "name": "MSE in Computer and Information Science (CIS)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cis.upenn.edu/graduate/how-to-apply/",
+        "source_url": "https://www.cis.upenn.edu/graduate/how-to-apply/"
+      },
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "program.duration_months and course units not confirmed",
+          "program.stem_designated: not confirmed",
+          "english.pte: not accepted/listed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "University of Pennsylvania",
+        "country": "United States",
+        "city": "Philadelphia",
+        "control": "private",
+        "website": "https://www.upenn.edu",
+        "international_page_url": null
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling review."
+          },
+          {
+            "name": "Regular deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Decisions released by April 1."
+          }
+        ],
+        "rolling": true,
+        "notes": "Penn Engineering master's applications open Sept 15; same deadlines for all MSE programs; rolling review.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's in engineering or related field; no minimum GPA published. Non-US applicants provide grading scale key; non-English transcripts via evaluation/translation service.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended (not required) minimums: TOEFL 100 legacy scale (5.0 on new scale), IELTS 7.5, DET 135. At-home TOEFL/IELTS accepted. TOEFL code 2888.",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for US degree holders, schooling in an English-official country, or graduation from an English-medium institution noted on the transcript.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional this cycle (Fall 2027). Code 2888.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, max 2 pages, answering six set questions (interest, qualifications, benefits, contributions, likelihood of success, post-program plans)",
+        "note": "",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "At least one from a faculty member who knows your scholarly abilities.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts in English with grading key (official after admission)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned for MSE applicants.",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers mostly for low-income US citizens/PRs, Penn or US military affiliation.",
+        "tuition_per_year": 76448,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "USD 8,825 per course unit; figure = 4 CU per term x 2 terms incl. fees (38,224/term). Total program cost depends on CUs required.",
+        "living_cost_per_year": 28484,
+        "living_currency": "USD",
+        "living_source_note": "Penn on-campus estimate Fall 2026-Spring 2027",
+        "source_url": "https://srfs.upenn.edu/costs-budgeting/seas"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Penn has no civil engineering master's; electrical engineering chosen as the engineering record.",
+      "record_id": "us-university-of-pennsylvania-grad-engineering",
+      "program": {
+        "name": "MSE in Electrical Engineering (Electrical and Systems Engineering)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://gradadm.engineering.upenn.edu/masters/",
+        "source_url": "https://gradadm.engineering.upenn.edu/how-to-apply/"
+      },
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program-specific prerequisites and course units not read from ESE department page",
+          "program.stem_designated: not confirmed",
+          "english.pte: not listed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-pennsylvania-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Pennsylvania",
+        "country": "United States",
+        "city": "Philadelphia",
+        "control": "private",
+        "website": "https://www.upenn.edu",
+        "international_page_url": "https://www.gse.upenn.edu/admissions/international-students"
+      },
+      "program": {
+        "name": "MSEd in International Educational Development and Research (Penn GSE)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gse.upenn.edu/academics/international-educational-development-research-msed",
+        "source_url": "https://www.gse.upenn.edu/academics/international-educational-development-research-msed"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall start only. Deadlines are on GSE's Requirements & Deadlines page, which did not render readable content; check it directly. Program renamed for Fall 2027 entry (formerly International Educational Development).",
+        "source_url": "https://www.gse.upenn.edu/application-requirements-and-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": null
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE policy not confirmed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Penn GSE charges no application fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "See GSE Tuition and Fees page.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.gse.upenn.edu/admissions-and-aid/how-to-apply"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Penn GSE merit- and need-based aid",
+            "amount_text": null,
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.gse.upenn.edu/academics/international-educational-development-research-msed"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Program includes internship grants to offset travel/living costs for the required international internship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "10 course units (3 core, 2 research methods, 2 thematic electives, 3 electives) plus an international internship of at least 420 hours. 12 months full-time, up to 24 months part-time. Chosen over Fels MPA because Fels pages showed only Fall 2024/2025 data.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: deadlines not readable (dynamic page)",
+          "english: minimums not captured",
+          "tests.gmat_gre: not confirmed",
+          "essays/recommendations: not captured",
+          "costs.tuition_per_year: not captured",
+          "eligibility_indonesia: not captured",
+          "web-fetch budget ran out before GSE international page could be read"
+        ]
+      }
+    }
+  ]
+}

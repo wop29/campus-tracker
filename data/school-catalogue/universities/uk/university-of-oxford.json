@@ -1,0 +1,812 @@
+{
+  "school": "University of Oxford",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-oxford-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Oxford",
+        "country": "United Kingdom",
+        "city": "Oxford",
+        "control": "public",
+        "website": "https://www.ox.ac.uk",
+        "international_page_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ox.ac.uk/admissions/undergraduate",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/applying/admissions-timeline"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS deadline (Oxford)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": "2027-01-12",
+            "applies_to_international": true,
+            "note": "Strict deadline; this cycle has closed. Interviews early-mid December 2026 for shortlisted applicants."
+          }
+        ],
+        "rolling": false,
+        "notes": "2027-entry cycle already closed (deadline 15 Oct 2026). Only one of Oxford or Cambridge can be chosen in the same UCAS year. Written work, if required, due 10 Nov 2026. Choose a college or make an open application. Course length is 3 or 4 years depending on course.",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/applying/admissions-timeline"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "International A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Ijazah SMA/MA listed as 'Not accepted'. Indonesian applicants need an accepted qualification such as IB or A-levels. Oxford does not say a foundation year is accepted, so a foundation alone is not a confirmed route.",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Min L22 R24 S25 W24. TOEFL tests taken from 21 Jan 2026 are not accepted.",
+        "duolingo": null,
+        "pte": 76,
+        "other": "Cambridge C1 Advanced or C2 Proficiency 191 (min 185 per component); PTE min 66 per skill",
+        "waiver_note": "Waiver possible if IB taught in English, or full-time English-medium education for the two most recent years (and 3 years total before the course starts). Request via college after offer.",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/ELR"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "Most courses require an admissions test taken in Oct 2026 (UAT-UK tests such as ESAT, TMUA; also TARA, LNAT, UCAT). Engineering: ESAT; Computer Science/Maths: TMUA; Economics and Management/PPE: TARA.",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/summary-table-of-admissions-requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total (min 350 per answer)",
+        "note": "Some courses also require written work (due 10 Nov 2026).",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school teacher/counsellor) via UCAS",
+        "note": "Application cannot be considered without the academic reference.",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/guide/ucas-application"
+      },
+      "other_documents": [
+        "transcripts / predicted grades",
+        "admissions test result",
+        "written work (some courses)",
+        "passport"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Shortlisted candidates interviewed early to mid December (online for 2026 cycle per timeline).",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/applying/admissions-timeline"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle; covers up to 5 choices.",
+        "tuition_per_year": 39620,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International range £39,620 to £66,580 per year depending on course; clinical medicine higher.",
+        "living_cost_per_year": 13275,
+        "living_currency": "GBP",
+        "living_source_note": "university estimate for 9 months, 2027-28: £13,275 to £19,575",
+        "source_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Reach Oxford Scholarship",
+            "amount_text": "Course fees, living grant and one return flight per year; about 2-3 awards a year. Indonesia is eligible (ODA country).",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-26",
+            "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Reach Oxford requires an Oxford offer first; selection April 2027, results by end of May 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering Science",
+          "note": "A*A*A incl. Maths and Physics; ESAT"
+        },
+        {
+          "faculty": "Computer Science",
+          "note": "A*AA incl. Maths (Further Maths recommended); TMUA"
+        },
+        {
+          "faculty": "Economics and Management",
+          "note": "A*AA with Maths at A or A*; TARA"
+        },
+        {
+          "faculty": "PPE",
+          "note": "AAA; Maths recommended; TARA"
+        }
+      ],
+      "notes": "Living cost source: https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/living-costs. UCAS fee source: https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle. Admissions requirements table does not state the entry year.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english.duolingo: not listed as accepted",
+          "eligibility_indonesia: IB score ranges not taken from course pages",
+          "outcomes: class profile and employment not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-oxford-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Oxford",
+        "country": "United Kingdom",
+        "city": "Oxford",
+        "control": "public",
+        "website": "https://www.ox.ac.uk",
+        "international_page_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications"
+      },
+      "program": {
+        "name": "MSc in Financial Economics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Stage 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-21",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-11",
+            "applies_to_international": true,
+            "note": "Kira video and references due 28 Oct 2026"
+          },
+          {
+            "name": "Stage 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-05",
+            "applies_to_international": true,
+            "note": "Kira video and references due 13 Jan 2027; last stage eligible for University/college scholarships"
+          },
+          {
+            "name": "Stage 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-04-16",
+            "applies_to_international": true,
+            "note": "Kira video and references due 10 Mar 2027; not eligible for scholarships"
+          }
+        ],
+        "rolling": false,
+        "notes": "Starts 20 Sep 2027.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "First or strong upper second-class honours degree or international equivalent; strong quantitative skills. No Indonesia equivalence published.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics/application-requirements"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Section minimums apply; TOEFL tests taken from 21 Jan 2026 not accepted pending review.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1/C2 191 (185 per component); Oxford Test of English Advanced 165 (155 per component)",
+        "waiver_note": "",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics/application-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT or GRE required, no waivers, no minimum. 2024 class averages: GMAT ~750 (10th ed.), GMAT Focus 698, GRE Quant 170.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics/application-requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "(Paraphrased; exact wording not on page) What attracted you to the MSc Financial Economics and how will it support your five-year career plan?",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "One essay, 500 words",
+        "note": "AI-generated essays prohibited.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics/application-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Institutional/professional emails required.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics/application-requirements"
+      },
+      "other_documents": [
+        "CV (1 page)",
+        "transcripts",
+        "GMAT/GRE score",
+        "English test"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira Talent video assessment (6 questions, ~15 min) after submission. Interview not mentioned.",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics/application-requirements"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 66690,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total programme fee, same for home and overseas; includes £10,000 deposit due within 30 days of offer",
+        "living_cost_per_year": 13275,
+        "living_currency": "GBP",
+        "living_source_note": "university estimate £1,475-£2,175 per month; 9-month figure computed from lower monthly estimate",
+        "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Oxford graduate scholarships (Clarendon and others)",
+            "amount_text": "Over 1,200 full or partial graduate scholarships expected for 2027-28; most assessed automatically for applicants who meet the relevant deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Only Stage 1 or 2 offer-holders eligible for University and college scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "105 students, 93% international, 28 nationalities, 39% female, average age 22 (current class)",
+          "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics"
+        },
+        "employment": {
+          "note": "95% of 2025 graduates secured jobs (school news item); finance top destination",
+          "source_url": "https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "essays.items: exact prompt wording not published on page (paraphrased)",
+          "eligibility_indonesia: no Indonesia equivalence published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-oxford-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Oxford",
+        "country": "United Kingdom",
+        "city": "Oxford",
+        "control": "public",
+        "website": "https://www.ox.ac.uk",
+        "international_page_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications"
+      },
+      "program": {
+        "name": "MSc in Advanced Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (also scholarship deadline)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Single deadline for 2027-28; course starts 10 Oct 2027.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "First-class honours in computer science or mathematics (US GPA 3.7/4.0). Oxford's international qualifications list has no Indonesia entry; contact the department.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/international-applicants/international-qualifications"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Higher level. Min L22 R24 S25 W24 in one sitting. TOEFL iBT tests taken from 21 Jan 2026 not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1/C2 191 (185 per component); Oxford Test of English Advanced 165 (155). PTE and Duolingo not accepted.",
+        "waiver_note": "Possible if a taught degree of 9+ months in English completed within 2 years of course start, or 2+ years of professional work in a majority English-speaking country; department discretion.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE/GMAT not sought.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 1,000 words",
+        "note": "",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic preferred",
+        "note": "Assessment may start with two received by the deadline.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "other_documents": [
+        "CV (1-2 pages)",
+        "official transcripts"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Possible online interview (~25 min) with technical questions.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Waivers available for some applicants",
+        "tuition_per_year": 46350,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee; one-year course",
+        "living_cost_per_year": 17700,
+        "living_currency": "GBP",
+        "living_source_note": "university estimate £1,475-£2,175 per month for 2027-28; 12-month figure computed from the lower monthly estimate (1,475 x 12)",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Oxford graduate scholarships (Clarendon and others)",
+            "amount_text": "Over 1,200 full or partial graduate scholarships expected for 2027-28; most assessed automatically for applicants who meet the relevant deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia: no Indonesia equivalence published",
+          "outcomes: not published on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-oxford-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Oxford",
+        "country": "United Kingdom",
+        "city": "Oxford",
+        "control": "public",
+        "website": "https://www.ox.ac.uk",
+        "international_page_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications"
+      },
+      "program": {
+        "name": "MSc in Energy Systems",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Full-time and scholarship deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-27",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Part-time final deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-02",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Part-time applicants only"
+          }
+        ],
+        "rolling": false,
+        "notes": "Starts 4 Oct 2027. Oxford has few taught engineering master's; Energy Systems chosen as most relevant taught option.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "First-class honours in engineering, physics, chemistry, materials, maths, economics, geography or related numerate subject (US GPA 3.7/4.0). No Indonesia equivalence published.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Higher level. Min L22 R24 S25 W24 in one sitting. TOEFL iBT tests taken from 21 Jan 2026 not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1/C2 191 (185 per component); Oxford Test of English Advanced 165 (155). PTE and Duolingo not accepted.",
+        "waiver_note": "Possible if a taught degree of 9+ months in English completed within 2 years of course start, or 2+ years of professional work in a majority English-speaking country; department discretion.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 500 words",
+        "note": "",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic (full-time applicants)",
+        "note": "",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "other_documents": [
+        "official transcripts"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Online video interview ~20 min with short presentation on a topic sent in advance.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Waivers for certain applicants",
+        "tuition_per_year": 43150,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee",
+        "living_cost_per_year": 17700,
+        "living_currency": "GBP",
+        "living_source_note": "university estimate £1,475-£2,175 per month for 2027-28; 12-month figure computed from the lower monthly estimate (1,475 x 12)",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-energy-systems"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Oxford graduate scholarships (Clarendon and others)",
+            "amount_text": "Over 1,200 full or partial graduate scholarships expected for 2027-28; most assessed automatically for applicants who meet the relevant deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not published",
+          "eligibility_indonesia: no Indonesia equivalence published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-oxford-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Oxford",
+        "country": "United Kingdom",
+        "city": "Oxford",
+        "control": "public",
+        "website": "https://www.ox.ac.uk",
+        "international_page_url": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (also scholarship deadline)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-02",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closed for 2027-28; 2028-29 applications expected to open Sep 2027"
+          }
+        ],
+        "rolling": false,
+        "notes": "Starts 27 Sep 2027.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "First or strong upper second-class honours in any discipline (US GPA 3.6/4.0). No Indonesia equivalence published.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Higher level. Min L22 R24 S25 W24 in one sitting. TOEFL iBT tests taken from 21 Jan 2026 not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1/C2 191 (185 per component); Oxford Test of English Advanced 165 (155). PTE and Duolingo not accepted.",
+        "waiver_note": "Possible if a taught degree of 9+ months in English completed within 2 years of course start, or 2+ years of professional work in a majority English-speaking country; department discretion.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required but strongly encouraged; LSAT or civil service exams also accepted.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What motivates you to apply for the MPP?",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Outline your career plan for the next 5-10 years and explain how your work will serve others",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Describe the most significant and impactful work you have done.",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Describe a situation where you had to lead a project and/or a team.",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Reflective policy essay: Pick a policy problem that you have personally encountered where the solution to that problem failed. Propose an alternative and creative solution to that policy problem.",
+            "word_limit": 1200,
+            "required": true
+          },
+          {
+            "prompt": "(Paraphrased) Public service essay: an example of your commitment to public service and how you plan to further it.",
+            "word_limit": 400,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose in 4 sections (max 200 words each, 800 total)",
+        "note": "Each written piece needs an AI-use statement.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic; others academic or professional",
+        "note": "",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "other_documents": [
+        "CV (1-2 pages)",
+        "official transcripts (certified translation if not in English)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Sometimes held.",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Waivers for some applicants",
+        "tuition_per_year": 54650,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Same for home and overseas; £8,200 deposit due 26 May 2027",
+        "living_cost_per_year": 17700,
+        "living_currency": "GBP",
+        "living_source_note": "university estimate £1,475-£2,175 per month for 2027-28; 12-month figure computed from the lower monthly estimate (1,475 x 12)",
+        "source_url": "https://www.ox.ac.uk/admissions/graduate/courses/master-public-policy"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Oxford graduate scholarships (Clarendon and others)",
+            "amount_text": "Over 1,200 full or partial graduate scholarships expected for 2027-28; most assessed automatically for applicants who meet the relevant deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not collected",
+          "eligibility_indonesia: no Indonesia equivalence published"
+        ]
+      }
+    }
+  ]
+}

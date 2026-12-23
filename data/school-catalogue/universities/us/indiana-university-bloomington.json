@@ -1,0 +1,845 @@
+{
+  "school": "Indiana University Bloomington",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-indiana-university-bloomington-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Indiana University Bloomington",
+        "country": "United States",
+        "city": "Bloomington",
+        "control": "public",
+        "website": "https://bloomington.iu.edu",
+        "international_page_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-01-15",
+            "applies_to_international": true,
+            "note": "Non-binding; maximum admission and scholarship consideration; direct-admit deadline for some schools"
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-15",
+            "applies_to_international": true,
+            "note": "Also deadline for Global Engagement Scholarship; after Feb 1 only if space remains"
+          }
+        ],
+        "rolling": false,
+        "notes": "Page prints dates without years; years inferred for Fall 2027. Enrollment deposit $100 by May 1. Own portal = Apply IU.",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/deadlines.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Secondary school records required; no Indonesia-specific note found.",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "",
+        "duolingo": 115,
+        "pte": 53,
+        "other": "Cambridge 176; Michigan MET 53; SAT ERW 560; ACT English 21; IB HL English A 4+; A-level English first-language A-C; AP English 3+",
+        "waiver_note": "Also met by citizenship of or 3 years of secondary school in a listed English-speaking country. Students not meeting criteria may be placed in English support courses.",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/english-proficiency.html"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "IU is test-optional (per Global Engagement Scholarship page); scores considered if submitted.",
+        "source_url": "https://scholarships.indiana.edu/future-scholars/global-engagement-scholarships.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Application essay (Apply IU or Common App)",
+        "note": "Prompt and length not captured",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned on international freshman page",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "other_documents": [
+        "secondary school records",
+        "English test scores",
+        "financial documentation (for I-20)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 44339,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition and mandatory fees, international, 9 months (year not labeled on page; fee link references Spring 2026). Total estimate $61,156.",
+        "living_cost_per_year": 16817,
+        "living_currency": "USD",
+        "living_source_note": "University estimate: housing & food $12,431, health insurance $1,916, misc incl. books $2,470",
+        "source_url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/undergraduate.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Engagement Scholarship",
+            "amount_text": "Amount varies; renewable 4 years",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-02-01",
+            "url": "https://scholarships.indiana.edu/future-scholars/global-engagement-scholarships.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "International merit scholarships automatic with complete application by Feb 1. Page says internationals 'may be able to get need-based support' (no details)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Jacobs School of Music",
+          "note": "Separate supplemental application, extra fee and audition"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: amount not stated on international page",
+          "essays: prompt and length not captured",
+          "recommendations: not stated",
+          "costs.tuition_academic_year: not labeled",
+          "outcomes: not collected",
+          "application.rounds: years not printed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-indiana-university-bloomington-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Indiana University Bloomington",
+        "country": "United States",
+        "city": "Bloomington",
+        "control": "public",
+        "website": "https://bloomington.iu.edu",
+        "international_page_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "program": {
+        "name": "M.S. in Information Systems (MSIS), Kelley School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (term not stated)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://kelley.iu.edu/programs/ms-information-systems/",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International page table shows only Rounds 1-2; sidebar shows 4 rounds"
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Two-phase application (Phase 1: resume; Phase 2: full application). Page prints no years. Financial documents due with enrollment deposit.",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Degree length requirement (3- vs 4-year) not addressed on page.",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/index.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "iBT 100 or 5 on new 1-6 scale",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "May be waived with a degree taught in English (no formal process described)",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/index.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Optional; committee may request a score later.",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement or essay(s) (prompts not published on page)",
+        "note": "",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "'Recommendation(s)'; count not stated",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores",
+        "scholarship application",
+        "financial documents (with deposit)"
+      ],
+      "interview": {
+        "type": "required",
+        "note": "Admissions interview is part of Phase 2 (format not stated)",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No fee waivers",
+        "tuition_per_year": 48015,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Kelley MS (MSIS/MSF/MSM/MSADA) international tuition & fees, full academic year (year not labeled). Total estimate $64,832.",
+        "living_cost_per_year": 16817,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (full academic year): room & board $12,431, health insurance & misc $4,386",
+        "source_url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/graduate.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSIS scholarships",
+            "amount_text": "Not specified; scholarship application in Phase 2",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.start_terms: not stated",
+          "program.stem_designated: not stated",
+          "essays: prompts not published",
+          "recommendations.count: not stated",
+          "english.pte: not listed",
+          "costs.tuition_academic_year: not labeled",
+          "application.rounds: no years; inconsistent round count on pages"
+        ]
+      }
+    },
+    {
+      "record_id": "us-indiana-university-bloomington-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Indiana University Bloomington",
+        "country": "United States",
+        "city": "Bloomington",
+        "control": "public",
+        "website": "https://bloomington.iu.edu",
+        "international_page_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "program": {
+        "name": "M.S. in Computer Science (Luddy School)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://luddy.iu.edu/admissions/graduate/index.html",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 international final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applications close after this date"
+          },
+          {
+            "name": "Fall 2027 domestic",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened June 11, 2026. 'Priority' is application priority, not scholarship priority.",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Minimum GPA 3.0; three- or four-year bachelor's degrees considered.",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended minimums",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a US undergraduate degree",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; scores within 5 years.",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, typically 1-3 pages",
+        "note": "",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Up to five recommenders can be entered",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers in certain circumstances via University Graduate School",
+        "tuition_per_year": 34011,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Luddy program international tuition & fees, full academic year (year not labeled).",
+        "living_cost_per_year": 16817,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (full academic year): room & board $12,431, health insurance & misc $4,386",
+        "source_url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/graduate.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Master's funding details on separate Graduate Funding page (not read)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "funding: not read",
+          "english.pte: not listed",
+          "costs.tuition_academic_year: not labeled"
+        ]
+      }
+    },
+    {
+      "record_id": "us-indiana-university-bloomington-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Indiana University Bloomington",
+        "country": "United States",
+        "city": "Bloomington",
+        "control": "public",
+        "website": "https://bloomington.iu.edu",
+        "international_page_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "program": {
+        "name": "M.S. in Intelligent Systems Engineering (Luddy School)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://luddy.iu.edu/admissions/graduate/index.html",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 international final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applications close after this date"
+          },
+          {
+            "name": "Fall 2027 domestic",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          },
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened June 11, 2026. 'Priority' is application priority, not scholarship priority.",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Minimum GPA 3.0; three- or four-year bachelor's degrees considered.",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended minimums",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a US undergraduate degree",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; scores within 5 years.",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, typically 1-3 pages",
+        "note": "",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Up to five recommenders can be entered",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://luddy.iu.edu/admissions/graduate/index.html"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers in certain circumstances via University Graduate School",
+        "tuition_per_year": 31184,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Luddy program international tuition & fees, full academic year (year not labeled).",
+        "living_cost_per_year": 16817,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (full academic year): room & board $12,431, health insurance & misc $4,386",
+        "source_url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/graduate.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Master's funding details on separate Graduate Funding page (not read)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "IU Bloomington has no civil engineering; ISE is its engineering master's.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "funding: not read",
+          "english.pte: not listed",
+          "costs.tuition_academic_year: not labeled"
+        ]
+      }
+    },
+    {
+      "record_id": "us-indiana-university-bloomington-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Indiana University Bloomington",
+        "country": "United States",
+        "city": "Bloomington",
+        "control": "public",
+        "website": "https://bloomington.iu.edu",
+        "international_page_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "program": {
+        "name": "Master of Public Affairs (MPA), O'Neill School (residential)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://oneill.indiana.edu/masters/degrees-certificates/public-affairs/index.html",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Fall 2027 priority (fellowships)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Same deadlines for domestic and international applicants.",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Not specified on application page.",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Strongly recommended 25+ per section; new scale 5.0",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived with degree from US institution or country where English is official/predominant language",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not required; optional supplementary.",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What leading for the greater good means to you, your passion, and how the degree will make that passion actionable (paraphrased)",
+            "word_limit": 800,
+            "required": true
+          }
+        ],
+        "personal_statement": "Personal statement, usually about two pages (~800 words; no strict limit)",
+        "note": "",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or supervisory",
+        "note": "No friends/family",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "other_documents": [
+        "resume/CV (PDF)",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 38107,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "O'Neill MPA international tuition & fees, full academic year (year not labeled). Total estimate $54,924.",
+        "living_cost_per_year": 16817,
+        "living_currency": "USD",
+        "living_source_note": "University estimate: room & board $12,431 plus misc",
+        "source_url": "https://bloomington.iu.edu/cost-aid/cost-attendance/international/graduate.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "O'Neill fellowships",
+            "amount_text": "Not specified; early applicants considered",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://oneill.indiana.edu/masters/apply/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated on O'Neill page (University Graduate School fee likely applies)",
+          "program.duration_months: not stated",
+          "funding: international eligibility not stated",
+          "english.duolingo/pte: not listed"
+        ]
+      }
+    }
+  ]
+}

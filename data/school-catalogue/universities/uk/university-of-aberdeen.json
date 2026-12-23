@@ -1,0 +1,724 @@
+{
+  "school": "University of Aberdeen",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-aberdeen-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Aberdeen",
+        "country": "United Kingdom",
+        "city": "Aberdeen",
+        "control": "public",
+        "website": "https://www.abdn.ac.uk",
+        "international_page_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.abdn.ac.uk/study/undergraduate/how-to-apply.php",
+        "source_url": "https://www.abdn.ac.uk/study/undergraduate/degree-programmes/571/H221/engineering-civil-and-structural/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "Medicine (UCAS)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Medicine only"
+          },
+          {
+            "name": "International applicants (rest of world)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Aberdeen's stated international UCAS deadline; late applications for later results accepted up to 13 Aug 2027. UK applicants' equal consideration date is 13 Jan 2027. Return documents and Financial Guarantee promptly for CAS."
+          }
+        ],
+        "rolling": false,
+        "notes": "Welcome Week 13 Sept 2027, teaching from 20 Sept 2027; in-person registration by 4 Oct 2027. Scottish degrees are 4 years.",
+        "source_url": "https://www.abdn.ac.uk/study/undergraduate/info/key-dates/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "A-levels",
+          "IB Diploma",
+          "Undergraduate Foundation Programme"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Aberdeen's Indonesia page lists no undergraduate grades and asks applicants to email study@abdn.ac.uk. Course pages mention an Undergraduate Foundation Programme pathway.",
+        "source_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 4.5,
+        "toefl_note": "Standard UG level: IELTS 6.0 with writing 6.0 and L/R/S 5.5. TOEFL new scale (from 21 Jan 2026): 4-4.5 overall, W4.5, others 4. Older TOEFL: 78 (L17 R18 S20 W21). Medicine needs more.",
+        "duolingo": 105,
+        "pte": 59,
+        "other": "Duolingo 105 (L/R/S 95, W105); PTE 59 every skill; Cambridge B2/C1/C2 169 (W169, others 162)",
+        "waiver_note": "Exemptions include English-medium IB/A-levels or approved high school qualifications; Indonesia is not an exempt nationality.",
+        "source_url": "https://www.abdn.ac.uk/study/international/undergraduate-degrees-english-requirements-268.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/undergraduate/degree-programmes/571/H221/engineering-civil-and-structural/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer",
+        "note": "Limits are in characters, not words. One statement goes to all UCAS choices.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher, adviser or professional (not family or friends)",
+        "note": "UCAS requires one reference on every application",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "passport",
+        "English test certificate",
+        "Financial Guarantee (for CAS)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not stated for general entry (Medicine has its own process)",
+        "source_url": "https://www.abdn.ac.uk/study/undergraduate/info/key-dates/"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 entry",
+        "tuition_per_year": 24800,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for BEng Civil and Structural Engineering; self-funded internationals pay 18,800 after the automatic GBP 6,000 Aberdeen Global Scholarship. Fees vary by course.",
+        "living_cost_per_year": 14436,
+        "living_currency": "GBP",
+        "living_source_note": "Aberdeen recommends budgeting GBP 1,203 per month (incl. accommodation, food, books, travel), in line with UKVI rules; x12 months shown. Year not stated. Source: https://www.abdn.ac.uk/study/international/finance/fee-status-living-costs-and-work-allowances/",
+        "source_url": "https://www.abdn.ac.uk/study/undergraduate/degree-programmes/571/H221/engineering-civil-and-structural/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Aberdeen Global Scholarship (Undergraduate)",
+            "amount_text": "GBP 6,000 per year of the programme as a fee waiver for self-funded, full-time on-campus international-fee students (not Medicine, Dentistry, DPLP)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.abdn.ac.uk/study/funding/645"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Global Scholarship available until further notice; shown on the CAS."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "A-levels BBC with good Maths plus Physics/D&T/Engineering/Chemistry; IB 30 with HL 5,4,4 incl. Maths and Physics"
+        },
+        {
+          "faculty": "Medicine",
+          "note": "UCAS deadline 15 Oct 2026; higher English (IELTS 7.0, speaking 7.0); Duolingo not accepted"
+        }
+      ],
+      "notes": "Civil and Structural Engineering accredited by ICE, IStructE, IHE, CIHT.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia: SMA/foundation rules not published; Aberdeen says email study@abdn.ac.uk",
+          "living_cost: monthly figure x12, year not stated",
+          "interview: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-aberdeen-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Aberdeen",
+        "country": "United Kingdom",
+        "city": "Aberdeen",
+        "control": "public",
+        "website": "https://www.abdn.ac.uk",
+        "international_page_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "program": {
+        "name": "MSc International Business Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "Apply via Aberdeen's Postgraduate Direct Applicant portal (abdn.ac.uk/apply). No fixed deadline found on course or how-to-apply pages. Deposit GBP 5,000 after firm acceptance of an unconditional offer (some nationalities asked for 50-100% of fee before CAS); see abdn.ac.uk/study/postgraduate-taught/deposits/.",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK Honours-level degree or recognised equivalent; no class or subject stated on page. Indonesia page: GPA 3.0/4.0 comparable to UK 2:1; Sarjana with B3 or 2.5/4.0 comparable to 2:2.",
+        "source_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Postgraduate Higher: IELTS 6.5 with reading 6.0, writing 6.0, L/S 5.5. TOEFL old scale 90 (L17 R21 S20 W21); new scale 4.5 overall.",
+        "duolingo": 120,
+        "pte": 62,
+        "other": "Duolingo 120 (R105, W105, L/S 95); PTE 62 (59 each); Cambridge 176 (R169, W169, L/S 162).",
+        "waiver_note": "Indonesia not an exempt nationality; English-medium degree from approved university may exempt with official letter.",
+        "source_url": "https://www.abdn.ac.uk/study/international/english/postgraduate-degrees---english-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "References not listed among required documents on course page",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/"
+      },
+      "other_documents": [
+        "transcripts (with official English translation)",
+        "degree certificate",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned",
+        "tuition_per_year": 26250,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Full international fee; self-funded internationals pay 18,250 after the automatic GBP 8,000 Aberdeen Global Scholarship (same for 2026/27 and 2027/28)",
+        "living_cost_per_year": 14436,
+        "living_currency": "GBP",
+        "living_source_note": "Aberdeen recommends budgeting GBP 1,203 per month (incl. accommodation, food, books, travel), in line with UKVI rules; x12 months shown. Year not stated. Source: https://www.abdn.ac.uk/study/international/finance/fee-status-living-costs-and-work-allowances/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/141/international-business-management/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Aberdeen Global Scholarship (PGT)",
+            "amount_text": "GBP 8,000 off tuition for all eligible self-funded international on-campus Masters students (course pages show fee after deduction)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni Postgraduate Scholarship applies to Aberdeen graduates only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No stats; EQUIS-accredited Business School; roles listed include investment analyst, project manager",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Business programmes use the Postgraduate Higher English level.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: none published",
+          "recommendations: not listed",
+          "application_fee: not mentioned",
+          "living_cost: monthly figure x12, year not stated",
+          "personal statement/CV not listed on this course page (other Aberdeen PGT pages require both)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-aberdeen-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Aberdeen",
+        "country": "United Kingdom",
+        "city": "Aberdeen",
+        "control": "public",
+        "website": "https://www.abdn.ac.uk",
+        "international_page_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "Apply via Aberdeen's Postgraduate Direct Applicant portal (abdn.ac.uk/apply). No fixed deadline found on course or how-to-apply pages. Deposit GBP 5,000 after firm acceptance of an unconditional offer (some nationalities asked for 50-100% of fee before CAS); see abdn.ac.uk/study/postgraduate-taught/deposits/.",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 Honours or equivalent in any subject. Indonesia page: GPA 3.0/4.0 comparable to UK 2:1; Sarjana with B3 or 2.5/4.0 comparable to 2:2.",
+        "source_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Postgraduate Standard: IELTS 6.5 with writing 6.0, L/R/S 5.5. TOEFL old scale 90 (L17 R18 S20 W21); new scale (from 21 Jan 2026) 4.5 overall, 4 each.",
+        "duolingo": 120,
+        "pte": 62,
+        "other": "Duolingo 120 (W105, others 95); PTE 62 (59 each); Cambridge 176 (W169, others 162). IELTS Online/Indicator and PTE online not accepted.",
+        "waiver_note": "Indonesia not an exempt nationality; English-medium degree from approved university may exempt with official letter.",
+        "source_url": "https://www.abdn.ac.uk/study/international/english/postgraduate-degrees---english-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement explaining motivation for the programme",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "References not listed among required documents on course page",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts (with official English translation)",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned",
+        "tuition_per_year": 26250,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Full international fee; self-funded internationals pay 18,250 after the automatic GBP 8,000 Aberdeen Global Scholarship (same for 2026/27 and 2027/28)",
+        "living_cost_per_year": 14436,
+        "living_currency": "GBP",
+        "living_source_note": "Aberdeen recommends budgeting GBP 1,203 per month (incl. accommodation, food, books, travel), in line with UKVI rules; x12 months shown. Year not stated. Source: https://www.abdn.ac.uk/study/international/finance/fee-status-living-costs-and-work-allowances/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Aberdeen Global Scholarship (PGT)",
+            "amount_text": "GBP 8,000 off tuition for all eligible self-funded international on-campus Masters students (course pages show fee after deduction)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni Postgraduate Scholarship applies to Aberdeen graduates only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Page cites Prospects salary ranges only (not Aberdeen outcomes)",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "January start runs 16 months.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: none published",
+          "recommendations: not listed",
+          "application_fee: not mentioned",
+          "living_cost: monthly figure x12, year not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-aberdeen-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Aberdeen",
+        "country": "United Kingdom",
+        "city": "Aberdeen",
+        "control": "public",
+        "website": "https://www.abdn.ac.uk",
+        "international_page_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "program": {
+        "name": "MSc Advanced Structural Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "Apply via Aberdeen's Postgraduate Direct Applicant portal (abdn.ac.uk/apply). No fixed deadline found on course or how-to-apply pages. Deposit GBP 5,000 after firm acceptance of an unconditional offer (some nationalities asked for 50-100% of fee before CAS); see abdn.ac.uk/study/postgraduate-taught/deposits/.",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 Honours in Civil, Mechanical, Automotive, Aerospace, Energy or Structural Engineering, or equivalent. Indonesia page: GPA 3.0/4.0 comparable to UK 2:1; Sarjana with B3 or 2.5/4.0 comparable to 2:2.",
+        "source_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Postgraduate Standard: IELTS 6.5 with writing 6.0, L/R/S 5.5. TOEFL old scale 90 (L17 R18 S20 W21); new scale (from 21 Jan 2026) 4.5 overall, 4 each.",
+        "duolingo": 120,
+        "pte": 62,
+        "other": "Duolingo 120 (W105, others 95); PTE 62 (59 each); Cambridge 176 (W169, others 162). IELTS Online/Indicator and PTE online not accepted.",
+        "waiver_note": "Indonesia not an exempt nationality; English-medium degree from approved university may exempt with official letter.",
+        "source_url": "https://www.abdn.ac.uk/study/international/english/postgraduate-degrees---english-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement explaining motivation for the programme",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "References not listed among required documents on course page",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts (with official English translation)",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned",
+        "tuition_per_year": 26250,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Full international fee; self-funded internationals pay 18,250 after the automatic GBP 8,000 Aberdeen Global Scholarship (same for 2026/27 and 2027/28)",
+        "living_cost_per_year": 14436,
+        "living_currency": "GBP",
+        "living_source_note": "Aberdeen recommends budgeting GBP 1,203 per month (incl. accommodation, food, books, travel), in line with UKVI rules; x12 months shown. Year not stated. Source: https://www.abdn.ac.uk/study/international/finance/fee-status-living-costs-and-work-allowances/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1126/advanced-structural-engineering/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Aberdeen Global Scholarship (PGT)",
+            "amount_text": "GBP 8,000 off tuition for all eligible self-funded international on-campus Masters students (course pages show fee after deduction)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni Postgraduate Scholarship applies to Aberdeen graduates only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No stats; sectors: construction, renewables, wind, oil and gas, aerospace",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited by ICE and IMechE. Shell scholarships mentioned on page are for 2024 and outdated.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: none published",
+          "recommendations: not listed",
+          "application_fee: not mentioned",
+          "living_cost: monthly figure x12, year not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-aberdeen-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Aberdeen",
+        "country": "United Kingdom",
+        "city": "Aberdeen",
+        "control": "public",
+        "website": "https://www.abdn.ac.uk",
+        "international_page_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "program": {
+        "name": "MSc Global Health and Management",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "Apply via Aberdeen's Postgraduate Direct Applicant portal (abdn.ac.uk/apply). No fixed deadline found on course or how-to-apply pages. Deposit GBP 5,000 after firm acceptance of an unconditional offer (some nationalities asked for 50-100% of fee before CAS); see abdn.ac.uk/study/postgraduate-taught/deposits/.",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 Honours, usually health-related (medicine, nursing, public health, pharmacy); science, social science or management graduates with strong health interest considered. Indonesia page: GPA 3.0/4.0 comparable to UK 2:1; Sarjana with B3 or 2.5/4.0 comparable to 2:2.",
+        "source_url": "https://www.abdn.ac.uk/study/international/country-territory/indonesia/entry/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Level (Standard vs Higher) for this programme not confirmed; Medicine/Medical Sciences programmes use Higher (reading 6.0). Postgraduate Standard: IELTS 6.5 with writing 6.0, L/R/S 5.5. TOEFL old scale 90 (L17 R18 S20 W21); new scale (from 21 Jan 2026) 4.5 overall, 4 each.",
+        "duolingo": 120,
+        "pte": 62,
+        "other": "Duolingo 120 (W105, others 95); PTE 62 (59 each); Cambridge 176 (W169, others 162). IELTS Online/Indicator and PTE online not accepted.",
+        "waiver_note": "Indonesia not an exempt nationality; English-medium degree from approved university may exempt with official letter.",
+        "source_url": "https://www.abdn.ac.uk/study/international/english/postgraduate-degrees---english-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement explaining motivation for the programme",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "References not listed among required documents on course page",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts (with official English translation)",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned",
+        "tuition_per_year": 23000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Full international fee; self-funded internationals pay 15,000 after the automatic GBP 8,000 Aberdeen Global Scholarship (same for 2026/27 and 2027/28)",
+        "living_cost_per_year": 14436,
+        "living_currency": "GBP",
+        "living_source_note": "Aberdeen recommends budgeting GBP 1,203 per month (incl. accommodation, food, books, travel), in line with UKVI rules; x12 months shown. Year not stated. Source: https://www.abdn.ac.uk/study/international/finance/fee-status-living-costs-and-work-allowances/",
+        "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Aberdeen Global Scholarship (PGT)",
+            "amount_text": "GBP 8,000 off tuition for all eligible self-funded international on-campus Masters students (course pages show fee after deduction)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/1198/data-science/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni Postgraduate Scholarship applies to Aberdeen graduates only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates in health policy/planning, M&E, consultancy, NGOs, research",
+          "source_url": "https://www.abdn.ac.uk/study/postgraduate-taught/degree-programmes/107/global-health-and-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Optional 10-week placement with health or development organisations.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: none published",
+          "recommendations: not listed",
+          "application_fee: not mentioned",
+          "living_cost: monthly figure x12, year not stated",
+          "english: Standard vs Higher level not confirmed"
+        ]
+      }
+    }
+  ]
+}

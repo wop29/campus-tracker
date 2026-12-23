@@ -1,0 +1,908 @@
+{
+  "school": "Griffith University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-griffith-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Griffith University",
+        "country": "Australia",
+        "city": "Brisbane / Gold Coast",
+        "control": "public",
+        "website": "https://www.griffith.edu.au",
+        "international_page_url": "https://www.griffith.edu.au/apply/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Trimester 1 (March 2027)",
+          "Trimester 2 (July 2027)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.griffith.edu.au/study/degrees?studentType=international",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "QTAC"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted year-round; recommended by mid-November 2026 for Trimester 1 (classes start 2027-03-01). Some programs have their own deadlines."
+          },
+          {
+            "name": "Trimester 2 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended by mid-April 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via Griffith International Application System or a registered agent. QTAC only for students completing Australian Year 12.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "Australian Year 12",
+          "Griffith College Foundation Program / Diploma pathway"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia STTB SMA (2013 onward): grade average of best 5 subjects; Standard entry 75, Higher bands H1 80, H2 96, H3 98 (H4-H6 not available). Applicants below the threshold can use Griffith College foundation/diploma.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "no subscore below 19",
+        "duolingo": null,
+        "pte": 55,
+        "other": "PTE: web page says 55 overall (no score below 47) but 2027 International Guide says 58 (no score below 50); Michigan English Test 55 (no score below 47, tests from 7 Aug 2025); LanguageCert Academic 70 overall",
+        "waiver_note": "Test results must be no more than 2 years old. Some degrees need higher scores. Duolingo not listed as accepted.",
+        "source_url": "https://www.griffith.edu.au/apply/international/understanding-entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT required.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No personal statement for standard entry; some programs need portfolio, audition or interview.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for standard entry.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificates",
+        "English test results",
+        "passport",
+        "certified translations",
+        "sponsor letter (if sponsored)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Only some programs (portfolio/audition/interview degrees).",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Fees page mentions an application fee 'if applicable' but gives no amount.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Program fees shown only in the Degree Finder (dynamic page, not readable); fees are indicative per 80 CP per year.",
+        "living_cost_per_year": 29710,
+        "living_currency": "AUD",
+        "living_source_note": "Australian Government minimum living funds (as at Feb 2026), quoted in Griffith 2027 International Guide; Griffith weekly estimates: share-house rent A$250-600/week",
+        "source_url": "https://www.griffith.edu.au/apply/international/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor's International Scholarship",
+            "amount_text": "50% of tuition for the full degree; min GPA 6.0/7 (or equivalent); separate application with personal statement after receiving offer",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-28",
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "International Academic Merit Scholarship",
+            "amount_text": "20% of tuition for the full degree; min GPA 4.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship"
+          },
+          {
+            "name": "Tuition Support Award (Trimester 1 2027)",
+            "amount_text": "10% off first-trimester tuition; page says all T1 2027 funding already allocated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/tuition-support-award"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "VC scholarship: T1 2027 round closed 2026-11-28; T2 2027 round closes 2027-04-10. Merit scholarships only; no need-based aid published for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering / IT",
+          "note": "Bachelor of Engineering (Honours) and IT degrees at Standard (S) entry level"
+        },
+        {
+          "faculty": "Commerce",
+          "note": "Bachelor of Advanced Commerce (Honours) needs H2 (SMA avg 96)"
+        },
+        {
+          "faculty": "Law",
+          "note": "Bachelor of Laws (Honours) and doubles need H2 (SMA avg 96)"
+        },
+        {
+          "faculty": "Psychology / Pharmacy / Biomedical Science",
+          "note": "H1 (SMA avg 80)"
+        },
+        {
+          "faculty": "Medical Science / Dental Health Science",
+          "note": "H6 - not available for Indonesian SMA"
+        }
+      ],
+      "notes": "Trimester 1 2027 orientation 22-26 Feb, classes start 1 Mar 2027. Mid-year Trimester 2 starts 12-13 July 2027.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "tuition_per_year: Degree Finder fees not readable",
+          "PTE: conflicting minimum (55 on web page vs 58 in 2027 guide)",
+          "subject prerequisites for SMA applicants (e.g. maths for engineering) not stated per country",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-griffith-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Griffith University",
+        "country": "Australia",
+        "city": "Brisbane / Gold Coast",
+        "control": "public",
+        "website": "https://www.griffith.edu.au",
+        "international_page_url": "https://www.griffith.edu.au/apply/international"
+      },
+      "program": {
+        "name": "Master of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027",
+          "November 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.griffith.edu.au/study/degrees?studentType=international",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted year-round; recommended by mid-November 2026 for Trimester 1 (classes start 2027-03-01). Some programs have their own deadlines."
+          },
+          {
+            "name": "Trimester 2 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended by mid-April 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via Griffith International Application System or a registered agent. ",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree or higher from a recognised university plus minimum GPA; 3 pathways (1 yr/80 CP, 1.5 yr/120 CP, 2 yr/160 CP) depending on prior study and work experience.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "no subscore below 19",
+        "duolingo": null,
+        "pte": 55,
+        "other": "PTE: web page says 55 overall (no score below 47) but 2027 International Guide says 58 (no score below 50); Michigan English Test 55 (no score below 47, tests from 7 Aug 2025); LanguageCert Academic 70 overall",
+        "waiver_note": "Test results must be no more than 2 years old. Some degrees need higher scores. Duolingo not listed as accepted.",
+        "source_url": "https://www.griffith.edu.au/apply/international/understanding-entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned for entry.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificates",
+        "English test results",
+        "passport",
+        "certified translations",
+        "sponsor letter (if sponsored)",
+        "CV (if work experience used for entry)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Fees page mentions an application fee 'if applicable' but gives no amount.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Program fees shown only in the Degree Finder (dynamic page, not readable); fees are indicative per 80 CP per year.",
+        "living_cost_per_year": 29710,
+        "living_currency": "AUD",
+        "living_source_note": "Australian Government minimum living funds (as at Feb 2026), quoted in Griffith 2027 International Guide; Griffith weekly estimates: share-house rent A$250-600/week",
+        "source_url": "https://www.griffith.edu.au/apply/international/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor's International Scholarship",
+            "amount_text": "50% of tuition for the full degree; min GPA 6.0/7 (or equivalent); separate application with personal statement after receiving offer",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-28",
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "International Academic Merit Scholarship",
+            "amount_text": "20% of tuition for the full degree; min GPA 4.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship"
+          },
+          {
+            "name": "Tuition Support Award (Trimester 1 2027)",
+            "amount_text": "10% off first-trimester tuition; page says all T1 2027 funding already allocated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/tuition-support-award"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "VC scholarship: T1 2027 round closed 2026-11-28; T2 2027 round closes 2027-04-10. Merit scholarships only; no need-based aid published for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Campuses: Brisbane South (Nathan), Gold Coast, online. November intake only at Nathan/online. Duration 1-2 years by pathway. Griffith also offers an MBA (1-1.5 yrs, Brisbane City/Gold Coast).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "entry GPA by pathway: detailed in Degree Finder only (not readable)",
+          "Indonesian S1 GPA conversion not published",
+          "tuition_per_year: only in dynamic Degree Finder, not readable",
+          "application_fee: not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-griffith-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Griffith University",
+        "country": "Australia",
+        "city": "Brisbane / Gold Coast",
+        "control": "public",
+        "website": "https://www.griffith.edu.au",
+        "international_page_url": "https://www.griffith.edu.au/apply/international"
+      },
+      "program": {
+        "name": "Master of Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.griffith.edu.au/study/degrees?studentType=international",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted year-round; recommended by mid-November 2026 for Trimester 1 (classes start 2027-03-01). Some programs have their own deadlines."
+          },
+          {
+            "name": "Trimester 2 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended by mid-April 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via Griffith International Application System or a registered agent. ",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree plus minimum GPA; 3 pathways (1 yr/80 CP, 1.5 yr/120 CP, 2 yr/160 CP) depending on prior study (related degree shortens program).",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "no subscore below 19",
+        "duolingo": null,
+        "pte": 55,
+        "other": "PTE: web page says 55 overall (no score below 47) but 2027 International Guide says 58 (no score below 50); Michigan English Test 55 (no score below 47, tests from 7 Aug 2025); LanguageCert Academic 70 overall",
+        "waiver_note": "Test results must be no more than 2 years old. Some degrees need higher scores. Duolingo not listed as accepted.",
+        "source_url": "https://www.griffith.edu.au/apply/international/understanding-entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned for entry.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificates",
+        "English test results",
+        "passport",
+        "certified translations",
+        "sponsor letter (if sponsored)",
+        "CV (if work experience used for entry)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Fees page mentions an application fee 'if applicable' but gives no amount.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Program fees shown only in the Degree Finder (dynamic page, not readable); fees are indicative per 80 CP per year.",
+        "living_cost_per_year": 29710,
+        "living_currency": "AUD",
+        "living_source_note": "Australian Government minimum living funds (as at Feb 2026), quoted in Griffith 2027 International Guide; Griffith weekly estimates: share-house rent A$250-600/week",
+        "source_url": "https://www.griffith.edu.au/apply/international/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor's International Scholarship",
+            "amount_text": "50% of tuition for the full degree; min GPA 6.0/7 (or equivalent); separate application with personal statement after receiving offer",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-28",
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "International Academic Merit Scholarship",
+            "amount_text": "20% of tuition for the full degree; min GPA 4.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship"
+          },
+          {
+            "name": "Tuition Support Award (Trimester 1 2027)",
+            "amount_text": "10% off first-trimester tuition; page says all T1 2027 funding already allocated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/tuition-support-award"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "VC scholarship: T1 2027 round closed 2026-11-28; T2 2027 round closes 2027-04-10. Merit scholarships only; no need-based aid published for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Campuses: Brisbane South, Gold Coast, online. Duration 1-2 years by pathway; 1.5 yr shown as typical. Master of Information Technology (1.5-2 yrs, Mar/Jul/Nov) also available.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "entry GPA by pathway: detailed in Degree Finder only (not readable)",
+          "Indonesian S1 GPA conversion not published",
+          "tuition_per_year: only in dynamic Degree Finder, not readable",
+          "application_fee: not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-griffith-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Griffith University",
+        "country": "Australia",
+        "city": "Brisbane / Gold Coast",
+        "control": "public",
+        "website": "https://www.griffith.edu.au",
+        "international_page_url": "https://www.griffith.edu.au/apply/international"
+      },
+      "program": {
+        "name": "Master of Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.griffith.edu.au/study/degrees?studentType=international",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted year-round; recommended by mid-November 2026 for Trimester 1 (classes start 2027-03-01). Some programs have their own deadlines."
+          },
+          {
+            "name": "Trimester 2 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended by mid-April 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via Griffith International Application System or a registered agent. ",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree plus minimum GPA; 2 pathways (1 yr/80 CP for related engineering degree - July only; 1.5 yr/120 CP).",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "no subscore below 19",
+        "duolingo": null,
+        "pte": 55,
+        "other": "PTE: web page says 55 overall (no score below 47) but 2027 International Guide says 58 (no score below 50); Michigan English Test 55 (no score below 47, tests from 7 Aug 2025); LanguageCert Academic 70 overall",
+        "waiver_note": "Test results must be no more than 2 years old. Some degrees need higher scores. Duolingo not listed as accepted.",
+        "source_url": "https://www.griffith.edu.au/apply/international/understanding-entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned for entry.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificates",
+        "English test results",
+        "passport",
+        "certified translations",
+        "sponsor letter (if sponsored)",
+        "CV (if work experience used for entry)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Fees page mentions an application fee 'if applicable' but gives no amount.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Program fees shown only in the Degree Finder (dynamic page, not readable); fees are indicative per 80 CP per year.",
+        "living_cost_per_year": 29710,
+        "living_currency": "AUD",
+        "living_source_note": "Australian Government minimum living funds (as at Feb 2026), quoted in Griffith 2027 International Guide; Griffith weekly estimates: share-house rent A$250-600/week",
+        "source_url": "https://www.griffith.edu.au/apply/international/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor's International Scholarship",
+            "amount_text": "50% of tuition for the full degree; min GPA 6.0/7 (or equivalent); separate application with personal statement after receiving offer",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-28",
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "International Academic Merit Scholarship",
+            "amount_text": "20% of tuition for the full degree; min GPA 4.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship"
+          },
+          {
+            "name": "Tuition Support Award (Trimester 1 2027)",
+            "amount_text": "10% off first-trimester tuition; page says all T1 2027 funding already allocated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/tuition-support-award"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "VC scholarship: T1 2027 round closed 2026-11-28; T2 2027 round closes 2027-04-10. Merit scholarships only; no need-based aid published for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Gold Coast campus only. Master of Professional Engineering (2 yrs) requires a 3-year engineering bachelor with GPA 5.0/7.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "entry GPA by pathway: detailed in Degree Finder only (not readable)",
+          "Indonesian S1 GPA conversion not published",
+          "tuition_per_year: only in dynamic Degree Finder, not readable",
+          "application_fee: not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-griffith-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Griffith University",
+        "country": "Australia",
+        "city": "Brisbane / Gold Coast",
+        "control": "public",
+        "website": "https://www.griffith.edu.au",
+        "international_page_url": "https://www.griffith.edu.au/apply/international"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027",
+          "November 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.griffith.edu.au/study/degrees?studentType=international",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted year-round; recommended by mid-November 2026 for Trimester 1 (classes start 2027-03-01). Some programs have their own deadlines."
+          },
+          {
+            "name": "Trimester 2 2027 (recommended deadline)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended by mid-April 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via Griffith International Application System or a registered agent. ",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree plus minimum GPA; 2 pathways (1 yr/80 CP, 1.5 yr/120 CP) depending on prior study/experience.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "no subscore below 19",
+        "duolingo": null,
+        "pte": 55,
+        "other": "PTE: web page says 55 overall (no score below 47) but 2027 International Guide says 58 (no score below 50); Michigan English Test 55 (no score below 47, tests from 7 Aug 2025); LanguageCert Academic 70 overall",
+        "waiver_note": "Test results must be no more than 2 years old. Some degrees need higher scores. Duolingo not listed as accepted.",
+        "source_url": "https://www.griffith.edu.au/apply/international/understanding-entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned for entry.",
+        "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed among standard application documents.",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificates",
+        "English test results",
+        "passport",
+        "certified translations",
+        "sponsor letter (if sponsored)",
+        "CV (if work experience used for entry)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.griffith.edu.au/apply?location=intl"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Fees page mentions an application fee 'if applicable' but gives no amount.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Program fees shown only in the Degree Finder (dynamic page, not readable); fees are indicative per 80 CP per year.",
+        "living_cost_per_year": 29710,
+        "living_currency": "AUD",
+        "living_source_note": "Australian Government minimum living funds (as at Feb 2026), quoted in Griffith 2027 International Guide; Griffith weekly estimates: share-house rent A$250-600/week",
+        "source_url": "https://www.griffith.edu.au/apply/international/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor's International Scholarship",
+            "amount_text": "50% of tuition for the full degree; min GPA 6.0/7 (or equivalent); separate application with personal statement after receiving offer",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-28",
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "International Academic Merit Scholarship",
+            "amount_text": "20% of tuition for the full degree; min GPA 4.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship"
+          },
+          {
+            "name": "Tuition Support Award (Trimester 1 2027)",
+            "amount_text": "10% off first-trimester tuition; page says all T1 2027 funding already allocated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.griffith.edu.au/international/scholarships-finance/tuition-support-award"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "VC scholarship: T1 2027 round closed 2026-11-28; T2 2027 round closes 2027-04-10. Merit scholarships only; no need-based aid published for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Gold Coast campus and online. Duration 1-1.5 years by pathway.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "entry GPA by pathway: detailed in Degree Finder only (not readable)",
+          "Indonesian S1 GPA conversion not published",
+          "tuition_per_year: only in dynamic Degree Finder, not readable",
+          "application_fee: not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    }
+  ]
+}

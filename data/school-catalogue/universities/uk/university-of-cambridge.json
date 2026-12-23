@@ -1,0 +1,790 @@
+{
+  "school": "University of Cambridge",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-cambridge-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Cambridge",
+        "country": "United Kingdom",
+        "city": "Cambridge",
+        "control": "public",
+        "website": "https://www.cam.ac.uk",
+        "international_page_url": "https://undergraduate.study.cam.ac.uk/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.undergraduate.study.cam.ac.uk",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines"
+      },
+      "application": {
+        "platforms": [
+          "UCAS",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS deadline (Cambridge)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": "2027-01-27",
+            "applies_to_international": true,
+            "note": "Closed for 2027 entry. My Cambridge Application and transcripts due 22 Oct 2026 18:00. Most interviews in first 3 weeks of December; outcome 27 Jan 2027 for December interviewees."
+          },
+          {
+            "name": "Foundation Year / mature-student deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Foundation Year and mature-student routes only; Foundation Year is for UK residents, check eligibility"
+          }
+        ],
+        "rolling": false,
+        "notes": "Two steps: UCAS application plus My Cambridge Application (supplementary). ESAT/TMUA taken 12-16 Oct 2026 (registration closed 28 Sep 2026). Cannot apply to both Oxford and Cambridge in the same year. Course length 3 or 4 years.",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "Ijazah SMA/MA plus 5+ AP exams at score 5",
+          "First year of a university degree outside the UK"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesian qualifications alone 'will not be competitive and are unlikely to be successful'. Ijazah may be suitable only with 5 or more AP tests at score 5. Contact shortlisted colleges about AP or university-year routes.",
+        "source_url": "https://undergraduate.study.cam.ac.uk/indonesia"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL not named on the entrance requirements page.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C2 Proficiency 200 (min 185 per element); C1 Advanced 193 (min 185) plus other evidence. IELTS 6.5 (no element below 6.0) recommended at application stage for interview.",
+        "waiver_note": "No standard waiver published; the college sets the English condition.",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/applying/entrance-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "Some courses require admissions tests: ESAT and TMUA (sat 12-16 Oct 2026), LNAT (law), UCAT (medicine); STEP may be required in offers. Which test applies per course not verified.",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total (min 350 per answer)",
+        "note": "My Cambridge Application supplementary questionnaire also required (due 22 Oct 2026). Some courses ask for written work.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school) via UCAS",
+        "note": "",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines"
+      },
+      "other_documents": [
+        "My Cambridge Application",
+        "school transcripts (due 22 Oct 2026)",
+        "admissions test",
+        "written work (some courses)",
+        "passport"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Most invitations in November; most college interviews in the first 3 weeks of December.",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle (source: https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle)",
+        "tuition_per_year": 30798,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "2027-entry international fee, fixed for course: Group 1 £30,798 (e.g. Economics, Law) to Group 4 £46,872 (Computer Science, Engineering, Natural Sciences); Maths £34,356; Medicine/Vet £70,554. Plus an annual College fee (amount not read).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "International financial support page (Cambridge Trust etc.) not read; check https://www.undergraduate.study.cam.ac.uk/international-students"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering / Computer Science / Natural Sciences",
+          "note": "International fee band Group 4 (£46,872). Subject requirements and admissions test (ESAT or TMUA) not verified on course page."
+        },
+        {
+          "faculty": "Economics",
+          "note": "Fee band Group 1 (£30,798). Subject requirements and test not verified on course page."
+        }
+      ],
+      "notes": "Subject requirements in faculty notes are general guidance; course pages not read individually.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: living costs page not read (fetch budget)",
+          "costs: annual College fee amount not read",
+          "funding: international financial support page not read",
+          "english.toefl_ibt: not listed on entrance requirements page",
+          "undergrad_faculty_notes: per-course subject requirements and IB offers not verified on course pages"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-cambridge-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Cambridge",
+        "country": "United Kingdom",
+        "city": "Cambridge",
+        "control": "public",
+        "website": "https://www.cam.ac.uk",
+        "international_page_url": "https://undergraduate.study.cam.ac.uk/indonesia"
+      },
+      "program": {
+        "name": "MPhil in Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Closing date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Gathered field reviewed in stages; earliest decisions January, most by end of April"
+          }
+        ],
+        "rolling": false,
+        "notes": "Pre-experience: first degree must not be in business/management and you must be no more than one year since graduating.",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK First or overseas equivalent, non-business subject. Indonesian S1 or D4 (Sarjana Terapan) accepted; Cambridge equivalence: GPA 3.3/4 = 2:1, 3.5/4 = High 2:1, 3.7/4 = First. So First = S1 GPA 3.7/4.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/apply/before/international-qualifications"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Min 25 per element",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Nationals of, or those educated in, majority English-speaking countries may be exempt.",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "School says a score will not add value.",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Essay requirements not described on apply page.",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+      },
+      "other_documents": [
+        "CV",
+        "transcript"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Shortlisted applicants may get a video interview.",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Unless eligible for waiver",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Apply early for scholarships (Judge funding search)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: fees page not read",
+          "essays: not described on apply page",
+          "outcomes.class_profile: class profile page not read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-cambridge-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Cambridge",
+        "country": "United Kingdom",
+        "city": "Cambridge",
+        "control": "public",
+        "website": "https://www.cam.ac.uk",
+        "international_page_url": "https://undergraduate.study.cam.ac.uk/indonesia"
+      },
+      "program": {
+        "name": "MPhil in Advanced Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Course funding deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For funding consideration; passed"
+          },
+          {
+            "name": "Final application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Course may close early"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened 9 Sep 2026; starts 4 Oct 2027. Gathered field.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK First in computer science (or numerate subject with strong coding). Indonesian S1 or D4 (Sarjana Terapan) accepted; Cambridge equivalence: GPA 3.3/4 = 2:1, 3.5/4 = High 2:1, 3.7/4 = First. So First = S1 GPA 3.7/4.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/apply/before/international-qualifications"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 107,
+        "toefl_note": "Min 25 in each element",
+        "duolingo": null,
+        "pte": null,
+        "other": "C1 Advanced 193 (no element below 185) plus Language Centre assessment; C2 Proficiency 200 (no element below 185)",
+        "waiver_note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course pages.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Research project proposal (max 400 words) plus module choices and research theme; no separate statement listed",
+        "note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/apply"
+      },
+      "other_documents": [
+        "transcript",
+        "CV"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Shortlisted applicants may be interviewed by phone/video in Jan 2027, or Mar-Apr 2027 if wait-listed.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/apply"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Waiver criteria on university fee-waiver page",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "Course finance page did not display fees",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Gates Cambridge Scholarship",
+            "amount_text": "Details not verified on Gates site; funding deadline taken from course page",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-08",
+            "url": "https://www.gatescambridge.org"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University course funding deadline 8 Dec 2026 (already passed): apply by then to be considered for most University/Cambridge Trust/Gates (non-US) funding."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: course finance page did not load fee",
+          "costs.living_cost_per_year: not read",
+          "funding: Gates details not verified on Gates site",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-cambridge-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Cambridge",
+        "country": "United Kingdom",
+        "city": "Cambridge",
+        "control": "public",
+        "website": "https://www.cam.ac.uk",
+        "international_page_url": "https://undergraduate.study.cam.ac.uk/indonesia"
+      },
+      "program": {
+        "name": "MPhil in Engineering for Sustainable Development",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 11,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Course funding deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Final application deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-13",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After funding deadline, applications reviewed on a rolling basis; decision usually within 8 weeks; may close early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Starts 1 Oct 2027.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Good UK 2:1 in engineering/science/quantitative subject plus some engineering work experience. Indonesian S1 or D4 (Sarjana Terapan) accepted; Cambridge equivalence: GPA 3.3/4 = 2:1, 3.5/4 = High 2:1, 3.7/4 = First.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/apply/before/international-qualifications"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Min 25 in each element",
+        "duolingo": null,
+        "pte": null,
+        "other": "C1 Advanced 193 (no element below 185) plus Language Centre assessment; C2 Proficiency 200 (no element below 185)",
+        "waiver_note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd/requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd/requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "A 2 page reflection on why you want to undertake the course, and how you see it will be useful in your future career.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Covering letter, 2 pages",
+        "note": "Employment history field max 1,000 characters.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic and one professional (two professional if out of education 6+ years)",
+        "note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd/requirements"
+      },
+      "other_documents": [
+        "transcript",
+        "CV",
+        "Widening Participation Questionnaire"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd/apply"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Gates Cambridge Scholarship",
+            "amount_text": "Details not verified on Gates site; funding deadline taken from course page",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-08",
+            "url": "https://www.gatescambridge.org"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University course funding deadline 8 Dec 2026 (already passed): apply by then to be considered for most University/Cambridge Trust/Gates (non-US) funding."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not displayed on course page",
+          "costs.living_cost_per_year: not read",
+          "interview: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-cambridge-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Cambridge",
+        "country": "United Kingdom",
+        "city": "Cambridge",
+        "control": "public",
+        "website": "https://www.cam.ac.uk",
+        "international_page_url": "https://undergraduate.study.cam.ac.uk/indonesia"
+      },
+      "program": {
+        "name": "MPhil in Public Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bennettschool.cam.ac.uk/study/mphil-in-public-policy/",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Course funding deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Final application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-02",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Starts 1 Oct 2027. Designed for professionals with 2-5 years of experience.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK High 2:1. Indonesian S1 or D4 (Sarjana Terapan) accepted; Cambridge equivalence: GPA 3.3/4 = 2:1, 3.5/4 = High 2:1, 3.7/4 = First. So High 2:1 = S1 GPA 3.5/4. Usually 2-5 years of policy-related experience.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/apply/before/international-qualifications"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 110,
+        "toefl_note": "Min 25 in each element",
+        "duolingo": null,
+        "pte": null,
+        "other": "C1 Advanced 193 (no element below 185) plus Language Centre assessment; C2 Proficiency 200 (no element below 185)",
+        "waiver_note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup/requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup/requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Provide a statement of interest of no more than 800 words. (Cover relevant career experience, why this course, academic interests in public policy, and how the course supports your career.)",
+            "word_limit": 800,
+            "required": true
+          },
+          {
+            "prompt": "A 1,000-word writing sample (on a current policy issue).",
+            "word_limit": 1000,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of interest, max 800 words (portal also shows 5,000 characters)",
+        "note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup/apply"
+      },
+      "other_documents": [
+        "transcript",
+        "CV",
+        "writing sample"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/popimppup/apply"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 45144,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "University Composition Fee, same for home and overseas; academic year not stated on page",
+        "living_cost_per_year": 14895,
+        "living_currency": "GBP",
+        "living_source_note": "Bennett School maintenance estimate (year not stated)",
+        "source_url": "https://www.bennettschool.cam.ac.uk/study/mphil-in-public-policy/mpp-fees-funding/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Gates Cambridge Scholarship",
+            "amount_text": "Details not verified on Gates site; funding deadline taken from course page",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-08",
+            "url": "https://www.gatescambridge.org"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University course funding deadline 8 Dec 2026 (already passed): apply by then to be considered for most University/Cambridge Trust/Gates (non-US) funding."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not read",
+          "costs.tuition_academic_year: not stated (may be 2026-27)",
+          "interview: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "school": "University of Leicester",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-leicester-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Leicester",
+        "country": "United Kingdom",
+        "city": "Leicester",
+        "control": "public",
+        "website": "https://le.ac.uk",
+        "international_page_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://le.ac.uk/study/international-students/how-to-apply",
+        "source_url": "https://le.ac.uk/courses/management-studies-ba/2027"
+      },
+      "application": {
+        "platforms": [
+          "UCAS",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UCAS date; Leicester gives no separate international deadline and advises applying early"
+          }
+        ],
+        "rolling": false,
+        "notes": "UCAS institution code L34 (LEICR). International students may also apply directly via course pages or through agents.",
+        "source_url": "https://le.ac.uk/study/international-students/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "A-levels",
+          "IB Diploma",
+          "First year of an Indonesian university in relevant subjects",
+          "Foundation year courses"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Leicester's Indonesia page lists A-levels/IB, or one completed year at an Indonesian university (relevant subjects) for Year 1 entry. SMA alone is not listed as accepted.",
+        "source_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Business and Management BA asks IELTS 6.5 (levels vary by course). TOEFL components: L17 R18 S20 W17; for tests after 21 Jan 2026 (new scale) 4.0 in each component. PTE 59 and Duolingo 95 per component; Cambridge 162 per skill.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "Cambridge CAE/CPE 176",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://le.ac.uk/study/international-students/english-language-requirements/equivalent"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://le.ac.uk/courses/management-studies-ba/2027"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer",
+        "note": "Limits are in characters, not words. One statement goes to all UCAS choices.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher, adviser or professional (not family or friends)",
+        "note": "UCAS requires one reference on every application",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "passport",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Business and Management: applicants not normally interviewed; offer holders invited to visit",
+        "source_url": "https://le.ac.uk/courses/management-studies-ba/2027"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 entry (direct applications: fee not stated)",
+        "tuition_per_year": 20200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Business and Management BA international fee for 2026/27 starters; 2027/28 fee not yet confirmed. Deposit required for non-UK residents.",
+        "living_cost_per_year": 13845,
+        "living_currency": "GBP",
+        "living_source_note": "Leicester cost-of-attendance (US loans) 2025-26 weekly rates x 39 weeks: on-campus housing 195/wk + food, personal and transport 160/wk; excludes books",
+        "source_url": "https://le.ac.uk/courses/management-studies-ba/2027"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship (UG)",
+            "amount_text": "GBP 5,000 tuition discount per year; automatic (Thailand-domiciled, Medicine, foundation years excluded). 2027 terms pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/international-undergraduate-merit-scholarship"
+          },
+          {
+            "name": "Chancellor's International Scholarship (UG)",
+            "amount_text": "GBP 3,000 tuition discount per year; automatic with offer. 2027 terms pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/undergraduates/scholarships-bursaries-discounts/chancellor"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarship page says 2027 details will be published once confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No rates published on course page; employers named include Barclays, KPMG, Deloitte, EY",
+          "source_url": "https://le.ac.uk/courses/management-studies-ba/2027"
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business and Management",
+          "note": "Typical ABB / IB 30; GCSE Maths grade 4 or IB Maths SL AA 3 / AI 4"
+        }
+      ],
+      "notes": "Leicester also runs IISMA exchange for Indonesian students (not degree admission).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: 2027/28 fee not confirmed (2026/27 figure shown)",
+          "scholarships: 2027 terms pending",
+          "Indonesian SMA route not stated explicitly (foundation details not checked)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-leicester-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Leicester",
+        "country": "United Kingdom",
+        "city": "Leicester",
+        "control": "public",
+        "website": "https://le.ac.uk",
+        "international_page_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://le.ac.uk/courses/finance-msc/2027",
+        "source_url": "https://le.ac.uk/courses/finance-msc/2027"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deposit due 6 Aug 2027; CAS request and 70% tuition payment by 3 Sept 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the course page.",
+        "source_url": "https://le.ac.uk/courses/finance-msc/2027"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Good second-class honours (UK 2:1/2:2 not specified) or equivalent. Indonesia page: Sarjana with cumulative GPA about 2.8-3.0 depending on subject.",
+        "source_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL components: L17 R18 S20 W17; for tests after 21 Jan 2026 (new scale) 4.0 in each component. PTE 59 and Duolingo 95 per component; Cambridge 162 per skill.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "Cambridge CAE/CPE 176",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://le.ac.uk/study/international-students/english-language-requirements/equivalent"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://le.ac.uk/courses/finance-msc/2027"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required (no set length)",
+        "note": "",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "at least one academic referee",
+        "note": "Number not stated",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://le.ac.uk/courses/finance-msc/2027"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on Leicester pages",
+        "tuition_per_year": 26000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, Sept 2027 entry; deposit required",
+        "living_cost_per_year": 18460,
+        "living_currency": "GBP",
+        "living_source_note": "Leicester cost-of-attendance 2025-26 weekly rates x 52 weeks (on-campus housing + living); excludes books",
+        "source_url": "https://le.ac.uk/courses/finance-msc/2027"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Chancellor's International Scholarship (PGT)",
+            "amount_text": "GBP 3,000 tuition discount; international fee-payers meeting entry requirements (India- and Thailand-domiciled excluded). 2027 terms marked as pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/chancellor"
+          },
+          {
+            "name": "International Merit Scholarship (PGT)",
+            "amount_text": "GBP 5,000 tuition discount; automatic on submitting final results (India/Thailand excluded). 2027 terms pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/international-postgraduate-merit-scholarship"
+          },
+          {
+            "name": "Global Excellence Scholarship",
+            "amount_text": "GBP 7,000 tuition discount, up to 10 awards; needs UK First-Class equivalent; application form plus 2-minute video (3 questions)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-05-21",
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/global-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Leicester scholarship terms for 2027 partly unconfirmed; Chevening partner university."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No rates published; graduates in banks, companies, governments",
+          "source_url": "https://le.ac.uk/courses/finance-msc/2027"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CFA Program Partner; covers 70%+ of CFA Candidate Body of Knowledge. Optional 6 months in Hong Kong.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "recommendations: number not stated",
+          "interview: not stated",
+          "scholarships: 2027 terms partly pending",
+          "english: component minimum for this course not specified (5.5 used from general table)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-leicester-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Leicester",
+        "country": "United Kingdom",
+        "city": "Leicester",
+        "control": "public",
+        "website": "https://le.ac.uk",
+        "international_page_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Advanced Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "January 2028",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://le.ac.uk/courses/advanced-computer-science-msc/2027",
+        "source_url": "https://le.ac.uk/courses/advanced-computer-science-msc/2027"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deposit due 6 Aug 2027; CAS request and 70% tuition payment by 3 Sept 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the course page.",
+        "source_url": "https://le.ac.uk/courses/advanced-computer-science-msc/2027"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:1 or equivalent in a subject with substantial computing content; work experience may be considered. Indonesia page: Sarjana with cumulative GPA about 2.8-3.0 depending on subject.",
+        "source_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL components: L17 R18 S20 W17; for tests after 21 Jan 2026 (new scale) 4.0 in each component. PTE 59 and Duolingo 95 per component; Cambridge 162 per skill.",
+        "duolingo": 105,
+        "pte": 59,
+        "other": "Cambridge CAE/CPE 169",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://le.ac.uk/study/international-students/english-language-requirements/equivalent"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://le.ac.uk/courses/advanced-computer-science-msc/2027"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required (no set length)",
+        "note": "",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "at least one academic referee",
+        "note": "Number not stated",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://le.ac.uk/courses/advanced-computer-science-msc/2027"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on Leicester pages",
+        "tuition_per_year": 25100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International MSc fee, Sept 2027 (same for 'with Industry'; placement fee extra if placement found)",
+        "living_cost_per_year": 18460,
+        "living_currency": "GBP",
+        "living_source_note": "Leicester cost-of-attendance 2025-26 weekly rates x 52 weeks (on-campus housing + living); excludes books",
+        "source_url": "https://le.ac.uk/courses/advanced-computer-science-msc/2027"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Chancellor's International Scholarship (PGT)",
+            "amount_text": "GBP 3,000 tuition discount; international fee-payers meeting entry requirements (India- and Thailand-domiciled excluded). 2027 terms marked as pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/chancellor"
+          },
+          {
+            "name": "International Merit Scholarship (PGT)",
+            "amount_text": "GBP 5,000 tuition discount; automatic on submitting final results (India/Thailand excluded). 2027 terms pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/international-postgraduate-merit-scholarship"
+          },
+          {
+            "name": "Global Excellence Scholarship",
+            "amount_text": "GBP 7,000 tuition discount, up to 10 awards; needs UK First-Class equivalent; application form plus 2-minute video (3 questions)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-05-21",
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/global-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Leicester scholarship terms for 2027 partly unconfirmed; Chevening partner university."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No rates published",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Duration 12-16 months; With Industry version 24-28 months with paid 9-11 month placement.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "recommendations: number not stated",
+          "interview: not stated",
+          "scholarships: 2027 terms partly pending"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-leicester-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Leicester",
+        "country": "United Kingdom",
+        "city": "Leicester",
+        "control": "public",
+        "website": "https://le.ac.uk",
+        "international_page_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Advanced Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "January 2028",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://le.ac.uk/courses/advanced-mechanical-engineering-msc/2027",
+        "source_url": "https://le.ac.uk/courses/advanced-mechanical-engineering-msc/2027"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deposit due 6 Aug 2027; CAS request and 70% tuition payment by 3 Sept 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the course page.",
+        "source_url": "https://le.ac.uk/courses/advanced-mechanical-engineering-msc/2027"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Good second-class honours in a relevant subject such as Mechanical Engineering. Indonesia page: Sarjana with cumulative GPA about 2.8-3.0 depending on subject.",
+        "source_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL components: L17 R18 S20 W17; for tests after 21 Jan 2026 (new scale) 4.0 in each component. PTE 59 and Duolingo 95 per component; Cambridge 162 per skill.",
+        "duolingo": 105,
+        "pte": 59,
+        "other": "Cambridge CAE/CPE 169",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://le.ac.uk/study/international-students/english-language-requirements/equivalent"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://le.ac.uk/courses/advanced-mechanical-engineering-msc/2027"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required (no set length)",
+        "note": "",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "at least one academic referee",
+        "note": "Number not stated",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://le.ac.uk/courses/advanced-mechanical-engineering-msc/2027"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on Leicester pages",
+        "tuition_per_year": 25100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, Sept 2027 (MSc and MSc with Industry)",
+        "living_cost_per_year": 18460,
+        "living_currency": "GBP",
+        "living_source_note": "Leicester cost-of-attendance 2025-26 weekly rates x 52 weeks (on-campus housing + living); excludes books",
+        "source_url": "https://le.ac.uk/courses/advanced-mechanical-engineering-msc/2027"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Chancellor's International Scholarship (PGT)",
+            "amount_text": "GBP 3,000 tuition discount; international fee-payers meeting entry requirements (India- and Thailand-domiciled excluded). 2027 terms marked as pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/chancellor"
+          },
+          {
+            "name": "International Merit Scholarship (PGT)",
+            "amount_text": "GBP 5,000 tuition discount; automatic on submitting final results (India/Thailand excluded). 2027 terms pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/international-postgraduate-merit-scholarship"
+          },
+          {
+            "name": "Global Excellence Scholarship",
+            "amount_text": "GBP 7,000 tuition discount, up to 10 awards; needs UK First-Class equivalent; application form plus 2-minute video (3 questions)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-05-21",
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/global-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Leicester scholarship terms for 2027 partly unconfirmed; Chevening partner university."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No rates published",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited by IET (Further Learning for CEng) and partly by IMechE. No civil engineering MSc at Leicester.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "recommendations: number not stated",
+          "interview: not stated",
+          "scholarships: 2027 terms partly pending"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-leicester-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Leicester",
+        "country": "United Kingdom",
+        "city": "Leicester",
+        "control": "public",
+        "website": "https://le.ac.uk",
+        "international_page_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "program": {
+        "name": "MA International Education (with specialist routes)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://le.ac.uk/courses/international-education-ma/2027",
+        "source_url": "https://le.ac.uk/courses/international-education-ma/2027"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deposit due 6 Aug 2027; CAS request and 70% tuition payment by 3 Sept 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the course page.",
+        "source_url": "https://le.ac.uk/courses/international-education-ma/2027"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 or above (or US GPA 3.0); teacher or intending to work in education; knowledge of education systems. Non-graduates with substantial experience considered. Indonesia page: Sarjana with cumulative GPA about 2.8-3.0 depending on subject.",
+        "source_url": "https://le.ac.uk/study/international-students/countries/asia/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL components: L17 R18 S20 W17; for tests after 21 Jan 2026 (new scale) 4.0 in each component. PTE 59 and Duolingo 95 per component; Cambridge 162 per skill.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "Cambridge CAE/CPE 176",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://le.ac.uk/study/international-students/english-language-requirements/equivalent"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://le.ac.uk/courses/international-education-ma/2027"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required (no set length)",
+        "note": "",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "at least one academic referee",
+        "note": "Number not stated",
+        "source_url": "https://le.ac.uk/study/postgraduates/how-to-apply/applications"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://le.ac.uk/courses/international-education-ma/2027"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on Leicester pages",
+        "tuition_per_year": 20950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, 2027 entry; deposit required",
+        "living_cost_per_year": 18460,
+        "living_currency": "GBP",
+        "living_source_note": "Leicester cost-of-attendance 2025-26 weekly rates x 52 weeks (on-campus housing + living); excludes books",
+        "source_url": "https://le.ac.uk/courses/international-education-ma/2027"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Chancellor's International Scholarship (PGT)",
+            "amount_text": "GBP 3,000 tuition discount; international fee-payers meeting entry requirements (India- and Thailand-domiciled excluded). 2027 terms marked as pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/chancellor"
+          },
+          {
+            "name": "International Merit Scholarship (PGT)",
+            "amount_text": "GBP 5,000 tuition discount; automatic on submitting final results (India/Thailand excluded). 2027 terms pending confirmation",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/international-postgraduate-merit-scholarship"
+          },
+          {
+            "name": "Global Excellence Scholarship",
+            "amount_text": "GBP 7,000 tuition discount, up to 10 awards; needs UK First-Class equivalent; application form plus 2-minute video (3 questions)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-05-21",
+            "url": "https://le.ac.uk/study/postgraduates/fees-funding/scholarships-discounts/global-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Leicester scholarship terms for 2027 partly unconfirmed; Chevening partner university."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates into teaching posts, promotions, international education roles",
+          "source_url": "https://le.ac.uk/courses/international-education-ma/2027"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Page noted the online application system was temporarily unavailable when read.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "recommendations: number not stated",
+          "interview: not stated",
+          "scholarships: 2027 terms partly pending"
+        ]
+      }
+    }
+  ]
+}

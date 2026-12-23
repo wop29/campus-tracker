@@ -1,0 +1,639 @@
+{
+  "school": "University of St Andrews",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-st-andrews-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of St Andrews",
+        "country": "United Kingdom",
+        "city": "St Andrews",
+        "control": "public",
+        "website": "https://www.st-andrews.ac.uk",
+        "international_page_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.st-andrews.ac.uk/study/undergraduate/apply/ucas/",
+        "source_url": "https://www.st-andrews.ac.uk/study/undergraduate/apply/ucas/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS",
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may apply after this date until 30 June 2027 if places remain, but consideration is not guaranteed. St Andrews: applications after 13 Jan assessed subject to course availability; international applicants may still be considered."
+          },
+          {
+            "name": "UCAS late application deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After this, applications only via Clearing (opens 2 July 2027)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Scottish 4-year MA/BSc honours degrees. Medicine deadline 15 Oct 2026 18:00. For 2027 cycle, supporting documents must go via St Andrews 'My Application' portal, not UCAS uploads. St Andrews also accepts the Common App (mainly used by US applicants).",
+        "source_url": "https://www.st-andrews.ac.uk/study/undergraduate/apply/ucas/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "St Andrews International Foundation Programme certificate",
+          "IB Diploma 36 (HL 665) to 38 (HL 666 + SL 666)",
+          "A-levels AAB to A*A*A",
+          "SQA Highers AAAB to AAAAB"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Holders of a national school leaving certificate (SMA) must also have one of: St Andrews foundation certificate, IB, A-levels or SQA Highers.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 91,
+        "toefl_note": "Profile 3-D (Arts/Divinity UG): TOEFL iBT 91 (L19 R19 W23 S22).",
+        "duolingo": null,
+        "pte": 76,
+        "other": "PTE Academic UG 76 (70 each); Cambridge English 185 (176 each). Science faculty UG uses Profile 7-D (IELTS 6.5, 6.0 each).",
+        "waiver_note": "Tests within 2 years of start. 4-week pre-sessional score can count. Duolingo not listed.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/profiles/3-d/"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "Indonesian route is via foundation, IB or A-levels; SAT/ACT relevant only to US-curriculum applicants (not checked).",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total incl. spaces, min 350 characters per answer",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher or tutor (academic)",
+        "note": "One UCAS reference.",
+        "source_url": "https://www.ucas.com/applying/applying-university/how-get-ucas-reference"
+      },
+      "other_documents": [
+        "transcripts",
+        "predicted grades",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not stated on UCAS page; Medicine interviews.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS 2027 cycle fee (up to 5 choices)",
+        "tuition_per_year": 34910,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas Arts, Divinity and Science 2027 entry; Medicine £41,600. Overseas fees rise annually (typically 3-5%), not fixed for the degree.",
+        "living_cost_per_year": 18808,
+        "living_currency": "GBP",
+        "living_source_note": "University UG cost of attendance 2026-27: accommodation/food £12,208, personal £3,800, travel £2,000, books £800 (excl. tuition)",
+        "source_url": "https://www.st-andrews.ac.uk/study/tuition-fees/undergraduate/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Undergraduate Scholarship",
+            "amount_text": "£10,000 per year toward tuition (min. 4 awards), need-based",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-27",
+            "url": "https://www.st-andrews.ac.uk/study/fees-and-funding/scholarships/scholarships-catalogue/undergraduate-scholarships/international-undergraduate-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Apply via My Application after course application; outcomes by mid-March 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Science (incl. Computer Science)",
+          "note": "English Profile 7-D: IELTS 6.5 with 6.0 each."
+        },
+        {
+          "faculty": "Arts and Divinity",
+          "note": "English Profile 3-D: IELTS 7.0 with 6.5 each (English: Profile 1-D)."
+        },
+        {
+          "faculty": "Medicine",
+          "note": "UCAS deadline 15 Oct 2026; fee £41,600; English Profile 2-M."
+        }
+      ],
+      "notes": "No engineering school at St Andrews.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "interview: general policy not stated",
+          "duolingo: not listed in English profiles"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-st-andrews-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of St Andrews",
+        "country": "United Kingdom",
+        "city": "St Andrews",
+        "control": "public",
+        "website": "https://www.st-andrews.ac.uk",
+        "international_page_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "program": {
+        "name": "Management MSc",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply early for scholarships and visa timing."
+          }
+        ],
+        "rolling": true,
+        "notes": "",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:1 honours (or equivalent) in a subject OTHER than business or management. Indonesia page: S1 from an accredited institution with minimum GPA 3.0/4.0.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 91,
+        "toefl_note": "Profile 5-D: TOEFL iBT 91 (L16 R16 S19 W19). Page does not separate old/new TOEFL scale.",
+        "duolingo": null,
+        "pte": 76,
+        "other": "PTE Academic 76 (64 each); Cambridge English 185 (169 each)",
+        "waiver_note": "Tests within 2 years of start. Pre-sessional course may be an offer condition. Duolingo not listed.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/profiles/5-d/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, 500 words",
+        "note": "",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "One original signed academic reference.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "other_documents": [
+        "CV",
+        "personal statement (500 words)",
+        "transcripts",
+        "degree certificates",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "costs": {
+        "application_fee": 50,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "£50 application fee; waivers may apply",
+        "tuition_per_year": 32700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas ('rest of the world') fee for 1-year MSc, 2027 entry.",
+        "living_cost_per_year": 24235,
+        "living_currency": "GBP",
+        "living_source_note": "University taught PG cost of attendance 2026-27 (accommodation/food £14,313, living £5,000, travel £2,000, books £1,200, visa + IHS); excludes tuition",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "GREAT Scholarship",
+            "amount_text": "Listed on programme page",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+          },
+          {
+            "name": "15% graduate discount (St Andrews graduates only)",
+            "amount_text": "15% off taught tuition",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "GREAT Scholarship listed on programme pages (check country/subject eligibility)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class groups 15-60 students.",
+          "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+        },
+        "employment": {
+          "note": "CMI-accredited (eligible for CMI Level 7 Diploma). Past graduates at Credit Suisse, Google, IBM, KPMG; no rate published.",
+          "source_url": "https://www.st-andrews.ac.uk/subjects/management/management-msc/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "UK fee £15,900. Business/management graduates are directed to MSc International Business or MSc Marketing.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: programme page table not rendered; used Profile 5-D (Management)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-st-andrews-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of St Andrews",
+        "country": "United Kingdom",
+        "city": "St Andrews",
+        "control": "public",
+        "website": "https://www.st-andrews.ac.uk",
+        "international_page_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "program": {
+        "name": "Artificial Intelligence MSc",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply early for scholarships and visa timing."
+          }
+        ],
+        "rolling": true,
+        "notes": "",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:1 honours in Computer Science plus solid programming experience (Java, C, Python, C++ or JavaScript). Indonesia page: S1 from an accredited institution with minimum GPA 3.0/4.0.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 91,
+        "toefl_note": "Profile 5-D: TOEFL iBT 91 (L16 R16 S19 W19). Page does not separate old/new TOEFL scale.",
+        "duolingo": null,
+        "pte": 76,
+        "other": "PTE Academic 76 (64 each); Cambridge English 185 (169 each)",
+        "waiver_note": "Tests within 2 years of start. Pre-sessional course may be an offer condition. Duolingo not listed.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/profiles/5-d/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Optional personal statement (no length given)",
+        "note": "",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "One original signed academic reference.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificates",
+        "certified translations",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "costs": {
+        "application_fee": 50,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "£50 application fee; waivers may apply",
+        "tuition_per_year": 31450,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas ('rest of the world') fee for 1-year MSc, 2027 entry.",
+        "living_cost_per_year": 24235,
+        "living_currency": "GBP",
+        "living_source_note": "University taught PG cost of attendance 2026-27 (accommodation/food £14,313, living £5,000, travel £2,000, books £1,200, visa + IHS); excludes tuition",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Commonwealth Shared Scholarship / Computer Science scholarships / GREAT",
+            "amount_text": "Listed on programme page",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+          },
+          {
+            "name": "15% graduate discount (St Andrews graduates only)",
+            "amount_text": "15% off taught tuition",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "GREAT Scholarship listed on programme pages (check country/subject eligibility)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates work as AI programmers, ML engineers, data analysts; employers incl. Microsoft, Cisco. No rate published.",
+          "source_url": "https://www.st-andrews.ac.uk/subjects/computer-science/artificial-intelligence-msc/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "September intake recorded; a January intake also exists. UK fee £12,630.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: programme page says £31,450 overseas but central fee table shows a different (online) AI MSc figure; confirm"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-st-andrews-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of St Andrews",
+        "country": "United Kingdom",
+        "city": "St Andrews",
+        "control": "public",
+        "website": "https://www.st-andrews.ac.uk",
+        "international_page_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "program": {
+        "name": "International Education MSc",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply early for scholarships and visa timing."
+          }
+        ],
+        "rolling": true,
+        "notes": "",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:1 honours or GPA ~3.0-3.3/4.0 depending on system, any discipline; or significant professional experience with evidence of prior learning. Indonesia page: S1 from an accredited institution with minimum GPA 3.0/4.0.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 81,
+        "toefl_note": "Profile 7-D: TOEFL iBT 81 (L16 R16 W19 S19). Page does not separate old/new TOEFL scale.",
+        "duolingo": null,
+        "pte": 70,
+        "other": "PTE Academic 70 (64 each); Cambridge English 176 (169 each)",
+        "waiver_note": "Tests within 2 years of start. Duolingo not listed.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/profiles/7-d/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (guidance linked; no length given)",
+        "note": "",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "One original signed reference.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificates",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "costs": {
+        "application_fee": 50,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "£50 application fee; waivers may apply",
+        "tuition_per_year": 27750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas ('rest of the world') fee for 1-year MSc, 2027 entry.",
+        "living_cost_per_year": 24235,
+        "living_currency": "GBP",
+        "living_source_note": "University taught PG cost of attendance 2026-27 (accommodation/food £14,313, living £5,000, travel £2,000, books £1,200, visa + IHS); excludes tuition",
+        "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSc on-campus experienced educator scholarship",
+            "amount_text": "£8,000 (overseas) for ~6 months relevant work experience",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+          },
+          {
+            "name": "15% graduate discount (St Andrews graduates only)",
+            "amount_text": "15% off taught tuition",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "GREAT Scholarship listed on programme pages (check country/subject eligibility)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates go into school/university management, education NGOs, education policy, international officer and education marketing roles.",
+          "source_url": "https://www.st-andrews.ac.uk/subjects/international-education/international-education-september/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "On campus or online. Starts 6 Sept 2027. UK fee £12,880. PGDip/PGCert exit options.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays: personal statement length not published"
+        ]
+      }
+    }
+  ]
+}

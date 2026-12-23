@@ -1,0 +1,716 @@
+{
+  "school": "Memorial University of Newfoundland",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-memorial-university-of-newfoundland-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Memorial University of Newfoundland",
+        "country": "Canada",
+        "city": "St. John's",
+        "control": "public",
+        "website": "https://www.mun.ca",
+        "international_page_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/",
+        "source_url": "https://www.mun.ca/undergrad/admissions/admission-deadlines/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority deadline (also early entrance scholarship deadline)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/St_Johns",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended. Page dates have no year but page updated Oct 2026 and lists Aug 2027 medicine entry, so treated as Fall 2027 cycle."
+          },
+          {
+            "name": "Application closes",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-09-09",
+            "deadline_time": null,
+            "timezone": "America/St_Johns",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due Aug 20. International students advised to apply at least 12 weeks before term for study permit time (in practice much earlier)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications open Sept 10. Competitive programs: Engineering One by June 1; BCom (Co-op) by May 15; BSc Nursing Jan 20 (documents Feb 3).",
+        "source_url": "https://www.mun.ca/undergrad/admissions/admission-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Ijazah SMA accepted. Required senior subjects: English, Mathematics, a lab science (Biology, Chemistry or Physics), Social Studies or a language, plus one elective; minimum average 7 in required subjects with a pass in each. Competitive programs may need higher averages.",
+        "source_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 83,
+        "toefl_note": "At least 20 in reading and writing. IELTS band minimum of 6 applies to reading and writing only.",
+        "duolingo": 115,
+        "pte": 60,
+        "other": "PTE 60; CAEL 60; Cambridge C1/C2 176; MET 59",
+        "waiver_note": "Calendar: two years full-time at an English-language secondary school (recognized curriculum) plus Grade 12 English (no ESL) may meet the requirement; Registrar may still ask for a test. Tests valid 2 years before term start. Engineering has separate requirements.",
+        "source_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/english-proficiency-tests/"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT requirement on Indonesia page.",
+        "source_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay for general admission; competitive programs may ask for supplementary information.",
+        "source_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for general admission.",
+        "source_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "other_documents": [
+        "transcripts / Ijazah SMA",
+        "English test (official result)",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None listed for general admission.",
+        "source_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "costs": {
+        "application_fee": 300,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-Canadian applicant processing fee per MUN fee schedule (domestic CAD 70).",
+        "tuition_per_year": 22500,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "CAD 750 per credit hour for international undergraduates x 30 credit hours (calculated). 2026-27 per-credit rates frozen at 2025-26 levels.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not captured.",
+        "source_url": "https://www.mun.ca/finance/tuition-fees-and-charges/tuition-fees/undergraduate-students/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Memorial University of Newfoundland International Entrance Scholarship",
+            "amount_text": "Amount not shown on page read; first-year, non-renewable",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-03-01",
+            "url": "https://mun.ca/scholarships/entrance-scholarships/international-students/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Apply by March 1 for early entrance scholarship consideration. Seven international entrance awards listed, all automatic, amounts on a separate page not read."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Engineering One deadline June 1; separate English requirements (not captured)."
+        },
+        {
+          "faculty": "Business (BCom Co-op)",
+          "note": "Deadline May 15; competitive entry."
+        },
+        {
+          "faculty": "Nursing",
+          "note": "Application Jan 20, documents Feb 3."
+        }
+      ],
+      "notes": "MUN has among the lowest international undergraduate tuition in Canada; verify the CAD 300 international application fee before relying on it.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not captured",
+          "funding: scholarship amounts not captured",
+          "deadline years inferred from page context"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-memorial-university-of-newfoundland-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Memorial University of Newfoundland",
+        "country": "Canada",
+        "city": "St. John's",
+        "control": "public",
+        "website": "https://www.mun.ca",
+        "international_page_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "program": {
+        "name": "Master of Business Administration (MBA), full-time",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/St_Johns",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists Feb 1 without year."
+          }
+        ],
+        "rolling": false,
+        "notes": "Two years full-time; may be shorter with up to 10 course exemptions.",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's with minimum GPA 2.75/4.0 and two years full-time relevant work experience.",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "MBA page: TOEFL iBT 92; Home Edition tests after May 2023 not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "No test needed if secondary, undergraduate or graduate study was completed in English at a recognized institution (Medium of Instruction letter needed for institutions outside Canada/US). Conditional admission possible via Grenfell Intensive English Program.",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "Balanced GMAT 550+ (Focus Edition 515+) or balanced GRE 302+.",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest (online form)",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic and one professional",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (English translation if needed)",
+        "statement of interest (online form)",
+        "English test or Medium of Instruction letter",
+        "passport",
+        "GMAT/GRE score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; Canadian applicants CAD 60.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International tuition CAD 1,074-1,611 per semester plus business special fees (amount in Minimum Expense form, not captured).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International MBA entrance scholarship",
+            "amount_text": "CAD 12,000",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: special fee amount not captured",
+          "interview: not stated",
+          "english: duolingo acceptance for MBA not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-memorial-university-of-newfoundland-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Memorial University of Newfoundland",
+        "country": "Canada",
+        "city": "St. John's",
+        "control": "public",
+        "website": "https://www.mun.ca",
+        "international_page_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "program": {
+        "name": "Master of Data Science (MDSc)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mun.ca/become/graduate/programs-and-courses/data-science/",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/data-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/St_Johns",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists Jan 15 without year; no separate international deadline."
+          }
+        ],
+        "rolling": false,
+        "notes": "Ten courses (21 credit hours) plus case study series and capstone project, full-time. Three online non-credit preparatory courses before first semester. Memorial also offers a Master of Artificial Intelligence (not researched).",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/data-science/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's with at least second-class standing in a relevant area; prior coursework/knowledge in multivariate calculus, statistical inference and programming.",
+        "source_url": "https://mun.ca/science/graduate-students/interdisciplinary-graduate-programs/data-science-program/admission/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "New 1-6 scale: 4.0. Some programs set higher levels (IELTS 7, TOEFL 92 / 4.5, Duolingo 125).",
+        "duolingo": 115,
+        "pte": null,
+        "other": "PTE Academic 58 in each skill; CAEL 50-60 per band with at least two 60s; MET 59%",
+        "waiver_note": "No test needed if secondary, undergraduate or graduate study was completed in English at a recognized institution (Medium of Instruction letter needed for institutions outside Canada/US). Conditional admission possible via Grenfell Intensive English Program.",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on program pages.",
+        "source_url": "https://mun.ca/science/graduate-students/interdisciplinary-graduate-programs/data-science-program/admission/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest (online form)",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (English translation if needed)",
+        "statement of interest (online form)",
+        "English test or Medium of Instruction letter",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/data-science/"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; Canadian applicants CAD 60.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International tuition CAD 1,074-2,218 per semester plus a program special fee (amount not captured).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
+        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/data-science/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs: special fee amount not captured",
+          "english: program-specific level not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-memorial-university-of-newfoundland-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Memorial University of Newfoundland",
+        "country": "Canada",
+        "city": "St. John's",
+        "control": "public",
+        "website": "https://www.mun.ca",
+        "international_page_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), e.g. Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/St_Johns",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists Dec 1 for Fall admission without year; for Fall 2027 this has likely passed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Page describes the MEng as involving courses and a thesis; whether a course-only route exists for civil was not confirmed.",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in an appropriate area with at least second-class or B standing.",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "New 1-6 scale: 4.0. Some programs set higher levels (IELTS 7, TOEFL 92 / 4.5, Duolingo 125).",
+        "duolingo": 115,
+        "pte": null,
+        "other": "PTE Academic 58 in each skill; CAEL 50-60 per band with at least two 60s; MET 59%",
+        "waiver_note": "No test needed if secondary, undergraduate or graduate study was completed in English at a recognized institution (Medium of Instruction letter needed for institutions outside Canada/US). Conditional admission possible via Grenfell Intensive English Program.",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated.",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest (online form)",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (English translation if needed)",
+        "statement of interest (online form)",
+        "English test or Medium of Instruction letter",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; Canadian applicants CAD 60.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International tuition CAD 1,074-1,611 per semester.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "program: may be thesis-based (out of scope); course-based route not confirmed",
+          "application.rounds: deadline year not stated",
+          "tests: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-memorial-university-of-newfoundland-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Memorial University of Newfoundland",
+        "country": "Canada",
+        "city": "St. John's",
+        "control": "public",
+        "website": "https://www.mun.ca",
+        "international_page_url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/international-high-school-curriculum-requirements/indonesia/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/St_Johns",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists Jan 15 without year; start term not stated."
+          }
+        ],
+        "rolling": false,
+        "notes": "Courses plus capstone research project or practicum.",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's with minimum 75% average over last two years of full-time study, plus an undergraduate statistics course.",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "New 1-6 scale: 4.0. Some programs set higher levels (IELTS 7, TOEFL 92 / 4.5, Duolingo 125).",
+        "duolingo": 115,
+        "pte": null,
+        "other": "PTE Academic 58 in each skill; CAEL 50-60 per band with at least two 60s; MET 59%",
+        "waiver_note": "No test needed if secondary, undergraduate or graduate study was completed in English at a recognized institution (Medium of Instruction letter needed for institutions outside Canada/US). Conditional admission possible via Grenfell Intensive English Program.",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated.",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest (online form)",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (English translation if needed)",
+        "statement of interest (online form)",
+        "English test or Medium of Instruction letter",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; Canadian applicants CAD 60.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International tuition CAD 1,074-2,218 per semester plus CAD 1,460 special fee.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
+        "source_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.start_terms: not stated (assumed September)",
+          "tests: not stated",
+          "costs.tuition_per_year: semester range only"
+        ]
+      }
+    }
+  ]
+}

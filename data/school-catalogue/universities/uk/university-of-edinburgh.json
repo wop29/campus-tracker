@@ -1,0 +1,866 @@
+{
+  "school": "University of Edinburgh",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-edinburgh-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Edinburgh",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.ed.ac.uk",
+        "international_page_url": "https://www.ed.ac.uk/studying/international/country/asia/southeast-asia/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://study.ed.ac.uk/undergraduate",
+        "source_url": "https://study.ed.ac.uk/undergraduate/applying/making-an-application/when-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "Medicine and Veterinary Medicine deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Medicine and vet medicine only; UCAT must be taken in 2026"
+          },
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Most degrees close; some stay open after this date (listed on UCAS)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened 1 Sep 2026. Art and design degrees need a portfolio; Vet Medicine needs a Work Experience Summary form. Scottish honours degrees are usually 4 years.",
+        "source_url": "https://study.ed.ac.uk/undergraduate/applying/making-an-application/when-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "STTB-SMA does not meet minimum requirements in general. Ijazah SMA/MA accepted only for College of Science and Engineering degrees: average 85% incl. required subjects, exceptional grades in specific subjects, plus the university's internal admissions test (being phased out). Others usually need a foundation year (e.g. the university's International Foundation Programme) or IB/A-levels.",
+        "source_url": "https://www.ed.ac.uk/studying/international/country/asia/southeast-asia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 92,
+        "toefl_note": "Tests before 21 Jan 2026: 92 overall, 20 per section. Tests from 21 Jan 2026 (new 1-6 scale): 4.5 overall, 4.0 per section. MyBest Scores not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1/C2: 176 overall, 162 each (general page); higher for some degrees",
+        "waiver_note": "Requirement varies by degree. Standard shown is Computer Science 2027; Business Management needs IELTS 7.0 (6.0 each), TOEFL 100 (20 each) or new-scale 5.0 (4.0 each), Cambridge 185/169. IELTS/TOEFL must be max 2 years old; single sitting only; One Skill Retake not accepted for some degrees. Waiver for nationals of majority English-speaking countries (Indonesia not included).",
+        "source_url": "https://study.ed.ac.uk/programmes/undergraduate/2027/57-computer-science/entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT. Medicine requires UCAT. Indonesian SMA applicants to Science and Engineering need the university's internal admissions test.",
+        "source_url": "https://study.ed.ac.uk/undergraduate/applying/making-an-application/when-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies prepared you for this course?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What experiences outside of education have helped you prepare, and why are they valuable?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total, at least 350 characters per question (2027 entry)",
+        "note": "",
+        "source_url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/personal-statement/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher/adviser (UCAS reference)",
+        "note": "Single UCAS reference; count not stated on Edinburgh pages read",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "UCAS application",
+        "predicted/final grades",
+        "English test",
+        "portfolio (art/design)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned for most degrees; not verified per programme",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee covers up to 5 choices",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee is a fixed annual fee for the whole programme, set by programme (see degree finder). Amounts not shown in fetched pages.",
+        "living_cost_per_year": 18552,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026-27: GBP 1,546/month; GBP 13,914 for 39-week year, GBP 18,552 for 12 months",
+        "source_url": "https://study.ed.ac.uk/programmes/undergraduate/2027/670-interdisciplinary-futures",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "See https://study.ed.ac.uk/undergraduate/fees-funding ; no international UG scholarship verified"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Computer Science / Informatics",
+          "note": "A-level Maths A or IB HL Maths AA 6 (within 2 years of entry); IB 34-43 pts"
+        },
+        {
+          "faculty": "Business School",
+          "note": "Higher English (IELTS 7.0/6.0); IB SL Maths 5 or GCSE Maths B/6; IB 37-40 pts"
+        },
+        {
+          "faculty": "Medicine",
+          "note": "15 Oct deadline, UCAT required"
+        },
+        {
+          "faculty": "Art and design",
+          "note": "Portfolio required"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: international UG fees only in programme fee tables, not retrievable",
+          "duolingo/pte: not listed as accepted on pages read",
+          "recommendations: count assumed from standard UCAS process, not on Edinburgh page",
+          "scholarships: no international UG scholarship verified",
+          "deadline_time: not stated on Edinburgh page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-edinburgh-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Edinburgh",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.ed.ac.uk",
+        "international_page_url": "https://www.ed.ac.uk/studying/international/country/asia/southeast-asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.business-school.ed.ac.uk/msc/management",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-14",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-03",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-09",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-02-18",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-10",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-04-22",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-21",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-03",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-09",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-22",
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "2027/28 entry. Application fee must be paid within 5 working days of the round deadline to be considered in that round. Offer holders pay GBP 2,500 deposit within 28 days.",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/apply/application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (S1), 4 years at a recognised institution; UK 2:1 equivalent = GPA 3.2/4.0 (70% or B); first-class equivalent = GPA 3.7/4.0. Programme asks for UK 2:1 (page says any subject, but international section says related subject; work experience not required).",
+        "source_url": "https://study.ed.ac.uk/programmes/regions/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Before 21 Jan 2026: 100 overall, 20 each. From 21 Jan 2026: 5.0 overall, 4.0 each. MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1/C2 185 overall, 169 each; Oxford ELLT 8 (6 each); Oxford Test of English Advanced 155 (135 each)",
+        "waiver_note": "English-taught degree from a majority English-speaking country or approved university may count. IELTS/TOEFL max 2 years old; One Skill Retake not accepted.",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not mentioned in entry requirements",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What skills, qualities and experiences have prepared you for the programme?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What value can you add to an internationally diverse learning community?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What impact do you hope to make in your career?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Personal statement covering three questions (paraphrased from school guidance)",
+        "note": "Applications scored 60% academic, 40% non-academic. Word limit not published.",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/selection-admissions-strategy",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "References requested in online application; number not stated",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "personal statement",
+        "references",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 60,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 36540,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International (incl. EU) total programme fee for 2027 entry; GBP 2,500 non-refundable deposit",
+        "living_cost_per_year": 18504,
+        "living_currency": "GBP",
+        "living_source_note": "University PG estimate 2026-27: GBP 1,542/month",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/fees-living-expenses",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Dean's Excellence Scholarship",
+            "amount_text": "GBP 7,500 (several) or GBP 10,000 (few); 2026/27 values",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.business-school.ed.ac.uk/msc/management/scholarships-funding/school"
+          },
+          {
+            "name": "Sustainability and Social Impact Scholarship",
+            "amount_text": "GBP 7,500 or GBP 10,000; 2026/27 values",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.business-school.ed.ac.uk/msc/management/scholarships-funding/school"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "2027/28 scholarship details being finalised; applications expected to open March 2027. Amounts shown are from 2026/27."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations.count: not stated",
+          "essays.word_limit: not published",
+          "pte/duolingo: not accepted/listed",
+          "scholarships: 2027/28 details not yet published",
+          "interview: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-edinburgh-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Edinburgh",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.ed.ac.uk",
+        "international_page_url": "https://www.ed.ac.uk/studying/international/country/asia/southeast-asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Single deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-31",
+            "applies_to_international": true,
+            "note": "Small number of early offers; most decisions by 31 May; may extend if places remain"
+          }
+        ],
+        "rolling": false,
+        "notes": "Start 13 Sep 2027. Supporting documents due within 28 days of submitting or application is rejected. Deposit GBP 1,500 (counts toward tuition).",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (S1), 4 years at a recognised institution; UK 2:1 equivalent = GPA 3.2/4.0 (70% or B); first-class equivalent = GPA 3.7/4.0. Degree in informatics, AI, CS, cognitive science, econometrics, electrical engineering, linguistics, maths, philosophy, physics or psychology; programming course required; 60 SCQF/30 ECTS maths incl. calculus, linear algebra, discrete maths, probability & statistics.",
+        "source_url": "https://study.ed.ac.uk/programmes/regions/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Before 21 Jan 2026: 100 overall (23 in three sections, 20 in one). From 21 Jan 2026: 5.0 overall (4.5 in three, 4.0 in one).",
+        "duolingo": null,
+        "pte": null,
+        "other": "IELTS needs 6.5 in three components and 6.0 in the fourth. Cambridge 185 (176 in three, 169 in one).",
+        "waiver_note": "English-taught degree from majority English-speaking country or listed university accepted. One Skill Retake not accepted.",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement plus details of relevant knowledge and training",
+        "note": "Word limit not published",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "reference",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee on university fee tables (not retrievable as text); 10% discount for Edinburgh graduates",
+        "living_cost_per_year": 18504,
+        "living_currency": "GBP",
+        "living_source_note": "University PG estimate 2026-27",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "No programme-specific scholarship listed; see university postgraduate funding pages"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: 2027-28 amount not extractable from fee table",
+          "pte/duolingo: not listed",
+          "scholarships: none programme-specific"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-edinburgh-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Edinburgh",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.ed.ac.uk",
+        "international_page_url": "https://www.ed.ac.uk/studying/international/country/asia/southeast-asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Sustainable Energy Systems",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions targeted within 6-8 weeks"
+          }
+        ],
+        "rolling": true,
+        "notes": "Start 13 Sep 2027. Deposit GBP 1,500 counts toward tuition. Edinburgh has no general civil engineering taught MSc; this energy engineering MSc chosen as flagship.",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (S1), 4 years at a recognised institution; UK 2:1 equivalent = GPA 3.2/4.0 (70% or B); first-class equivalent = GPA 3.7/4.0. Engineering or physics degree; other fields need a first plus first-year university maths, or 2:1 plus extensive relevant work experience; strong interest in energy sector.",
+        "source_url": "https://study.ed.ac.uk/programmes/regions/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Before 21 Jan 2026: 92 overall, 23 each. From 21 Jan 2026 page lists 4.5 overall, 4.5 each (possible typo; check).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "One Skill Retake not accepted",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement plus details of relevant knowledge/training",
+        "note": "",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "reference",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Amount on separate fee page, not retrievable; 10% discount for Edinburgh graduates",
+        "living_cost_per_year": 18504,
+        "living_currency": "GBP",
+        "living_source_note": "University PG estimate 2026-27",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/22-sustainable-energy-systems",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Programme lists merit awards only for France/Germany/Spain (GBP 10,000), India (GBP 5,000), China (GBP 2,500); none for Indonesia"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: not retrievable",
+          "TOEFL new-scale figure looks like a typo on official page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-edinburgh-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Edinburgh",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.ed.ac.uk",
+        "international_page_url": "https://www.ed.ac.uk/studying/international/country/asia/southeast-asia/indonesia"
+      },
+      "program": {
+        "name": "MSc Public Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early applications",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-10-14",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-17",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-14",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-18",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-30",
+            "applies_to_international": true,
+            "note": "May close early if demand is high"
+          }
+        ],
+        "rolling": false,
+        "notes": "Application fee due within 7 days of submitting. No deposit.",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (S1), 4 years at a recognised institution; UK 2:1 equivalent = GPA 3.2/4.0 (70% or B); first-class equivalent = GPA 3.7/4.0. Social science or related degree preferred; others considered with relevant courses or work experience.",
+        "source_url": "https://study.ed.ac.uk/programmes/regions/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Before 21 Jan 2026: 100 overall, 20 each. From 21 Jan 2026: 5.0 overall, 4.0 each.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement plus details of relevant knowledge/training",
+        "note": "",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No references unless needed to verify work experience",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 50,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Amount on separate fee page, not retrievable",
+        "living_cost_per_year": 18504,
+        "living_currency": "GBP",
+        "living_source_note": "University PG estimate 2026-27",
+        "source_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/306-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "No named scholarship; 10% discount for Edinburgh graduates"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: not retrievable",
+          "scholarships: none named"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,770 @@
+{
+  "school": "Simon Fraser University",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-simon-fraser-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Simon Fraser University",
+        "country": "Canada",
+        "city": "Burnaby (also Vancouver and Surrey campuses)",
+        "control": "public",
+        "website": "https://www.sfu.ca",
+        "international_page_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/indonesia.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sfu.ca/students/admission.html",
+        "source_url": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html"
+      },
+      "application": {
+        "platforms": [
+          "EducationPlannerBC (SFU's online application)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 application",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications opened 2026-10-01. Admission documents due 2027-02-28; Beedie Business supplemental due 2027-02-07. Offer acceptance by 2027-05-01."
+          }
+        ],
+        "rolling": false,
+        "notes": "Early admission consideration (mid-Nov to Jan) is for BC curriculum students only. Final transcripts due Jul-Aug 2027. Classes start 2027-09-07.",
+        "source_url": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCSE/A-levels and other national curricula (see SFU country pages)",
+          "Fraser International College pathway if direct requirements are not met"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SFU's Indonesia page accepts the SMA completion certificate (STTB SMA). Need at least 60% in SMA year 2 or 3 Mathematics; admission average uses senior academic subjects; submit transcript with first-term Grade 12 (kelas XII) marks. Also must meet the Quantitative and Analytical Skills requirement.",
+        "source_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/indonesia.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Tests from 21 Jan 2026 on the new 1-6 scale: 4.5 overall, 4.0 per section. Older tests: 88 overall, 20 per section. Single sitting only; MyBest not used.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "PTE min 60 in each communicative skill; Cambridge B2/C1/C2 176 (no part below 169); CAEL 70; LanguageCert Academic 70",
+        "waiver_note": "Can be met without a test via e.g. 4 years at an English-medium international school in a non-English country with 70% in senior English, or IB English A grade 3. Tests older than 24 months not accepted.",
+        "source_url": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT mentioned for international high school admission.",
+        "source_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/basic-requirements.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay for general admission. Beedie School of Business applicants complete a supplemental application. The separate USES scholarship application has a ~500-word essay.",
+        "source_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/basic-requirements.html"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for admission. USES scholarship requires 2 references (academic + community).",
+        "source_url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html"
+      },
+      "other_documents": [
+        "transcripts (incl. first-term Grade 12 marks)",
+        "English test score",
+        "final transcripts after offer"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned for general admission.",
+        "source_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/basic-requirements.html"
+      },
+      "costs": {
+        "application_fee": 130.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37886.4,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International: $18,943.20 per term for 5 courses (15 units) x 2 terms. Per-unit rate $1,262.88; premium rates for some Business courses.",
+        "living_cost_per_year": 15014.0,
+        "living_currency": "CAD",
+        "living_source_note": "SFU typical costs 2026/27: residence single room $3,780 + meal plan $3,727 per term, x 2 terms. Books/supplies extra ($1,200/term).",
+        "source_url": "https://www.sfu.ca/students/financial-aid/plan/typical-costs.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Undergraduate Scholars Entrance Scholarship (USES)",
+            "amount_text": "CAD 140,000 over 4 years (8 x $17,500)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-20",
+            "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Fall 2027 USES application closed 2026-12-20 (supporting docs 2027-01-31). Entrance awards and bursaries are domestic-only; limited living allowance for USES winners with financial need."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Computing Science",
+          "note": "Senior Math plus one of Biology, Chemistry or Physics"
+        },
+        {
+          "faculty": "Engineering (Engineering Science, Mechatronics, Sustainable Energy)",
+          "note": "Senior Math, Chemistry and Physics"
+        },
+        {
+          "faculty": "Beedie School of Business",
+          "note": "Senior Math plus a supplemental application (due 2027-02-07)"
+        }
+      ],
+      "notes": "Applied through EducationPlannerBC. Tuition per year is computed from SFU's per-term figure.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not researched/published in a comparable form",
+          "eligibility: Indonesia page names STTB SMA; Kurikulum Merdeka transcript format not specifically addressed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-simon-fraser-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Simon Fraser University",
+        "country": "Canada",
+        "city": "Burnaby (also Vancouver and Surrey campuses)",
+        "control": "public",
+        "website": "https://www.sfu.ca",
+        "international_page_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Science in Finance (Beedie)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance.html",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early round",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-10-05",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-16",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-25",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-22",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-03",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-07",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications processed as completed; decisions between deadlines. Scholarships awarded on a rolling basis, so earlier is better.",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Undergraduate degree with CGPA 3.0/4.33 (or 3.33 on last 60 credits) and advanced quantitative skills. SFU's Indonesia page sets 3.5/4.0 for Indonesian S1.",
+        "source_url": "https://www.sfu.ca/gradstudies/apply/applying/requirements/indonesia.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "For TOEFL iBT taken from 21 Jan 2026 on the new 1-6 scale: 4.5 overall, 4.0 per section. Older tests: 90 overall, 20 per section.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo min 105 per section; PTE min 60 per section; CAEL 70 (60 per section); Cambridge C1/C2 180",
+        "waiver_note": "Waived if bachelor's was taught and examined in English in a country on SFU's English-primary list (Indonesia is not on it). Scores valid 2 years.",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "Required unless waived. Recommended GMAT 600+ / GMAT Focus 555 / GRE 155 per section. Waiver case-by-case for B+ in prior quant studies or any CFA level.",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal reflection essay questions inside the application system",
+        "note": "Prompts not published on the website. Kira video assessment: 45 s prep, 90 s answers; plus 5-minute written response (100+ words).",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional (sent from professional email)",
+        "note": "",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "other_documents": [
+        "CV",
+        "unofficial transcripts (official after offer)",
+        "GMAT/GRE score (unofficial)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira video assessment for all; virtual interview by invitation for shortlisted candidates.",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/admissions.html"
+      },
+      "costs": {
+        "application_fee": 160.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 65032.0,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28 (Fall 2027 entry)",
+        "tuition_note": "Total program tuition for international students, 16 months, subject to Board approval. Plus student fees ~$2,924-3,210 and course materials ~$2,200.",
+        "living_cost_per_year": 20148.0,
+        "living_currency": "CAD",
+        "living_source_note": "Beedie estimate CAD 20,148-40,800 per year (low end shown)",
+        "source_url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/cost-financing.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Beedie Family Graduate Scholarship and other Beedie entrance awards",
+            "amount_text": "Not stated; 22% of cohort received awards, most 10-25% of tuition",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.sfu.ca/beedie/programs/graduate/master-of-science-in-finance/cost-financing.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students not eligible for Canadian government loans; Beedie lists MPOWER and Prodigy Finance."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Tuition figure is total program cost, not per year.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "essays: prompts only visible in application system",
+          "outcomes: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-simon-fraser-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Simon Fraser University",
+        "country": "Canada",
+        "city": "Burnaby (also Vancouver and Surrey campuses)",
+        "control": "public",
+        "website": "https://www.sfu.ca",
+        "international_page_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Science in Computer Science - Big Data (Professional Master's)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sfu.ca/fas/study/future-graduates/programs/master-big-data.html",
+        "source_url": "https://sfu.ca/fas/study/future-graduates/programs/master-big-data.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-19",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications opened 2026-10-01."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applied via SFU GoGrad. Pay fee 5-7 days before the deadline.",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in CS or related field. Canadian benchmark CGPA 3.00/4.33 (or 3.33 on last 60 credits); SFU's Indonesia page sets 3.5/4.0 for Indonesian S1. Expected background: Java/Python/C++, calculus, linear algebra, statistics, data structures, databases, OS.",
+        "source_url": "https://www.sfu.ca/gradstudies/apply/applying/requirements/indonesia.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "For TOEFL iBT taken from 21 Jan 2026 on the new 1-6 scale: 4.5 overall, 4.0 per section. Older tests: 90 overall, 20 per section.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo min 105 per section; PTE min 60 per section; CAEL 70 (60 per section); Cambridge C1/C2 180",
+        "waiver_note": "Waived if bachelor's was taught and examined in English in a country on SFU's English-primary list (Indonesia is not on it). Scores valid 2 years.",
+        "source_url": "https://sfu.ca/gradstudies/apply/applying/english-language.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on program or apply pages.",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 2 pages double-spaced",
+        "note": "",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "professional or academic referees (not friends/family)",
+        "note": "",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/computing-science.html"
+      },
+      "other_documents": [
+        "CV",
+        "unofficial transcripts (official after offer)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 160.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "No waiver mentioned",
+        "tuition_per_year": 41568.48,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International $13,856.16 per term for 4 fee terms = $55,424.64 total (2026/27 entry); 50% continuing fee after 4 terms. Per-year figure = 3 terms.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": null,
+        "source_url": "https://sfu.ca/fas/study/future-graduates/programs/master-big-data.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Big Data entrance scholarships",
+            "amount_text": "Up to CAD 15,000 each",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://sfu.ca/fas/study/future-graduates/programs/master-big-data.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Includes 1-2 co-op terms; 16-20 months. Fee schedule shows 2026/27 entry rate; 2027/28 rate not yet published. Application fee from SFU Graduate Studies application page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: 2027/28 entry rate not published (2026/27 used)",
+          "interview: not stated",
+          "living_cost: no program-specific estimate",
+          "outcomes: not published on program page"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-simon-fraser-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Simon Fraser University",
+        "country": "Canada",
+        "city": "Burnaby (also Vancouver and Surrey campuses)",
+        "control": "public",
+        "website": "https://www.sfu.ca",
+        "international_page_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Engineering Science (course-based)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sfu.ca/fas/study/future-graduates/programs/master-engineering.html",
+        "source_url": "https://sfu.ca/fas/study/future-graduates/programs/master-engineering.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (September) intake",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Faculty table gives Sep 1 - Jan 15 with no year; date inferred for Fall 2027. Spring intake: Apr 1 - Jun 15; Summer intake: Jul 1 - Sep 15."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications only considered for the term named.",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/engineering-science.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in electrical, computer engineering, engineering science or related area. SFU's Indonesia page sets 3.5/4.0 for Indonesian S1. No conditional or qualifying admission.",
+        "source_url": "https://www.sfu.ca/gradstudies/apply/applying/requirements/indonesia.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "For TOEFL iBT taken from 21 Jan 2026 on the new 1-6 scale: 4.5 overall, 4.0 per section. Older tests: 90 overall, 20 per section.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo min 105 per section; PTE min 60 per section; CAEL 70 (60 per section); Cambridge C1/C2 180",
+        "waiver_note": "English waivers are never granted for MEng (per Faculty page). Waived if bachelor's was taught and examined in English in a country on SFU's English-primary list (Indonesia is not on it). Scores valid 2 years.",
+        "source_url": "https://sfu.ca/gradstudies/apply/applying/english-language.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Faculty page: 'We do not require GRE test.'",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/engineering-science.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest",
+        "note": "Length not specified",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/engineering-science.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "referee contacts (type not specified)",
+        "note": "",
+        "source_url": "https://www.sfu.ca/fas/study/future-graduates/apply/engineering-science.html"
+      },
+      "other_documents": [
+        "CV",
+        "unofficial transcripts (official after offer)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 160.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International MEng specialty rate CAD 939.86 per unit (entered 2024/25 or later). Minimum 30 units = approx CAD 28,196 total.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": null,
+        "source_url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/tuition-fees/graduate.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No guaranteed funding; MEng students can apply for teaching assistantships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Electrical/computer focused; SFU has no civil engineering master's. Program page says six terms / 30 units minimum. Deadline year inferred from recurring table.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: recurring table without year",
+          "duration_months: page says six terms, not a month count",
+          "tuition_per_year: charged per unit, no annual figure",
+          "living_cost",
+          "interview"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-simon-fraser-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Simon Fraser University",
+        "country": "Canada",
+        "city": "Burnaby (also Vancouver and Surrey campuses)",
+        "control": "public",
+        "website": "https://www.sfu.ca",
+        "international_page_url": "https://www.sfu.ca/students/admission/admission-requirements/international-highschool/country/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sfu.ca/policy-school.html",
+        "source_url": "https://www.sfu.ca/policy-school/prospective-students/prospective-graduates/how-to-apply.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling until full; decisions typically April-May."
+          }
+        ],
+        "rolling": true,
+        "notes": "About 35 admitted from 200-300 applications per year. $1,200 deposit on acceptance (applied to tuition).",
+        "source_url": "https://www.sfu.ca/policy-school/prospective-students/prospective-graduates/how-to-apply.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Any undergraduate field. SFU's Indonesia page sets 3.5/4.0 for Indonesian S1; applicants below can explain circumstances in an addendum.",
+        "source_url": "https://www.sfu.ca/gradstudies/apply/applying/requirements/indonesia.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "For TOEFL iBT taken from 21 Jan 2026 on the new 1-6 scale: 4.5 overall, 4.0 per section. Older tests: 90 overall, 20 per section.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo min 105 per section; PTE min 60 per section; CAEL 70 (60 per section); Cambridge C1/C2 180",
+        "waiver_note": "MPP FAQ: international applicants usually must submit TOEFL unless degree was in English in an English-primary country; no exceptions.",
+        "source_url": "https://sfu.ca/gradstudies/apply/applying/english-language.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE required for applicants without a degree from Canada, US, UK, EU or Australia (so required for Indonesian S1 holders). MPP institution code 0999.",
+        "source_url": "https://www.sfu.ca/policy-school/prospective-students/prospective-graduates/faqs.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Letter of intent, about 1 page (max 2)",
+        "note": "",
+        "source_url": "https://www.sfu.ca/policy-school/prospective-students/prospective-graduates/how-to-apply.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least 2 university faculty, 1 may be professional",
+        "note": "No personal references.",
+        "source_url": "https://www.sfu.ca/policy-school/prospective-students/prospective-graduates/how-to-apply.html"
+      },
+      "other_documents": [
+        "CV (public policy and volunteer experience)",
+        "unofficial transcripts",
+        "GRE score",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 160.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 14904.44,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International: $7,452.22 per term for first 2 terms, then $3,975 per term after (co-op terms excepted). Per-year figure = first 2 terms.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": null,
+        "source_url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/tuition-fees/graduate.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Merit funding allocated by the School; bursaries open to international students. No international-specific scholarship listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "About 35 students admitted per year from 200-300 applications.",
+          "source_url": "https://www.sfu.ca/policy-school/prospective-students/prospective-graduates/how-to-apply.html"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Five semesters (4 study + 1 paid co-op), Sept start, finish May of second year. Includes a capstone/thesis component within a course-based professional program.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "interview: not stated",
+          "living_cost",
+          "tuition: 2027/28 rate not yet published"
+        ]
+      }
+    }
+  ]
+}

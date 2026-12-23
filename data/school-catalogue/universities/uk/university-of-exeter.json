@@ -1,0 +1,813 @@
+{
+  "school": "University of Exeter",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-exeter-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Exeter",
+        "country": "United Kingdom",
+        "city": "Exeter",
+        "control": "public",
+        "website": "https://www.exeter.ac.uk",
+        "international_page_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.exeter.ac.uk/international-students/indonesia/",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may apply after this date until 30 June 2027 if places remain, but consideration is not guaranteed. Exeter aims to send decisions by end of March 2027 for applications received by 13 Jan."
+          },
+          {
+            "name": "UCAS late application deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After this, applications only via Clearing (opens 2 July 2027)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Medicine (BMBS) UCAS deadline 15 Oct 2026 18:00. Offers from Oct 2026; conditions to be met by 31 Aug 2027.",
+        "source_url": "https://www.exeter.ac.uk/study/undergraduate/applying/keydates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "A-levels (typical AAA-ABB)",
+          "IB Diploma 36-30 (HL666-HL555)",
+          "International Foundation at Exeter International Study Centre",
+          "Indonesian S1/Diploma II/III may be considered for Year 1 or 2"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Students with good grades from the Indonesian school system (National or National Plus curriculum) must complete a foundation programme first.",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Profile B1: old scale (before 21 Jan 2026) 90 overall, min 20 speaking, 18 W/L/R; new scale (from 21 Jan 2026) 4.5 overall, min 3.5 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE 67 (min 59 each); Duolingo 120 (min 95 integrated subscores); Cambridge Advanced/Proficiency 176 (min 162)",
+        "waiver_note": "Profile is course-specific; Profile B1 shown (e.g. BSc Computer Science). Tests valid 2 years.",
+        "source_url": "https://www.exeter.ac.uk/study/englishlanguagerequirements/profile-b1/"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "Admission based on school qualifications.",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total incl. spaces, min 350 characters per answer",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher or tutor (academic)",
+        "note": "One UCAS reference.",
+        "source_url": "https://www.ucas.com/applying/applying-university/how-get-ucas-reference"
+      },
+      "other_documents": [
+        "transcripts",
+        "predicted grades",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Some courses interview before offers (e.g. Medicine).",
+        "source_url": "https://www.exeter.ac.uk/study/undergraduate/applying/keydates"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS 2027 cycle fee (up to 5 choices)",
+        "tuition_per_year": 25700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International autumn 2027: £25,700 (arts, humanities, social sciences, law, business, economics), £31,500 (computer science, engineering, maths, sciences), £32,150 (biosciences, psychology), £49,300 (Medicine). Fees rise each year with CPI.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.exeter.ac.uk/undergraduate-degrees/fees/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University of Exeter Undergraduate Scholarship for Indonesia (Sept 2027)",
+            "amount_text": "£3,000 per eligible year (figure from Indonesia country page; award page not checked)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.exeter.ac.uk/international-students/indonesia/"
+          },
+          {
+            "name": "Exeter Excellence Scholarships 2027/28 Undergraduate (Round 1)",
+            "amount_text": "£15,000 off international fees per eligible year (150 awards); AAB or equivalent + 300-word statement",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-03-04",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5910"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Students progressing from the International Study Centre foundation are NOT eligible for Exeter Excellence UG; scholarships cannot be combined."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Computer Science",
+          "note": "AAA-AAB incl. A-level Maths B, or IB 36-34 with HL Maths 5; English Profile B1; fee £31,500."
+        },
+        {
+          "faculty": "Business / Economics",
+          "note": "International fee £25,700 (2027)."
+        },
+        {
+          "faculty": "Medicine (BMBS)",
+          "note": "UCAS deadline 15 Oct 2026; fee £49,300."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: no estimate captured",
+          "english: course-specific profile; B1 shown",
+          "Indonesia UG scholarship amount (£3,000) read from country page only"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-exeter-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Exeter",
+        "country": "United Kingdom",
+        "city": "Exeter",
+        "control": "public",
+        "website": "https://www.exeter.ac.uk",
+        "international_page_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended submission for international applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications for Sept 2027 opened 28 Sept 2026. Official 2027 deadlines 'to be published'; university advises international applicants to submit a complete application by mid-July."
+          }
+        ],
+        "rolling": true,
+        "notes": "Exeter Excellence Round 1 scholarship deadline 28 Jan 2027 requires an offer first, so apply early.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/apply/application-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "2:1 honours or equivalent in any discipline; exceptional modules, work experience or professional qualifications may be considered. Indonesian S1 (4 yrs) from BAN-PT accredited university: 2:1 = GPA 2.8 (A/Unggul institution) or 3.0 (B/Baik Sekali); 2:2 = GPA 2.6 (A) or 2.8 (B); First = 3.0 (A) or 3.2 (B).",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Profile B1: old scale (before 21 Jan 2026) 90 overall, min 20 speaking, 18 W/L/R; new scale (from 21 Jan 2026) 4.5 overall, min 3.5 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE 67 (min 59 each); Duolingo 120 (min 95 integrated subscores); Cambridge Advanced/Proficiency 176 (min 162)",
+        "waiver_note": "Tests valid 2 years (Cambridge 7 years).",
+        "source_url": "https://www.exeter.ac.uk/study/englishlanguagerequirements/profile-b1/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no length published)",
+        "note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 31300,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee 2027/28.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia",
+            "amount_text": "£7,500 off first-year tuition (Indonesian passport holders, self-funded)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5964"
+          },
+          {
+            "name": "Exeter Excellence Scholarships 2027/28 PGT (Round 1)",
+            "amount_text": "£15,000 off first-year international fees (150 awards); merit + 300-word statement",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-28",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5911"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Exeter scholarships cannot be combined. 20% alumni discount for Exeter graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "Business and Management ranked 8th (Complete University Guide 2027); no employment rate published.",
+          "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "9-month or 12-month full-time options; a January intake also exists.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: 2027 deadlines not yet published (guidance: mid-July for internationals)",
+          "application_fee: not stated",
+          "recommendations: number not stated on programme page",
+          "living_cost_per_year: no estimate captured",
+          "essays: no length/prompt published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-exeter-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Exeter",
+        "country": "United Kingdom",
+        "city": "Exeter",
+        "control": "public",
+        "website": "https://www.exeter.ac.uk",
+        "international_page_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.exeter.ac.uk/masters-degrees/msc-data-science/",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-data-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended submission for international applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications for Sept 2027 opened 28 Sept 2026. Official 2027 deadlines 'to be published'; university advises international applicants to submit a complete application by mid-July."
+          }
+        ],
+        "rolling": true,
+        "notes": "Exeter Excellence Round 1 scholarship deadline 28 Jan 2027 requires an offer first, so apply early.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/apply/application-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "2:2 in a non-related science degree, or 2:2 in any subject plus A-level Maths grade A (or equivalent). Computing/maths/physics/engineering graduates are directed to advanced programmes. Indonesian S1 (4 yrs) from BAN-PT accredited university: 2:1 = GPA 2.8 (A/Unggul institution) or 3.0 (B/Baik Sekali); 2:2 = GPA 2.6 (A) or 2.8 (B); First = 3.0 (A) or 3.2 (B).",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Profile B1: old scale (before 21 Jan 2026) 90 overall, min 20 speaking, 18 W/L/R; new scale (from 21 Jan 2026) 4.5 overall, min 3.5 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE 67 (min 59 each); Duolingo 120 (min 95 integrated subscores); Cambridge Advanced/Proficiency 176 (min 162)",
+        "waiver_note": "Tests valid 2 years (Cambridge 7 years).",
+        "source_url": "https://www.exeter.ac.uk/study/englishlanguagerequirements/profile-b1/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-data-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no length published)",
+        "note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-data-science/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee 2027/28.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-data-science/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia",
+            "amount_text": "£7,500 off first-year tuition (Indonesian passport holders, self-funded)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5964"
+          },
+          {
+            "name": "Exeter Excellence Scholarships 2027/28 PGT (Round 1)",
+            "amount_text": "£15,000 off first-year international fees (150 awards); merit + 300-word statement",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-28",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5911"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Exeter scholarships cannot be combined. 20% alumni discount for Exeter graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Conversion-style MSc. Part-time 2 years available (Sept). January 2027 intake closed.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: 2027 deadlines not yet published (guidance: mid-July for internationals)",
+          "application_fee: not stated",
+          "recommendations: number not stated on programme page",
+          "living_cost_per_year: no estimate captured",
+          "essays: no length/prompt published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-exeter-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Exeter",
+        "country": "United Kingdom",
+        "city": "Exeter",
+        "control": "public",
+        "website": "https://www.exeter.ac.uk",
+        "international_page_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MSc Civil Engineering (Water Management)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.exeter.ac.uk/masters-degrees/msc-civil-engineering-water-management/",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-civil-engineering-water-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended submission for international applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications for Sept 2027 opened 28 Sept 2026. Official 2027 deadlines 'to be published'; university advises international applicants to submit a complete application by mid-July."
+          }
+        ],
+        "rolling": true,
+        "notes": "Exeter Excellence Round 1 scholarship deadline 28 Jan 2027 requires an offer first, so apply early.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/apply/application-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Typically 2:2 honours (or equivalent) in a science or engineering discipline; relevant professional experience considered. Indonesian S1 (4 yrs) from BAN-PT accredited university: 2:1 = GPA 2.8 (A/Unggul institution) or 3.0 (B/Baik Sekali); 2:2 = GPA 2.6 (A) or 2.8 (B); First = 3.0 (A) or 3.2 (B).",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Profile B1: old scale (before 21 Jan 2026) 90 overall, min 20 speaking, 18 W/L/R; new scale (from 21 Jan 2026) 4.5 overall, min 3.5 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE 67 (min 59 each); Duolingo 120 (min 95 integrated subscores); Cambridge Advanced/Proficiency 176 (min 162)",
+        "waiver_note": "Tests valid 2 years (Cambridge 7 years).",
+        "source_url": "https://www.exeter.ac.uk/study/englishlanguagerequirements/profile-b1/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-civil-engineering-water-management/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no length published)",
+        "note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-civil-engineering-water-management/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 31300,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee 2027/28.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/msc-civil-engineering-water-management/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia",
+            "amount_text": "£7,500 off first-year tuition (Indonesian passport holders, self-funded)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5964"
+          },
+          {
+            "name": "Exeter Excellence Scholarships 2027/28 PGT (Round 1)",
+            "amount_text": "£15,000 off first-year international fees (150 awards); merit + 300-word statement",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-28",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5911"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Exeter scholarships cannot be combined. 20% alumni discount for Exeter graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Optional 2-year version with industrial placement (placement year fee £6,260). Exeter also offers MSc Civil Engineering (Digital Construction).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: 2027 deadlines not yet published (guidance: mid-July for internationals)",
+          "application_fee: not stated",
+          "recommendations: number not stated on programme page",
+          "living_cost_per_year: no estimate captured",
+          "essays: no length/prompt published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-exeter-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Exeter",
+        "country": "United Kingdom",
+        "city": "Exeter",
+        "control": "public",
+        "website": "https://www.exeter.ac.uk",
+        "international_page_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.exeter.ac.uk/masters-degrees/mph-master-of-public-health/",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/mph-master-of-public-health/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended submission for international applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications for Sept 2027 opened 28 Sept 2026. Official 2027 deadlines 'to be published'; university advises international applicants to submit a complete application by mid-July."
+          }
+        ],
+        "rolling": true,
+        "notes": "Exeter Excellence Round 1 scholarship deadline 28 Jan 2027 requires an offer first, so apply early.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/apply/application-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "At least 2:2 honours in a relevant subject (e.g. life, health or medical science); significant relevant experience welcomed. Indonesian S1 (4 yrs) from BAN-PT accredited university: 2:1 = GPA 2.8 (A/Unggul institution) or 3.0 (B/Baik Sekali); 2:2 = GPA 2.6 (A) or 2.8 (B); First = 3.0 (A) or 3.2 (B).",
+        "source_url": "https://www.exeter.ac.uk/international-students/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Profile B2: old scale 90 overall, min 21 each; new scale (from 21 Jan 2026) 4.5 overall, min 4.0 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE 67 (min 64 each); Duolingo 120 (min 110 integrated subscores); Cambridge Advanced/Proficiency 176 (min 169)",
+        "waiver_note": "Tests valid 2 years (Cambridge 7 years).",
+        "source_url": "https://www.exeter.ac.uk/study/englishlanguagerequirements/profile-b2/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page.",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/mph-master-of-public-health/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no length published)",
+        "note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/mph-master-of-public-health/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "personal statement",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 29750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee 2027/28.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.exeter.ac.uk/masters-degrees/mph-master-of-public-health/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University of Exeter Postgraduate Taught Scholarships 2027/28 for Indonesia",
+            "amount_text": "£7,500 off first-year tuition (Indonesian passport holders, self-funded)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5964"
+          },
+          {
+            "name": "Exeter Excellence Scholarships 2027/28 PGT (Round 1)",
+            "amount_text": "£15,000 off first-year international fees (150 awards); merit + 300-word statement",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-28",
+            "url": "https://www.exeter.ac.uk/study/funding/award/?id=5911"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Exeter scholarships cannot be combined. 20% alumni discount for Exeter graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Part-time over 2 or 3 years available. Personal statement required.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: 2027 deadlines not yet published (guidance: mid-July for internationals)",
+          "application_fee: not stated",
+          "recommendations: number not stated on programme page",
+          "living_cost_per_year: no estimate captured",
+          "essays: no length/prompt published"
+        ]
+      }
+    }
+  ]
+}

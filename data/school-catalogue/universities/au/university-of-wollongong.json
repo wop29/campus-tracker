@@ -1,0 +1,868 @@
+{
+  "school": "University of Wollongong",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-university-of-wollongong-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Wollongong",
+        "country": "Australia",
+        "city": "Wollongong",
+        "control": "public",
+        "website": "https://www.uow.edu.au",
+        "international_page_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn session (1 March 2027)",
+          "Spring session (26 July 2027)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uow.edu.au/study/international/representatives/international-entry-requirements/",
+        "source_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 (starts 2027-03-01)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          },
+          {
+            "name": "Spring 2027 (starts 2027-07-26)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via UOW Apply (direct) or an authorised UOW agent/representative (recommended by UOW). ",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "UOW College Foundation Studies",
+          "UOW College Diploma",
+          "Australian university foundation programs (Group 1 courses, excl. nursing/education)",
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesian SMA 3 (overall reported GPA out of 10): Bachelor Group 1 7.5, Group 2 8.0, Group 3 8.5; below that, Diploma 7.0-6.75 or Foundation 6.5. SMA 2 (not completed) accepted only for Foundation at 7.0. SMK not assessed.",
+        "source_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 70,
+        "toefl_note": "IELTS 6.0 equivalent on legacy TOEFL scale (pre-21 Jan 2026); new 1-6 scale 3.5",
+        "duolingo": 115,
+        "pte": 54,
+        "other": "Cambridge 169 (=IELTS 6.0). Requirement is course-specific: e.g. Bachelor of Business IELTS 6.0 (R/W 6.0, L/S 5.0); many courses IELTS 6.5 (PTE 62, TOEFL 86, Cambridge 176).",
+        "waiver_note": "Waivers for prior study in approved English-speaking countries or 2+ years of English-medium tertiary study. Duolingo accepted (115 = IELTS 6.0); IELTS Online/Indicator not accepted.",
+        "source_url": "https://www.uow.edu.au/study/international/requirements/english/"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No personal statement for standard international entry.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "other_documents": [
+        "transcripts/marksheets",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport",
+        "Under-18 guardianship form (if under 18)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on UOW international apply page.",
+        "tuition_per_year": 41712,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Example: Bachelor of Business 2027 A$20,856 per session, A$125,136 total (3 yrs); annual = 2 sessions. Fees vary by course; OSHC and SSAF extra.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UOW cost-of-living page gives weekly totals of A$460-535 (room, food, bills; 2023-24 figures); no annual figure published",
+        "source_url": "https://www.uow.edu.au/study/courses/bachelor-of-business/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Country Scholarship",
+            "amount_text": "20% tuition reduction for minimum course duration; Indonesian citizens eligible; some degrees excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/country-scholarship/"
+          },
+          {
+            "name": "University Excellence Scholarship",
+            "amount_text": "30% tuition reduction for minimum course duration; for outstanding results (e.g. Indonesian SMA 3 at Group 3 score 8.5/10 may be auto-considered)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/university-excellence-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarships cannot be combined with another UOW discount for the same course. Pages apply to offers from 12 June 2026 for 2027+ commencement (page text also mentions 2026, slightly inconsistent)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business, Computer Science/IT, Engineering, Science, Education, Nursing, Psychological Science",
+          "note": "Group 1: Indonesian SMA 3 GPA 7.5/10"
+        },
+        {
+          "faculty": "Economics and Finance, Social Work",
+          "note": "Group 2: SMA 3 GPA 8.0/10"
+        },
+        {
+          "faculty": "Laws, Psychology (Honours), Nutrition and Dietetics, Pre-Medicine, Dean's Scholar and Advanced degrees",
+          "note": "Group 3: SMA 3 GPA 8.5/10"
+        }
+      ],
+      "notes": "UOW now also lists Summer session 2027/28 for some courses. Course pages require qualification 'equivalent to 13 years of schooling in Australia', but the country table lists direct bachelor entry for SMA 3.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "international closing dates: none fixed (apply 4 months ahead)",
+          "subject prerequisites for SMA (e.g. maths for engineering) not stated",
+          "living_cost_per_year: only weekly estimates",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-wollongong-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wollongong",
+        "country": "Australia",
+        "city": "Wollongong",
+        "control": "public",
+        "website": "https://www.uow.edu.au",
+        "international_page_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "program": {
+        "name": "Master of Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Trimester 1 2027 (8 Feb 2027)",
+          "Trimester 2 2027 (17 May 2027)",
+          "Trimester 3 2027 (23 Aug 2027)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uow.edu.au/study/courses/master-of-business-analytics/",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-business-analytics/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (8 Feb 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          },
+          {
+            "name": "Trimester 2 2027 (17 May 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          },
+          {
+            "name": "Trimester 3 2027 (23 Aug 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via UOW Apply (direct) or an authorised UOW agent/representative (recommended by UOW). ",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor degree in any discipline with equivalent average mark of 50%; graduate certificate/diploma or master's at 50% also accepted.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-business-analytics/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "legacy TOEFL equivalent of IELTS 6.5 (pre-21 Jan 2026); new 1-6 scale 4.5",
+        "duolingo": null,
+        "pte": 62,
+        "other": "Cambridge 176; UOW College English for Tertiary Studies: Credit (65 overall, min 50 R/W). ",
+        "waiver_note": "Duolingo only listed at IELTS 6.0 level (115), so not shown as an equivalent for 6.5.",
+        "source_url": "https://www.uow.edu.au/study/international/requirements/english/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-business-analytics/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "other_documents": [
+        "transcripts/marksheets",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport",
+        "CV (if work experience used)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on UOW international apply page.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2026",
+        "tuition_note": "2026 figures (2027 not shown when read): A$15,318 per trimester session, A$61,272 total course (1.5 yrs, 4 sessions). Annual not stated.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UOW cost-of-living page gives weekly totals of A$460-535 (room, food, bills; 2023-24 figures); no annual figure published",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-business-analytics/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Country Scholarship",
+            "amount_text": "20% tuition reduction for minimum course duration; Indonesian citizens eligible; some degrees excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/country-scholarship/"
+          },
+          {
+            "name": "Postgraduate Academic Excellence Scholarship",
+            "amount_text": "30% tuition reduction for minimum course duration; academic merit threshold not stated on page",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/postgraduate-academic-excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarships cannot be combined with another UOW discount for the same course. Pages apply to offers from 12 June 2026 for 2027+ commencement (page text also mentions 2026, slightly inconsistent)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Runs on trimesters (not Autumn/Spring). Wollongong campus, on-campus only for internationals. CRICOS 0100316. Page read from a stored copy dated 2026-10-22.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "international closing dates: none fixed (apply 4 months ahead)",
+          "living_cost_per_year: only weekly estimates published",
+          "Indonesian S1 to UOW % conversion not published",
+          "class_profile/employment: not published",
+          "tuition: only 2026 fee seen; 2027 fee not yet confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-wollongong-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wollongong",
+        "country": "Australia",
+        "city": "Wollongong",
+        "control": "public",
+        "website": "https://www.uow.edu.au",
+        "international_page_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "program": {
+        "name": "Master of Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027 (1 March 2027)",
+          "Spring 2027 (26 July 2027)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uow.edu.au/study/courses/master-of-computer-science/",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-computer-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 (1 March 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          },
+          {
+            "name": "Spring 2027 (26 July 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via UOW Apply (direct) or an authorised UOW agent/representative (recommended by UOW). ",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor degree in any discipline with equivalent average mark of 60%; other qualifications plus substantial professional experience may be considered.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-computer-science/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "legacy TOEFL equivalent of IELTS 6.5 (pre-21 Jan 2026); new 1-6 scale 4.5",
+        "duolingo": null,
+        "pte": 62,
+        "other": "Cambridge 176; UOW College English for Tertiary Studies: Credit (65 overall, min 50 R/W). ",
+        "waiver_note": "Duolingo only listed at IELTS 6.0 level (115), so not shown as an equivalent for 6.5.",
+        "source_url": "https://www.uow.edu.au/study/international/requirements/english/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-computer-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "other_documents": [
+        "transcripts/marksheets",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport",
+        "CV (if work experience used)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on UOW international apply page.",
+        "tuition_per_year": 45456,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative: A$22,728 per session, A$90,912 total (2 yrs). Annual = 2 sessions. OSHC and SSAF extra.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UOW cost-of-living page gives weekly totals of A$460-535 (room, food, bills; 2023-24 figures); no annual figure published",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-computer-science/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Country Scholarship",
+            "amount_text": "20% tuition reduction for minimum course duration; Indonesian citizens eligible; some degrees excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/country-scholarship/"
+          },
+          {
+            "name": "Postgraduate Academic Excellence Scholarship",
+            "amount_text": "30% tuition reduction for minimum course duration; academic merit threshold not stated on page",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/postgraduate-academic-excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarships cannot be combined with another UOW discount for the same course. Pages apply to offers from 12 June 2026 for 2027+ commencement (page text also mentions 2026, slightly inconsistent)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Wollongong campus. CRICOS 083839K.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "international closing dates: none fixed (apply 4 months ahead)",
+          "living_cost_per_year: only weekly estimates published",
+          "Indonesian S1 to UOW % conversion not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-wollongong-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wollongong",
+        "country": "Australia",
+        "city": "Wollongong",
+        "control": "public",
+        "website": "https://www.uow.edu.au",
+        "international_page_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "program": {
+        "name": "Master of Engineering (Civil Engineering major)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027 (1 March 2027)",
+          "Spring 2027 (26 July 2027)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uow.edu.au/study/courses/master-of-engineering/",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 (1 March 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          },
+          {
+            "name": "Spring 2027 (26 July 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via UOW Apply (direct) or an authorised UOW agent/representative (recommended by UOW). ",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised 4-year Bachelor of Engineering with equivalent average mark of 60%.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-engineering/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "legacy TOEFL equivalent of IELTS 6.5 (pre-21 Jan 2026); new 1-6 scale 4.5",
+        "duolingo": null,
+        "pte": 62,
+        "other": "Cambridge 176; UOW College English for Tertiary Studies: Credit (65 overall, min 50 R/W). ",
+        "waiver_note": "Duolingo only listed at IELTS 6.0 level (115), so not shown as an equivalent for 6.5.",
+        "source_url": "https://www.uow.edu.au/study/international/requirements/english/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "other_documents": [
+        "transcripts/marksheets",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport",
+        "CV (if work experience used)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on UOW international apply page.",
+        "tuition_per_year": 51024,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative: A$25,512 per session, A$102,048 total (2 yrs). Annual = 2 sessions.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UOW cost-of-living page gives weekly totals of A$460-535 (room, food, bills; 2023-24 figures); no annual figure published",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-engineering/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Country Scholarship",
+            "amount_text": "20% tuition reduction for minimum course duration; Indonesian citizens eligible; some degrees excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/country-scholarship/"
+          },
+          {
+            "name": "Postgraduate Academic Excellence Scholarship",
+            "amount_text": "30% tuition reduction for minimum course duration; academic merit threshold not stated on page",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/postgraduate-academic-excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarships cannot be combined with another UOW discount for the same course. Pages apply to offers from 12 June 2026 for 2027+ commencement (page text also mentions 2026, slightly inconsistent)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Engineers Australia accredited (except Management major). Other majors: computer, electrical, environmental, materials, mechanical, mechatronic, mining, telecommunications. CRICOS 083844B.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "international closing dates: none fixed (apply 4 months ahead)",
+          "living_cost_per_year: only weekly estimates published",
+          "Indonesian S1 to UOW % conversion not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-wollongong-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wollongong",
+        "country": "Australia",
+        "city": "Wollongong",
+        "control": "public",
+        "website": "https://www.uow.edu.au",
+        "international_page_url": "https://www.uow.edu.au/study/international/representatives/country-qualification-equivalencies-"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027 (1 March 2027)",
+          "Spring 2027 (26 July 2027)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uow.edu.au/study/courses/master-of-public-health/",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-public-health/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 (1 March 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          },
+          {
+            "name": "Spring 2027 (26 July 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UOW advises applying at least 4 months before the intake; some courses set closing dates in Course Finder."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via UOW Apply (direct) or an authorised UOW agent/representative (recommended by UOW). ",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor plus honours/grad cert/grad diploma/master's (one in a relevant field) with min WAM 65%; OR bachelor with WAM 65% plus ~2 years full-time relevant work/volunteer experience; OR MBBS/MD. Research specialisation needs WAM 75%. Graduate Certificate offered as pathway.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-public-health/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "legacy TOEFL equivalent of IELTS 6.5 (pre-21 Jan 2026); new 1-6 scale 4.5",
+        "duolingo": null,
+        "pte": 62,
+        "other": "Cambridge 176; UOW College English for Tertiary Studies: Credit (65 overall, min 50 R/W). ",
+        "waiver_note": "Duolingo only listed at IELTS 6.0 level (115), so not shown as an equivalent for 6.5.",
+        "source_url": "https://www.uow.edu.au/study/international/requirements/english/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-public-health/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed for coursework applications.",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "other_documents": [
+        "transcripts/marksheets",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport",
+        "CV (if work experience used)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.uow.edu.au/study/international/apply/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on UOW international apply page.",
+        "tuition_per_year": 42816,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative: A$21,408 per session, A$42,816 total (1 yr).",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UOW cost-of-living page gives weekly totals of A$460-535 (room, food, bills; 2023-24 figures); no annual figure published",
+        "source_url": "https://www.uow.edu.au/study/courses/master-of-public-health/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Country Scholarship",
+            "amount_text": "20% tuition reduction for minimum course duration; Indonesian citizens eligible; some degrees excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/country-scholarship/"
+          },
+          {
+            "name": "Postgraduate Academic Excellence Scholarship",
+            "amount_text": "30% tuition reduction for minimum course duration; academic merit threshold not stated on page",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uow.edu.au/study/scholarships/international/postgraduate-academic-excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarships cannot be combined with another UOW discount for the same course. Pages apply to offers from 12 June 2026 for 2027+ commencement (page text also mentions 2026, slightly inconsistent)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Wollongong campus, flexible delivery for onshore internationals. CRICOS 109392G. Requires prior relevant study or ~2 yrs experience, so fresh graduates may be offered the Graduate Certificate.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "international closing dates: none fixed (apply 4 months ahead)",
+          "living_cost_per_year: only weekly estimates published",
+          "Indonesian S1 to UOW % conversion not published",
+          "class_profile/employment: not published"
+        ]
+      }
+    }
+  ]
+}

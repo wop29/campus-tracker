@@ -1,0 +1,877 @@
+{
+  "school": "Columbia University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-columbia-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Columbia University",
+        "country": "United States",
+        "city": "New York",
+        "control": "private",
+        "website": "https://www.columbia.edu",
+        "international_page_url": "https://undergrad.admissions.columbia.edu/node/1065"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+        "source_url": "https://undergrad.admissions.columbia.edu/apply/firstyear"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Coalition",
+          "QuestBridge"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions released mid-December; financial aid documents due Nov 15. Coalition application is on Scoir."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions released late March; financial aid documents due Feb 15; reply by May 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "One application covers Columbia College and Columbia Engineering (SEAS); applicants choose one school. Deadline dates confirmed on the 2026-2027 cycle announcement; aid deadlines and decision timing taken from the first-year page (no year printed). Columbia does not work with independent agents.",
+        "source_url": "https://undergrad.admissions.columbia.edu/updates/first-year-app-available"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "French Baccalaureate",
+          "national secondary curricula"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Columbia accepts all secondary curricula, including national systems; no Indonesia-specific page. Exam results are needed only if required to graduate. Non-English transcripts need official English translations plus originals.",
+        "source_url": "https://undergrad.admissions.columbia.edu/node/1065"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 105,
+        "toefl_note": "MyBest scores not accepted; report code 2116",
+        "duolingo": 135,
+        "pte": null,
+        "other": "Cambridge C1 Advanced / C2 Proficiency 191. Optional InitialView or Vericant interview video accepted as supplementary evidence.",
+        "waiver_note": "Waived if English is home language, if all of secondary school was taught in English, or SAT EBRW 700+ / ACT English or Reading 29+.",
+        "source_url": "https://undergrad.admissions.columbia.edu/apply/international/english-proficiency"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional for the 2026-2027 cycle (Fall 2027 entry). From the 2027-2028 cycle (Fall 2028 entry) SAT or ACT becomes required, with hardship waivers available.",
+        "source_url": "https://undergrad.admissions.columbia.edu/apply/process/testing"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "List the titles of texts, resources and outlets that have contributed to your intellectual development… (list only, no authors or explanations)",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "Tell us about an aspect of your life so far or your lived experience that is important to you… (and how it will shape your learning and contribution at Columbia)",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Please describe a time when you did not agree with someone and discuss how you engaged with them… (and what you learned)",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Please describe a situation in which you have navigated through adversity and discuss how you changed as a result.",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Why are you interested in attending Columbia University?",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "What attracts you to your preferred areas of study at Columbia College or Columbia Engineering?",
+            "word_limit": 150,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App or Coalition personal essay (650 words)",
+        "note": "2026-2027 Columbia-Specific Questions. Prompts 1-3 are shortened here (marked …); copy the full wording from the source page. The page does not label prompts optional; the first-year page says Columbia-specific questions are required.",
+        "source_url": "https://undergrad.admissions.columbia.edu/apply/process/columbia-questions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "Two teacher recommendations from academic-subject teachers (Engineering applicants need one from a math or science teacher) plus one school counselor recommendation with school profile.",
+        "source_url": "https://undergrad.admissions.columbia.edu/apply/firstyear"
+      },
+      "other_documents": [
+        "secondary school report",
+        "official transcripts (with English translation)",
+        "school profile",
+        "mid-year report",
+        "final transcript",
+        "CSS Profile and financial documents if applying for aid"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Columbia stopped offering admissions interviews (announcement of May 18, 2023).",
+        "source_url": "https://undergrad.admissions.columbia.edu/apply/firstyear"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver requested in the application; criteria include household income under USD 66,000 or the fee being a significant burden. Page does not mention international applicants specifically.",
+        "tuition_per_year": 73450,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "Tuition and fees 2025-26; total cost of attendance USD 96,990 incl. housing/meals 18,680, books/personal 4,130 and first-year fees 730. 2026-27 figures not found.",
+        "living_cost_per_year": 18680,
+        "living_currency": "USD",
+        "living_source_note": "university estimate for housing and meals only, 2025-26",
+        "source_url": "https://undergrad.admissions.columbia.edu/sites/default/files/2025-10/Columbia%20Financial%20Aid.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Columbia need-based grant aid",
+            "amount_text": "Meets 100% of demonstrated need for admitted international first-years; no-loan packages",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-15",
+            "url": "https://cc-seas.financialaid.columbia.edu/faq-page"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Admission is need-aware for international applicants. Internationals must state they are applying for aid in the admissions application; they cannot apply later unless citizenship status changes. Aid deadline Nov 15 (ED) / Feb 15 (RD)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Columbia Engineering (SEAS)",
+          "note": "One teacher recommendation must come from a math or science teacher."
+        }
+      ],
+      "notes": "Fall 2027 entry = 2026-2027 application cycle.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: 2026-27 figure not found; 2025-26 used",
+          "application.rounds.decision_date: exact dates not published (mid-December / late March only)",
+          "english.pte: PTE not listed as accepted",
+          "english.ielts_min_band: not published",
+          "outcomes: class profile and employment not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-columbia-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Columbia University",
+        "country": "United States",
+        "city": "New York",
+        "control": "private",
+        "website": "https://www.columbia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Full-Time MBA (Columbia Business School)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://academics.business.columbia.edu/admissions/mba",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "August 2027 entry, Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-09",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-14",
+            "applies_to_international": true,
+            "note": "Interview invitations by 2026-11-02. Priority for institutional funding (R1/R2)."
+          },
+          {
+            "name": "August 2027 entry, Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-24",
+            "applies_to_international": true,
+            "note": "Interview invitations by 2027-02-17. Last round with priority funding consideration."
+          },
+          {
+            "name": "August 2027 entry, Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-29",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-05-12",
+            "applies_to_international": true,
+            "note": "Interview invitations by 2027-04-30."
+          },
+          {
+            "name": "January 2027 entry, Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-06-17",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2026-07-31",
+            "applies_to_international": true,
+            "note": "16-month J-Term, no summer internship. Decisions rolling, no later than date shown. Already passed."
+          },
+          {
+            "name": "January 2027 entry, Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-08-13",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2026-10-01",
+            "applies_to_international": true,
+            "note": "Already passed."
+          }
+        ],
+        "rolling": false,
+        "notes": "August entry is 20 months with a summer internship; January entry is 16 months without. Incomplete applications roll to the next round; recommendation and fee must be in by the deadline.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/options-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree or equivalent required; 3-year degrees reviewed case by case. Upload transcripts from each institution; non-English transcripts translated (self-translation allowed, WES not required). No minimum GPA published.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Not required: CBS states international students do not need to submit TOEFL; GMAT/GRE verbal score is sufficient.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "No English test required for any applicant.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT (10th or Focus Edition), GRE or Executive Assessment required; no waivers under any circumstances. Self-report at submission; scores valid 5 years; official report if admitted.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Two short answer questions and three essays (prompts per entry term)",
+        "note": "Official essay prompts for August 2027 entry could not be read from the official page; check the CBS application requirements page for the entry term.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/application-requirements"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "One letter, ideally from current manager (Consortium applicants submit two). Optional letter of support from a CBS alum or student.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions"
+      },
+      "other_documents": [
+        "resume (1 page ideal)",
+        "unofficial transcripts (PDF) from each institution",
+        "self-reported GMAT/GRE/EA",
+        "financial guarantee for I-20 if admitted"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Invitation only; cannot be requested.",
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for current full-time students, active military, eligible displaced persons, Peace Corps, Teach For All.",
+        "tuition_per_year": 106864,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition and fees, first academic year for August 2026 entrants, from Columbia ISSO I-20 expense estimate. August 2027 figure not yet published.",
+        "living_cost_per_year": 36516,
+        "living_currency": "USD",
+        "living_source_note": "Columbia ISSO I-20 estimate for MBA students (total 143,380)",
+        "source_url": "https://isso.columbia.edu/sites/isso.columbia.edu/files/content/rates/cbs.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "CBS fellowships (institutional funding)",
+            "amount_text": null,
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": "2027-01-05",
+            "url": "https://academics.business.columbia.edu/admissions/mba/options-deadlines"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Priority for institutional funding requires a complete application by Round 1 or Round 2. Fellowship details for internationals not confirmed on an official page read."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: August 2027 prompts not readable from official page",
+          "costs.application_fee: amount not shown on pages read",
+          "costs.tuition_per_year: 2027-28 not published; 2026-27 used",
+          "funding: fellowship amounts and international eligibility not confirmed",
+          "outcomes: class profile/employment not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-columbia-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Columbia University",
+        "country": "United States",
+        "city": "New York",
+        "control": "private",
+        "website": "https://www.columbia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Computer Science (Columbia Engineering)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.columbia.edu/education/ms/appfaq/",
+        "source_url": "https://www.cs.columbia.edu/education/ms/appfaq/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall first priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All materials (incl. letters) should be complete by priority deadline."
+          },
+          {
+            "name": "Fall final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Spring",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Spring deadline is October 15 (Spring 2027 already passed)."
+          }
+        ],
+        "rolling": false,
+        "notes": "CS FAQ lists Jan 15 / Feb 15 / Oct 15 without a year (page copy dated Oct 2026); SEAS requirements page still shows the 2026 cycle with the same dates. Mandatory video interview after submission.",
+        "source_url": "https://www.cs.columbia.edu/education/ms/appfaq/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "No minimum GPA; admitted students typically 3.5+. CS or related bachelor's, or at least 4 CS courses (foundations, programming) plus 2 math courses. SEAS gives a grade conversion table for international applicants.",
+        "source_url": "https://www.cs.columbia.edu/education/ms/appfaq/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 101,
+        "toefl_note": "CS recommended minimum; SEAS says applicants at TOEFL 99 / IELTS 7 / PTE 68 / DET 134 or lower may need English improvement. No hard minimum.",
+        "duolingo": 134,
+        "pte": 68,
+        "other": null,
+        "waiver_note": "Required unless bachelor's or master's is from Australia, Canada, Ghana, Ireland, Kenya, New Zealand, Nigeria, Singapore, UK or US. Indonesian graduates must submit.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional for the 2026 cycle; 2027 policy not confirmed. Admitted CS applicants usually have GRE Quant 750+ (old scale wording on page).",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, recommended 250-1,000 words, double-spaced",
+        "note": "",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Faculty or current/former supervisors; no personal references. Submitted from professional email addresses.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts from every institution (English translation if needed)",
+        "video interview",
+        "financial statement after admission (I-20)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Mandatory recorded video: three behavioral questions, 90 seconds prep, 3 minutes per answer.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers only for US citizens/PRs with need, military/veterans and listed programs.",
+        "tuition_per_year": 64800,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "USD 2,700 per point x 24 points/year. MS requires about 30 points. Fees add ~9,400 incl. health insurance and USD 320 international student fee. Total COA 103,304.",
+        "living_cost_per_year": 28998,
+        "living_currency": "USD",
+        "living_source_note": "university estimate 2025-26: housing 15,723 + food 7,192 + books 1,250 + personal 3,510 + transport 1,323",
+        "source_url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "TA/RA funding generally only for PhD admits. International students are advised to seek home-country fellowships (e.g. LPDP)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tests.gmat_gre: Fall 2027 GRE policy not confirmed (2026 cycle optional)",
+          "program.duration_months: not stated (30 points)",
+          "program.stem_designated: not confirmed on official page",
+          "costs: 2026-27 COA not found; 2025-26 used",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-columbia-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Columbia University",
+        "country": "United States",
+        "city": "New York",
+        "control": "private",
+        "website": "https://www.columbia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Civil Engineering and Engineering Mechanics (Columbia Engineering)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.engineering.columbia.edu/academics/programs/masters-programs/master-science-programs/ms-civil-engineering-engineering",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "2026 cycle date was February 1; Fall 2027 date not yet published."
+          },
+          {
+            "name": "Fall regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "2026 cycle date was February 15; Fall 2027 date not yet published."
+          }
+        ],
+        "rolling": false,
+        "notes": "SEAS requirements page showed only the 2026 cycle when read. Mandatory video interview after submission.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree required; no minimum GPA published. SEAS provides a grade conversion table for international applicants. Three-year degree policy not stated.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No minimum. SEAS says applicants at or below TOEFL 99 / IELTS 7 / PTE 68 / Duolingo 134 may need English improvement.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required unless bachelor's or master's is from Australia, Canada, Ghana, Ireland, Kenya, New Zealand, Nigeria, Singapore, UK or US. Indonesian graduates must submit.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional for the 2026 cycle; Fall 2027 policy not confirmed.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, recommended 250-1,000 words, double-spaced",
+        "note": "",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Faculty or current/former supervisors; no personal references. Submitted from professional email addresses.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts from every institution (English translation if needed)",
+        "video interview",
+        "financial statement after admission (I-20)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Mandatory recorded video: three behavioral questions, 90 seconds prep, 3 minutes per answer.",
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers only for US citizens/PRs with need, military/veterans and listed programs.",
+        "tuition_per_year": 64800,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "USD 2,700 per point x 24 points/year. MS requires about 30 points. Fees add ~9,400 incl. health insurance and USD 320 international student fee. Total COA 103,304.",
+        "living_cost_per_year": 28998,
+        "living_currency": "USD",
+        "living_source_note": "university estimate 2025-26: housing 15,723 + food 7,192 + books 1,250 + personal 3,510 + transport 1,323",
+        "source_url": "https://sfs.columbia.edu/content/graduate-engineering-cost-attendance"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "TA/RA funding generally only for PhD admits. International students are advised to seek home-country fellowships (e.g. LPDP)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: Fall 2027 deadlines not yet published (2026: Feb 1 priority, Feb 15 regular)",
+          "tests.gmat_gre: Fall 2027 GRE policy not confirmed",
+          "english: no published minimum scores",
+          "program.duration_months: not stated (about 30 points)",
+          "program.stem_designated: not confirmed",
+          "costs: 2025-26 COA used",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-columbia-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Columbia University",
+        "country": "United States",
+        "city": "New York",
+        "control": "private",
+        "website": "https://www.columbia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA), School of International and Public Affairs (SIPA)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.sipa.columbia.edu/sipa-education/masters-programs/master-public-administration",
+        "source_url": "https://www.sipa.columbia.edu/sipa-education/masters-programs/master-public-administration"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Non-binding; decision by late December; includes fellowship consideration."
+          },
+          {
+            "name": "Fall 2027 Fellowship Consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-20",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision in March; priority round for financial aid."
+          },
+          {
+            "name": "Fall 2027 Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fellowship consideration at this deadline."
+          },
+          {
+            "name": "Spring 2027 Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Already passed."
+          }
+        ],
+        "rolling": false,
+        "notes": "STEM designated from fall 2025 entering class. Program page lists 21 months (another line on the page says 10 months; the 2-year MPA is 21 months).",
+        "source_url": "https://www.sipa.columbia.edu/sipa-education/masters-programs/master-public-administration"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; evidence of quantitative ability (economics/statistics coursework, or GRE/GMAT strongly encouraged if none). Typical admits have 2-3 years of relevant work experience. No minimum GPA published.",
+        "source_url": "https://www.sipa.columbia.edu/admissions/admissions-frequently-asked-questions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 100, preferred 110. At-home TOEFL subject to approval.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1 Advanced minimum 185 (preferred 191). IELTS preferred 7.5.",
+        "waiver_note": "Required if native language is not English and undergraduate degree was not taught in English. Waiver requests reviewed case by case; send at least 4 weeks before deadline.",
+        "source_url": "https://www.sipa.columbia.edu/admissions/admissions-frequently-asked-questions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE/GMAT optional (required only for MPA in Economic Policy Management). Strongly encouraged without quantitative coursework. GRE code 2161.",
+        "source_url": "https://www.sipa.columbia.edu/admissions/admissions-frequently-asked-questions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement plus program-specific essays (possible types: short topical essay, diversity essay, optional essay)",
+        "note": "Prompts and word limits are shown in the application portal; not published on pages read. 90-second video essay after submission.",
+        "source_url": "https://www.sipa.columbia.edu/admissions/applying-sipa/how-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "2 required, 1 optional.",
+        "source_url": "https://www.sipa.columbia.edu/admissions/applying-sipa/how-apply"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts from all institutions",
+        "90-second video essay"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "90-second recorded video answering a randomized personal or policy question.",
+        "source_url": "https://www.sipa.columbia.edu/admissions/applying-sipa/how-apply"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 68400,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2024-25",
+        "tuition_note": "2024-25 provisional tuition (USD 34,200/semester); direct costs incl. fees 76,487. International students add USD 160/semester + 115 I-20 fee. Newer figures not readable.",
+        "living_cost_per_year": 31535,
+        "living_currency": "USD",
+        "living_source_note": "SIPA estimate 2024-25 (rent/food 25,785 + books, personal, transport)",
+        "source_url": "https://www.sipa.columbia.edu/office-financial-aid/tuition-and-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "SIPA merit- and need-based fellowships",
+            "amount_text": null,
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2026-12-20",
+            "url": "https://www.sipa.columbia.edu/funding-your-education"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "All admitted applicants who request funding (Early Action or Fellowship deadline) are considered; admission is need-blind. International-specific eligibility not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average MIA/MPA entrant age 26 (range 21-61); 5-10% come directly from undergrad.",
+          "source_url": "https://www.sipa.columbia.edu/admissions/admissions-frequently-asked-questions"
+        },
+        "employment": {
+          "note": "Class of 2025 MPA: 86% employed or in further study among 221 reporting (of 268).",
+          "source_url": "https://www.sipa.columbia.edu/sipa-education/masters-programs/master-public-administration"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fellowship deadline (2026-12-20) has just passed as of 2026-12-22.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts only in application portal",
+          "costs.tuition_per_year: only 2024-25 figures readable",
+          "english.duolingo/pte: not listed",
+          "funding: international eligibility for fellowships not stated"
+        ]
+      }
+    }
+  ]
+}

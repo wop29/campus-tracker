@@ -1,0 +1,763 @@
+{
+  "school": "Cardiff University",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-cardiff-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Cardiff University",
+        "country": "United Kingdom",
+        "city": "Cardiff",
+        "control": "public",
+        "website": "https://www.cardiff.ac.uk",
+        "international_page_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cardiff.ac.uk/study/undergraduate",
+        "source_url": "https://www.cardiff.ac.uk/study/undergraduate/courses/course/business-management-bsc"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Main deadline for most courses for 2027 entry. Oxford/Cambridge and most medicine/dentistry/vet courses close 15 October."
+          },
+          {
+            "name": "UCAS final deadline (late applications, subject to places)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-09-23",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last date UCAS accepts 2027 entry applications; universities may already be full."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UCAS (code C15). Most bachelor's degrees are 3 years (BSc/BA/BEng); MEng 4 years.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "International Foundation Programme (recognised one-year foundation) after SMA with 7/10 overall",
+          "Diploma III with 7.0/10",
+          "One year of a relevant 4-year Indonesian honours degree",
+          "A-levels",
+          "IB Diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "STTB-SMA with at least 7/10 overall plus a recognised one-year foundation programme; or Diploma III at 7.0/10; or one year of a relevant Indonesian bachelor's degree.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "Central page: 88 with 20 in each skill (pre-Jan 2026 format); new format 4.5 overall, 4.0 each. Business Management course page lists 90 (W17 L17 R18 S20), so check the course page.",
+        "duolingo": null,
+        "pte": 69,
+        "other": "Cambridge C1 Advanced 176; Trinity ISE II/III accepted on some courses",
+        "waiver_note": "Waived for degrees taught in UK or UKVI majority-English countries; Indonesian SMA English not listed as a waiver.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/english-language-requirements/undergraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests for most courses; medicine uses UCAT.",
+        "source_url": "https://www.cardiff.ac.uk/study/undergraduate/courses/course/business-management-bsc"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer; one statement for all 5 choices",
+        "note": "Prompts set by UCAS, apply to all UK universities",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school teacher/counsellor) via UCAS reference",
+        "note": "UCAS requires one reference.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview for most courses; medicine, dentistry and some healthcare courses interview.",
+        "source_url": "https://www.cardiff.ac.uk/__data/assets/pdf_file/0009/3055158/School-of-Medicine-admissions-policy-for-undergraduate-programmes-2027-entry.pdf"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle covers up to 5 choices; waivers are for UK free-school-meal students and care leavers.",
+        "tuition_per_year": 25450,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International (overseas) fee for BSc Business Management, 2027 entry. Lab-based courses are higher, e.g. BEng Civil Engineering £31,700/yr. Fee varies by course.",
+        "living_cost_per_year": 11743,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27 for UG in university en-suite accommodation (40 weeks); private housing over 52 weeks £13,511.",
+        "source_url": "https://www.cardiff.ac.uk/study/undergraduate/courses/course/business-management-bsc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's Undergraduate International Scholarship",
+            "amount_text": "£3,500 tuition discount (£5,000 for India, Kenya, Pakistan, Turkey, UAE, USA)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-06-30",
+            "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vice-chancellors-international-scholarship-ug"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "VC scholarship needs application by 30 June 2027, Cardiff as firm choice, and published entry grades met exactly; excludes medicine, dentistry and healthcare. Check eligible-country list; Indonesia's eligibility not confirmed on the page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business School",
+          "note": "BSc Business Management: AAB-BBB / IB 34-31; GCSE Maths B/5 or equivalent (A-level Maths waives)."
+        },
+        {
+          "faculty": "Engineering",
+          "note": "BEng Civil Engineering: ABB-BBC including B in Maths; fee £31,700/yr."
+        },
+        {
+          "faculty": "Medicine/Dentistry",
+          "note": "Earlier deadline (15 Oct), interview and admissions test; not covered by VC scholarship."
+        }
+      ],
+      "notes": "Indonesian SMA graduates normally enter via a one-year International Foundation Programme (Cardiff's International Study Centre or another recognised foundation).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: no single university-wide figure; varies by course",
+          "outcomes: not published centrally",
+          "english.duolingo: not listed as accepted",
+          "funding: Indonesia's eligibility for VC UG scholarship not confirmed",
+          "SMA minimum score with foundation as stated is 7/10; foundation progression grades not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-cardiff-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Cardiff University",
+        "country": "United Kingdom",
+        "city": "Cardiff",
+        "control": "public",
+        "website": "https://www.cardiff.ac.uk",
+        "international_page_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed deadline; first-come first-served. Normally closes end of August 2027 or earlier if full. Course starts 27 September 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Processing usually 4-6 weeks after all documents arrive; offer conditions must be met at least 14 days before the start.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (S1) with GPA of at least 3.0 for taught master's (equivalent to UK 2:2 required by course). Any discipline with a quantitative module.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 20 in each skill (pre-Jan 2026 format); new format 4.5 overall, 4.0 each",
+        "duolingo": null,
+        "pte": 69,
+        "other": "Cambridge C1 Advanced 176",
+        "waiver_note": "Waived with a full degree taught in the UK or a UKVI majority-English country; Indonesian degrees do not qualify.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/english-language-requirements/postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Course page does not ask for a personal statement; the central how-to-apply page says some courses may.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "Central PG application asks for one referee; employer references needed only for applicants without a relevant degree.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport (if visa needed)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned; offers made if requirements met.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for postgraduate applications.",
+        "tuition_per_year": 31700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, year one, 2027 entry; £3,000 deposit required.",
+        "living_cost_per_year": 16836,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27 for postgraduates in university accommodation (51-week rent); private housing £13,511. Shown under UK/EU heading on calculator.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/finance-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's Postgraduate International Scholarship",
+            "amount_text": "£4,000 tuition discount (£6,000 for listed countries for Sept 2027; £10,000 Bangladesh, Nigeria)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Automatic after accepting an offer and paying deposit; only for selected programmes and only if published entry requirements are met exactly. "
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Needs a 2:2 in any discipline with at least one maths, statistics or quantitative module.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not published on course page",
+          "english.duolingo: not listed",
+          "funding: programme eligibility for VC scholarship not confirmed (see eligible-course list)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-cardiff-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Cardiff University",
+        "country": "United Kingdom",
+        "city": "Cardiff",
+        "control": "public",
+        "website": "https://www.cardiff.ac.uk",
+        "international_page_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc Data Science and Analytics",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed deadline; first-come first-served. Normally closes end of August 2027 or earlier if full. Course starts 27 September 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Processing usually 4-6 weeks after all documents arrive; offer conditions must be met at least 14 days before the start.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (S1) with GPA of at least 3.0 for taught master's (equivalent to UK 2:2 required by course). Relevant subject (engineering, maths, science).",
+        "source_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 20 in each skill (pre-Jan 2026 format); new format 4.5 overall, 4.0 each",
+        "duolingo": null,
+        "pte": 69,
+        "other": "Cambridge C1 Advanced 176",
+        "waiver_note": "Waived with a full degree taught in the UK or a UKVI majority-English country; Indonesian degrees do not qualify.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/english-language-requirements/postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Course page does not ask for a personal statement; the central how-to-apply page says some courses may.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "Central PG application asks for one referee; course page does not list references.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport (if visa needed)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned; offers made if requirements met.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for postgraduate applications.",
+        "tuition_per_year": 32450,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, year one, 2027 entry; £3,000 deposit required.",
+        "living_cost_per_year": 16836,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27 for postgraduates in university accommodation (51-week rent); private housing £13,511. Shown under UK/EU heading on calculator.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/data-science-and-analytics-msc-full-time-september-start"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's Postgraduate International Scholarship",
+            "amount_text": "£4,000 tuition discount (£6,000 for listed countries for Sept 2027; £10,000 Bangladesh, Nigeria)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Automatic after accepting an offer and paying deposit; only for selected programmes and only if published entry requirements are met exactly. "
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Needs a 2:2 in a relevant subject such as engineering, maths or science. January start also offered.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not published on course page",
+          "english.duolingo: not listed",
+          "funding: programme eligibility for VC scholarship not confirmed (see eligible-course list)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-cardiff-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Cardiff University",
+        "country": "United Kingdom",
+        "city": "Cardiff",
+        "control": "public",
+        "website": "https://www.cardiff.ac.uk",
+        "international_page_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/civil-engineering-msc",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/civil-engineering-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed deadline; first-come first-served. Normally closes end of August 2027 or earlier if full. Course starts 27 September 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Processing usually 4-6 weeks after all documents arrive; offer conditions must be met at least 14 days before the start.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/civil-engineering-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (S1) with GPA of at least 3.0 for taught master's (equivalent to UK 2:2 required by course). Relevant engineering degree.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 20 in each skill (pre-Jan 2026 format); new format 4.5 overall, 4.0 each",
+        "duolingo": null,
+        "pte": 69,
+        "other": "Cambridge C1 Advanced 176",
+        "waiver_note": "Waived with a full degree taught in the UK or a UKVI majority-English country; Indonesian degrees do not qualify.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/english-language-requirements/postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/civil-engineering-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Course page does not ask for a personal statement; the central how-to-apply page says some courses may.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "Central PG application asks for one referee; employer references only if no relevant degree.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport (if visa needed)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned; offers made if requirements met.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/civil-engineering-msc"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for postgraduate applications.",
+        "tuition_per_year": 31700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, year one, 2027 entry; £3,000 deposit required.",
+        "living_cost_per_year": 16836,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27 for postgraduates in university accommodation (51-week rent); private housing £13,511. Shown under UK/EU heading on calculator.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/civil-engineering-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's Postgraduate International Scholarship",
+            "amount_text": "£4,000 tuition discount (£6,000 for listed countries for Sept 2027; £10,000 Bangladesh, Nigeria)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Automatic after accepting an offer and paying deposit; only for selected programmes and only if published entry requirements are met exactly. "
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Needs a 2:2 in architectural, civil or structural engineering or similar; relevant professional experience may be considered.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not published on course page",
+          "english.duolingo: not listed",
+          "funding: programme eligibility for VC scholarship not confirmed (see eligible-course list)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-cardiff-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Cardiff University",
+        "country": "United Kingdom",
+        "city": "Cardiff",
+        "control": "public",
+        "website": "https://www.cardiff.ac.uk",
+        "international_page_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/public-health-mph",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/public-health-mph"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed deadline; first-come first-served. Normally closes end of August 2027 or earlier if full. Course starts 27 September 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "Processing usually 4-6 weeks after all documents arrive; offer conditions must be met at least 14 days before the start.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/public-health-mph"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sarjana (S1) with GPA of at least 3.0 for taught master's (equivalent to UK 2:2 required by course). Relevant subject, or 2 years relevant experience.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/your-country/asia/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 20 in each skill (pre-Jan 2026 format); new format 4.5 overall, 4.0 each",
+        "duolingo": null,
+        "pte": 69,
+        "other": "Cambridge C1 Advanced 176",
+        "waiver_note": "Waived with a full degree taught in the UK or a UKVI majority-English country; Indonesian degrees do not qualify.",
+        "source_url": "https://www.cardiff.ac.uk/study/international/english-language-requirements/postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/public-health-mph"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Course page does not ask for a personal statement; the central how-to-apply page says some courses may.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "One reference (academic or professional), signed, dated, under six months old, covering academic ability and motivation for public health.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport (if visa needed)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned; offers made if requirements met.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/public-health-mph"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for postgraduate applications.",
+        "tuition_per_year": 28200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee, year one, 2027 entry; £3,000 deposit required.",
+        "living_cost_per_year": 16836,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate 2026/27 for postgraduates in university accommodation (51-week rent); private housing £13,511. Shown under UK/EU heading on calculator.",
+        "source_url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/public-health-mph"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's Postgraduate International Scholarship",
+            "amount_text": "£4,000 tuition discount (£6,000 for listed countries for Sept 2027; £10,000 Bangladesh, Nigeria)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Automatic after accepting an offer and paying deposit; only for selected programmes and only if published entry requirements are met exactly. "
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Needs a 2:2 in a relevant subject or 2+ years relevant work experience.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: not published on course page",
+          "english.duolingo: not listed",
+          "funding: programme eligibility for VC scholarship not confirmed (see eligible-course list)"
+        ]
+      }
+    }
+  ]
+}

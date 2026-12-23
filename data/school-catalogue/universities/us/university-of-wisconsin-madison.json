@@ -1,0 +1,815 @@
+{
+  "school": "University of Wisconsin-Madison",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-wisconsin-madison-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Wisconsin-Madison",
+        "country": "United States",
+        "city": "Madison",
+        "control": "public",
+        "website": "https://www.wisc.edu",
+        "international_page_url": "https://admissions.wisc.edu/international/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.wisc.edu/apply-as-a-freshman/",
+        "source_url": "https://admissions.wisc.edu/deadlines/"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-01-31",
+            "applies_to_international": true,
+            "note": "Non-binding. Materials due Nov 9. Decision on or before Jan 31. Required for King-Morgridge scholarship."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Materials due Jan 22. Decision on or before Mar 31."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via Common App or the Universities of Wisconsin Application (use only one). Deadlines apply to domestic and international applicants. Page lists dates without a year; years inferred.",
+        "source_url": "https://admissions.wisc.edu/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia: Grade 9 SMP exam results, Grade 10 and 11 reports, then Grade 12 SMA/STTB exam report to finalize admission (or at application if already graduated).",
+        "source_url": "https://admissions.wisc.edu/international/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL iBT 80 for tests on/before Jan 20, 2026; page lists 4.5 for tests from Jan 21, 2026. MyBest not accepted. Scores max 2 years old.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Not required if English was the primary language of instruction for all four years of secondary school; ELP waiver request via Student Center after admission file review.",
+        "source_url": "https://admissions.wisc.edu/apply-as-a-freshman/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "ACT/SAT optional; choice at application is final; top composite only, no superscoring.",
+        "source_url": "https://admissions.wisc.edu/apply-as-a-freshman/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "UW-Madison essay (paraphrased): why you want to attend UW-Madison and why you are interested in your chosen major(s); undecided applicants describe possible areas of academic interest.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App essay (650 words) or Universities of Wisconsin Application essay on life experiences/talents/commitments/interests you will bring",
+        "note": "Exact UW-Madison prompt wording and word limits not captured; check the application.",
+        "source_url": "https://admissions.wisc.edu/apply-as-a-freshman/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher, counselor or faculty member",
+        "note": "One required; optional second from another source (e.g. employer, coach).",
+        "source_url": "https://admissions.wisc.edu/apply-as-a-freshman/"
+      },
+      "other_documents": [
+        "secondary school records (SMP, grades 10-11, SMA/STTB)",
+        "English test",
+        "recommendation letter",
+        "proof of funding for one year after admission (F-1/J-1)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://admissions.wisc.edu/apply-as-a-freshman/"
+      },
+      "costs": {
+        "application_fee": 80,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers for financial hardship; no separate international fee listed. Fee source: https://admissions.wisc.edu/apply-as-a-freshman/",
+        "tuition_per_year": 45932,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident undergraduate tuition $44,232 + segregated fee $1,699 (full-time, 2026-27). F-1/J-1 students also pay an International Services Fee (amount not retrieved). Fall 2027 rate not yet published.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://bursar.wisc.edu/tuition-and-fees/fall-2026-increase"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "King-Morgridge Scholars Program",
+            "amount_text": "Full cost: tuition and fees, room and board, insurance, airfare, stipend; 6 students per year; Indonesia eligible",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-15",
+            "url": "https://admissions.wisc.edu/international-scholarships/"
+          },
+          {
+            "name": "Western Union Scholarship",
+            "amount_text": "One-time $1,000 for one first-year student from an underrepresented country",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://admissions.wisc.edu/international-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "F-1/J-1 students not eligible for federal/state aid. King-Morgridge requires Early Action application (Nov 1) plus separate WiSH application with 500-700 word essay by Nov 15; high financial need, commitment to poverty alleviation, plan to return home. Other scholarships via WiSH, deadlines generally Feb 1 or earlier."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not retrieved (financial aid COA page did not load)",
+          "costs: International Services Fee amount not retrieved",
+          "essays: exact UW prompt and word limit not captured",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-wisconsin-madison-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wisconsin-Madison",
+        "country": "United States",
+        "city": "Madison",
+        "control": "public",
+        "website": "https://www.wisc.edu",
+        "international_page_url": "https://admissions.wisc.edu/international/"
+      },
+      "program": {
+        "name": "MS in Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://business.wisc.edu/graduate/masters/business-analytics/",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Deadline 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-04",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Deadline 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Deadline 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-29",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final (domestic)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-03",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Program starts Summer 2027. I-20/DS-2019 request deadline July 5, 2027.",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's comparable to a US accredited degree; minimum 3.00 GPA on last 60 semester hours equivalent (international applicants: comparable achievement, reported on own institution's scale). Business Analytics: bachelor's from accredited institution or international equivalent; no specific course prerequisites.",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "TOEFL 92 (before Jan 21, 2026) or 5.0; IELTS 7.0; Duolingo 125.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Waivable if degree was taught in English.",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT/GRE required unless test waiver approved (baseline: accredited bachelor's, 3.0 GPA, quantitative readiness indicator; submit waiver form with 250-word Quantitative Readiness Statement at least 1 week before deadline).",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Interest in business analytics, short-term career goals, and why Wisconsin is a fit (paraphrased)",
+            "word_limit": 600,
+            "required": true
+          },
+          {
+            "prompt": "A project where you used data to solve a problem or drive an outcome (paraphrased)",
+            "word_limit": 600,
+            "required": true
+          },
+          {
+            "prompt": "A time you faced a problem you didn't know how to solve, and what you learned (paraphrased)",
+            "word_limit": 600,
+            "required": true
+          },
+          {
+            "prompt": "Optional additional information",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "",
+        "note": "Plus three video essays (one 2-3 minute intro in application; two more in status portal within 72 hours).",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "supervisor/professional (optional)",
+        "note": "One optional letter.",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "video essays",
+        "English test"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Three required video essays; interview not mentioned.",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "costs": {
+        "application_fee": 81,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 fee plus $6 processing fee for international applicants.",
+        "tuition_per_year": 46597,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Total program tuition $45,000 ($1,500/credit) plus $1,596.62 segregated fees; one-year program. Year not stated.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://business.wisc.edu/graduate/masters/business-analytics/admissions/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Tuition & Aid page not retrieved."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.stem_designated: not mentioned",
+          "costs.tuition_academic_year: not stated",
+          "costs.living_cost_per_year: not retrieved",
+          "funding: scholarships page not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-wisconsin-madison-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wisconsin-Madison",
+        "country": "United States",
+        "city": "Madison",
+        "control": "public",
+        "website": "https://www.wisc.edu",
+        "international_page_url": "https://admissions.wisc.edu/international/"
+      },
+      "program": {
+        "name": "Professional Master's Program (PMP) in Computer Sciences",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.wisc.edu/graduate/professional-masters-program-admissions-faq/",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "PMP deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives Feb 15 (example year Fall 2025); Fall 2027 date assumed same, not confirmed."
+          }
+        ],
+        "rolling": false,
+        "notes": "One fee covers up to three department programs.",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's comparable to a US accredited degree; minimum 3.00 GPA on last 60 semester hours equivalent (international applicants: comparable achievement, reported on own institution's scale).",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "Graduate School minimum: TOEFL 92 (before Jan 21, 2026) or 5.0 new scale; IELTS 7.0; Duolingo 125. In-person programs may accept TOEFL 80-91/4.5, IELTS 6.5, DET 115-124 with ESL assessment on arrival.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exempt with US bachelor's, recent US graduate degree, non-US bachelor's taught only in English, or two recent full-time semesters in English-only instruction.",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required; reviewed if submitted.",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, no word limit (1-1.5 pages sufficient)",
+        "note": "",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Emailed directly by recommenders to pmp-admissions@cs.wisc.edu.",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "other_documents": [
+        "resume/CV",
+        "statement of purpose",
+        "transcripts",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "costs": {
+        "application_fee": 81,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate School: $75 + $6 international processing fee; GS fee grants only for US citizens/PRs (source: https://grad.wisc.edu/apply/)",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition not listed on admissions page; department cost page not retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://www.cs.wisc.edu/grad/programs/admissions/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Full-time completion about 1.5-2 years.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: Fall 2027 deadline not explicitly published",
+          "costs: tuition not retrieved",
+          "program.stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-wisconsin-madison-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wisconsin-Madison",
+        "country": "United States",
+        "city": "Madison",
+        "control": "public",
+        "website": "https://www.wisc.edu",
+        "international_page_url": "https://admissions.wisc.edu/international/"
+      },
+      "program": {
+        "name": "Professional MS in Civil and Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/",
+        "source_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Fall applications through Mar 15, 2027 reviewed if complete and space remains. Spring deadline Sep 1. Years inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's comparable to a US accredited degree; minimum 3.00 GPA on last 60 semester hours equivalent (international: comparable achievement on own institution's scale).",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "Graduate School minimum: TOEFL 92 (before Jan 21, 2026) or 5.0 new scale; IELTS 7.0; Duolingo 125. In-person programs may accept TOEFL 80-91/4.5, IELTS 6.5, DET 115-124 with ESL assessment on arrival.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exempt with US bachelor's, recent US graduate degree, non-US bachelor's taught only in English, or two recent full-time semesters in English-only instruction.",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 1,000 words: technical interests, coursework emphasis, work experience, professional goals",
+        "note": "",
+        "source_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/"
+      },
+      "other_documents": [
+        "resume/CV",
+        "statement of purpose",
+        "transcripts",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://guide.wisc.edu/graduate/civil-environmental-engineering/civil-environmental-engineering-ms/civil-environmental-engineering-professional-ms/"
+      },
+      "costs": {
+        "application_fee": 81,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition not listed in program guide; refer to Bursar. Fee $75 + $6 international processing.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://grad.wisc.edu/apply/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Self-funded program; no university funding or scholarships; assistantship tuition remission does not apply."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits, accelerated, completed in one academic year (face-to-face).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not retrieved",
+          "costs.living_cost_per_year: not retrieved",
+          "program.stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-wisconsin-madison-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wisconsin-Madison",
+        "country": "United States",
+        "city": "Madison",
+        "control": "public",
+        "website": "https://www.wisc.edu",
+        "international_page_url": "https://admissions.wisc.edu/international/"
+      },
+      "program": {
+        "name": "Master of Public Affairs (MPA), La Follette School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://lafollette.wisc.edu/graduate/master-of-public-affairs/",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (admission and funding)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final (international)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After Jan 1, rolling review while space remains."
+          }
+        ],
+        "rolling": true,
+        "notes": "Fee waiver applications for fall 2027 were due Oct 31, 2026.",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's comparable to a US accredited degree; minimum 3.00 GPA on last 60 semester hours equivalent (international: comparable achievement on own institution's scale).",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "TOEFL 5.0 (on/after Jan 21, 2026) or 92 before; IELTS/IELTS Indicator 7.0; Duolingo 125.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Graduate School exemptions apply: https://info.grad.wisc.edu/requirements-for-admission",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Quantitative skill via official GRE or a 150-word quantitative essay (required if no GRE).",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of Purpose Question 1 (prompt in application)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Statement of Purpose Question 2 (prompt in application)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Quantitative essay",
+            "word_limit": 150,
+            "required": false
+          },
+          {
+            "prompt": "Extenuating circumstances statement",
+            "word_limit": 150,
+            "required": false
+          }
+        ],
+        "personal_statement": "Two 200-word statement of purpose questions",
+        "note": "Quantitative essay required if no GRE submitted.",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one former professor; second from employer or volunteer supervisor",
+        "note": "",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test",
+        "proof of funding for visa"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "costs": {
+        "application_fee": 81,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition not on admissions page. $75 fee + $6 international document processing fee.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "La Follette fellowships, assistantships, scholarships",
+            "amount_text": "Limited, not guaranteed",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-01",
+            "url": "https://lafollette.wisc.edu/graduate/admissions/graduate-admissions-requirements/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "42 credits. La Follette also offers a Master of International Public Affairs (MIPA).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not retrieved",
+          "program.duration_months: not stated (42 credits)",
+          "essays: SOP question wording only in application"
+        ]
+      }
+    }
+  ]
+}

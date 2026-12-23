@@ -1,0 +1,883 @@
+{
+  "school": "Adelaide University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-adelaide-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Adelaide University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://adelaide.edu.au",
+        "international_page_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://adelaide.edu.au/study/international-students/how-to-apply/",
+        "source_url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/about/pdfs/2027-international-student-guide.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; deadlines vary by degree"
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "IB Diploma (min 25)",
+          "GCE A Levels (min 7 points, best 3)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SMA III completed with an average of at least 75% (general minimum); individual degrees can be higher, e.g. Bachelor of Engineering (Civil)(Hons) needs SMA III 80%. Pathway providers available for those below.",
+        "source_url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Adelaide equivalence table: TOEFL iBT 79 = IELTS 6.5; band 6.0 = Listening 12, Reading 13, Writing 21, Speaking 18",
+        "duolingo": null,
+        "pte": 64,
+        "other": "Cambridge C1/C2 176 (=IELTS 6.5)",
+        "waiver_note": "Tests within 2 years. Waivers for recent bachelor's or 2 years full-time study in listed English-speaking countries. Undergraduate general minimum IELTS 6.0 overall; most degrees (Commerce, Business, Computer Science, Engineering) need 6.5 with 6.0 bands per the 2027 guide.",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admission test listed",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not required generally; some programs may ask for a personal statement",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "other_documents": [
+        "academic certificates and transcripts",
+        "proof of English proficiency",
+        "passport",
+        "certified translations of non-English documents",
+        "personal statement or supplementary form (some programs)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable, per application",
+        "tuition_per_year": 54300,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Indicative 2027 annual fee for Bachelor of Commerce; Bachelor of Business AUD 52,500; Computer Science AUD 55,400; Engineering (Civil)(Hons) AUD 57,100",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2027 guide gives weekly ranges only: student accommodation AUD 300-600, groceries 90-135, utilities 35-50, transport ~14.45 per week",
+        "source_url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/about/pdfs/2027-international-student-guide.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Adelaide Academic Excellence Scholarship",
+            "amount_text": "50% tuition reduction for standard duration; UG ATAR 99 equivalent, PG GPA 6.7/7",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+          },
+          {
+            "name": "Adelaide Emerging Leaders Award",
+            "amount_text": "25% tuition reduction; automatic for a distinction average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+          },
+          {
+            "name": "Adelaide Merit Scholarship",
+            "amount_text": "15% tuition reduction; automatic for a credit average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Academic Excellence (50%) opened 24 Aug 2026, rolling until places run out; excludes Australia Awards recipients and sponsored students whose fee waiver is at least the scholarship value. Tier summary from the 2027 International Student Guide."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering (Civil)(Hons)",
+          "note": "Prerequisite SACE Stage 2 Mathematical Methods or equivalent; Indonesia SMA III min 80%; provisionally accredited by Engineers Australia; 4 years"
+        },
+        {
+          "faculty": "Language-rich disciplines (Education, Communication, etc.)",
+          "note": "IELTS 7.0 overall with 6.5 in each skill"
+        }
+      ],
+      "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). Most bachelor's degrees are 3 years (Honours engineering 4 years). Intakes February and July.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no international closing dates published; vary by degree",
+          "costs.living_cost_per_year: only weekly ranges published",
+          "foundation_required: depends on SMA score; pathway rules not specific to Indonesia",
+          "english.duolingo: not listed in Adelaide's equivalence table",
+          "outcomes: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "au-adelaide-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Adelaide University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://adelaide.edu.au",
+        "international_page_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/"
+      },
+      "program": {
+        "name": "Master of Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; deadlines vary by degree"
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Completed bachelor (AQF 7) or equivalent from a recognised institution, any field; GPA equivalent to Adelaide University 4.5 on a 7-point scale. Maths is useful background.",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Adelaide equivalence table: TOEFL iBT 79 = IELTS 6.5; band 6.0 = Listening 12, Reading 13, Writing 21, Speaking 18",
+        "duolingo": null,
+        "pte": 64,
+        "other": "Cambridge C1/C2 176 (=IELTS 6.5)",
+        "waiver_note": "Tests within 2 years. Waivers for recent bachelor's or 2 years full-time study in listed English-speaking countries. Program page: IELTS 6.5, no band below 6.",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not required generally; some programs may ask for a personal statement",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "other_documents": [
+        "academic certificates and transcripts",
+        "proof of English proficiency",
+        "passport",
+        "certified translations of non-English documents",
+        "personal statement or supplementary form (some programs)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable, per application",
+        "tuition_per_year": 57100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Indicative 2027 annual international fee, full-time; changes annually",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2027 guide gives weekly ranges only: student accommodation AUD 300-600, groceries 90-135, utilities 35-50, transport ~14.45 per week",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Adelaide Academic Excellence Scholarship",
+            "amount_text": "50% tuition reduction for standard duration; UG ATAR 99 equivalent, PG GPA 6.7/7",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+          },
+          {
+            "name": "Adelaide Emerging Leaders Award",
+            "amount_text": "25% tuition reduction; automatic for a distinction average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+          },
+          {
+            "name": "Adelaide Merit Scholarship",
+            "amount_text": "15% tuition reduction; automatic for a credit average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Academic Excellence (50%) opened 24 Aug 2026, rolling until places run out; excludes Australia Awards recipients and sponsored students whose fee waiver is at least the scholarship value. Tier summary from the 2027 International Student Guide."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). 2 years full-time; part-time not available to internationals. CRICOS 115900H. Alternatives in the 2027 guide: Master of Finance AUD 54,300, Master of Management AUD 52,500, MBA AUD 57,100 (IELTS 7.0).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no international closing dates published; vary by degree",
+          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
+          "costs.living_cost_per_year: only weekly ranges published",
+          "essays/recommendations: not listed; program portal may request",
+          "outcomes: no employment data on program page"
+        ]
+      }
+    },
+    {
+      "record_id": "au-adelaide-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Adelaide University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://adelaide.edu.au",
+        "international_page_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/"
+      },
+      "program": {
+        "name": "Master of Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; deadlines vary by degree"
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor (AQF 7) in computer science, computer systems engineering or software engineering (or AQF 8 graduate diploma in CS); GPA equivalent to Adelaide University 4.5/7.",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Adelaide equivalence table: TOEFL iBT 79 = IELTS 6.5; band 6.0 = Listening 12, Reading 13, Writing 21, Speaking 18",
+        "duolingo": null,
+        "pte": 64,
+        "other": "Cambridge C1/C2 176 (=IELTS 6.5)",
+        "waiver_note": "Tests within 2 years. Waivers for recent bachelor's or 2 years full-time study in listed English-speaking countries. Program page: IELTS 6.5, no band below 6.",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not required generally; some programs may ask for a personal statement",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "other_documents": [
+        "academic certificates and transcripts",
+        "proof of English proficiency",
+        "passport",
+        "certified translations of non-English documents",
+        "personal statement or supplementary form (some programs)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable, per application",
+        "tuition_per_year": 57100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Indicative 2027 annual international fee, full-time; changes annually",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2027 guide gives weekly ranges only: student accommodation AUD 300-600, groceries 90-135, utilities 35-50, transport ~14.45 per week",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Adelaide Academic Excellence Scholarship",
+            "amount_text": "50% tuition reduction for standard duration; UG ATAR 99 equivalent, PG GPA 6.7/7",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+          },
+          {
+            "name": "Adelaide Emerging Leaders Award",
+            "amount_text": "25% tuition reduction; automatic for a distinction average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+          },
+          {
+            "name": "Adelaide Merit Scholarship",
+            "amount_text": "15% tuition reduction; automatic for a credit average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Academic Excellence (50%) opened 24 Aug 2026, rolling until places run out; excludes Australia Awards recipients and sponsored students whose fee waiver is at least the scholarship value. Tier summary from the 2027 International Student Guide."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). CRICOS 117267A. Provisionally accredited by the Australian Computer Society. Non-CS graduates: Master of Data Science and Master of AI and Machine Learning also AUD 57,100 (2027 guide).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no international closing dates published; vary by degree",
+          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
+          "costs.living_cost_per_year: only weekly ranges published",
+          "essays/recommendations: not listed; program portal may request",
+          "outcomes: no employment data on program page"
+        ]
+      }
+    },
+    {
+      "record_id": "au-adelaide-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Adelaide University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://adelaide.edu.au",
+        "international_page_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/"
+      },
+      "program": {
+        "name": "Master of Professional Engineering (Civil)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; deadlines vary by degree"
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Completed 4-year bachelor (or higher) in a field relevant to the specialisation from a recognised institution; no GPA minimum stated. First-year credit possible via online Credit Assessor.",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Adelaide equivalence table: TOEFL iBT 79 = IELTS 6.5; band 6.0 = Listening 12, Reading 13, Writing 21, Speaking 18",
+        "duolingo": null,
+        "pte": 64,
+        "other": "Cambridge C1/C2 176 (=IELTS 6.5)",
+        "waiver_note": "Tests within 2 years. Waivers for recent bachelor's or 2 years full-time study in listed English-speaking countries. Program page: IELTS 6.5, no band below 6.",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not required generally; some programs may ask for a personal statement",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "other_documents": [
+        "academic certificates and transcripts",
+        "proof of English proficiency",
+        "passport",
+        "certified translations of non-English documents",
+        "personal statement or supplementary form (some programs)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable, per application",
+        "tuition_per_year": 57100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Indicative 2027 annual international fee, full-time; changes annually",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2027 guide gives weekly ranges only: student accommodation AUD 300-600, groceries 90-135, utilities 35-50, transport ~14.45 per week",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Adelaide Academic Excellence Scholarship",
+            "amount_text": "50% tuition reduction for standard duration; UG ATAR 99 equivalent, PG GPA 6.7/7",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+          },
+          {
+            "name": "Adelaide Emerging Leaders Award",
+            "amount_text": "25% tuition reduction; automatic for a distinction average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+          },
+          {
+            "name": "Adelaide Merit Scholarship",
+            "amount_text": "15% tuition reduction; automatic for a credit average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Academic Excellence (50%) opened 24 Aug 2026, rolling until places run out; excludes Australia Awards recipients and sponsored students whose fee waiver is at least the scholarship value. Tier summary from the 2027 International Student Guide."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). 2 years full-time. CRICOS 115943H. Provisionally accredited by Engineers Australia (full accreditation after first cohort graduates).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no international closing dates published; vary by degree",
+          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
+          "costs.living_cost_per_year: only weekly ranges published",
+          "essays/recommendations: not listed; program portal may request",
+          "outcomes: no employment data on program page"
+        ]
+      }
+    },
+    {
+      "record_id": "au-adelaide-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Adelaide University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://adelaide.edu.au",
+        "international_page_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; deadlines vary by degree"
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Any completed bachelor (AQF 7) or equivalent; competitive GPA equivalent to Adelaide University 5.0/7. Alternative: 7+ years public-health-related professional experience.",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Adelaide equivalence table: TOEFL iBT 79 = IELTS 6.5; band 6.0 = Listening 12, Reading 13, Writing 21, Speaking 18",
+        "duolingo": null,
+        "pte": 64,
+        "other": "Cambridge C1/C2 176 (=IELTS 6.5)",
+        "waiver_note": "Tests within 2 years. Waivers for recent bachelor's or 2 years full-time study in listed English-speaking countries. Program page: IELTS 6.5, no band below 6.",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not required generally; some programs may ask for a personal statement",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "other_documents": [
+        "academic certificates and transcripts",
+        "proof of English proficiency",
+        "passport",
+        "certified translations of non-English documents",
+        "personal statement or supplementary form (some programs)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable, per application",
+        "tuition_per_year": 52500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Indicative 2027 annual international fee, full-time; changes annually",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2027 guide gives weekly ranges only: student accommodation AUD 300-600, groceries 90-135, utilities 35-50, transport ~14.45 per week",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Adelaide Academic Excellence Scholarship",
+            "amount_text": "50% tuition reduction for standard duration; UG ATAR 99 equivalent, PG GPA 6.7/7",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+          },
+          {
+            "name": "Adelaide Emerging Leaders Award",
+            "amount_text": "25% tuition reduction; automatic for a distinction average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+          },
+          {
+            "name": "Adelaide Merit Scholarship",
+            "amount_text": "15% tuition reduction; automatic for a credit average",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Academic Excellence (50%) opened 24 Aug 2026, rolling until places run out; excludes Australia Awards recipients and sponsored students whose fee waiver is at least the scholarship value. Tier summary from the 2027 International Student Guide."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). 2 years full-time. CRICOS 115956C.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no international closing dates published; vary by degree",
+          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
+          "costs.living_cost_per_year: only weekly ranges published",
+          "essays/recommendations: not listed; program portal may request",
+          "outcomes: no employment data on program page"
+        ]
+      }
+    }
+  ]
+}

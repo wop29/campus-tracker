@@ -1,0 +1,799 @@
+{
+  "school": "University of California, Irvine",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-california-irvine-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of California, Irvine",
+        "country": "United States",
+        "city": "Irvine",
+        "control": "public",
+        "website": "https://uci.edu",
+        "international_page_url": "https://admissions.uci.edu/apply/international-students.php"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.uci.edu/apply/international-students.php",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UC application filing period (Fall 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-30",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Filing period Oct 1 - Nov 30, 2026. Decisions released Mar 1-31, 2027. SIR (enrollment) deadline May 1, 2027. No early round."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of California application (one application for all UC campuses; not Common App). Application opened Aug 1, 2026. Deadline time of day not stated on the page; UC has granted short extensions in some years, check the UC site.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "UC Indonesia entry: must complete SMP and SMA; report SMP and SMA subjects and results on the International Exams page. Non-residents need 15 year-long college-prep courses (a-g pattern adapted) with at least a 3.4 GPA.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "UC minimum 80 for tests before Jan 2026; from Jan 2026 minimum 4.5 on the new TOEFL band scale. MyBest scores not accepted.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "AP English Lang/Lit 3+; IB English A SL 6-7 or HL 5-7; ACT ELA 24; SAT Writing & Language 31 (not digital SAT). Test must be completed by December of final year.",
+        "waiver_note": "Only needed if secondary school instruction was not in English. UC sets the minimum; a campus may expect more.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "University of California is test-free: SAT/ACT are not used in admission decisions (may be used for English proficiency or course placement).",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Describe an example of your leadership experience in which you have positively influenced others, helped resolve disputes or contributed to group efforts over time.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Every person has a creative side, and it can be expressed in many ways: problem solving, original and innovative thinking, and artistically, to name a few. Describe how you express your creative side.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What would you say is your greatest talent or skill? How have you developed and demonstrated that talent over time?",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you have taken advantage of a significant educational opportunity or worked to overcome an educational barrier you have faced.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe the most significant challenge you have faced and the steps you have taken to overcome this challenge. How has this challenge affected your academic achievement?",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Think about an academic subject that inspires you. Describe how you have furthered this interest inside and/or outside of the classroom.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What have you done to make your school or your community a better place?",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Beyond what has already been shared in your application, what do you believe makes you a strong candidate for admissions to the University of California?",
+            "word_limit": 350,
+            "required": false
+          }
+        ],
+        "personal_statement": "UC Personal Insight Questions: answer any 4 of 8, max 350 words each. No Common App essay.",
+        "note": "All 4 chosen responses are required; any 4 of the 8 may be chosen.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Do not send letters with the UC application; some campuses or majors may request them in a supplemental review.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/"
+      },
+      "other_documents": [
+        "Self-reported academic record (no transcripts at application)",
+        "SMP and SMA results on International Exams page",
+        "Official transcripts from grade 9 onward if admitted",
+        "Passport",
+        "Proof of financial support for I-20 (after admission)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "UC may request an interview for English in some cases.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$95 per UC campus for international applicants ($80 if enrolled at a U.S. institution). Fee waivers are for U.S. citizens/residents only.",
+        "tuition_per_year": 59375,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident total fees for the cohort entering 2026-27 ($59,375.05, includes nonresident supplemental tuition). 2027-28 entering cohort rates not yet published; UC Tuition Stability Plan sets rates per entering class.",
+        "living_cost_per_year": 23503,
+        "living_currency": "USD",
+        "living_source_note": "UCI 2024-25 on-campus budget: housing & food $18,991 + books $1,473 + personal $2,154 + transport $885. Newer budget not on page.",
+        "source_url": "https://www.reg.uci.edu/fees/2026-2027/undergrad_26.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UC Irvine Regents' Scholarship (Distinguished Scholarships)",
+            "amount_text": "Amount not stated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://ofas.uci.edu/scholarships/faq.php"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students may apply for and receive merit scholarships but are not eligible for need-based aid (UCI OFAS FAQ). International eligibility for Regents' specifically is not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "UC system-wide application; Irvine is one campus choice. English test minimums are UC-wide; UCI has no published higher minimum.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline_time: UC does not state time of day",
+          "costs.tuition_per_year: 2027-28 entering cohort rate not published (2026-27 used)",
+          "costs.living_cost_per_year: only 2024-25 budget published on UCI page",
+          "funding: Regents' Scholarship amount and international eligibility not stated",
+          "undergrad_faculty_notes: UCI major-specific prerequisites not checked on an official page",
+          "outcomes: class profile not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-irvine-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Irvine",
+        "country": "United States",
+        "city": "Irvine",
+        "control": "public",
+        "website": "https://uci.edu",
+        "international_page_url": "https://admissions.uci.edu/apply/international-students.php"
+      },
+      "program": {
+        "name": "Master of Science in Business Analytics (MSBA)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 11,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027 (late July)"
+        ],
+        "stem_designated": true,
+        "program_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/index.html",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Priority for UCI housing; recommended for international students"
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for international students"
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Final deadline for domestic students only"
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling review; decision within about two months of a complete application. Page lists months without years; years inferred for the Summer 2027 cohort.",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "16 years of schooling (at least 12 primary/secondary) from a recognised institution, i.e. a 4-year Indonesian S1 generally qualifies; minimum 3.0 undergraduate GPA (Graduate Division policy).",
+        "source_url": "https://grad.uci.edu/admissions/information-for-international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "MSBA FAQ: TOEFL iBT 80; IELTS 7 with no module below 6. Graduate Division notes the new TOEFL scale minimum of 4 for tests from 2026-01-21.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if the bachelor's or master's degree is from an institution where English is the sole language of instruction per the World Higher Education Database. Most Indonesian universities will not qualify.",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/faqs.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE not required; scores may be submitted as an extra data point.",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Two essays: one video essay and one written essay",
+        "note": "Prompts and word limits not published on the admissions page (visible in the application).",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+      },
+      "other_documents": [
+        "Resume",
+        "Unofficial transcripts from all institutions (English translation if needed)",
+        "TOEFL/IELTS if applicable",
+        "Video essay",
+        "Written essay"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "",
+        "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers available for attending select recruitment events.",
+        "tuition_per_year": 87337,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total fees for the cohort entering Summer 2026 (4 quarters): $87,336.58 incl. $76,300 program fee and $8,825 health insurance. Same rate for residents and nonresidents. 2027 cohort rate not published.",
+        "living_cost_per_year": 26417,
+        "living_currency": "USD",
+        "living_source_note": "UCI 2025-26 new graduate student budget, on campus (Village): housing/food, books, personal, transport. Off-campus: $38,640.",
+        "source_url": "https://reg.uci.edu/fees/2026-2027/businessanalytics.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merage MSBA merit scholarship",
+            "amount_text": "90% of incoming students receive scholarship funding (amounts not stated)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International eligibility for merit scholarships is implied (all applicants auto-considered), not stated explicitly."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class profile PDF linked from admissions page; not extracted.",
+          "source_url": "https://merage.uci.edu/programs/masters/master-science-business-analytics/admissions.html"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Program starts late July (summer), not September. STEM-designated: eligible for 24-month STEM OPT extension.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts not published",
+          "english.duolingo: not stated",
+          "costs: 2027 cohort fees not published",
+          "outcomes: class profile and employment data not extracted",
+          "application.rounds: years inferred from Summer 2027 cycle; deadline times not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-irvine-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Irvine",
+        "country": "United States",
+        "city": "Irvine",
+        "control": "public",
+        "website": "https://uci.edu",
+        "international_page_url": "https://admissions.uci.edu/apply/international-students.php"
+      },
+      "program": {
+        "name": "Master of Computer Science (MCS, professional)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 15,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://mcs.ics.uci.edu/",
+        "source_url": "https://mcs.ics.uci.edu/how-to-apply/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Domestic deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall admission only; no deferrals. $500 SIR deposit if admitted (credited to first-quarter fees).",
+        "source_url": "https://mcs.ics.uci.edu/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "16 years of schooling from a recognised institution (4-year S1 generally OK); min 3.0 GPA. Recommended: programming course (C++/Java/Python/C), algorithms/data structures, discrete math, linear algebra, and about 1 year of relevant work/internship.",
+        "source_url": "https://grad.uci.edu/admissions/information-for-international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for TOEFL iBT taken before 2026-01-21; for tests on or after that date (new 1-6 band scale) the minimum is 4. Scores older than 2 years not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if the bachelor's or master's degree is from an institution where English is the sole language of instruction per the World Higher Education Database. Most Indonesian universities will not qualify.",
+        "source_url": "https://grad.uci.edu/uc-irvine-graduate-policies-and-procedures/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional, no minimum; GMAT not accepted in place of GRE.",
+        "source_url": "https://mcs.ics.uci.edu/faq/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Purpose (goals and how MCS helps) plus Personal History Statement",
+        "note": "No length limits stated on the program page.",
+        "source_url": "https://mcs.ics.uci.edu/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "At least two from academic faculty strongly recommended.",
+        "source_url": "https://mcs.ics.uci.edu/how-to-apply/"
+      },
+      "other_documents": [
+        "Unofficial transcripts from all post-secondary institutions",
+        "TOEFL/IELTS",
+        "Statement of Purpose",
+        "Personal History Statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "No interview mentioned.",
+        "source_url": "https://mcs.ics.uci.edu/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No fee waiver for international applicants (Graduate Division).",
+        "tuition_per_year": 60765,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cohort entering Fall 2026: program fee $12,700/quarter; 2026-27 total fees paid $60,765.13; total program fee $63,500 over 5 quarters (other fees for 2027-28 TBD). Same for all residency.",
+        "living_cost_per_year": 26417,
+        "living_currency": "USD",
+        "living_source_note": "UCI 2025-26 new grad budget, on campus (Village); off campus $38,640.",
+        "source_url": "https://www.reg.uci.edu/fees/2026-2027/compsci.pdf"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "MCS fellowships are for domestic students only (MCS FAQ)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Professional, course-based CS master's, in person. STEM-designated (24-month STEM OPT extension).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english.duolingo/pte: not listed by Graduate Division",
+          "costs: Fall 2027 cohort fees not published",
+          "interview: not mentioned",
+          "outcomes: no placement data published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-irvine-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Irvine",
+        "country": "United States",
+        "city": "Irvine",
+        "control": "public",
+        "website": "https://uci.edu",
+        "international_page_url": "https://admissions.uci.edu/apply/international-students.php"
+      },
+      "program": {
+        "name": "Master of Engineering (M.Eng), Civil & Environmental Engineering concentration",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://meng.eng.uci.edu/explore",
+        "source_url": "https://meng.eng.uci.edu/explore"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall 2027 deadlines not yet published. For Fall 2026 the page showed: priority (scholarship) deadline Dec 15, 2025; final deadline May 15, 2026; decisions by Jul 1, 2026. Expect a similar pattern.",
+        "source_url": "https://meng.eng.uci.edu/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "16 years of schooling (at least 12 primary/secondary) from a recognised institution, i.e. a 4-year Indonesian S1 generally qualifies; minimum 3.0 undergraduate GPA (Graduate Division policy).",
+        "source_url": "https://grad.uci.edu/admissions/information-for-international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for TOEFL iBT taken before 2026-01-21; for tests on or after that date (new 1-6 band scale) the minimum is 4. Scores older than 2 years not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if the bachelor's or master's degree is from an institution where English is the sole language of instruction per the World Higher Education Database. Most Indonesian universities will not qualify.",
+        "source_url": "https://grad.uci.edu/uc-irvine-graduate-policies-and-procedures/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE waived for Fall 2026; Fall 2027 policy not yet published.",
+        "source_url": "https://meng.eng.uci.edu/apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose; optional personal history statement (encouraged for scholarships); video portfolio answering three provided questions",
+        "note": "Video questions not published.",
+        "source_url": "https://meng.eng.uci.edu/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://meng.eng.uci.edu/apply"
+      },
+      "other_documents": [
+        "Transcripts from all colleges (unofficial OK to apply)",
+        "Statement of purpose",
+        "Video portfolio",
+        "TOEFL/IELTS",
+        "Resume (industry experience encouraged, not required)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://meng.eng.uci.edu/apply"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate Division international fee; no waiver for international applicants.",
+        "tuition_per_year": 55312,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cohort entering Fall 2026: total fees $55,311.81 for 3 quarters (program fee $45,895). Same for residents/nonresidents. Optional extra quarters extra.",
+        "living_cost_per_year": 26417,
+        "living_currency": "USD",
+        "living_source_note": "UCI 2025-26 new grad budget, on campus (Village).",
+        "source_url": "https://www.reg.uci.edu/fees/2026-2027/engineering.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "M.Eng merit fellowship",
+            "amount_text": "$5,000 to $15,000 (Fall 2026 figures)",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://meng.eng.uci.edu/apply"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "All admitted applicants considered; apply by the priority deadline."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "9-month (3-quarter) program, extendable to 15 months. CEE concentration has Sustainable Infrastructure and Data Science tracks. Apply page content is from the Fall 2026 cycle.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: Fall 2027 deadlines not published",
+          "tests: Fall 2027 GRE policy not published",
+          "program.stem_designated: not stated",
+          "essays: video questions not published",
+          "funding: international eligibility for fellowships not stated",
+          "costs: Fall 2027 fees not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-irvine-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Irvine",
+        "country": "United States",
+        "city": "Irvine",
+        "control": "public",
+        "website": "https://uci.edu",
+        "international_page_url": "https://admissions.uci.edu/apply/international-students.php"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://publichealth.uci.edu/degrees-programs/graduate-programs/master-of-public-health/",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Same deadline for SOPHAS and UCI Graduate Application"
+          }
+        ],
+        "rolling": false,
+        "notes": "Must submit both SOPHAS and the UCI graduate application; each charges a fee. Choose a concentration when applying. Fall entry only.",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's from an accredited/recognised institution, min 3.0 GPA. Foreign transcripts need a WES evaluation for SOPHAS.",
+        "source_url": "https://grad.uci.edu/admissions/information-for-international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for TOEFL iBT taken before 2026-01-21; for tests on or after that date (new 1-6 band scale) the minimum is 4. Scores older than 2 years not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if the bachelor's or master's degree is from an institution where English is the sole language of instruction per the World Higher Education Database. Most Indonesian universities will not qualify.",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required for the MPH.",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Purpose up to 1,200 words (SOPHAS and UCI application); optional Personal History Statement up to 1,200 words",
+        "note": "",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Submitted through SOPHAS only.",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "other_documents": [
+        "Transcripts (unofficial to UCI; via SOPHAS with WES evaluation for foreign schools)",
+        "Statement of Purpose",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://publichealth.uci.edu/admission/graduate-admission/"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "UCI graduate application fee $155 for international applicants, plus a separate SOPHAS fee (amount not stated on the page).",
+        "tuition_per_year": 45809,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "2026-27 nonresident annual total $45,809.44 (resident $33,564.44). 2027-28 not published.",
+        "living_cost_per_year": 26417,
+        "living_currency": "USD",
+        "living_source_note": "UCI 2025-26 new grad budget, on campus (Village).",
+        "source_url": "https://www.reg.uci.edu/fees/2026-2027/publichealth.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarships for international MPH students not described."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Normative time 6 quarters full-time (about 21 months). Fall 2027 deadline (Dec 15, 2026) has already passed as of 2026-12-22.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs: SOPHAS fee amount not stated",
+          "funding: international scholarships not described",
+          "program.stem_designated: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

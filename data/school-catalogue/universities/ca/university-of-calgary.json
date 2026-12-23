@@ -1,0 +1,772 @@
+{
+  "school": "University of Calgary",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-calgary-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Calgary",
+        "country": "Canada",
+        "city": "Calgary",
+        "control": "public",
+        "website": "https://www.ucalgary.ca",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ucalgary.ca/future-students/undergraduate",
+        "source_url": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Includes non-refundable fee. International application opens Aug 15. Page shows recurring dates without a year."
+          },
+          {
+            "name": "Unofficial transcripts and supporting documents",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Prestige Award application (incoming high school students)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due Dec 15"
+          },
+          {
+            "name": "Final official high school transcripts",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Required courses completed by June 30"
+          }
+        ],
+        "rolling": false,
+        "notes": "Offer acceptance by May 1 (offers dated April 1 or earlier). Residence guarantee application due May 1. Dance/Music/Visual Studies portfolios due Mar 4; Health Sciences supplemental documents Mar 1.",
+        "source_url": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Calendar says applicants from other countries are considered on academic merit; no Indonesia-specific requirements found on pages reviewed.",
+        "source_url": "https://calendar.ucalgary.ca/pages/xgbv71vYdpq24QfXOnOs",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "86 for tests before 2026-01-21; 4.5 on new scale for tests on/after that date.",
+        "duolingo": 120,
+        "pte": null,
+        "other": "Nursing and Education require higher scores. Academic Communication Certificate (ACC) pathway available.",
+        "waiver_note": "Met by 3 years of high school in an English-exempt country or an accredited English-medium Canadian/American/British/CIS school. Indonesia is not on the exempt-country list.",
+        "source_url": "https://www.ucalgary.ca/future-students/undergraduate/admissions/how-to-apply/english-language-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "Not checked.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No general essay found; some programs have supplemental documents.",
+        "source_url": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "unofficial transcripts (by Mar 15)",
+        "final official transcripts (by Aug 1)",
+        "English test score",
+        "certified English translations of non-English documents"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International students receive a guaranteed maximum tuition amount in their admission letter; published rates not retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://discover.ucalgary.ca/portal/tuitionfees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "eligibility_indonesia: no Indonesia-specific page found; Ijazah SMA acceptance unconfirmed",
+          "application_fee: not found",
+          "tuition_per_year: international rates not retrieved (fetch budget exhausted)",
+          "living_cost: not found",
+          "scholarships: not retrieved",
+          "tests, recommendations, interview: not checked",
+          "deadlines: recurring dates shown without year"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-calgary-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Calgary",
+        "country": "Canada",
+        "city": "Calgary",
+        "control": "public",
+        "website": "https://www.ucalgary.ca",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Haskayne Full-time (Daytime) MBA",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 2026-09-15; scholarships awarded on a rolling basis, so apply early"
+          },
+          {
+            "name": "Domestic deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year undergraduate degree, min GPA 3.0; at least two years of work experience. International degree holders need GMAT/GRE (waivers possible).",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 97,
+        "toefl_note": "97 overall, 20 per section; 5.0 overall for tests after 2026-01-21.",
+        "duolingo": null,
+        "pte": null,
+        "other": "CAEL 70.",
+        "waiver_note": "Exemptions may apply.",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "International degree holders: GMAT recommended min 550 (Focus 515) or GRE equivalent; waivers may be available.",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Essay 1: how an MBA fits your career goals (summary)",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Essay 2: three strengths that will help you succeed (summary)",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two essays, 250 words each",
+        "note": "Prompts summarized; exact wording not captured.",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned on admissions page.",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "GMAT/GRE",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Virtual interview may be required after review.",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; amount not listed.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "duration_months: not stated",
+          "application_fee: amount not listed",
+          "tuition: on separate page not retrieved",
+          "recommendations: not mentioned",
+          "essay prompts: exact wording not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-calgary-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Calgary",
+        "country": "Canada",
+        "city": "Calgary",
+        "control": "public",
+        "website": "https://www.ucalgary.ca",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Data Science and Analytics (MDSA), course-based",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (Fall)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Application opens Sept 1; year not printed"
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Four-year degree; min GPA 3.0/4.0 over last two years; B or better in one programming, one statistics and one calculus/linear algebra course.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 97,
+        "toefl_note": "Faculty of Science graduate ELP: before 2026-01-21 iBT 97 (23 per section); on/after: 5.0 overall, 5.0 per section.",
+        "duolingo": 135,
+        "pte": 76,
+        "other": "Duolingo sub-scores 125; PTE sections 70; CAEL 70 (60 per section).",
+        "waiver_note": "",
+        "source_url": "https://calendar.ucalgary.ca/pages/AtZIGQMl4WHoCe2qWSTP",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Test scores: none required.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No references required.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "unofficial transcripts and degrees",
+        "Proof of Prerequisite Completion form",
+        "GPA Calculation Worksheet"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application_fee: not listed",
+          "tuition: not listed on program page; not retrieved",
+          "funding: not detailed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-calgary-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Calgary",
+        "country": "Canada",
+        "city": "Calgary",
+        "control": "public",
+        "website": "https://www.ucalgary.ca",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Civil Engineering, Master of Engineering (MEng), course-based",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (Sept 1 start)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          }
+        ],
+        "rolling": false,
+        "notes": "Internship stream extends to 3 years.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Four-year bachelor's in civil/environmental engineering (any engineering for Project Management specialization); min GPA 3.0/4.0 over last two years.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Test scores: none.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement or CV mentioned.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "References not required.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official final transcript (sealed) and degree certificate"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Self-funded; no university funding for MEng."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "english: minimums not on program page",
+          "application_fee: not listed",
+          "tuition: not listed; not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-calgary-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Calgary",
+        "country": "Canada",
+        "city": "Calgary",
+        "control": "public",
+        "website": "https://www.ucalgary.ca",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Deadline (international and domestic)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Four-year bachelor's or equivalent; min GPA 3.3/4.0 over last two years.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Test scores: none.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement on career goals and how the MPP helps reach them",
+        "note": "No word limit given.",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": null,
+        "note": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume/CV",
+        "two official transcripts from each post-secondary institution"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Up to 10 paid six-month Government of Alberta internships each spring (eligibility for international students not stated)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "english: minimums not on program page",
+          "application_fee: not mentioned",
+          "tuition: not retrieved"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1020 @@
+{
+  "school": "University of Glasgow",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-glasgow-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Glasgow",
+        "country": "United Kingdom",
+        "city": "Glasgow",
+        "control": "public",
+        "website": "https://www.gla.ac.uk",
+        "international_page_url": "https://www.gla.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gla.ac.uk/undergraduate/",
+        "source_url": "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/entry-requirements/admissions-guidance/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS",
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applies to most courses; 15 Oct 2026 (18:00) for Oxford/Cambridge, medicine, dentistry, veterinary."
+          },
+          {
+            "name": "UCAS late deadline (30 June)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Glasgow programme pages list 30 June as the deadline for international students; the admissions guidance says late applications after 13 Jan are not considered. Apply by 13 Jan to be safe."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through UCAS (Common App also accepted by some Colleges: Arts, Engineering, Law, Nursing, Science, Social Sciences; UCAS recommended if applying to several UK universities). Scottish honours degrees are usually 4 years (MSci/MEng 5).",
+        "source_url": "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/entry-requirements/admissions-guidance/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "A-levels",
+          "IB Diploma",
+          "SAT/AP",
+          "Glasgow International College foundation (Kaplan)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia country page says to check each programme page; non-UK qualifications assessed via UK NARIC (ENIC). Students below entry level directed to Glasgow International College foundation.",
+        "source_url": "https://www.gla.ac.uk/international/country/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Tests from 21 Jan 2026: 92 overall, no subtest below 4.5",
+        "duolingo": 120,
+        "pte": 59,
+        "other": "Cambridge C1/C2 176 (no subtest below 169); Oxford ELLT 7; LanguageCert 70; PTE 59 in every subtest; Duolingo writing 120, others 110+",
+        "waiver_note": "Typical requirement shown on Computing Science page; some programmes (e.g. Law, Medicine) are higher. One-skill IELTS retake accepted.",
+        "source_url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/AP accepted as qualifications for US-curriculum applicants but not required",
+        "source_url": "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/entry-requirements/admissions-guidance/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement for 2027 entry: three questions, 4,000 characters total (min 350 per question)",
+        "note": "Personal statement and reference mainly reviewed for highly competitive subjects",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school/teacher)",
+        "note": "One UCAS reference",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "other_documents": [
+        "school transcripts",
+        "predicted grades",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Interviews used for Medicine, Dentistry, Vet Medicine; not for most programmes",
+        "source_url": "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/entry-requirements/admissions-guidance/"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle covers up to 5 choices",
+        "tuition_per_year": 28275,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International: Arts & Social Sciences £28,275; Science, Engineering, Nursing, Medical/Vet/Life Sciences £33,708; Medicine £67,112; Dentistry £60,255; Vet £38,670 (expected rates)",
+        "living_cost_per_year": 20400,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate £1,100-£1,700 per month (Aug 2026); 20,400 = 12 x £1,700",
+        "source_url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "World Changers Global Excellence Scholarship",
+            "amount_text": "Up to £10,000/yr (MVLS) or £7,000/yr (Arts); other Colleges' values not shown; 2027 entry",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/scholarships/worldchangersglobalexcellencescholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Indonesia listed as eligible country; requires AAB / IB 36 or equivalent for most programmes. Also STEM in Scotland Award, GIC progression scholarship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Dual degree with Universitas Indonesia in Civil and Electronic/Electrical Engineering (2 years UI + 2 years Glasgow)"
+        },
+        {
+          "faculty": "Medicine/Dentistry/Vet",
+          "note": "15 Oct UCAS deadline, interviews, higher English requirement"
+        }
+      ],
+      "notes": "Glasgow does not publish Indonesia-specific SMA grade requirements; Indonesian students should contact the Indonesia-based International Officer or consider Glasgow International College.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia.ijazah_sma_accepted: not stated on Indonesia page or programme pages",
+          "deadline conflict: 30 June listed for internationals on programme pages vs 'late applications not considered' in admissions guidance",
+          "outcomes: not published at university level"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-glasgow-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Glasgow",
+        "country": "United Kingdom",
+        "city": "Glasgow",
+        "control": "public",
+        "website": "https://www.gla.ac.uk",
+        "international_page_url": "https://www.gla.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-11-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-18",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 1 Oct 2026; decision by date shown"
+          },
+          {
+            "name": "Round 2",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-17",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 6 Nov 2026; decision by date shown"
+          },
+          {
+            "name": "Round 3",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-02-04",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-04-08",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 18 Dec 2026; decision by date shown"
+          },
+          {
+            "name": "Round 4",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-06",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 5 Feb 2027; decision by date shown"
+          },
+          {
+            "name": "Round 5",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-13",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-10",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 26 Mar 2027; decision by date shown"
+          },
+          {
+            "name": "Round 6",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-07-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-29",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 14 May 2027; decision by date shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Six international rounds; rolling review within each round. One application per programme per year; submit within 42 days of starting. UK applicants deadline 24 Aug 2027. £2,000 deposit to secure place for international/EU offer holders.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2.1 honours degree (or non-UK equivalent) in any subject",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Tests from 21 Jan 2026: 92 overall, no subtest below 4.5 (new TOEFL band scale)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "Cambridge C1/C2 176 (no subtest below 169); PTE detail: 65 overall (Reading/Listening/Writing 60, Speaking 65), test centre only; Duolingo writing 120, others 110+",
+        "waiver_note": "Tests must be taken within 2 years 5 months of programme start; Glasgow pre-sessional English accepted",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not require a personal statement; optional supporting statement can be added. Check portal for programme-specific documents.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "One reference letter on headed paper (can be entered online)",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "other_documents": [
+        "degree certificate(s)",
+        "official transcripts",
+        "official English translations",
+        "English test evidence",
+        "passport photo page"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Glasgow lists an application fee (£25) only for the MBA",
+        "tuition_per_year": 37089,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International/EU full-time fee for the whole 12-month programme; £2,000 deposit (part of fee) required",
+        "living_cost_per_year": 20400,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate £1,100-£1,700 per month (Aug 2026, UCAS budget calculator); 20,400 = 12 x £1,700",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "World Changers Glasgow Scholarship (PGT)",
+            "amount_text": "£5,000 tuition fee discount (Sept 2027 / Jan 2028 entry; eligible programmes only, check list)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/"
+          },
+          {
+            "name": "ASBS Indonesian Excellence Award (Adam Smith Business School)",
+            "amount_text": "Amount not shown on Indonesia page",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/international/country/indonesia/"
+          },
+          {
+            "name": "LPDP Scholarship (external, Indonesian government)",
+            "amount_text": "Full funding per LPDP terms; listed by Glasgow as relevant external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "World Changers Glasgow Scholarship applies only to listed programmes; confirm this programme is on the list. Indonesia country page also lists Chevening and the W M Mann Foundation/Jakarta Setiabudi Internasional Masters Scholarship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates go into roles such as business development and commercial management; employers named include PwC, EY, BMW",
+          "source_url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia.indonesian_bachelor_accepted: Glasgow does not publish an Indonesia-specific degree equivalence (asks for non-UK equivalent of a UK 2.1)",
+          "living_cost_per_year: university gives only a monthly range (£1,100-£1,700); annual figure is 12 x upper bound"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-glasgow-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Glasgow",
+        "country": "United Kingdom",
+        "city": "Glasgow",
+        "control": "public",
+        "website": "https://www.gla.ac.uk",
+        "international_page_url": "https://www.gla.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Data Science & AI",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-11-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-18",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 1 Oct 2026; decision by date shown"
+          },
+          {
+            "name": "Round 2",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-17",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 6 Nov 2026; decision by date shown"
+          },
+          {
+            "name": "Round 3",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-02-04",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-04-08",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 18 Dec 2026; decision by date shown"
+          },
+          {
+            "name": "Round 4",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-06",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 5 Feb 2027; decision by date shown"
+          },
+          {
+            "name": "Round 5",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-13",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-10",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 26 Mar 2027; decision by date shown"
+          },
+          {
+            "name": "Round 6",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-07-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-29",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 14 May 2027; decision by date shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Six international rounds; rolling review within each round. One application per programme per year; submit within 42 days of starting. UK applicants deadline 24 Aug 2027. £2,000 deposit to secure place for international/EU offer holders.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2.1 honours (or non-UK equivalent) with Computing as a major subject (at least 50% computing credits incl. advanced programming); 2.2 considered if computing modules average 2.1",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Tests from 21 Jan 2026: 92 overall, no subtest below 4.5 (new TOEFL band scale); Writing 5",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "Cambridge C1/C2 176 (no subtest below 169); PTE detail: 65 overall, Writing 68, Reading/Listening 60, Speaking 65 (or variant with Writing 60); Duolingo writing 120, others 110+",
+        "waiver_note": "Tests must be taken within 2 years 5 months of programme start; Glasgow pre-sessional English accepted",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not require a personal statement; optional supporting statement can be added. Check portal for programme-specific documents.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "One reference letter on headed paper (can be entered online)",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "other_documents": [
+        "degree certificate(s)",
+        "official transcripts",
+        "official English translations",
+        "English test evidence",
+        "passport photo page"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Glasgow lists an application fee (£25) only for the MBA",
+        "tuition_per_year": 34815,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International/EU full-time fee for the whole 12-month programme; £2,000 deposit (part of fee) required",
+        "living_cost_per_year": 20400,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate £1,100-£1,700 per month (Aug 2026, UCAS budget calculator); 20,400 = 12 x £1,700",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "World Changers Glasgow Scholarship (PGT)",
+            "amount_text": "£5,000 tuition fee discount (Sept 2027 / Jan 2028 entry; eligible programmes only, check list)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/"
+          },
+          {
+            "name": "LPDP Scholarship (external, Indonesian government)",
+            "amount_text": "Full funding per LPDP terms; listed by Glasgow as relevant external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "World Changers Glasgow Scholarship applies only to listed programmes; confirm this programme is on the list. Indonesia country page also lists Chevening and the W M Mann Foundation/Jakarta Setiabudi Internasional Masters Scholarship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Roles: software developer, data scientist; employers named include Scottish Water, HPE, Expedia, EY, JP Morgan, Sky UK",
+          "source_url": "https://www.gla.ac.uk/postgraduate/taught/datascience/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Requires a computing-major undergraduate degree; not a conversion course.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia.indonesian_bachelor_accepted: Glasgow does not publish an Indonesia-specific degree equivalence (asks for non-UK equivalent of a UK 2.1)",
+          "living_cost_per_year: university gives only a monthly range (£1,100-£1,700); annual figure is 12 x upper bound",
+          "english: IELTS writing must be 6.5 (with others 6.0) or 6.0 (with others 6.5); Duolingo writing 130 variant"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-glasgow-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Glasgow",
+        "country": "United Kingdom",
+        "city": "Glasgow",
+        "control": "public",
+        "website": "https://www.gla.ac.uk",
+        "international_page_url": "https://www.gla.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-11-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-18",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 1 Oct 2026; decision by date shown"
+          },
+          {
+            "name": "Round 2",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-17",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 6 Nov 2026; decision by date shown"
+          },
+          {
+            "name": "Round 3",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-02-04",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-04-08",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 18 Dec 2026; decision by date shown"
+          },
+          {
+            "name": "Round 4",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-06",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 5 Feb 2027; decision by date shown"
+          },
+          {
+            "name": "Round 5",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-13",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-10",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 26 Mar 2027; decision by date shown"
+          },
+          {
+            "name": "Round 6",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-07-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-29",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 14 May 2027; decision by date shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Six international rounds; rolling review within each round. One application per programme per year; submit within 42 days of starting. UK applicants deadline 24 Aug 2027. £2,000 deposit to secure place for international/EU offer holders.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2.1 honours (or non-UK equivalent) in Engineering, Physical Sciences or Maths with engineering maths and civil/structural modules; architecture degrees not accepted",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Tests from 21 Jan 2026: 92 overall, no subtest below 4.5 (new TOEFL band scale)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "Cambridge C1/C2 176 (no subtest below 169); PTE detail: 65 overall (Reading/Listening/Writing 60, Speaking 65), test centre only; Duolingo writing 120, others 110+",
+        "waiver_note": "Tests must be taken within 2 years 5 months of programme start; Glasgow pre-sessional English accepted",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not require a personal statement; optional supporting statement can be added. Check portal for programme-specific documents.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "One reference letter on headed paper",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "other_documents": [
+        "degree certificate(s)",
+        "official transcripts",
+        "official English translations",
+        "English test evidence",
+        "passport photo page"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Glasgow lists an application fee (£25) only for the MBA",
+        "tuition_per_year": 34815,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International/EU full-time fee for the whole 12-month programme; £2,000 deposit (part of fee) required",
+        "living_cost_per_year": 20400,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate £1,100-£1,700 per month (Aug 2026, UCAS budget calculator); 20,400 = 12 x £1,700",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "World Changers Glasgow Scholarship (PGT)",
+            "amount_text": "£5,000 tuition fee discount (Sept 2027 / Jan 2028 entry; eligible programmes only, check list)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/"
+          },
+          {
+            "name": "LPDP Scholarship (external, Indonesian government)",
+            "amount_text": "Full funding per LPDP terms; listed by Glasgow as relevant external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "World Changers Glasgow Scholarship applies only to listed programmes; confirm this programme is on the list. Indonesia country page also lists Chevening and the W M Mann Foundation/Jakarta Setiabudi Internasional Masters Scholarship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Civil/structural/environmental engineering roles; employers named include VINCI, Mott MacDonald, Atkins",
+          "source_url": "https://www.gla.ac.uk/postgraduate/taught/civilengineering/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Glasgow also runs an MSc Structural Engineering dual degree with Universitas Gadjah Mada.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia.indonesian_bachelor_accepted: Glasgow does not publish an Indonesia-specific degree equivalence (asks for non-UK equivalent of a UK 2.1)",
+          "living_cost_per_year: university gives only a monthly range (£1,100-£1,700); annual figure is 12 x upper bound"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-glasgow-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Glasgow",
+        "country": "United Kingdom",
+        "city": "Glasgow",
+        "control": "public",
+        "website": "https://www.gla.ac.uk",
+        "international_page_url": "https://www.gla.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-11-05",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2026-12-18",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 1 Oct 2026; decision by date shown"
+          },
+          {
+            "name": "Round 2",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-17",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 6 Nov 2026; decision by date shown"
+          },
+          {
+            "name": "Round 3",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-02-04",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-04-08",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 18 Dec 2026; decision by date shown"
+          },
+          {
+            "name": "Round 4",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-06",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 5 Feb 2027; decision by date shown"
+          },
+          {
+            "name": "Round 5",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-13",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-10",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 26 Mar 2027; decision by date shown"
+          },
+          {
+            "name": "Round 6",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-07-08",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-29",
+            "applies_to_international": true,
+            "note": "International/EU round; opens 14 May 2027; decision by date shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Six international rounds; rolling review within each round. One application per programme per year; submit within 42 days of starting. UK applicants deadline 24 Aug 2027. £2,000 deposit to secure place for international/EU offer holders.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2.2 honours (or non-UK equivalent) in a social science, science or biomedical subject (e.g. medicine, nursing, health science, policy, data science); relevant work experience may offset lower grades",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Tests from 21 Jan 2026: 92 overall, no subtest below 4.5 (new TOEFL band scale)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "Cambridge C1/C2 176 (no subtest below 169); PTE detail: 65 overall (Reading/Listening/Writing 60, Speaking 65), test centre only; Duolingo writing 120, others 110+",
+        "waiver_note": "Tests must be taken within 2 years 5 months of programme start; Glasgow pre-sessional English accepted",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not require a personal statement; optional supporting statement can be added. Check portal for programme-specific documents.",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Reference requirement not listed on MPH page; Glasgow PGT applications normally ask for one reference",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "other_documents": [
+        "degree certificate(s)",
+        "official transcripts",
+        "official English translations",
+        "English test evidence",
+        "passport photo page"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on programme page",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Glasgow lists an application fee (£25) only for the MBA",
+        "tuition_per_year": 33708,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International/EU full-time fee for the whole 12-month programme; £2,000 deposit (part of fee) required",
+        "living_cost_per_year": 20400,
+        "living_currency": "GBP",
+        "living_source_note": "University estimate £1,100-£1,700 per month (Aug 2026, UCAS budget calculator); 20,400 = 12 x £1,700",
+        "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "World Changers Glasgow Scholarship (PGT)",
+            "amount_text": "£5,000 tuition fee discount (Sept 2027 / Jan 2028 entry; eligible programmes only, check list)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/"
+          },
+          {
+            "name": "LPDP Scholarship (external, Indonesian government)",
+            "amount_text": "Full funding per LPDP terms; listed by Glasgow as relevant external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.gla.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "World Changers Glasgow Scholarship applies only to listed programmes; confirm this programme is on the list. Indonesia country page also lists Chevening and the W M Mann Foundation/Jakarta Setiabudi Internasional Masters Scholarship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates work in NHS, government, NGOs, international organisations as epidemiologists, policy analysts, researchers",
+          "source_url": "https://www.gla.ac.uk/postgraduate/taught/publichealth/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Part-time options (24-48 months) also available.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia.indonesian_bachelor_accepted: Glasgow does not publish an Indonesia-specific degree equivalence (asks for non-UK equivalent of a UK 2.1)",
+          "living_cost_per_year: university gives only a monthly range (£1,100-£1,700); annual figure is 12 x upper bound",
+          "recommendations.count: not stated on MPH page"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "school": "University of Sheffield",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-sheffield-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Sheffield",
+        "country": "United Kingdom",
+        "city": "Sheffield",
+        "control": "public",
+        "website": "https://www.sheffield.ac.uk",
+        "international_page_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sheffield.ac.uk/undergraduate",
+        "source_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applies to most courses; 15 Oct 2026 (18:00) for Oxford/Cambridge, medicine, dentistry, veterinary."
+          },
+          {
+            "name": "UCAS late deadline (30 June)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may still apply until 30 June 2027 if places remain; not guaranteed equal consideration."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through UCAS; course pages do not state a Sheffield-specific deadline.",
+        "source_url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "A-levels (min 3)",
+          "IB Diploma",
+          "Three ASTs at 200 incl. Maths and English plus SMA 70% (Arts/Humanities/Social Sciences, not BSc Economics)",
+          "Sheffield Engineering Foundation Year (SEFY; SMA 88-95)",
+          "University of Sheffield International College foundation"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SMA from 'Garuda' schools accepted for Arts/Humanities/Social Sciences (no subject prerequisite); SMA from other schools needs a foundation course. SEFY engineering foundation accepts SMA from any school with 88-95 depending on course.",
+        "source_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Indonesia page: minimum IELTS 6.0 or equivalent, some departments higher; 2027 course pages checked (Computer Science, Global Sustainable Development) require 6.5 with 6.0 in each component",
+        "waiver_note": "",
+        "source_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement for 2027 entry: three questions, 4,000 characters total (min 350 per question)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school/teacher)",
+        "note": "One UCAS reference",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "other_documents": [
+        "school transcripts",
+        "predicted grades",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course pages checked",
+        "source_url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle",
+        "tuition_per_year": 27650,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fees £27,650-£34,670/yr depending on course (Medicine £51,380; Dentistry £55,000); first-year fee stays the same for each year if you stay on the same course",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Undergraduate Scholarship 2027",
+            "amount_text": "£2,500 tuition discount per year (if averaging 60%+), up to £10,000 for 4-year courses; self-funded overseas students; not Medicine/Dentistry",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-06-02",
+            "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarship requires Sheffield as firm or insurance choice by 2 June 2027, 16:00 UK."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Computer Science",
+          "note": "AAA incl. Maths (or AAB with A Maths, B CS); IB 36 with HL Maths 6"
+        },
+        {
+          "faculty": "Engineering",
+          "note": "SMA graduates from any school can enter via Sheffield Engineering Foundation Year (SMA 88-95)"
+        },
+        {
+          "faculty": "Arts/Humanities/Social Sciences",
+          "note": "Garuda-school SMA or 3 ASTs (200 each) + SMA 70% considered for direct entry"
+        }
+      ],
+      "notes": "The Indonesia page refers to 'Garuda' schools; the list of qualifying schools was not found, so students should confirm with Sheffield.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility: definition/list of 'Garuda' SMA schools not found",
+          "english: TOEFL/PTE/Duolingo equivalents not retrieved",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "interview: not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sheffield-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sheffield",
+        "country": "United Kingdom",
+        "city": "Sheffield",
+        "control": "public",
+        "website": "https://www.sheffield.ac.uk",
+        "international_page_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Last date for visa-needing applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-26",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 15 Sep 2026; general close 3 Sep 2027 17:00 BST; apply for CAS by 6 Sep 2027; ATAS courses apply by 16 Aug 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "University-wide PGT deadlines for September 2027 entry.",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sheffield Indonesia page: 4-year S1 Sarjana or D4 Sarjana Terapan; UK 2:1 = GPA 3.0/4.0, 2:2 = 2.75/4.0, First = 3.5/4.0 (may depend on university attended). Programme asks: minimum 2:1 honours in any subject; relevant experience may be considered",
+        "source_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Or University-accepted equivalent (list not retrieved)",
+        "waiver_note": "",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page states no supporting statement is required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Programme page states references are not required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "other_documents": [
+        "degree certificate/transcripts",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned on programme or deadlines page",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee not shown in page text (loaded by a fee lookup tool that could not be read)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Postgraduate Scholarship 2027 (selected regions)",
+            "amount_text": "Up to £7,000 tuition discount (amount per programme pages); Indonesia is an eligible country; self-funded full-time overseas PGT offer holders; accept offer by 16:00 UK 6 July 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-06",
+            "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni discount up to £2,500 for Sheffield graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Roles include technology consulting analyst, product manager, project manager, policy analyst; employers include HSBC, Deloitte, Mattel, Decathlon",
+          "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: overseas fee not readable (dynamic fee lookup)",
+          "application_fee: not mentioned",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "english: non-IELTS equivalents not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sheffield-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sheffield",
+        "country": "United Kingdom",
+        "city": "Sheffield",
+        "control": "public",
+        "website": "https://www.sheffield.ac.uk",
+        "international_page_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Last date for visa-needing applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-26",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 15 Sep 2026; general close 3 Sep 2027 17:00 BST; apply for CAS by 6 Sep 2027; ATAS courses apply by 16 Aug 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "University-wide PGT deadlines for September 2027 entry.",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sheffield Indonesia page: 4-year S1 Sarjana or D4 Sarjana Terapan; UK 2:1 = GPA 3.0/4.0, 2:2 = 2.75/4.0, First = 3.5/4.0 (may depend on university attended). Programme asks: minimum 2:1 honours in any subject; relevant experience may be considered",
+        "source_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Or University-accepted equivalent (list not retrieved)",
+        "waiver_note": "",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page states no supporting statement is required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Programme page states references are not required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "other_documents": [
+        "degree certificate/transcripts",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned on programme or deadlines page",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee not shown in page text (loaded by a fee lookup tool that could not be read)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Postgraduate Scholarship 2027 (selected regions)",
+            "amount_text": "Up to £7,000 tuition discount (amount per programme pages); Indonesia is an eligible country; self-funded full-time overseas PGT offer holders; accept offer by 16:00 UK 6 July 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-06",
+            "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni discount up to £2,500 for Sheffield graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Roles: data scientist, data analyst, ML engineer; employers include Deloitte, Huawei, HMRC, Nationwide, Santander",
+          "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Open to graduates of any subject (Information School).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: overseas fee not readable (dynamic fee lookup)",
+          "application_fee: not mentioned",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "english: non-IELTS equivalents not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sheffield-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sheffield",
+        "country": "United Kingdom",
+        "city": "Sheffield",
+        "control": "public",
+        "website": "https://www.sheffield.ac.uk",
+        "international_page_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "program": {
+        "name": "MSc Civil and Structural Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Last date for visa-needing applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-26",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 15 Sep 2026; general close 3 Sep 2027 17:00 BST; apply for CAS by 6 Sep 2027; ATAS courses apply by 16 Aug 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "University-wide PGT deadlines for September 2027 entry.",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sheffield Indonesia page: 4-year S1 Sarjana or D4 Sarjana Terapan; UK 2:1 = GPA 3.0/4.0, 2:2 = 2.75/4.0, First = 3.5/4.0 (may depend on university attended). Programme asks: minimum 2:1 honours in engineering or science, with at least one module in mechanics/structures and one in drainage, fluids, geotechnics, hydraulics or soil mechanics",
+        "source_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Or University-accepted equivalent (list not retrieved)",
+        "waiver_note": "",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page states no supporting statement is required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Programme page states references are not required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "other_documents": [
+        "degree certificate/transcripts",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned on programme or deadlines page",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee not shown in page text (loaded by a fee lookup tool that could not be read)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Postgraduate Scholarship 2027 (selected regions)",
+            "amount_text": "Up to £7,000 tuition discount (amount per programme pages); Indonesia is an eligible country; self-funded full-time overseas PGT offer holders; accept offer by 16:00 UK 6 July 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-06",
+            "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni discount up to £2,500 for Sheffield graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: overseas fee not readable (dynamic fee lookup)",
+          "application_fee: not mentioned",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "english: non-IELTS equivalents not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sheffield-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sheffield",
+        "country": "United Kingdom",
+        "city": "Sheffield",
+        "control": "public",
+        "website": "https://www.sheffield.ac.uk",
+        "international_page_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Last date for visa-needing applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-26",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 15 Sep 2026; general close 3 Sep 2027 17:00 BST; apply for CAS by 6 Sep 2027; ATAS courses apply by 16 Aug 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "University-wide PGT deadlines for September 2027 entry.",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Sheffield Indonesia page: 4-year S1 Sarjana or D4 Sarjana Terapan; UK 2:1 = GPA 3.0/4.0, 2:2 = 2.75/4.0, First = 3.5/4.0 (may depend on university attended). Programme asks: minimum 2:1 honours in any subject, or a medical degree; relevant experience considered",
+        "source_url": "https://sheffield.ac.uk/international/entry-requirements/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Or University-accepted equivalent (list not retrieved)",
+        "waiver_note": "",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page states no supporting statement is required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Programme page states references are not required",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "other_documents": [
+        "degree certificate/transcripts",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not mentioned on programme or deadlines page",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee not shown in page text (loaded by a fee lookup tool that could not be read)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Postgraduate Scholarship 2027 (selected regions)",
+            "amount_text": "Up to £7,000 tuition discount (amount per programme pages); Indonesia is an eligible country; self-funded full-time overseas PGT offer holders; accept offer by 16:00 UK 6 July 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-06",
+            "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Alumni discount up to £2,500 for Sheffield graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates work as public health specialists, analysts, researchers in NHS/local authorities, and internationally in governments, health departments, NGOs",
+          "source_url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/public-health-mph"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: overseas fee not readable (dynamic fee lookup)",
+          "application_fee: not mentioned",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "english: non-IELTS equivalents not retrieved"
+        ]
+      }
+    }
+  ]
+}

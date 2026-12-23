@@ -1,0 +1,912 @@
+{
+  "school": "La Trobe University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-la-trobe-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "La Trobe University",
+        "country": "Australia",
+        "city": "Melbourne (Bundoora)",
+        "control": "public",
+        "website": "https://www.latrobe.edu.au",
+        "international_page_url": "https://www.latrobe.edu.au/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.latrobe.edu.au/international/study",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "VTAC"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling assessment; apply as early as possible. International closing dates not published on pages read (domestic S1 2027 closes 2027-02-14)."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Domestic S2 2027 closes 2027-06-27; international date not published."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply directly via La Trobe's international application portal (preferred) or an authorised agent (required for some regions). VTAC only for international Year 12 / offshore VCE students.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "La Trobe College Australia foundation/diploma pathways"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Australian Year 12 or accepted international equivalent with a set grade; country-specific scores are on course pages (dynamic, not readable). Indonesian SMA score not confirmed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 64,
+        "toefl_note": "TOEFL equivalent for IELTS 6.0 (no band below 6.0); section minimums apply",
+        "duolingo": null,
+        "pte": 47,
+        "other": "Cambridge C1/C2 169. PTE figure for tests from 7 Aug 2025.",
+        "waiver_note": "Only most recent test counted; must be under 2 years old. Not all courses accept alternative tests. Duolingo not listed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No personal statement listed; Genuine Student requirement applies.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts and completion certificates (certified, translated)",
+        "English test results",
+        "Genuine Student (GS) statement/form",
+        "visa and study history form (if previously in Australia)",
+        "Form 157N (if under 18)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Fees shown only on international course pages (dynamic, not readable). Based on 120 credit points/year; increases typically capped at 7%/yr. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not captured (cost-of-living page not reachable during research)",
+        "source_url": "https://www.latrobe.edu.au/international/applying/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor Scholarship",
+            "amount_text": "50% or 100% tuition; min WAM 80; application required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "High Achiever Scholarship",
+            "amount_text": "20% (WAM 60-74.9) or 25% (WAM 75+) tuition; selected courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Early Acceptance Grant",
+            "amount_text": "A$2,000 off first-semester fees if offer accepted by early deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Percent scholarships exclude the Sydney campus; most cannot be combined (Early Acceptance Grant can stack with 20-30% awards). No deadlines published on scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Standard UG English: IELTS 6.0 overall, no band below 6.0 (some courses higher).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "ijazah_sma_accepted / SMA score: not published on readable pages",
+          "tuition_per_year: dynamic course pages only",
+          "international closing dates: not published",
+          "living_cost_per_year: not captured",
+          "subject prerequisites: not captured",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-la-trobe-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "La Trobe University",
+        "country": "Australia",
+        "city": "Melbourne (Bundoora)",
+        "control": "public",
+        "website": "https://www.latrobe.edu.au",
+        "international_page_url": "https://www.latrobe.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.latrobe.edu.au/courses/master-of-business-analytics",
+        "source_url": "https://search.studyaustralia.gov.au/course/master-of-business-analytics/3c4628fb3033f3645944391e4a2c2b80"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling assessment; apply as early as possible. International closing dates not published on pages read (domestic S1 2027 closes 2027-02-14)."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Domestic S2 2027 closes 2027-06-27; international date not published."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply directly via La Trobe's international application portal (preferred) or an authorised agent (required for some regions). ",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Australian bachelor or international equivalent with required grades; prior work experience/professional accreditation may count. Program-specific requirements are on dynamic course pages (not readable).",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "section minimums apply",
+        "duolingo": null,
+        "pte": 55,
+        "other": "Cambridge C1/C2 176. PTE figure for tests from 7 Aug 2025.",
+        "waiver_note": "Only most recent test counted; under 2 years old. Not all courses accept alternatives. Duolingo not listed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed; Genuine Student requirement applies.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts and completion certificates (certified, translated)",
+        "English test results",
+        "Genuine Student (GS) statement/form",
+        "visa and study history form (if previously in Australia)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Fees shown only on international course pages (dynamic, not readable). Based on 120 credit points/year; increases typically capped at 7%/yr. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not captured (cost-of-living page not reachable during research)",
+        "source_url": "https://www.latrobe.edu.au/international/applying/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor Scholarship",
+            "amount_text": "50% or 100% tuition; min WAM 80; application required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "High Achiever Scholarship",
+            "amount_text": "20% (WAM 60-74.9) or 25% (WAM 75+) tuition; selected courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Early Acceptance Grant",
+            "amount_text": "A$2,000 off first-semester fees if offer accepted by early deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Analytics and Insights Scholarship",
+            "amount_text": "30% (WAM 75+) auto; 50%/100% (WAM 80+) by application; data analytics courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Percent scholarships exclude the Sydney campus; most cannot be combined (Early Acceptance Grant can stack with 20-30% awards). No deadlines published on scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CRICOS 087774A. Campuses: Melbourne Bundoora and Melbourne City. 2 years full-time (240 credit points) per Australian Government Study Australia listing. ",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements: not readable",
+          "tuition_per_year: not readable",
+          "international closing dates: not published",
+          "intake months not confirmed (S1/S2 assumed from general key dates)",
+          "living_cost_per_year: not captured",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-la-trobe-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "La Trobe University",
+        "country": "Australia",
+        "city": "Melbourne (Bundoora)",
+        "control": "public",
+        "website": "https://www.latrobe.edu.au",
+        "international_page_url": "https://www.latrobe.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.latrobe.edu.au/courses/master-of-data-science",
+        "source_url": "https://search.studyaustralia.gov.au/course/master-of-data-science/18b52d5c417aa65a770725487aa89188"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling assessment; apply as early as possible. International closing dates not published on pages read (domestic S1 2027 closes 2027-02-14)."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Domestic S2 2027 closes 2027-06-27; international date not published."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply directly via La Trobe's international application portal (preferred) or an authorised agent (required for some regions). ",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Australian bachelor or international equivalent with required grades; prior work experience/professional accreditation may count. Program-specific requirements are on dynamic course pages (not readable).",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "section minimums apply",
+        "duolingo": null,
+        "pte": 55,
+        "other": "Cambridge C1/C2 176. PTE figure for tests from 7 Aug 2025.",
+        "waiver_note": "Only most recent test counted; under 2 years old. Not all courses accept alternatives. Duolingo not listed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed; Genuine Student requirement applies.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts and completion certificates (certified, translated)",
+        "English test results",
+        "Genuine Student (GS) statement/form",
+        "visa and study history form (if previously in Australia)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Fees shown only on international course pages (dynamic, not readable). Based on 120 credit points/year; increases typically capped at 7%/yr. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not captured (cost-of-living page not reachable during research)",
+        "source_url": "https://www.latrobe.edu.au/international/applying/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor Scholarship",
+            "amount_text": "50% or 100% tuition; min WAM 80; application required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "High Achiever Scholarship",
+            "amount_text": "20% (WAM 60-74.9) or 25% (WAM 75+) tuition; selected courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Early Acceptance Grant",
+            "amount_text": "A$2,000 off first-semester fees if offer accepted by early deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Analytics and Insights Scholarship",
+            "amount_text": "30% (WAM 75+) auto; 50%/100% (WAM 80+) by application; data analytics courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Artificial Intelligence Scholarship",
+            "amount_text": "30% (WAM 75+) auto; 50%/100% (WAM 80+) by application; AI-related courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Percent scholarships exclude the Sydney campus; most cannot be combined (Early Acceptance Grant can stack with 20-30% awards). No deadlines published on scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CRICOS 092396B. Campuses: Melbourne Bundoora and online. 2 years full-time (240 credit points) per Australian Government Study Australia listing. ",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements: not readable",
+          "tuition_per_year: not readable",
+          "international closing dates: not published",
+          "intake months not confirmed (S1/S2 assumed from general key dates)",
+          "living_cost_per_year: not captured",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-la-trobe-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "La Trobe University",
+        "country": "Australia",
+        "city": "Melbourne (Bundoora)",
+        "control": "public",
+        "website": "https://www.latrobe.edu.au",
+        "international_page_url": "https://www.latrobe.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.latrobe.edu.au/courses/master-of-civil-engineering",
+        "source_url": "https://search.studyaustralia.gov.au/course/master-of-civil-engineering/9fe5e3f8cc326985206713dedf2608ba"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling assessment; apply as early as possible. International closing dates not published on pages read (domestic S1 2027 closes 2027-02-14)."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Domestic S2 2027 closes 2027-06-27; international date not published."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply directly via La Trobe's international application portal (preferred) or an authorised agent (required for some regions). ",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Australian bachelor or international equivalent with required grades; prior work experience/professional accreditation may count. Program-specific requirements are on dynamic course pages (not readable).",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "section minimums apply",
+        "duolingo": null,
+        "pte": 55,
+        "other": "Cambridge C1/C2 176. PTE figure for tests from 7 Aug 2025.",
+        "waiver_note": "Only most recent test counted; under 2 years old. Not all courses accept alternatives. Duolingo not listed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed; Genuine Student requirement applies.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts and completion certificates (certified, translated)",
+        "English test results",
+        "Genuine Student (GS) statement/form",
+        "visa and study history form (if previously in Australia)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Fees shown only on international course pages (dynamic, not readable). Based on 120 credit points/year; increases typically capped at 7%/yr. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not captured (cost-of-living page not reachable during research)",
+        "source_url": "https://www.latrobe.edu.au/international/applying/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor Scholarship",
+            "amount_text": "50% or 100% tuition; min WAM 80; application required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "High Achiever Scholarship",
+            "amount_text": "20% (WAM 60-74.9) or 25% (WAM 75+) tuition; selected courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Early Acceptance Grant",
+            "amount_text": "A$2,000 off first-semester fees if offer accepted by early deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Percent scholarships exclude the Sydney campus; most cannot be combined (Early Acceptance Grant can stack with 20-30% awards). No deadlines published on scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CRICOS 113899A. Campuses: Bendigo and Melbourne Bundoora. 2 years full-time (240 credit points) per Australian Government Study Australia listing. 240 CP: 180 core, 60 specialisation.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements: not readable",
+          "tuition_per_year: not readable",
+          "international closing dates: not published",
+          "intake months not confirmed (S1/S2 assumed from general key dates)",
+          "living_cost_per_year: not captured",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-la-trobe-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "La Trobe University",
+        "country": "Australia",
+        "city": "Melbourne (Bundoora)",
+        "control": "public",
+        "website": "https://www.latrobe.edu.au",
+        "international_page_url": "https://www.latrobe.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.latrobe.edu.au/courses/master-of-public-health",
+        "source_url": "https://search.studyaustralia.gov.au/course/master-of-public-health/3da7b2112772aaeff011938d5dcb9a36"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling assessment; apply as early as possible. International closing dates not published on pages read (domestic S1 2027 closes 2027-02-14)."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Domestic S2 2027 closes 2027-06-27; international date not published."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply directly via La Trobe's international application portal (preferred) or an authorised agent (required for some regions). ",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Australian bachelor or international equivalent with required grades; prior work experience/professional accreditation may count. Program-specific requirements are on dynamic course pages (not readable).",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "section minimums apply",
+        "duolingo": null,
+        "pte": 55,
+        "other": "Cambridge C1/C2 176. PTE figure for tests from 7 Aug 2025.",
+        "waiver_note": "Only most recent test counted; under 2 years old. Not all courses accept alternatives. Duolingo not listed.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed; Genuine Student requirement applies.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts and completion certificates (certified, translated)",
+        "English test results",
+        "Genuine Student (GS) statement/form",
+        "visa and study history form (if previously in Australia)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Fees shown only on international course pages (dynamic, not readable). Based on 120 credit points/year; increases typically capped at 7%/yr. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not captured (cost-of-living page not reachable during research)",
+        "source_url": "https://www.latrobe.edu.au/international/applying/fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice Chancellor Scholarship",
+            "amount_text": "50% or 100% tuition; min WAM 80; application required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "High Achiever Scholarship",
+            "amount_text": "20% (WAM 60-74.9) or 25% (WAM 75+) tuition; selected courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Early Acceptance Grant",
+            "amount_text": "A$2,000 off first-semester fees if offer accepted by early deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          },
+          {
+            "name": "Health Innovation Scholarship",
+            "amount_text": "30% (WAM 75+) auto; 50%/100% (WAM 80+) by application; health courses",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Percent scholarships exclude the Sydney campus; most cannot be combined (Early Acceptance Grant can stack with 20-30% awards). No deadlines published on scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CRICOS 019986G. Campuses: Melbourne City, Sydney, online. 2 years full-time (240 credit points) per Australian Government Study Australia listing. Percent scholarships do not apply at Sydney campus.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements: not readable",
+          "tuition_per_year: not readable",
+          "international closing dates: not published",
+          "intake months not confirmed (S1/S2 assumed from general key dates)",
+          "living_cost_per_year: not captured",
+          "class_profile/employment: not published"
+        ]
+      }
+    }
+  ]
+}

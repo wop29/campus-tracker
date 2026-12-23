@@ -1,0 +1,836 @@
+{
+  "school": "Boston University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-boston-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Boston University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.bu.edu",
+        "international_page_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bu.edu/admissions/apply/first-year/",
+        "source_url": "https://www.bu.edu/admissions/apply/deadlines"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-02",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-14",
+            "applies_to_international": true,
+            "note": "CSS Profile also due Nov 2. International financial documents must be submitted by the ED deadline or review cannot proceed."
+          },
+          {
+            "name": "Early Decision 2",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-08",
+            "applies_to_international": true,
+            "note": "CSS Profile due Jan 15."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "CSS Profile due Feb 1; decision date not listed; deposit May 1."
+          },
+          {
+            "name": "Merit scholarship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Dec 1 deadline for some merit scholarships."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines page shows month/day without year; years inferred for the current (Fall 2027) cycle. BU admissions office closed Dec 19, 2026 - Jan 4, 2027.",
+        "source_url": "https://www.bu.edu/admissions/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Official secondary transcripts with notarized English translation; senior-year grades required. No Indonesia-specific guidance on the page.",
+        "source_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Most competitive applicants: about 90-100 with 20+ per section; new score reports from 2026-01-21: 5.0+. Code 3087.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "Duolingo 125-135 for most competitive (all subscores required). IELTS Indicator, TOEFL ITP Plus, TOEFL Essentials, IELTS One Skill Retake not accepted.",
+        "waiver_note": "Waiver requests considered at Board's discretion if received by the application deadline.",
+        "source_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional for first-year applicants through Fall 2028 / Spring 2029. English test still required for international applicants.",
+        "source_url": "https://www.bu.edu/admissions/apply/first-year/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App personal statement (650 words) plus BU supplemental essay",
+        "note": "BU supplement prompt not published on pages reviewed.",
+        "source_url": "https://www.bu.edu/admissions/apply/first-year/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "school counselor (School Report + Counselor Recommendation) and one teacher",
+        "note": "Via Common App.",
+        "source_url": "https://www.bu.edu/admissions/apply/first-year/"
+      },
+      "other_documents": [
+        "Secondary school records with notarized translation",
+        "Senior year grades",
+        "English test",
+        "Confidential Statement of finances (F-1/J-1)",
+        "Passport data page copy",
+        "CFA portfolio/audition for fine arts"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Optional InitialView or Vericant interview may be submitted.",
+        "source_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "costs": {
+        "application_fee": 80,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers via Common App eligibility guidelines.",
+        "tuition_per_year": 73024,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Undergraduate tuition 2026-27 (fees not included). 2027-28 not published.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.bu.edu/finaid/aid-basics/cost-of-attendance/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "BU merit scholarships",
+            "amount_text": "Not stated",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": "2026-12-01",
+            "url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "First-year international students can apply for merit scholarships (Dec 1 deadline for some)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "College of Engineering",
+          "note": "Requires one year of calculus."
+        },
+        {
+          "faculty": "Questrom School of Business",
+          "note": "Requires calculus, or precalculus plus AP Statistics."
+        },
+        {
+          "faculty": "College of Fine Arts (music, theatre)",
+          "note": "Prescreen recordings due Dec 1; music applicants should apply by Jan 1 for auditions."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: years not printed on deadlines page",
+          "essays.items: BU supplement prompt not found",
+          "costs.living_cost_per_year: not retrieved",
+          "funding: need-based aid for internationals not stated; merit scholarship names/amounts not retrieved",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-boston-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Boston University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.bu.edu",
+        "international_page_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "program": {
+        "name": "MS in Business Analytics (Questrom School of Business)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 entry (start month not stated)"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-13",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-17",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-16",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-16",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 6",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-20",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-27 cycle. Decisions in 6-8 weeks. Rounds 1-2 already passed.",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree; unofficial transcripts at application.",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Page conflicts: 90 iBT in one section, 95 iBT in the FAQ (recommended minimums).",
+        "duolingo": 120,
+        "pte": null,
+        "other": "Duolingo listed as 120 in one place and 110 in the FAQ; PTE standards being developed.",
+        "waiver_note": "Waived with 3 years of English-medium study or 2 years of full-time post-bachelor's work in the U.S.",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Optional; competitive scores get preferential consideration.",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Optional essay: additional information such as work gaps or test performance (paraphrased).",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "Three Kira Talent video essays (30 s prep, 60 s answer); no required written essay",
+        "note": "Video prompts not published.",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Count for first-time applicants not stated on page.",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "other_documents": [
+        "Resume (PDF)",
+        "Unofficial transcripts",
+        "Kira video essays",
+        "English test"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived for select events, veterans, service programs (Peace Corps, TFA etc.).",
+        "tuition_per_year": 88539,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "12-month track total tuition and fees $88,539 (16-month track $88,589).",
+        "living_cost_per_year": 34425,
+        "living_currency": "USD",
+        "living_source_note": "Questrom estimate of living/indirect costs for 12-month track ($36,720 for 16-month).",
+        "source_url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Questrom MSBA merit award",
+            "amount_text": "Not stated",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.bu.edu/questrom/degree-programs/ms-business-analytics/admissions/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Other awards (Double Terrier, BU Alumni, Boston Scholarship) need BU or Boston-area degrees."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "12- or 16-month tracks, STEM-designated.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: conflicting TOEFL/Duolingo figures on the page",
+          "recommendations.count: not stated",
+          "essays: video prompts not published",
+          "program.start_terms: start month not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-boston-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Boston University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.bu.edu",
+        "international_page_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "program": {
+        "name": "MS in Computer Science (Graduate School of Arts & Sciences)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bu.edu/academics/grs/programs/computer-science/ms",
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page shows 'March 15' without a year."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Applicants missing one or two core areas (algorithms, systems, programming languages, theory) may be admitted with prerequisites.",
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "GRS minimum; 5.0 for new-format score reports from Jan 2026.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "Cambridge English 185",
+        "waiver_note": "Waived after 2 consecutive years at an English-instruction institution or residence/work in listed countries; Indonesia not a listed country.",
+        "source_url": "https://www.bu.edu/cas/admissions/ma-ms/international-students"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required; admits who sent scores averaged 80th pct Quant / 60th pct Verbal.",
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "",
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "other_documents": [
+        "Unofficial transcripts",
+        "Personal statement",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver available for eligible applicants.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not retrieved (BU graduate per-credit pricing on separate tuition pages).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "BU CS MS scholarship",
+            "amount_text": "$5,000 - $30,000",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.bu.edu/cs/masters/admissions/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Awards for under-represented minorities, women, and high achievers; requires 3.0 GPA."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "8 courses (duration not stated).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: year not stated",
+          "program.duration_months/stem_designated: not stated",
+          "costs.tuition and living: not retrieved",
+          "funding: international eligibility not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-boston-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Boston University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.bu.edu",
+        "international_page_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "program": {
+        "name": "MS in Mechanical Engineering (College of Engineering)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bu.edu/eng/academics/explore-degree-programs/",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Deadlines on separate ENG 'Application Deadlines & Requirements' page (not retrieved). BU has no civil engineering master's; mechanical chosen as the closest infrastructure-relevant option.",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree; program-specific requirements vary.",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "4.5 on new format from Jan 2026. IELTS 7.5 needed for financial aid consideration.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted.",
+        "waiver_note": "",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "No minimum GRE; requirement varies by program (not confirmed for MS ME). GMAT not accepted.",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement / statement of purpose",
+        "note": "",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "faculty or employers",
+        "note": "Number not stated.",
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "other_documents": [
+        "CV/resume",
+        "Transcripts",
+        "Statement",
+        "Recommendations",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers for certain groups via enggrad@bu.edu. Per-credit pricing from Fall 2026.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not retrieved (BU graduate per-credit pricing on separate tuition pages).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "ENG master's merit scholarship",
+            "amount_text": "Not stated",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All admitted master's applicants auto-reviewed for merit aid."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Record built from College of Engineering admissions FAQ; MS ME program page not reviewed.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "program: MS ME program page not reviewed (duration, STEM, credits)",
+          "application.rounds: deadlines not retrieved",
+          "tests.gmat_gre: program-specific GRE policy unknown",
+          "recommendations.count: not stated",
+          "costs: tuition not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-boston-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Boston University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.bu.edu",
+        "international_page_url": "https://www.bu.edu/admissions/apply/international/application-instructions/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH, on campus), School of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Early decision and more scholarships"
+          },
+          {
+            "name": "International final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Domestic final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Materials must be received and verified by SOPHAS before deadlines (allow 2-4 weeks).",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree (equivalency for Indonesia not stated).",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "5.0 for exams from Jan 2026; PBT 600.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted.",
+        "waiver_note": "Automatic waivers for some degree holders and citizens of listed countries.",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required or considered.",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (usually 1-2 single-spaced pages) answering: why an MPH, why BU SPH, how you will use the MPH in practice",
+        "note": "",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "ideally two from faculty",
+        "note": "SOPHAS lets you submit with two, but three needed for completion.",
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "other_documents": [
+        "CV/resume (SOPHAS)",
+        "Transcripts via SOPHAS",
+        "Statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS fee applies (amount not stated on page).",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not retrieved (BU graduate per-credit pricing on separate tuition pages).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarships more plentiful at the priority deadline."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs: application fee and tuition not stated",
+          "program.duration_months: not stated",
+          "funding: no detail"
+        ]
+      }
+    }
+  ]
+}

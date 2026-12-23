@@ -1,0 +1,744 @@
+{
+  "school": "The Education University of Hong Kong",
+  "country": "Hong Kong",
+  "records": [
+    {
+      "record_id": "hk-education-university-of-hong-kong-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "The Education University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong (Tai Po)",
+        "control": "public",
+        "website": "https://www.eduhk.hk",
+        "international_page_url": "https://www.apply.eduhk.hk/ug/nonlocal"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.apply.eduhk.hk/ug/nonlocal",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Round",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-16",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International track; dates provisional"
+          },
+          {
+            "name": "Main Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International track"
+          },
+          {
+            "name": "Late Round",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-07",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": "2027-07-31",
+            "applies_to_international": true,
+            "note": "Applications may still be accepted after this if places remain. No offer by end of July 2027 = unsuccessful."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications open 2026-10-05. Interviews and offers December 2026 to May 2027 on a rolling basis. Up to 2 programme choices.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCE A-Level / IAL",
+          "SAT (total 1190, one sitting)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia: SMA Ijazah listed; no grade threshold published. A-Level: grade D+ in 3 AL (or 2 AL + 2 AS), excluding Chinese/English language. Page says 2027/28 details will be updated.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before 2026-01-21; new-scale minimum (shown as 4) for later tests. ITP and MyBest not accepted.",
+        "duolingo": null,
+        "pte": 62,
+        "other": "Cambridge C1 Advanced / C2 Proficiency grade C (180); SAT EBRW 590",
+        "waiver_note": "IELTS Academic; one-skill retake not accepted. IB/GCE English grades also accepted.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT 1190 applies to US-curriculum applicants; not needed with SMA Ijazah.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned on the application procedures page.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned on the application procedures page.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "passport or national ID",
+        "school reports (last 3 years)",
+        "English test results",
+        "public exam certificates",
+        "predicted grades",
+        "certified English translations"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Some eligible applicants invited by email.",
+        "source_url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 300,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "Non-refundable; covers up to 2 programme choices.",
+        "tuition_per_year": 210000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Non-local rate, provisional. Non-refundable acceptance fee on accepting offer (amount not stated).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.apply.eduhk.hk/ug/fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "EdUHK Entrance Scholarship for Non-local Students (Full / Tuition / Half-tuition)",
+            "amount_text": "HKD 270,000 / 210,000 / 105,000 per year, renewable (government-funded programmes)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.apply.eduhk.hk/ug/scholarships"
+          },
+          {
+            "name": "Belt and Road Scholarship (HKSAR Government)",
+            "amount_text": "Annual tuition, renewable; for students from Belt and Road countries",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.apply.eduhk.hk/ug/scholarships"
+          },
+          {
+            "name": "Hong Kong Jockey Club Chairman's Scholarships",
+            "amount_text": "Full tuition + academic and living allowances and more",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.apply.eduhk.hk/ug/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Application method for entrance scholarships not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Programmes requiring Chinese",
+          "note": "Chinese language requirement may be waived case by case only for English-medium programmes."
+        }
+      ],
+      "notes": "Entrance requirements page last updated Sept 2025 and says 2027/28 details will be updated; dates and fees are for 2027/28.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english.ielts_min_band: none published",
+          "english.duolingo: not listed",
+          "essays: not mentioned",
+          "recommendations: not mentioned",
+          "costs.living_cost_per_year: not published on fees page",
+          "funding: whether entrance scholarships are automatic not stated",
+          "outcomes: not published",
+          "eligibility: entrance requirements page not yet updated for 2027/28"
+        ]
+      }
+    },
+    {
+      "record_id": "hk-education-university-of-hong-kong-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "The Education University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong (Tai Po)",
+        "control": "public",
+        "website": "https://www.eduhk.hk",
+        "international_page_url": "https://www.eduhk.hk/acadprog/postgrad"
+      },
+      "program": {
+        "name": "Master of Science in Business Analytics and FinTech (MSc BAFT)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early round",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "University-wide TPg schedule; applications opened 2026-10-05; rolling for most programmes."
+          },
+          {
+            "name": "Main round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Later applications may be accepted if places remain."
+          },
+          {
+            "name": "Final deadline for non-local applicants",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-10",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Some programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "Programme page does not state its own deadline; dates are from the university's 2027/28 TPg admission schedule. Apply at https://www.eduhk.hk/acadprog/online/index.html.",
+        "source_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor's or equivalent, preferably in business, finance, economics, data science, computer science or IT, or relevant work experience. No GPA stated. University may require an HKCAAVQ qualifications assessment.",
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "University English thresholds (IELTS 6.0 / TOEFL iBT 80) apply to English-medium programmes; this programme is Chinese-medium.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Taught mainly in Putonghua (Mandarin); Chinese proficiency effectively required. Programme-specific Chinese requirement not stated.",
+        "waiver_note": "Statement of purpose must be in English. Duolingo, TOEFL Home Edition and IELTS Online are not accepted by EdUHK.",
+        "source_url": "https://www.eduhk.hk/acadprog/EnReq(Pg)/index.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose in English outlining career goals and interest in the programme",
+            "word_limit": 1000,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose in English, max 1,000 words",
+        "note": "Prompt paraphrased; not published as a verbatim question.",
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned.",
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "statement of purpose"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Applicants may be required to attend an admission interview.",
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "Fee required; amount not stated on programme page.",
+        "tuition_per_year": 231000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Whole-programme fee for 2027/28 cohort (1 year, self-financed); non-refundable.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.eduhk.hk/ssps/mscbaft",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No scholarships listed on programme page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "IMPORTANT: Medium of instruction is Chinese (mainly Putonghua), so unsuitable for most Indonesian applicants without strong Mandarin. EdUHK's other business master's checked (Master of Management, HK$252,000 per year 2027/28) is also Putonghua-medium.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application deadline: programme-specific deadline not stated (university schedule used)",
+          "english: Chinese-medium; language requirement not stated",
+          "costs.application_fee: amount not stated",
+          "recommendations: not mentioned",
+          "funding: none listed",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "hk-education-university-of-hong-kong-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "The Education University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong (Tai Po)",
+        "control": "public",
+        "website": "https://www.eduhk.hk",
+        "international_page_url": "https://www.apply.eduhk.hk/ug/nonlocal"
+      },
+      "program": {
+        "name": "MSc (Artificial Intelligence and Educational Technology), English medium",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.eduhk.hk/mit/en/mscait",
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Round",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply as early as possible"
+          },
+          {
+            "name": "Main Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Programmes may still accept applications afterwards if places remain"
+          },
+          {
+            "name": "Final deadline (non-local)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-10",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": "2027-05-31",
+            "applies_to_international": true,
+            "note": "Some programmes may close earlier; selection normally completed by end of May 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "Programme page lists no deadline; dates are from the university-wide 2027/28 TPG schedule.",
+        "source_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor's in educational technology, statistics, computer science, engineering-related fields or equivalent, plus prior programming knowledge.",
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before 2026-01-21; 4.0 on the new scale from 2026-01-21. Home Edition and MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "CET-6 430; GCSE/GCE O-Level English grade C",
+        "waiver_note": "Required only for applicants from non-English-speaking systems. Tests must be taken on or after 2025-01-01 for 2027/28. Duolingo, IELTS Online, IELTS Indicator and One Skill Retake not accepted.",
+        "source_url": "https://www.eduhk.hk/acadprog/EnReq(Pg)/index.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcript",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on programme page.",
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 230500,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Whole-programme fee (1 year, self-financed).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.eduhk.hk/mit/en/mscait",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MIT Departmental Entrance Scholarship",
+            "amount_text": "HKD 15,000 for up to 3 admittees, plus one discretionary HKD 100,000 award",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.eduhk.hk/mit/en/mscait"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Classes weekdays (day/evening) and/or Saturdays. A Chinese-medium version also exists.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application: programme-specific deadline not published",
+          "costs.application_fee: not stated on programme page (MEd page lists HKD 500 non-local)",
+          "essays: not stated",
+          "recommendations: not stated",
+          "interview: not stated",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "hk-education-university-of-hong-kong-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "The Education University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong (Tai Po)",
+        "control": "public",
+        "website": "https://www.eduhk.hk",
+        "international_page_url": "https://www.apply.eduhk.hk/ug/nonlocal"
+      },
+      "program": {
+        "name": "Master of Education (MEd)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://gs.eduhk.hk/prospective/med/",
+        "source_url": "https://gs.eduhk.hk/prospective/med/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Round",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply as early as possible"
+          },
+          {
+            "name": "Main Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Programmes may still accept applications afterwards if places remain"
+          },
+          {
+            "name": "Final deadline (non-local)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-10",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": "2027-05-31",
+            "applies_to_international": true,
+            "note": "Some programmes may close earlier; selection normally completed by end of May 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "MEd page lists early round deadline 2027-01-04; later rounds from the university-wide TPG schedule. Apply via https://www.eduhk.hk/acadprog/online/.",
+        "source_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor's degree or equivalent; HKCAAVQ assessment may be required.",
+        "source_url": "https://gs.eduhk.hk/prospective/med/admissions/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before 2026-01-21; 4.0 on the new scale from 2026-01-21. Home Edition and MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "CET-6 430; GCSE/GCE O-Level English grade C",
+        "waiver_note": "Required only for applicants from non-English-speaking systems. Tests must be taken on or after 2025-01-01 for 2027/28. Duolingo, IELTS Online, IELTS Indicator and One Skill Retake not accepted.",
+        "source_url": "https://gs.eduhk.hk/prospective/med/admissions/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://gs.eduhk.hk/prospective/med/admissions/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement required for the main application. Entrance scholarship applications need an English personal statement (800-1,000 words for the non-local full scholarship; 800-2,000 words for the MEd Entrance Scholarship).",
+        "source_url": "https://gs.eduhk.hk/prospective/med/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not required for main application; at least 1 recommendation letter for the MEd Entrance Scholarship.",
+        "source_url": "https://gs.eduhk.hk/prospective/med/admissions/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificate",
+        "final transcript",
+        "English test report or medium-of-instruction letter",
+        "HKCAAVQ report (if required)",
+        "passport"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Shortlisted applicants may be asked to attend an interview or test.",
+        "source_url": "https://gs.eduhk.hk/prospective/med/admissions/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 500,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "Non-local rate (local HKD 400); non-refundable.",
+        "tuition_per_year": 200000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "HKD 200,000 for 24 credit points (whole 1-year programme), provisional. No separate non-local rate.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://gs.eduhk.hk/prospective/med/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Full Entrance Scholarship for Outstanding Non-local Students",
+            "amount_text": "Full tuition + HKD 40,000 living allowance; bachelor's GPA 3.4/4.0+",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://gs.eduhk.hk/prospective/med/"
+          },
+          {
+            "name": "MEd Entrance Scholarship",
+            "amount_text": "Amount not stated; GPA 3.0/4.0+, personal statement and 1 recommendation",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://gs.eduhk.hk/prospective/med/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarship applications normally open after registration."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Instruction in English and Chinese (Cantonese/Putonghua) depending on cluster; check medium for chosen cluster.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application: programme-specific final deadline not published (university-wide schedule used)",
+          "english.ielts_min_band: not published",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not published"
+        ]
+      }
+    }
+  ]
+}

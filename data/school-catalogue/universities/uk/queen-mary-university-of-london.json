@@ -1,0 +1,761 @@
+{
+  "school": "Queen Mary University of London",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-queen-mary-university-of-london-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Queen Mary University of London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.qmul.ac.uk",
+        "international_page_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qmul.ac.uk/undergraduate/",
+        "source_url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/finance/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Main deadline for most courses for 2027 entry. Oxford/Cambridge and most medicine/dentistry/vet courses close 15 October."
+          },
+          {
+            "name": "UCAS final deadline (late applications, subject to places)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-09-23",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last date UCAS accepts 2027 entry applications; universities may already be full."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UCAS (institution code Q50). Many courses offer an Integrated Foundation Year version (4 years) for overseas students with 12 years of schooling.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "Integrated Foundation Year degree (SMA average 7.0+ for Economics & Finance)",
+          "QMUL International Foundation Year",
+          "Diploma II/III/IV from a recognised institution (considered for direct entry)",
+          "A-levels",
+          "IB Diploma",
+          "SAT route (School of Economics and Finance)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SMA accepted for QMUL foundation courses, not stated for direct entry. Economics & Finance: SMA3 average 7.0+ for Integrated Foundation Year or direct entry via SAT route; Diploma II in Economics with 3.2/4.0 incl. maths.",
+        "source_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band 4 (Business, Economics & Finance UG): 92 (W21 R19 L18 S21). Band 3 (Engineering, Computer Science, Maths, Sciences UG): IELTS 6.0 with 5.5 each, TOEFL 79, PTE 65, Duolingo 110. Arts, Dentistry: Band 5 (IELTS 7.0/6.0).",
+        "duolingo": 120,
+        "pte": 71,
+        "other": "Cambridge C1 Advanced 176 (169 each); Duolingo needs 110 in each subscore",
+        "waiver_note": "Waived only for degrees from UKVI majority-English countries delivered in that country; Indonesian qualifications do not waive.",
+        "source_url": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests for most courses. School of Economics and Finance lists an SAT route for Indonesian SMA applicants seeking direct entry. Medicine/dentistry need UCAT.",
+        "source_url": "https://www.qmul.ac.uk/sef/undergraduate/entry-requirements/international-requirements/indonesia/index.html"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer; one statement for all 5 choices",
+        "note": "Prompts set by UCAS, apply to all UK universities",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school) via UCAS reference",
+        "note": "UCAS requires one reference.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Most courses do not interview; Medicine and Dentistry do.",
+        "source_url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/finance/"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS 2027 fee, up to 5 choices.",
+        "tuition_per_year": 30950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee for BSc Finance (2027 course page; page does not label per-year explicitly). Integrated Foundation Year versions £26,750. Fees vary by course; international fees may rise annually (cap 10% stated for 2026-27).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/finance/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Talent Scholarship (Undergraduate, September 2027)",
+            "amount_text": "£5,000 per year, up to £20,000 total",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship---undergraduate-september-2027.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Automatic for overseas-fee students whose grades exceed the standard offer; renewal needs 65% average; excludes Medicine, Dentistry, apprenticeships. All nationalities eligible."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Economics and Finance",
+          "note": "BSc Finance: AAA incl. A-level Maths; IB 36 with 666 HL, Maths at least SL 6. Indonesian SMA average 7.0 for Integrated Foundation Year."
+        },
+        {
+          "faculty": "Engineering / Computer Science",
+          "note": "English Band 3 (IELTS 6.0, 5.5 each)."
+        },
+        {
+          "faculty": "Medicine and Dentistry",
+          "note": "Separate requirements, 15 October deadline, interview."
+        }
+      ],
+      "notes": "Indonesian SMA graduates typically enter via an Integrated Foundation Year degree or the International Foundation Year.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: not captured (fee page has no estimate; fetch budget ran out)",
+          "tuition: course page does not state per-year or academic year explicitly",
+          "SMA minimum grade for non-SEF integrated foundation courses not captured",
+          "outcomes: not published centrally"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queen-mary-university-of-london-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Queen Mary University of London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.qmul.ac.uk",
+        "international_page_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/management-msc/",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/management-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline (Student visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-09-20",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "University-wide overseas deadline for September 2027; CAS request deadline 13 Sep 2027 and ATAS advisory deadline 12 Jul 2027. Some programmes close earlier or fill; apply early for visa time."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Conditional offers possible before final transcripts.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Sarjana (S1) or D4, minimum 4 years, from selected programmes and institutions. UK 2:1 = GPA 3.0-3.2/4.0; UK 2:2 = GPA 2.67-2.8/4.0 (varies by institution). 2:2 or above in any subject.",
+        "source_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band 4: 92 (W21 R19 L18 S21) for tests up to 20 Jan 2026; new 1-6 scale 4.5 overall and 4.5 each. MyBest not accepted.",
+        "duolingo": 120,
+        "pte": 71,
+        "other": "Cambridge C1 Advanced 176 (169 each); Duolingo needs 110 in each subscore",
+        "waiver_note": "Waived only for degrees from UKVI majority-English countries delivered in that country; Indonesian qualifications do not waive.",
+        "source_url": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/management-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about one side of A4: why this programme and how it fits your career",
+        "note": "",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (or professional if graduated 5+ years ago)",
+        "note": "One or two referees depending on programme.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate (certified translation if not English)",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "QMUL does not charge an application fee.",
+        "tuition_per_year": 36950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee for September 2027 start, whole 1-year programme; £2,000 deposit. ",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/management-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Merit Scholarship (PGT, September 2027)",
+            "amount_text": "£5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.qmul.ac.uk/scholarships/items/global-merit-scholarship--postgraduate-taught-september-2027.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Needs a high 2:2 equivalent and offer; scholarship form emailed after offer; rolling allocation until April 2027. Same form also considers Global Talent and Global Excellence scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Also starts January 2027 (£35,250). Page metadata says 2026/27 while body shows 2027 starts.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: not captured",
+          "outcomes: no figures on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queen-mary-university-of-london-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Queen Mary University of London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.qmul.ac.uk",
+        "international_page_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/data-science-msc/",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/data-science-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline (Student visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-09-20",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "University-wide overseas deadline for September 2027; CAS request deadline 13 Sep 2027 and ATAS advisory deadline 12 Jul 2027. Some programmes close earlier or fill; apply early for visa time."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Conditional offers possible before final transcripts.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Sarjana (S1) or D4, minimum 4 years, from selected programmes and institutions. UK 2:1 = GPA 3.0-3.2/4.0; UK 2:2 = GPA 2.67-2.8/4.0 (varies by institution). 2:1 in EE, CS, software engineering, IT or related; good 2:2 (55%+) case by case; other backgrounds with programming knowledge.",
+        "source_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band 4: 92 (W21 R19 L18 S21) for tests up to 20 Jan 2026; new 1-6 scale 4.5 overall and 4.5 each. MyBest not accepted.",
+        "duolingo": 120,
+        "pte": 71,
+        "other": "Cambridge C1 Advanced 176 (169 each); Duolingo needs 110 in each subscore",
+        "waiver_note": "Waived only for degrees from UKVI majority-English countries delivered in that country; Indonesian qualifications do not waive.",
+        "source_url": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/data-science-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about one side of A4: why this programme and how it fits your career",
+        "note": "",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (or professional if graduated 5+ years ago)",
+        "note": "One or two referees depending on programme.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate (certified translation if not English)",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "QMUL does not charge an application fee.",
+        "tuition_per_year": 36950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee for September 2027 start, whole 1-year programme; £2,000 deposit. ",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/data-science-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Merit Scholarship (PGT, September 2027)",
+            "amount_text": "£5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.qmul.ac.uk/scholarships/items/global-merit-scholarship--postgraduate-taught-september-2027.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Needs a high 2:2 equivalent and offer; scholarship form emailed after offer; rolling allocation until April 2027. Same form also considers Global Talent and Global Excellence scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Part-time 2 years also offered.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: not captured",
+          "outcomes: no figures on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queen-mary-university-of-london-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Queen Mary University of London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.qmul.ac.uk",
+        "international_page_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "program": {
+        "name": "MSc Advanced Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/advanced-mechanical-engineering-msc/",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/advanced-mechanical-engineering-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline (Student visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-09-20",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "University-wide overseas deadline for September 2027; CAS request deadline 13 Sep 2027 and ATAS advisory deadline 12 Jul 2027. Some programmes close earlier or fill; apply early for visa time."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Conditional offers possible before final transcripts.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Sarjana (S1) or D4, minimum 4 years, from selected programmes and institutions. UK 2:1 = GPA 3.0-3.2/4.0; UK 2:2 = GPA 2.67-2.8/4.0 (varies by institution). 2:2 (55%) or above in mechanical, mechatronics, automotive, aerospace or electrical/electronic engineering.",
+        "source_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band 4: 92 (W21 R19 L18 S21) for tests up to 20 Jan 2026; new 1-6 scale 4.5 overall and 4.5 each. MyBest not accepted.",
+        "duolingo": 120,
+        "pte": 71,
+        "other": "Cambridge C1 Advanced 176 (169 each); Duolingo needs 110 in each subscore",
+        "waiver_note": "Waived only for degrees from UKVI majority-English countries delivered in that country; Indonesian qualifications do not waive.",
+        "source_url": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/advanced-mechanical-engineering-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about one side of A4: why this programme and how it fits your career",
+        "note": "",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (or professional if graduated 5+ years ago)",
+        "note": "One or two referees depending on programme.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate (certified translation if not English)",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "QMUL does not charge an application fee.",
+        "tuition_per_year": 33150,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee for September 2027 start, whole 1-year programme; £2,000 deposit. ",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/advanced-mechanical-engineering-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Merit Scholarship (PGT, September 2027)",
+            "amount_text": "£5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.qmul.ac.uk/scholarships/items/global-merit-scholarship--postgraduate-taught-september-2027.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Needs a high 2:2 equivalent and offer; scholarship form emailed after offer; rolling allocation until April 2027. Same form also considers Global Talent and Global Excellence scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "No taught civil engineering MSc found in QMUL search results; mechanical chosen as flagship engineering MSc. May need ATAS clearance (adds 2-4 weeks to visa process).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: not captured",
+          "outcomes: no figures on course page",
+          "ATAS: page says may be required; confirm for Indonesian nationals"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queen-mary-university-of-london-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Queen Mary University of London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.qmul.ac.uk",
+        "international_page_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "program": {
+        "name": "MSc Global Public Health and Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/global-public-health-and-policy-msc/",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/global-public-health-and-policy-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline (Student visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-09-20",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "University-wide overseas deadline for September 2027; CAS request deadline 13 Sep 2027 and ATAS advisory deadline 12 Jul 2027. Some programmes close earlier or fill; apply early for visa time."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Conditional offers possible before final transcripts.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Sarjana (S1) or D4, minimum 4 years, from selected programmes and institutions. UK 2:1 = GPA 3.0-3.2/4.0; UK 2:2 = GPA 2.67-2.8/4.0 (varies by institution). 2:1 in a relevant subject (medicine, nursing, health or social sciences); 2:2 with relevant experience considered.",
+        "source_url": "https://www.qmul.ac.uk/international-students/regions/south-east-asia/entry-requirements/indonesia/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band 4: 92 (W21 R19 L18 S21) for tests up to 20 Jan 2026; new 1-6 scale 4.5 overall and 4.5 each. MyBest not accepted.",
+        "duolingo": 120,
+        "pte": 71,
+        "other": "Cambridge C1 Advanced 176 (169 each); Duolingo needs 110 in each subscore",
+        "waiver_note": "Waived only for degrees from UKVI majority-English countries delivered in that country; Indonesian qualifications do not waive.",
+        "source_url": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/global-public-health-and-policy-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about one side of A4: why this programme and how it fits your career",
+        "note": "",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (or professional if graduated 5+ years ago)",
+        "note": "One or two referees depending on programme.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate (certified translation if not English)",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "QMUL does not charge an application fee.",
+        "tuition_per_year": 28950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee for September 2027 start, whole 1-year programme; £2,000 deposit. ",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/global-public-health-and-policy-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Merit Scholarship (PGT, September 2027)",
+            "amount_text": "£5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.qmul.ac.uk/scholarships/items/global-merit-scholarship--postgraduate-taught-september-2027.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Needs a high 2:2 equivalent and offer; scholarship form emailed after offer; rolling allocation until April 2027. Same form also considers Global Talent and Global Excellence scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Wolfson Institute of Population Health; English Band 4 per central band list. Deposit for overseas is unconditional £2,000.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: not captured",
+          "outcomes: no figures on course page",
+          "english: band taken from central band list (Wolfson PG = Band 4), not course page"
+        ]
+      }
+    }
+  ]
+}

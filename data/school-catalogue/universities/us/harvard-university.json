@@ -1,0 +1,677 @@
+{
+  "school": "Harvard University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-harvard-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Harvard University",
+        "country": "United States",
+        "city": "Cambridge, MA",
+        "control": "private",
+        "website": "https://www.harvard.edu",
+        "international_page_url": "https://college.harvard.edu/admissions/apply/international-applicants"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://college.harvard.edu/admissions",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Restrictive Early Action",
+            "type": "restrictive_early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": "23:59",
+            "timezone": "applicant local time",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by mid-December 2026; reply by May 1. Non-binding but restricts applying early elsewhere (see Harvard REA rules). Financial aid application also due Nov 1."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": "23:59",
+            "timezone": "applicant local time",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by end of March 2027; reply by May 1, 2027. Financial aid application due Feb 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 entry (Class of 2031). Counselors may send materials up to one week after each deadline. QuestBridge is also an available route. Exact decision release dates not published; REA deadline has already passed as of Dec 22, 2026.",
+        "source_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "National leaving exams",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific page. Harvard accepts students from any secondary system; national leaving exam results or predictions can be submitted, and SAT/ACT is required. No foundation year is used in US admissions.",
+        "source_url": "https://college.harvard.edu/admissions/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "English proficiency test not required for first-year applicants; scores may be submitted optionally. No minimum published.",
+        "source_url": "https://college.harvard.edu/admissions/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required. In exceptional cases (cost, no test seat), AP, IB, A-level/GCSE or national leaving exam results can meet the requirement. TOEFL/IELTS/Duolingo cannot. Self-reported scores accepted; no cutoffs.",
+        "source_url": "https://college.harvard.edu/admissions/apply/application-requirements",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "How will the life experiences that shaped who you are today enable you to contribute to Harvard?",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Describe a time when you strongly disagreed with someone about an idea or issue. [Continues: how you communicated or engaged with them and what you learned; remainder summarized]",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Briefly describe any of your extracurricular activities, employment experience, travel, or family responsibilities [continues: that have shaped who you are; remainder summarized]",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "How do you hope to use your Harvard education in the future?",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Top 3 things your roommates might like to know about you.",
+            "word_limit": 150,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "Five required short answers, 150 words max each (Harvard suggests about 100). Prompts 2 and 3 are partly summarized because the full sentence could not be captured verbatim; check the 2026-27 supplement PDF.",
+        "source_url": "https://college.harvard.edu/sites/default/files/2026-08/Harvard_FY_supplement_2026-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "Two teachers from different academic subjects, plus school counselor report (Secondary School Report)",
+        "note": "Midyear school report also required. Additional letters optional.",
+        "source_url": "https://college.harvard.edu/admissions/apply/application-requirements",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Common App",
+        "Harvard supplement",
+        "Secondary School Report",
+        "Midyear school report",
+        "transcripts",
+        "Final school report",
+        "optional arts/media via Slideroom"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Alumni interviews are offered where possible; not having one does not hurt the application.",
+        "source_url": "https://college.harvard.edu/admissions/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived if the fee is a hardship and you are applying for financial aid; requesting a waiver does not affect admission.",
+        "tuition_per_year": 62226,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "2026-27 tuition; mandatory fees $6,216 extra; health insurance $4,954 unless waived. Same rate for international students.",
+        "living_cost_per_year": 23192,
+        "living_currency": "USD",
+        "living_source_note": "University 2026-27 budget: housing $14,250 + food $8,942. Also personal ~$2,500, books ~$1,000, travel $0-5,000. Total billed+unbilled $95,134-$100,134.",
+        "source_url": "https://college.harvard.edu/financial-aid/how-aid-works",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Harvard need-based financial aid",
+            "amount_text": "Up to full demonstrated need; families earning under $100,000 expected to contribute $0; up to $200,000 at least full tuition covered",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-01 (REA) / 2027-02-01 (RD)",
+            "url": "https://college.harvard.edu/financial-aid/how-aid-works"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Need-blind admission for all applicants including foreign citizens; Harvard meets 100% of demonstrated need. No merit scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2030: 55,104 applicants, 2,037 admitted (plus 103 from waitlist); 15% international.",
+          "source_url": "https://college.harvard.edu/admissions/admissions-statistics",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Harvard College has no Indonesia country page; Ijazah SMA status not stated explicitly, but national leaving exams are referenced as acceptable evidence.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia.ijazah_sma_accepted: no explicit statement on Indonesian SMA certificate",
+          "application.rounds.decision_date: only 'mid-December' and 'end of March' published",
+          "essays: prompts 2 and 3 only partially verbatim",
+          "outcomes.employment: not published on admissions pages"
+        ]
+      }
+    },
+    {
+      "record_id": "us-harvard-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Harvard University",
+        "country": "United States",
+        "city": "Cambridge, MA",
+        "control": "private",
+        "website": "https://www.harvard.edu",
+        "international_page_url": "https://college.harvard.edu/admissions/apply/international-applicants"
+      },
+      "program": {
+        "name": "Harvard Business School MBA",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hbs.edu/mba",
+        "source_url": "https://www.hbs.edu/mba/admissions/application-dates",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-09-09",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-10",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-25",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Flex+2 (direct)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-04-28",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-05-25",
+            "applies_to_international": true,
+            "note": "For college seniors/master's students without full-time work experience; deferred admission."
+          }
+        ],
+        "rolling": false,
+        "notes": "Class of 2029, matriculating fall 2027. Applicants who are invited interview and then submit a written reflection within 24 hours.",
+        "source_url": "https://www.hbs.edu/mba/admissions/application-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Must hold the equivalent of a US bachelor's degree (4-year Indonesian S1 meets this). No GPA minimum published.",
+        "source_url": "https://apply.hbs.edu/www/documents/HBS%20MBA%20Application%20Guide%202026-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "TOEFL, IELTS, PTE or Duolingo required if your undergraduate institution's sole language of instruction was not English. No minimum scores published.",
+        "source_url": "https://apply.hbs.edu/www/documents/HBS%20MBA%20Application%20Guide%202026-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT or GRE required, taken before submitting; no preference. Class of 2028 median GMAT Focus 685 (Classic 730); GRE V163/Q164.",
+        "source_url": "https://apply.hbs.edu/www/documents/HBS%20MBA%20Application%20Guide%202026-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Three short essays on meaningful or formative experiences not covered elsewhere, plus a Post-MBA Goals reflection",
+        "note": "Exact prompts and word limits are shown only inside the application portal; not on public pages.",
+        "source_url": "https://apply.hbs.edu/www/documents/HBS%20MBA%20Application%20Guide%202026-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional (recommenders who know your work)",
+        "note": "Recommenders answer two prompts (comparison to peers; most important constructive feedback given). Count of two per HBS guide's 'two outside voices'.",
+        "source_url": "https://apply.hbs.edu/www/documents/HBS%20MBA%20Application%20Guide%202026-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "description of three most recent jobs",
+        "post-interview reflection (if interviewed)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "30-minute interview with an Admissions Board member (campus, hub city or Zoom); written reflection due within 24 hours.",
+        "source_url": "https://www.hbs.edu/mba/admissions/application-process",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Need-based fee waiver form inside application, due two weeks before the deadline.",
+        "tuition_per_year": 84760,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition per year; health fee $1,944 and insurance $4,954 extra. Single-student total budget $130,318.",
+        "living_cost_per_year": 38660,
+        "living_currency": "USD",
+        "living_source_note": "HBS 9-month budget: housing $18,600, food $9,400, transport $1,860, other $8,800",
+        "source_url": "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "HBS need-based scholarship",
+            "amount_text": "Average about $52,000/yr; ~13% of students get full tuition + $10K stipend",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hbs.edu/mba/financial-aid/tuition-assistance"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Same formula for all students; international students submit a Certification of Finances. About half of students receive need-based scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2028: 906 students from 7,682 applications; 33% international; 67 countries; median GMAT Focus 685; median GRE V163/Q164; avg GPA 3.77.",
+          "source_url": "https://www.hbs.edu/mba/admissions/class-profile",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Round 1 deadline and decision have passed; Round 2 (Jan 5, 2027) is the last regular round for fall 2027.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: amount not shown on public pages",
+          "essays.items: exact prompts/word limits only in application portal",
+          "english: no minimum scores published",
+          "outcomes.employment: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-harvard-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Harvard University",
+        "country": "United States",
+        "city": "Cambridge, MA",
+        "control": "private",
+        "website": "https://www.harvard.edu",
+        "international_page_url": "https://college.harvard.edu/admissions/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Science (SM) in Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://seas.harvard.edu/masters-data-science",
+        "source_url": "https://seas.harvard.edu/masters-data-science/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 application",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applied via Harvard Griffin GSAS (program: Engineering and Applied Sciences, area: SM Data Science). No late applications."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline Dec 1, 2026 has passed for fall 2027. Three terms (second year is one term only).",
+        "source_url": "https://gsas.harvard.edu/program/data-science",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "International applicants need a 3- or 4-year undergraduate degree from an institution of recognized standing. No GPA cutoff; expected background in calculus, linear algebra, probability/statistics and Python or R.",
+        "source_url": "https://gsas.harvard.edu/apply/applying-degree-programs",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 95,
+        "toefl_note": "New TOEFL format (from Jan 21, 2026): total 5 with Speaking 4.5. Older tests: 95 with Speaking 23. IELTS Speaking 6.5. Duolingo not accepted. Scores valid 2 years (taken on/after Jan 5, 2025 for fall 2027).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required unless bachelor's was from an English-instruction institution; a master's degree does not exempt.",
+        "source_url": "https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE General and Subject tests optional.",
+        "source_url": "https://seas.harvard.edu/masters-data-science/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about 1,000 words",
+        "note": "",
+        "source_url": "https://seas.harvard.edu/masters-data-science/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three required, maximum four. Interfolio not accepted.",
+        "source_url": "https://seas.harvard.edu/masters-data-science/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (unofficial accepted)",
+        "statement of purpose"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://seas.harvard.edu/masters-data-science/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver eligibility checked in application (immediate result).",
+        "tuition_per_year": 67504,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "First year $67,504; second year (one term) $33,752. Health fee $1,944 and insurance $4,954 per year extra.",
+        "living_cost_per_year": 31860,
+        "living_currency": "USD",
+        "living_source_note": "GSAS 9-month single on-campus estimate ($33,930 off-campus shared)",
+        "source_url": "https://gsas.harvard.edu/apply/cost-attendance-2026-2027",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "SEAS master's candidates are not eligible for SEAS/Harvard financial aid; self-funded or external scholarships (e.g. LPDP)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: class profile and employment not published on admissions pages"
+        ]
+      }
+    },
+    {
+      "record_id": "us-harvard-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Harvard University",
+        "country": "United States",
+        "city": "Cambridge, MA",
+        "control": "private",
+        "website": "https://www.harvard.edu",
+        "international_page_url": "https://college.harvard.edu/admissions/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master in Public Policy (MPP), Harvard Kennedy School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hks.harvard.edu/educational-programs/masters-programs/master-public-policy",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 application",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "12:00",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision 'mid-March 2027' (date approximate). Financial aid application due 2027-01-15 12:00 ET."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline has passed for fall 2027. Related HKS programs: MPA/ID and Mid-Career MPA (popular with Indonesian civil servants).",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree with strong record and evidence of quantitative proficiency (economics, statistics or calculus). Typical 2-3 years work experience.",
+        "source_url": "https://www.hks.harvard.edu/educational-programs/masters-programs/master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "New TOEFL format (Jan 2026+): 5 overall. Competitive: 5 per section (new) / 25 (old); IELTS 7 per section. Single sitting only; MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge English 185 (C1/C2)",
+        "waiver_note": "Not required if your undergraduate degree was taught in English. Applicants who submit English scores must also submit a video essay.",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply/standardized-test-scores",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GRE/GMAT required for MPP; waiver possible with B average, B+ in statistics/calculus and intermediate economics. Waiver request deadline for this cycle has passed.",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply/standardized-test-scores",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "JFK Essay: how HKS fits your plans for public leadership and service, and how the MPP connects to your career goals (summarized)",
+            "word_limit": 750,
+            "required": true
+          },
+          {
+            "prompt": "Perspectives Essay: a time when interactions or an experience changed your mind or broadened your view (summarized)",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Personal History Essay: a concise professional biography, as you would introduce yourself at a conference (summarized)",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "Three essays (750 + 250 + 250 words)",
+        "note": "Prompts summarized; verbatim text in the HKS application.",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Exactly three; two from faculty or supervisors (work colleagues if 2+ years experience).",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "video essay (if submitting English scores)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived only for specific program affiliations.",
+        "tuition_per_year": 64340,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition; total tuition+fees+insurance $72,106. Total cost of attendance $103,759.",
+        "living_cost_per_year": 31653,
+        "living_currency": "USD",
+        "living_source_note": "HKS 9-month indirect costs: living $26,568, personal $2,583, transport $891, books $1,611",
+        "source_url": "https://www.hks.harvard.edu/admissions-aid/funding-your-education/funding-your-masters-education/tuition-fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "HKS offers fellowships; international eligibility details not confirmed on pages read. Financial aid application due Jan 15, 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Students typically have 2-3 years work experience.",
+          "source_url": "https://www.hks.harvard.edu/educational-programs/masters-programs/master-public-policy",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": "MPP Class of 2025: 36% public/IGO, 24% nonprofit, 39% private.",
+          "source_url": "https://www.hks.harvard.edu/educational-programs/masters-programs/master-public-policy",
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds.decision_date: only 'mid-March' published",
+          "funding: HKS fellowship eligibility for internationals not confirmed",
+          "essays: verbatim prompts not captured"
+        ]
+      }
+    }
+  ]
+}

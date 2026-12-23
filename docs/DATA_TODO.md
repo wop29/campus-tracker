@@ -1,17 +1,13 @@
 # School data still to compile
 
-These countries show "Schools coming soon" in onboarding and Settings. Students can still pick them, plan, and add their own schools.
+The researched catalogue now covers 144 universities in the US, UK, Australia, Canada, Singapore and Hong Kong (undergraduate plus taught master's). See [SCHOOL_DATA.md](./SCHOOL_DATA.md) for how it is kept current.
 
-## Canada
-- Undergrad, master's, MBA and PhD programs at the main universities (Toronto, UBC, McGill, Waterloo, Western/Ivey, Queen's, McMaster, Alberta, Montreal, Ottawa, Calgary, York/Schulich).
-- For each program: intakes (Fall, Winter January, Summer May where offered), rounds and deadlines, fees, English test minimums (IELTS, TOEFL, Duolingo, PTE), essays, recommenders, cost of living.
-- Study permit notes (provincial attestation letter, proof of funds) for the visa card.
+## Open gaps worth a human check
+- Records marked `low` confidence (124 of 691): mostly pages that only load in a browser (fee calculators, country selectors) or that had not published 2027 data yet. `node scripts/school-data/plan-week.mjs` lists them.
+- Essay prompts marked as summaries (not the school's own wording): copy the exact text from the application portal when it opens.
+- LPDP STEM list: universities on the STEM-only part of the list need the exact program checked against LPDP's 1,319-row table. Import that table into `reference.json`.
+- Country blocks in `reference.json`: Australia (subclass 500, 485), US OPT lengths and Singapore post-study rules are still null.
 
-## Australia
-- Undergrad, master's, MBA and PhD programs at the Group of Eight (Melbourne, Sydney, ANU, UNSW, Monash, Queensland, UWA, Adelaide) plus UTS, RMIT, Macquarie and AGSM.
-- For each program: Semester 1 (Feb) and Semester 2 (Jul) intakes, deadlines, fees, English minimums, documents, cost of living.
-- Student visa (subclass 500) notes, including the Genuine Student requirement.
-
-## Both
-- Scholarships open to Indonesians (Australia Awards, LPDP partner list, university awards).
-- When the data is in, remove the country from `COMING_SOON_DESTINATIONS` in `lib/onboarding.ts`.
+## Not covered yet
+- PhD programs, Europe (Netherlands, Germany, France), and New Zealand.
+- Scholarships open to Indonesians as their own list (Australia Awards, Chevening, Fulbright, university awards beyond those inside program records).

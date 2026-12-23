@@ -1,0 +1,639 @@
+{
+  "school": "University of Victoria",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-victoria-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Victoria",
+        "country": "Canada",
+        "city": "Victoria",
+        "control": "public",
+        "website": "https://www.uvic.ca",
+        "international_page_url": "https://www.uvic.ca/undergraduate/info-for/international-students/index.php"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/index.php",
+        "source_url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_international_students_guide.pdf"
+      },
+      "application": {
+        "platforms": [
+          "EducationPlannerBC"
+        ],
+        "rounds": [
+          {
+            "name": "Early admission (grades-based offers)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UVic says high school students who submit grades by early December may receive early offers within a few weeks; no exact date published."
+          },
+          {
+            "name": "Fall 2027 application deadline (most degree programs)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 2026-09-01. Decisions mostly November to April by email. Apply by Jan 31 and to residence by Feb 15 for the first-year residence guarantee."
+          }
+        ],
+        "rolling": false,
+        "notes": "Some programs may close without warning or accept late applications. Deposit due between Dec 1 and May 1 depending on offer. Final transcripts July-August.",
+        "source_url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_international_students_guide.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "British A-levels",
+          "American high school diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific page. Indonesian SMA falls under UVic's 'all other curriculums' rule: 12 years of academic study and graduation from a recognized senior secondary school; home-country university entrance exams may be required. No estimated average published for this group. IB estimate ~30 points.",
+        "source_url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/civil-engineering.php"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "No section below 20 (or new-scale overall 4.5, no section below 4.0). Conditional admission possible in some faculties with IELTS 6.0/5.5, TOEFL 79, DET 110, PTE 54.",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "Duolingo 120 (no subscore below 110); PTE 65 (no skill below 60); CAEL 70; Cambridge C1/C2 180 (no skill below 170); MET 64",
+        "waiver_note": "Waivers include 4 years full-time English-medium study at a recognized international-curriculum school, or 3 years English-medium secondary with B in Grade 11 English, IB HL English A 4+, AP English 4+, A-level English C. Tests older than 2 years not accepted.",
+        "source_url": "https://www.uvic.ca/undergraduate/admissions/language-requirements/index.php"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT not required; considered for US-curriculum applicants (e.g. SAT 1250 / ACT 26 listed as estimates).",
+        "source_url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/civil-engineering.php"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or personal statement for general admission to most programs; admission based on grades and prerequisites.",
+        "source_url": "https://uvic.ca/undergraduate/admissions/how-to-apply"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for general admission.",
+        "source_url": "https://uvic.ca/undergraduate/admissions/how-to-apply"
+      },
+      "other_documents": [
+        "transcripts (upload in-progress grades via UVic portal)",
+        "final official transcripts",
+        "English test score (sent by test agency)",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed for general admission.",
+        "source_url": "https://uvic.ca/undergraduate/admissions/how-to-apply"
+      },
+      "costs": {
+        "application_fee": 184.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International fee applies when any transcript is from outside Canada (Canadian-only transcripts: CAD 89.50).",
+        "tuition_per_year": 37575,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Sample first-year international tuition from UVic 2027-28 international guide: most programs CAD 37,575; Engineering CAD 50,058; Computer Science CAD 43,292.",
+        "living_cost_per_year": 18189,
+        "living_currency": "CAD",
+        "living_source_note": "UVic guide: single room with meal plan CAD 17,006 + student fees CAD 1,183; excludes travel, clothing, personal costs.",
+        "source_url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_international_students_guide.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Entrance Scholarship",
+            "amount_text": "CAD 15,000 for minimum A- average or equivalent",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://uvic.ca/registrar/safa/entrance-scholarships/dept/international.php"
+          },
+          {
+            "name": "International IB Entrance Scholarship",
+            "amount_text": "CAD 10,000 for 32+ IB points; additional CAD 15,000 for 36+ IB points (excluding bonus points)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://uvic.ca/registrar/safa/entrance-scholarships/dept/international.php"
+          },
+          {
+            "name": "Beacon Academy Jakarta Entrance Scholarship",
+            "amount_text": "School-specific award for Beacon Academy (Jakarta) graduates; amount not checked",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/beacon-academy-jakarta-entrance-scholarship.php"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Amounts listed in guide are 2026-27 values and change yearly. Specific-criteria scholarship applications Feb 15 to Apr 30."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Needs Grade 11 Chemistry and Physics, senior academic math (pre-calculus) and two senior sciences. Tuition higher (CAD 50,058 sample). Summer entry option with Dec 31 deadline for high school graduates."
+        },
+        {
+          "faculty": "Business (BCom, Gustavson)",
+          "note": "Direct entry from high school. Needs senior English and pre-calculus-level math; estimated competitive average 85% (Canadian), IB 30."
+        },
+        {
+          "faculty": "Computer Science",
+          "note": "Higher tuition (CAD 43,292 sample); January entry also available (Sept 30 deadline)."
+        }
+      ],
+      "notes": "UVic does not publish an Indonesia country page; requirements inferred from the 'all other curriculums' rule on program pages.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia: no Indonesia-specific page; SMA treated under 'all other curriculums' with no published minimum average",
+          "application.rounds: early admission has no exact date",
+          "funding: Beacon Academy Jakarta scholarship amount not verified"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-victoria-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Victoria",
+        "country": "Canada",
+        "city": "Victoria",
+        "control": "public",
+        "website": "https://www.uvic.ca",
+        "international_page_url": "https://www.uvic.ca/undergraduate/info-for/international-students/index.php"
+      },
+      "program": {
+        "name": "Master of Global Business (MGB)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://uvic.ca/gustavson/gill/mgb/index.php",
+        "source_url": "https://uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/global-business-mgb.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September entry (paths 1 and 2)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-30",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives day/month without year; assumed to apply to Sept 2027 entry."
+          },
+          {
+            "name": "January entry (paths 3 and 4)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives day/month without year."
+          }
+        ],
+        "rolling": false,
+        "notes": "12-16 months, three study locations on three continents plus mandatory 3-7 month global internship. Apply via uvic.ca/application.",
+        "source_url": "https://uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/global-business-mgb.php"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's with at least B average over last 2 years; minimum B- in Finance, International Business, Accounting, Marketing and OB/HR. UVic lists Indonesian S1 minimum 3.0/4.0 as general guide.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/admission-requirements/additional-international-applicant-information/index.php"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "No section below 20 for tests taken before 2026-01-21; for tests after that date UVic lists the new TOEFL scale: overall 4.5, no section below 4.0.",
+        "duolingo": null,
+        "pte": 65,
+        "other": "PTE 65 (no skill below 60); CAEL 70 (no component below 60); Cambridge C1/C2 180 (no component below 170); MET 64",
+        "waiver_note": "Waived if English is your primary language, or degree from a designated English-speaking country, or degree from a recognized institution where English is the language of instruction. Scores older than 2 years not accepted. Departments may set higher minimums.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/language-proficiency/index.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT not required (stated on program page).",
+        "source_url": "https://uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/global-business-mgb.php"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Written statement (about 500-700 words) on your preferred path choice",
+            "word_limit": 700,
+            "required": true
+          },
+          {
+            "prompt": "3-minute video (uploaded unlisted, link submitted as PDF)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "500-700 word statement on preferred path choice, plus 3-minute video",
+        "note": "Summarized from program page; exact video question not published on page read.",
+        "source_url": "https://uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/global-business-mgb.php"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least 2 academic",
+        "note": "At least 3 assessment reports; more encouraged.",
+        "source_url": "https://uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/global-business-mgb.php"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "video link",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "No interview mentioned; video submission required.",
+        "source_url": "https://uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/global-business-mgb.php"
+      },
+      "costs": {
+        "application_fee": 187.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International rate applies if any document originates outside Canada (domestic-only documents: CAD 145.25).",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program cost only via UVic tuition fee estimator; figure not shown on pages read.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not published on graduate pages read.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/how-to-apply/index.php"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No program scholarships listed on pages read."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Cohorts of about 40 students; designed for pre-experience candidates with up to 5 years' post-graduation work.",
+          "source_url": "https://uvic.ca/gustavson/gill/mgb/index.php"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition_per_year: only available via interactive estimator",
+          "english: program-specific English section empty; university graduate minimums used",
+          "application.rounds: deadline year not stated on page",
+          "outcomes.employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-victoria-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Victoria",
+        "country": "Canada",
+        "city": "Victoria",
+        "control": "public",
+        "website": "https://www.uvic.ca",
+        "international_page_url": "https://www.uvic.ca/undergraduate/info-for/international-students/index.php"
+      },
+      "program": {
+        "name": "Master of Engineering in Applied Data Science (MADS)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uvic.ca/ecs/programs/professional-programs/meng-mads/index.php",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/applied-data-science-meng.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists two deadline sets without labels: Sept by Apr 30 / Jan by Aug 31, and Sept by Jun 30 / Jan by Oct 31. International deadline likely the earlier set (Apr 30 / Aug 31) but not confirmed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Course-based, about 1 year full-time, optional co-op. Self-funded program.",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/applied-data-science-meng.php"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Most students hold a degree in electrical/computer engineering, computer science or related field; no program GPA stated. UVic general guide: Indonesian S1 min 3.0/4.0.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/admission-requirements/additional-international-applicant-information/index.php"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "No section below 20 for tests taken before 2026-01-21; for tests after that date UVic lists the new TOEFL scale: overall 4.5, no section below 4.0.",
+        "duolingo": null,
+        "pte": 65,
+        "other": "PTE 65 (no skill below 60); CAEL 70 (no component below 60); Cambridge C1/C2 180 (no component below 170); MET 64",
+        "waiver_note": "Waived if English is your primary language, or degree from a designated English-speaking country, or degree from a recognized institution where English is the language of instruction. Scores older than 2 years not accepted. Departments may set higher minimums.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/language-proficiency/index.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT mentioned on program page.",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/applied-data-science-meng.php"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent, max 2 pages",
+        "note": "",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/applied-data-science-meng.php"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/applied-data-science-meng.php"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/applied-data-science-meng.php"
+      },
+      "costs": {
+        "application_fee": 187.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International rate applies if any document originates outside Canada (domestic-only documents: CAD 145.25).",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Self-funded program; cost only via tuition fee estimator.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not published on graduate pages read.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/how-to-apply/index.php"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: international deadline not labeled on page",
+          "costs.tuition_per_year: estimator only",
+          "tests: GRE not mentioned (assumed not required)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-victoria-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Victoria",
+        "country": "Canada",
+        "city": "Victoria",
+        "control": "public",
+        "website": "https://www.uvic.ca",
+        "international_page_url": "https://www.uvic.ca/undergraduate/info-for/international-students/index.php"
+      },
+      "program": {
+        "name": "Master of Engineering in Electrical and Computer Engineering (MEng)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uvic.ca/engineering/ece/future/graduate/meng/index.php",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Day/month on page; year assumed."
+          },
+          {
+            "name": "January entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-09-30",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "May entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2028-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Coursework plus supervised final project with oral defence (not thesis). Requires a faculty supervisor who agrees to supervise; name them on the application. International applicants advised to apply early for permits.",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UVic country guide lists Indonesia: Bachelor's degree (Sarjana I / S1), minimum 3.0/4.0. Programs may set higher requirements.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/admission-requirements/additional-international-applicant-information/index.php"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "No section below 20 for tests taken before 2026-01-21; for tests after that date UVic lists the new TOEFL scale: overall 4.5, no section below 4.0.",
+        "duolingo": null,
+        "pte": 65,
+        "other": "PTE 65 (no skill below 60); CAEL 70 (no component below 60); Cambridge C1/C2 180 (no component below 170); MET 64",
+        "waiver_note": "Waived if English is your primary language, or degree from a designated English-speaking country, or degree from a recognized institution where English is the language of instruction. Scores older than 2 years not accepted. Departments may set higher minimums.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/language-proficiency/index.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on program page.",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on credential page.",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "supervisor agreement",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
+      },
+      "costs": {
+        "application_fee": 187.0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International rate applies if any document originates outside Canada (domestic-only documents: CAD 145.25).",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program fee = 5.0 tuition instalments (6.0 if registration extends); international amounts only via estimator/calendar.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Not published on graduate pages read.",
+        "source_url": "https://www.uvic.ca/graduate/finances/tuition-costs/index.php"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "UVic civil engineering master's is thesis-based (MASc), so ECE MEng used as the taught engineering option. Project-based, not purely taught.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition_per_year: estimator only",
+          "eligibility: program GPA not stated",
+          "english: program section empty; university minimums used"
+        ]
+      }
+    }
+  ]
+}

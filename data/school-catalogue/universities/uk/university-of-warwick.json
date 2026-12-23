@@ -1,0 +1,756 @@
+{
+  "school": "University of Warwick",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-warwick-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Warwick",
+        "country": "United Kingdom",
+        "city": "Coventry",
+        "control": "public",
+        "website": "https://warwick.ac.uk",
+        "international_page_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://warwick.ac.uk/study/undergraduate/",
+        "source_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UCAS 2027 cycle date; time per UCAS deadline (as stated by Bristol)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Warwick typically does not interview; offers based on UCAS application (Civil Engineering page).",
+        "source_url": "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "European/North American systems",
+          "Warwick International Foundation Programme (IFP)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Ijazah SMA/MA is not sufficient for direct entry; Warwick IFP (or IB/A-levels) required. IFP completers get a guaranteed conditional offer for selected related courses.",
+        "source_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 87,
+        "toefl_note": "UG Band A shown (lowest). Old scale 87 (L21 W21 R22 S23); new scale 4.5 overall, 4.5 each. Band B: IELTS 6.5/6.0, TOEFL 92, PTE 69, Duolingo 120. Band C: IELTS 7.0/6.5, TOEFL 100 (new 5.0), PTE 75, Duolingo 130.",
+        "duolingo": 110,
+        "pte": 60,
+        "other": "Band A: Duolingo min 100 each; PTE min 59 each; Cambridge C1/C2 170 overall, 165 each",
+        "waiver_note": "Band depends on course. Tests taken on/after 1 Sep 2025 for 2027 entry; One Skill Retake not accepted; Duolingo must show separate skill scores.",
+        "source_url": "https://warwick.ac.uk/study/undergraduate/apply/english-language-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions test for Civil Engineering; some courses may differ (not verified)",
+        "source_url": "https://warwick.ac.uk/study/undergraduate/courses/beng-civil-engineering",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies prepared you for this course?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What experiences outside of education have helped you prepare, and why are they valuable?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total, at least 350 characters per question (2027 entry)",
+        "note": "",
+        "source_url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/personal-statement/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher/adviser (UCAS reference)",
+        "note": "Standard UCAS reference; not stated on Warwick pages read",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "UCAS application",
+        "predicted/final grades",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Warwick doesn't typically interview (stated on Civil Engineering page)",
+        "source_url": "https://warwick.ac.uk/study/undergraduate/courses/beng-civil-engineering",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee bands 2027-28: Band 0 GBP 21,950; Band 1 GBP 29,260; Band 2 (lab-based) GBP 37,310 per year; band depends on course",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://warwick.ac.uk/study/undergraduate/courses/beng-civil-engineering",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Engineering offers no pre-enrolment scholarships; university-wide international scholarships not verified"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering (Civil)",
+          "note": "A-levels AAA incl. Maths and Physics; IB 36 with HL Maths 6 and HL Physics 6; English Band A"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: course-to-band mapping not shown",
+          "living_cost: not retrieved",
+          "scholarships: none verified",
+          "recommendations count from UCAS standard"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-warwick-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Warwick",
+        "country": "United Kingdom",
+        "city": "Coventry",
+        "control": "public",
+        "website": "https://warwick.ac.uk",
+        "international_page_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.wbs.ac.uk/courses/masters/management/",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-02",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Single deadline; highly competitive, apply early"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deposit due within 4 weeks of offer if accepting (amount not stated). One application fee covers multiple WBS master's applications.",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 from BAN-PT 'A'/Unggul or 'B'/Baik Sekali accredited universities only. 2:1 = GPA 3.3-3.69 (A-accredited) or 3.7+ (B); first = 3.7+ (A); 2:2 = 3.0-3.29 (A) or 3.3-3.69 (B). Programme: 2:1 or equivalent; arts, social science, humanities, engineering, maths welcome; institution standing considered. No work experience required (3+ yrs steered to MBA).",
+        "source_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "New scale TOEFL 5 overall, 4.5 each (old-scale equivalent not given)",
+        "duolingo": 130,
+        "pte": null,
+        "other": "IELTS: max two components at 6.0/6.5, rest 7.0+, single sitting. Duolingo 130 (110 in two, 130 in two). CPE/CAE 190 (2x170, 2x190). Trinity ISE III/IV.",
+        "waiver_note": "Degree taught entirely in English completed in last 2 years may qualify. PTE not listed.",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: why this course, how it fits your career plans, and what you will contribute to your cohort (no word limit given)",
+        "note": "",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (professional if studies finished 2+ years ago)",
+        "note": "",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts with final-year module list",
+        "translations if needed",
+        "personal statement",
+        "reference",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 41500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "EU/International fee (UK GBP 33,200)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.wbs.ac.uk/courses/masters/management/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "WBS master's scholarships page not retrieved"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "deposit amount not stated",
+          "scholarships not retrieved",
+          "living_cost not retrieved",
+          "interview not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-warwick-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Warwick",
+        "country": "United Kingdom",
+        "city": "Coventry",
+        "control": "public",
+        "website": "https://warwick.ac.uk",
+        "international_page_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia"
+      },
+      "program": {
+        "name": "MSc Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "On-time deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-02",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Start 27 Sep 2027. On-time deadline 2 Aug 2027 for Sept/Oct 2027 start; late applications accepted but may not be processed in time.",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 from BAN-PT 'A'/Unggul or 'B'/Baik Sekali accredited universities only. 2:1 = GPA 3.3-3.69 (A-accredited) or 3.7+ (B); first = 3.7+ (A); 2:2 = 3.0-3.29 (A) or 3.3-3.69 (B). Programme: first or high 2:1 in CS, maths, statistics, physics or other quantitative subject.",
+        "source_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "PG Band A; other test equivalents on Warwick's accepted-tests list (not retrieved)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Tests within 2 years 1 month of start. Waiver possible for nationals of UKVI English-speaking countries or degree fully in English in such a country (department discretion).",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/apply/english/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned on course page",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "Typically one academic reference",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "reference",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Fee on separate Warwick fees page (not retrieved)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "tuition_per_year: not retrieved",
+          "application_fee: not stated",
+          "personal statement: not stated",
+          "english other tests: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-warwick-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Warwick",
+        "country": "United Kingdom",
+        "city": "Coventry",
+        "control": "public",
+        "website": "https://warwick.ac.uk",
+        "international_page_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia"
+      },
+      "program": {
+        "name": "MSc Advanced Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "On-time deadline (2026 cycle)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-08-02",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page showed 2026 entry; 2027 deadline not yet seen (other Warwick PGT courses use 2 Aug 2027)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Fetched page covered 2026 entry. Warwick has no civil engineering taught MSc on pages found.",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 from BAN-PT 'A'/Unggul or 'B'/Baik Sekali accredited universities only. 2:1 = GPA 3.3-3.69 (A-accredited) or 3.7+ (B); first = 3.7+ (A); 2:2 = 3.0-3.29 (A) or 3.3-3.69 (B). Programme: 2:1 in engineering, physical sciences or maths, plus post-A-level maths incl. differential equations; a maths skills test may be required.",
+        "source_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "PG Band A; other test equivalents on Warwick's accepted-tests list (not retrieved)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Tests within 2 years 1 month of start. Waiver possible for nationals of UKVI English-speaking countries or degree fully in English in such a country (department discretion).",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/apply/english/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Possible mathematical skills test",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "References required (number not stated)",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificates",
+        "transcripts",
+        "references",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "Not listed",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/msc-advanced-mechanical-engineering",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "2027 cycle not published on fetched page",
+          "tuition not listed",
+          "duration not stated (180 credits)",
+          "references count not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-warwick-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Warwick",
+        "country": "United Kingdom",
+        "city": "Coventry",
+        "control": "public",
+        "website": "https://warwick.ac.uk",
+        "international_page_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "On-time deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-02",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "On-time deadline 2 Aug 2027 for Sept/Oct 2027 start; late applications accepted but may not be processed in time.",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 from BAN-PT 'A'/Unggul or 'B'/Baik Sekali accredited universities only. 2:1 = GPA 3.3-3.69 (A-accredited) or 3.7+ (B); first = 3.7+ (A); 2:2 = 3.0-3.29 (A) or 3.3-3.69 (B). Programme: 2:2 or equivalent in an appropriate subject; non-graduates may qualify with relevant work experience.",
+        "source_url": "https://warwick.ac.uk/study/international/countryinformation/seasia/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "PG Band A; other test equivalents on Warwick's accepted-tests list (not retrieved)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Tests within 2 years 1 month of start. Waiver possible for nationals of UKVI English-speaking countries or degree fully in English in such a country (department discretion).",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/apply/english/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificates",
+        "transcripts",
+        "reference",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Not stated on course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Commonwealth Shared Scholarship",
+            "amount_text": "Full award (Commonwealth LMIC nationals only)",
+            "international_eligible": false,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://warwick.ac.uk/study/postgraduate/courses/pgcert-pgdip-mph-public-health/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Commonwealth Shared Scholarship is for Commonwealth countries; Indonesia is not eligible."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "tuition_per_year: not stated",
+          "application_fee: not stated",
+          "personal statement: not stated"
+        ]
+      }
+    }
+  ]
+}

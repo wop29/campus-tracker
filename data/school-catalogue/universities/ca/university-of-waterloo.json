@@ -1,0 +1,823 @@
+{
+  "school": "University of Waterloo",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-waterloo-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Waterloo",
+        "country": "Canada",
+        "city": "Waterloo",
+        "control": "public",
+        "website": "https://uwaterloo.ca",
+        "international_page_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://uwaterloo.ca/future-students/",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Engineering (except Architecture)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents and AIF due 2027-02-01; online video interview required"
+          },
+          {
+            "name": "All other programs",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents and AIF (where required) due 2027-02-15"
+          },
+          {
+            "name": "Pharmacy",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due 2027-01-20, 2 p.m. Eastern"
+          },
+          {
+            "name": "Optometry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-12",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Same dates for international applicants. First-year entry is September only. Late applications reviewed only if spaces remain. Applicants outside Ontario high schools apply through OUAC (105 form).",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia National System: Sekolah Menengah Atas certificate. Example (Computer Science): senior Mathematics in the low 90s, senior English, overall average low to mid 90s. Requirements vary by program.",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Tests before 2026-01-21: 90 overall, writing 25, speaking 25. New TOEFL (on/after 2026-01-21, 1-6 scale): 4.5 overall, writing 5, speaking 5. MyBest not accepted.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "IELTS needs 6.5 writing/speaking, 6.0 reading/listening (or 7.0 overall with 6.0 each). PTE 65 writing/speaking. Cambridge C1/C2 180 overall (176 each). Duolingo needs Literacy and Production 125. Tests must be taken on/after 2025-05-01.",
+        "waiver_note": "Exempt if four most recent years of full-time education were in an English-language school system (proof from school required).",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/english-language-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT not listed among requirements on the Indonesia requirements page. Math contests (Euclid, CSMC) are optional but recommended for Math/CS/CFM.",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Tell us about a passion or strong interest of yours",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Community involvement",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Experience reflection",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Goals for Waterloo",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Outside the classroom",
+            "word_limit": 150,
+            "required": true
+          }
+        ],
+        "personal_statement": "Admission Information Form (AIF), 150 words per question; only for Engineering (not Architecture), Mathematics/CS and CFM",
+        "note": "Prompts shown are the AIF section headings; full question wording is in the applicant portal. AIF not used for Arts, Environment, Health, Science, Architecture, AFM or SFM. Software Engineering adds a Supplementary Information Form.",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/admission-information-form",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No reference letters required for general first-year admission.",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/admission-information-form",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "high school transcripts",
+        "English test score",
+        "Admission Information Form (some programs)"
+      ],
+      "interview": {
+        "type": "required",
+        "note": "Online video interview required for all Engineering programs except Architecture; none for most other programs.",
+        "source_url": "https://uwaterloo.ca/future-students/admissions/admission-information-form",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 159,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "OUAC base fee for first 3 choices; +CAD 51 per extra choice; Waterloo document evaluation fee CAD 95 for applicants outside Ontario high schools (Group B); +CAD 60 program fee for Engineering or Architecture.",
+        "tuition_per_year": 73000,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International estimate for Computer Science (two terms). Range CAD 51,000 (Environment) to 75,000 (Engineering). Incidental fees included. Upper-year AFM tuition is higher. Co-op fee CAD 836 per term.",
+        "living_cost_per_year": 16294,
+        "living_currency": "CAD",
+        "living_source_note": "First-year traditional residence + Traditional B meal plan for 8 months, 2026-27: CAD 16,294 to 18,872. Books ~CAD 1,500.",
+        "source_url": "https://uwaterloo.ca/future-students/financing/tuition",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Student Entrance Scholarship",
+            "amount_text": "CAD 10,000 (first year, split over two terms)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://uwaterloo.ca/future-students/financing/scholarships/international-students"
+          },
+          {
+            "name": "Faculty of Mathematics Global Scholarships",
+            "amount_text": "Up to 10 awards of CAD 12,000 to 40,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://uwaterloo.ca/future-students/financing/scholarships/international-students"
+          },
+          {
+            "name": "Faculty of Science International Student Scholarships",
+            "amount_text": "Up to 15 awards of CAD 25,000 to 80,000",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://uwaterloo.ca/future-students/financing/scholarships/international-students"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Need-based bursaries up to CAD 2,000 only after first year. Some programs excluded from the entrance scholarship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Computer Science / Mathematics",
+          "note": "Senior Math in the low 90s; overall low-mid 90s (Indonesia system); AIF required; contests recommended"
+        },
+        {
+          "faculty": "Engineering",
+          "note": "Earlier application deadline 2027-01-15; AIF and online video interview required; extra CAD 60 OUAC program fee"
+        },
+        {
+          "faculty": "Accounting and Financial Management",
+          "note": "No AIF; higher upper-year tuition"
+        }
+      ],
+      "notes": "Indonesian SMA accepted directly; Indonesia-specific grades confirmed only for Computer Science on official page (other program pages use the same pattern).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "tuition: only 2026-27 estimates published",
+          "eligibility_indonesia: grade ranges checked only for Computer Science; other programs differ",
+          "essays: full AIF question wording only in applicant portal (headings recorded)",
+          "accepted_alternatives: other curricula (IB, A-levels) not checked",
+          "tests: SAT/ACT policy not explicitly stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-waterloo-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Waterloo",
+        "country": "Canada",
+        "city": "Waterloo",
+        "control": "public",
+        "website": "https://uwaterloo.ca",
+        "international_page_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia"
+      },
+      "program": {
+        "name": "Master of Business, Entrepreneurship and Technology (MBET)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (September) admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "February 1 for September admission"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline published without a year; assumed to apply to Fall 2027. Apply 2-4 weeks before deadline.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year honours bachelor's (or equivalent) with min 75% overall; Indonesia S1 minimum standing listed as 3/4. At least one year of full-time work experience (co-op or post-grad).",
+        "source_url": "https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/international-students/international-admission-equivalencies",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": null,
+        "toefl_note": "New TOEFL iBT (1-6 scale): 4.5 overall, writing 5, speaking 5 (as listed). IELTS 7.0 needs writing/speaking 6.5.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if applicable (degree not taught in English).",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Letter of Intent, up to 500 words (why MBET, prior work/business/entrepreneurial experience)",
+        "note": "Program-specific questions completed in the online application.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic; second academic or professional",
+        "note": "Referees submit online forms via the applicant portal.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume",
+        "Letter of Intent (max 500 words)",
+        "transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/business-entrepreneurship-and-technology-master-business",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "CAD 150 per program, non-refundable; no waiver mentioned.",
+        "tuition_per_year": 72774,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International Fall 2026 tuition CAD 24,258 per term x 3 terms (12-month program) = ~CAD 72,774, plus incidental fees CAD 1,014 per term. Calculated from per-term rate.",
+        "living_cost_per_year": 25452,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate for a single student, three terms: CAD 25,452 to 36,852 (year not stated)",
+        "source_url": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-fall-2026-international-0",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Professional coursework master's; generally self-funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application round: deadline published without year",
+          "tuition: Fall 2026 per-term rate; 2027-28 not published; annual figure calculated",
+          "interview: not mentioned",
+          "scholarships: none listed on program page",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-waterloo-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Waterloo",
+        "country": "Canada",
+        "city": "Waterloo",
+        "control": "public",
+        "website": "https://uwaterloo.ca",
+        "international_page_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia"
+      },
+      "program": {
+        "name": "Master of Data Science and Artificial Intelligence (MDSAI), co-op",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (September) admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "January 15 for September admission (full-time co-op and full-time non-co-op are Fall only)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline published without a year; assumed Fall 2027. Documents can be uploaded up to 2 weeks after deadline. Reviews ~8-10 weeks after deadline.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Honours bachelor's in data science, CS, statistics, math or related, min 78% overall; senior-level CS or statistics experience. Indonesia S1 minimum standing listed as 3/4.",
+        "source_url": "https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/international-students/international-admission-equivalencies",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "New TOEFL iBT (1-6 scale): 5 overall, writing 5, speaking 5 (as listed). IELTS 7.5 needs writing/speaking 7.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if applicable (degree not taught in English).",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest, up to 500 words",
+        "note": "Program-specific questions completed in the online application.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least two academic",
+        "note": "Referees submit online forms via the applicant portal.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume",
+        "statement of interest (max 500 words)",
+        "program-specific questions",
+        "transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/data-science-and-artificial-intelligence-co-op-master-data",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "CAD 150 per program, non-refundable; no waiver mentioned.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Charged per course: Fall 2026 international CAD 6,272 per course (3+ courses/term), plus incidental CAD 1,014 and co-op fee CAD 836 per term. Annual total not published.",
+        "living_cost_per_year": 25452,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate for a single student, three terms: CAD 25,452 to 36,852 (year not stated)",
+        "source_url": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-fall-2026-international-0",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Professional coursework master's; generally self-funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: charged per course; annual total not published",
+          "application round: deadline published without year",
+          "scholarships: none listed",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-waterloo-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Waterloo",
+        "country": "Canada",
+        "city": "Waterloo",
+        "control": "public",
+        "website": "https://uwaterloo.ca",
+        "international_page_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia"
+      },
+      "program": {
+        "name": "Civil Engineering, Master of Engineering (MEng)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (September) admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "February 1 for September admission (also June 1 for January, October 1 for May)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline published without a year; assumed to apply to Fall 2027. Apply 2-4 weeks before deadline.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Honours bachelor's (or equivalent) with 75% average; Indonesia S1 minimum standing listed as 3/4.",
+        "source_url": "https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/international-students/international-admission-equivalencies",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "New TOEFL iBT (1-6 scale): 4.5 overall, writing 4.5, speaking/reading/listening 4 (as listed). IELTS 6.5 needs writing/speaking 6.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if applicable (degree not taught in English).",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "No statement listed; program-specific questions in online application",
+        "note": "Program-specific questions completed in the online application.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Referees submit online forms via the applicant portal.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume",
+        "program-specific questions",
+        "transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/engineering/civil-engineering-master-engineering-meng",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "CAD 150 per program, non-refundable; no waiver mentioned.",
+        "tuition_per_year": 52200,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Fall 2026 MEng international tuition CAD 17,400 per term x 3 terms = ~CAD 52,200 (calculated), plus incidental CAD 1,014 per term. Civil MEng not listed separately from general MEng row.",
+        "living_cost_per_year": 25452,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate for a single student, three terms: CAD 25,452 to 36,852 (year not stated)",
+        "source_url": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-fall-2026-international-0",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Professional coursework master's; generally self-funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application round: deadline published without year",
+          "tuition: Fall 2026 general MEng rate; annual figure calculated; 2027-28 not published",
+          "funding: self-funded, no funding provided",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-waterloo-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Waterloo",
+        "country": "Canada",
+        "city": "Waterloo",
+        "control": "public",
+        "website": "https://uwaterloo.ca",
+        "international_page_url": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/international-system/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Service (MPS), co-op",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/public-service-co-op-master-public-service-mps",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/public-service-co-op-master-public-service-mps",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (September) admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "February 1 for September admission; decisions aimed 6-8 weeks after deadline"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline published without a year; assumed to apply to Fall 2027. Apply 2-4 weeks before deadline.",
+        "source_url": "https://uwaterloo.ca/master-of-public-service/program-overview/admissions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Honours bachelor's or equivalent with at least 75% (B) over final two years; most disciplines considered. Indonesia S1 minimum standing listed as 3/4.",
+        "source_url": "https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/international-students/international-admission-equivalencies",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "New TOEFL iBT (1-6 scale): 5 overall, writing 5, speaking 5 (as listed). IELTS 7.5 needs writing/speaking 7.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if applicable (degree not taught in English).",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/public-service-co-op-master-public-service-mps",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/public-service-co-op-master-public-service-mps",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest, max 500 words",
+        "note": "Program-specific questions completed in the online application.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/public-service-co-op-master-public-service-mps",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least two academic",
+        "note": "Referees submit online forms via the applicant portal.",
+        "source_url": "https://uwaterloo.ca/master-of-public-service/program-overview/admissions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume (max 2 pages)",
+        "statement of interest (max 500 words)",
+        "transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed on program page.",
+        "source_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/public-service-co-op-master-public-service-mps",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "CAD 150 per program, non-refundable; no waiver mentioned.",
+        "tuition_per_year": 43890,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Fall 2026 international tuition CAD 14,630 per term x 3 = ~CAD 43,890 (calculated), plus incidental CAD 1,014 and co-op fee CAD 836 per term.",
+        "living_cost_per_year": 25452,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate for a single student, three terms: CAD 25,452 to 36,852 (year not stated)",
+        "source_url": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-fall-2026-international-0",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Professional coursework master's; generally self-funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Program warns international applicants that government co-op jobs are hard to get for non-citizens/non-PRs; contact the MPS Program Officer before applying. Non-co-op option only for those with 1+ year full-time public service experience.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application round: deadline published without year",
+          "tuition: Fall 2026 per-term rate; annual figure calculated",
+          "scholarships: tuition/funding page not reviewed",
+          "outcomes: not published"
+        ]
+      }
+    }
+  ]
+}

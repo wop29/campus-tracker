@@ -1,0 +1,698 @@
+{
+  "school": "University of Alberta",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-alberta-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/admissions/",
+        "source_url": "https://www.ualberta.ca/en/admissions/undergraduate/apply.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Scholarship application deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-10",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For application-based entrance scholarships (per 2027-28 international handbook)"
+          },
+          {
+            "name": "Fall 2027 application deadline (most programs)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page does not say whether March 1 applies specifically to international applicants; faculty-specific deadlines via the deadline selector"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open Oct 1. Proof of English proficiency due Aug 1, 2027. Apply at apply.ualberta.ca.",
+        "source_url": "https://www.ualberta.ca/en/admissions/undergraduate/apply.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB",
+          "A-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesian National Curriculum accepted: early admission on Grade 11 transcript and Grade 12 results to date; final admission on SMA Ijazah and Nilai Ujian Sekolah. Five subjects required; program-specific subjects apply. No minimum average stated on country page.",
+        "source_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "Handbook lists TOEFL iBT new scale 4.5 overall with no band below 4.5 (text possibly garbled); programs stressing spoken English need higher (TOEFL speaking 5.0, IELTS speaking 7.5, Duolingo 140/120)",
+        "duolingo": 120,
+        "pte": null,
+        "other": "Duolingo 120 with no subscore below 100",
+        "waiver_note": "Exemptions exist (not read); proof due Aug 1, 2027",
+        "source_url": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "Not stated",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No personal statement or references mentioned for general admission",
+        "source_url": "https://www.ualberta.ca/en/admissions/undergraduate/apply.html"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "Grade 11 and Grade 12 transcripts",
+        "SMA Ijazah and Nilai Ujian Sekolah (final)",
+        "certified English translations",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned for general admission",
+        "source_url": "https://www.ualberta.ca/en/admissions/undergraduate/apply.html"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable fee per application; no waivers; amount not shown on page CAD 100 for current or former University of Alberta students.",
+        "tuition_per_year": 41300,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated first-year international tuition for general Arts or Science ('$41,300+'); tuition guarantee fixes total program tuition at offer",
+        "living_cost_per_year": 14800,
+        "living_currency": "CAD",
+        "living_source_note": "University handbook: residence with meal plan $14,800+; books/supplies/fees $3,700+",
+        "source_url": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Admission Scholarship",
+            "amount_text": "Up to CAD 10,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf"
+          },
+          {
+            "name": "Regional Excellence Scholarship",
+            "amount_text": "Up to CAD 5,000 (select-region schools, 80%+ average)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf"
+          },
+          {
+            "name": "International Leader Scholarship",
+            "amount_text": "Up to CAD 15,000",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-10",
+            "url": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf"
+          },
+          {
+            "name": "President's International Distinction Scholarship",
+            "amount_text": "CAD 120,000 over four years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-01-10",
+            "url": "https://preview.ualberta.ca/en/admissions/media-library/uai-assets/docs/viewbook-2027-28/web-spreads/ua_handbook_international_2027-28_web_spreads.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international-specific deadline not confirmed",
+          "english.toefl: handbook text unclear",
+          "english.pte: not listed",
+          "tests.sat_act: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-alberta-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Management Analytics (MMA), Alberta School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international window",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open Sept 1, 2026"
+          }
+        ],
+        "rolling": false,
+        "notes": "CAD 5,000 non-refundable tuition deposit within four weeks of offer.",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Recognized undergraduate degree in STEM or business; minimum GPA 3.0 over last two years / 60 credits",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "University of Alberta English requirements apply unless exempt (minimums not on page)",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent: interest and academic, professional and career goals",
+        "note": "",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic, professional or extracurricular",
+        "note": "",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "other_documents": [
+        "resume",
+        "statement of intent",
+        "transcripts",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Kira Talent timed video and written interview by invitation; possible second interview",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not on admissions page",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "english: minimums not on page",
+          "costs.application_fee: not stated",
+          "costs.tuition_per_year: not found",
+          "program.duration_months: not stated",
+          "funding: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-alberta-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "MSc in Computing Science, Multimedia specialization",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/multimedia.html",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "MSc Multimedia, Fall 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open Oct 1, 2026; rolling decisions Dec-Apr; late applications at committee discretion"
+          }
+        ],
+        "rolling": true,
+        "notes": "Course-based MSc in Computing Science discontinued since 2021; Multimedia is the open non-thesis-style option (course-based status assumed from context, not stated explicitly).",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Minimum GPA 3.0 typical; committee often admits 3.5+",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 100,
+        "toefl_note": "At least 21 per skill",
+        "duolingo": 120,
+        "pte": 68,
+        "other": "Duolingo 120 (no subscore below 100); CAEL 70 (60 per subtest)",
+        "waiver_note": "Scores older than 2 years not accepted",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE recommended for non-Canadian degrees; strong applicants Q155, AW 4.0",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, 2-page limit",
+        "note": "",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "two academic",
+        "note": "Letters on letterhead, submitted by referee",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "other_documents": [
+        "transcripts",
+        "statement of purpose",
+        "English test",
+        "GRE (recommended)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 135,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Small number of waivers for applicants from underdeveloped countries via departmental form; fee listed under Fall 2026 fees",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "program: course-based status of MSc Multimedia not explicitly confirmed",
+          "costs.tuition_per_year: not found",
+          "program.duration_months: not stated",
+          "eligibility.indonesian_bachelor_accepted: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-alberta-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Civil and Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html",
+        "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Department deadline page (last updated Feb 2021, dates without year) lists MEng course-based September admission: international April 15, Canadian July 15; no Winter admission. Treat as indicative only and confirm for 2027.",
+        "source_url": "https://ualberta.ca/engineering/civil-environmental-engineering/graduate-studies/how-to-apply/application-document-deadlines.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Average 3.0 in last two years of undergraduate work or equivalent",
+        "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "90 with at least 21 per section for tests before 21 Jan 2026; new-scale requirement listed as 4.5 (possible typo)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other approved English exams accepted",
+        "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 135,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Alberta graduate (GPS) application fee as listed on Computing Science page (Fall 2026 fees)",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Minimum 9 months.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: only an outdated (2021) deadline page found; 2027 dates unconfirmed",
+          "program.start_terms: September only per old page",
+          "costs.tuition_per_year: not found",
+          "recommendations: not stated",
+          "english.ielts: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-alberta-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), General Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html",
+        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall 2027 application opened Oct 1, 2026; closing date not stated on requirements page.",
+        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's from a recognized institution; GPA 3.0/4 (B) over last two years or 60 credits; public-health experience preferred",
+        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "At least 21 per skill",
+        "duolingo": 125,
+        "pte": 61,
+        "other": "Duolingo 125 (no subscore below 105); PTE 61 (band 60)",
+        "waiver_note": "Exempt if from a country/institution on the university exemption list; letters of proficiency not accepted",
+        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on requirements page",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: Fall 2027 closing date not stated",
+          "recommendations: not stated",
+          "essays: not stated",
+          "costs.application_fee: not stated for MPH",
+          "costs.tuition_per_year: not found",
+          "program.duration_months: not stated"
+        ]
+      }
+    }
+  ]
+}

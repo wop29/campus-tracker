@@ -1,0 +1,858 @@
+{
+  "school": "University of Maryland, College Park",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-maryland-college-park-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Maryland, College Park",
+        "country": "United States",
+        "city": "College Park",
+        "control": "public",
+        "website": "https://umd.edu",
+        "international_page_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.umd.edu/apply/international-applicants",
+        "source_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-01",
+            "applies_to_international": true,
+            "note": "Non-binding; priority consideration and required for merit scholarship consideration"
+          },
+          {
+            "name": "Regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-20",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Later applications considered rolling, space-available"
+          }
+        ],
+        "rolling": false,
+        "notes": "Enrollment confirmation by May 1, 2027. Same deadlines for international applicants. Own portal is ApplyWeb.",
+        "source_url": "https://admissions.umd.edu/application-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific page. Non-US applicants submit official high school transcripts in original language with certified English translation, plus national exam results where appropriate.",
+        "source_url": "https://academiccatalog.umd.edu/undergraduate/requirements-application-procedures/international-student-admission/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 95,
+        "toefl_note": "95 on 0-120 scale or 5 on new 1-6 scale; no subscores listed; MyBest superscores not accepted. Below passing may lead to Maryland English Institute placement.",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for 4 years at US high school, US degree or 55+ US credits, or English first language with citizenship/degree from listed English-speaking country.",
+        "source_url": "https://admissions.umd.edu/apply/english-language-proficiency"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional through Spring and Fall 2027 cycles.",
+        "source_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Choose one of seven prompts (same themes as Common App personal essay: background/identity/talent; challenge or failure; questioning a belief; gratitude; personal growth; topic that captivates you; topic of your choice). Paste the prompt at the top of the essay. (Paraphrased; see source.)",
+            "word_limit": 650,
+            "required": true
+          }
+        ],
+        "personal_statement": "One essay up to 650 words",
+        "note": "Page does not label the cycle; assumed current for Fall 2027. No short-answer questions listed.",
+        "source_url": "https://admissions.umd.edu/apply/essay-questions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one school counselor and one teacher",
+        "note": "Sent directly by recommenders",
+        "source_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "other_documents": [
+        "activities list or resume",
+        "official high school transcripts with certified English translation",
+        "English test scores",
+        "financial certification (after admission)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Banneker/Key scholarship semifinalists are interviewed",
+        "source_url": "https://admissions.umd.edu/finance/freshman-merit-scholarships"
+      },
+      "costs": {
+        "application_fee": 80,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers available if requested before applying",
+        "tuition_per_year": 42266,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-resident tuition $21,133 per semester; plus mandatory fees $910/semester. Juniors/seniors in Business, Engineering, CS pay extra differential $1,687.50/semester.",
+        "living_cost_per_year": 20400,
+        "living_currency": "USD",
+        "living_source_note": "2025-26 university estimate: on-campus housing & food $16,436, books $1,250, transport $1,514, personal $1,200",
+        "source_url": "https://billpay.umd.edu/UndergraduateTuition"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Banneker/Key Scholarship",
+            "amount_text": "Up to full tuition, fees, housing, food and books",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2026-11-01",
+            "url": "https://admissions.umd.edu/finance/freshman-merit-scholarships"
+          },
+          {
+            "name": "President's Scholarship",
+            "amount_text": "$2,000 to $20,000 per year for four years",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2026-11-01",
+            "url": "https://admissions.umd.edu/finance/freshman-merit-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit page says U.S. citizens and eligible non-citizens are considered; international (F-1) eligibility is unclear, likely not eligible. Need-based aid uses FAFSA (US citizens/eligible non-citizens)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business, Engineering, Computer Science",
+          "note": "Higher differential tuition in junior and senior years"
+        }
+      ],
+      "notes": "Fall applicants automatically considered for spring admission. Third-party evaluation (ECE or JS&A) only for any non-US university credit.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "funding: international eligibility for merit scholarships unclear",
+          "costs.living_cost_per_year: 2025-26 estimate (2026-27 not yet published)",
+          "essays: prompts paraphrased; cycle label not on page",
+          "outcomes: class profile not collected",
+          "eligibility_indonesia: no Indonesia-specific page; 'yes' based on general non-US transcript policy",
+          "need_based_aid_for_international: inferred from FAFSA-based aid"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-maryland-college-park-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Maryland, College Park",
+        "country": "United States",
+        "city": "College Park",
+        "control": "public",
+        "website": "https://umd.edu",
+        "international_page_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Business Analytics (in-person)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.rhsmith.umd.edu/programs/business-masters",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "International priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Domestic priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          },
+          {
+            "name": "International final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-12",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page also says internationals must submit by March 15"
+          },
+          {
+            "name": "Round 6",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Rolling after April 1"
+          }
+        ],
+        "rolling": true,
+        "notes": "Decisions within about 4 weeks of complete application.",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Prerequisites: statistics plus data analytics or calculus with grade B or higher. GMAT/GRE waiver thresholds include GPA 3.2/4 in a quantitative degree.",
+        "source_url": "https://gradschool.umd.edu/admissions/international-admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 96,
+        "toefl_note": "Tests on/before 20 Jan 2026: 96 total, R26/L24/S22/W24. Tests from 21 Jan 2026 (1-6 scale): overall 5, R5/L5/S4.5/W5. IELTS bands: R/L/W 7, S 6.5. Conditional admission possible just below minimum.",
+        "duolingo": null,
+        "pte": 68,
+        "other": "PTE 68 with Writing 68; Duolingo not listed by Graduate School",
+        "waiver_note": "Waived for in-person degree from US or listed English-speaking country (e.g. Singapore, UK, Australia); Indonesia not on list.",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "Required unless waived: GPA 3.2/4 (or 80/100) in quantitative degree, or 24 months relevant post-graduate work. Automatic waiver review.",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Essay explaining your qualifications and interest in the program (paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay for GPA below 3.0, work gaps or conduct issues (paraphrased)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One essay on qualifications and interest",
+        "note": "",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores",
+        "GMAT/GRE (unless waived)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on admissions page",
+        "source_url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$2,072.50 per credit (non-resident/international) plus $90 MS association fee and $125 international fee per semester; total credits not captured",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://networth.rhsmith.umd.edu/smith/financial-information/fall-2026-tuition-ms"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Terrapin Scholar award",
+            "amount_text": "$2,500 to $15,000",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.rhsmith.umd.edu/programs/business-masters/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Awards considered for all admitted full-time in-person specialty master's students; international eligibility not explicitly stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months and credits: not captured (catalog fetch failed, budget)",
+          "program.stem_designated: not confirmed on page",
+          "costs.tuition_per_year: only per-credit rate",
+          "english.duolingo: not listed",
+          "interview: unknown",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-maryland-college-park-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Maryland, College Park",
+        "country": "United States",
+        "city": "College Park",
+        "control": "public",
+        "website": "https://umd.edu",
+        "international_page_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.umd.edu/node/25571",
+        "source_url": "https://www.cs.umd.edu/node/25571"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-04",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions mid-Feb to late March 2027; reply by April 15, 2027"
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall entry only. Separate application from PhD (program code CSMS, TerpEngage portal).",
+        "source_url": "https://www.cs.umd.edu/grad/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No published GPA minimum; academic background reviewed holistically.",
+        "source_url": "https://gradschool.umd.edu/admissions/international-admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 96,
+        "toefl_note": "Tests on/before 20 Jan 2026: 96 total, R26/L24/S22/W24. Tests from 21 Jan 2026 (1-6 scale): overall 5, R5/L5/S4.5/W5. IELTS bands: R/L/W 7, S 6.5. Conditional admission possible just below minimum.",
+        "duolingo": null,
+        "pte": 68,
+        "other": "PTE 68 with Writing 68; Duolingo not listed by Graduate School",
+        "waiver_note": "Waived for in-person degree from US or listed English-speaking country (e.g. Singapore, UK, Australia); Indonesia not on list.",
+        "source_url": "https://gradschool.umd.edu/admissions/english-language-proficiency-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://www.cs.umd.edu/grad/apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement covering academic background, research interests and goals",
+        "note": "",
+        "source_url": "https://www.cs.umd.edu/grad/apply"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "Writers have two weeks after deadline",
+        "source_url": "https://www.cs.umd.edu/grad/apply"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test scores",
+        "CV"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.cs.umd.edu/grad/apply"
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Department offers no waivers; Graduate School may for eligible applicants",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate per-credit tuition not captured; 30 credits total",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Maryland Global estimate for most grad programs (12 months, no assistantship): $62,500 total incl. living",
+        "source_url": "https://marylandglobal.umd.edu/global-learning-all/international-students-scholars/getting-started/international-students/admitted-f-1j-1-students/proof-financial-resources/estimated-cost-attendance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Research assistantships (RA)",
+            "amount_text": "Faculty-funded; not guaranteed",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.cs.umd.edu/node/25571"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Admission does not guarantee funding; hourly TA jobs carry no tuition remission."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits; non-thesis (scholarly paper) default, thesis option.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: graduate per-credit rate not captured",
+          "program.stem_designated: not stated",
+          "english: department lists no minimum; Graduate School minimums used",
+          "outcomes: not published",
+          "indonesian_bachelor_accepted: no equivalency statement found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-maryland-college-park-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Maryland, College Park",
+        "country": "United States",
+        "city": "College Park",
+        "control": "public",
+        "website": "https://umd.edu",
+        "international_page_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Engineering (M.Eng.) in Civil and Environmental Engineering (on-campus)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mage.umd.edu/node/1238",
+        "source_url": "https://mage.umd.edu/node/1238"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall on-campus",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-08",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'March 8' without year; assumed Fall 2027 cycle"
+          }
+        ],
+        "rolling": false,
+        "notes": "Professional, coursework-only degree run by Maryland Applied Graduate Engineering (MAGE). No third-party credential evaluations accepted.",
+        "source_url": "https://mage.umd.edu/node/751"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's in a STEM field from an accredited institution, GPA 3.0+; Calculus I-III and Differential Equations required.",
+        "source_url": "https://mage.umd.edu/node/1238"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 96,
+        "toefl_note": "Tests on/before 20 Jan 2026: 96 total, R26/L24/S22/W24. Tests from 21 Jan 2026 (1-6 scale): overall 5, R5/L5/S4.5/W5. IELTS bands: R/L/W 7, S 6.5. Conditional admission possible just below minimum. On-campus MAGE applicants need at least the English Bridge Program range; Intensive English range not considered.",
+        "duolingo": null,
+        "pte": 68,
+        "other": "PTE 68 with Writing 68; Duolingo not listed by Graduate School",
+        "waiver_note": "Waived for in-person degree from US or listed English-speaking country (e.g. Singapore, UK, Australia); Indonesia not on list.",
+        "source_url": "https://mage.umd.edu/node/751"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE policy not found on MAGE pages read.",
+        "source_url": "https://mage.umd.edu/node/751"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not captured",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not captured",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts (unofficial for review)",
+        "degree certificate",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition page not read; Graduate School fee $90",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://gradschool.umd.edu/admissions/international-admissions"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits (10 courses), no thesis.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "tests.gmat_gre: not found",
+          "essays/statement: not found",
+          "recommendations: not found",
+          "costs.tuition_per_year: not read (fetch budget)",
+          "program.duration_months: not stated",
+          "application.rounds: year not printed",
+          "program.stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-maryland-college-park-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Maryland, College Park",
+        "country": "United States",
+        "city": "College Park",
+        "control": "public",
+        "website": "https://umd.edu",
+        "international_page_url": "https://admissions.umd.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://spp.umd.edu/node/39",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-30",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Fall 2027 funding consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-12",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 domestic",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-14",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through Graduate School portal, program code MAPO.",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Transcripts from each institution with literal English translation; no GPA minimum published on admissions page.",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 96,
+        "toefl_note": "Tests on/before 20 Jan 2026: 96 total, R26/L24/S22/W24. Tests from 21 Jan 2026 (1-6 scale): overall 5, R5/L5/S4.5/W5. IELTS bands: R/L/W 7, S 6.5. Conditional admission possible just below minimum.",
+        "duolingo": null,
+        "pte": 68,
+        "other": "PTE 68 with Writing 68; Duolingo not listed by Graduate School",
+        "waiver_note": "Waived for in-person degree from US or listed English-speaking country (e.g. Singapore, UK, Australia); Indonesia not on list.",
+        "source_url": "https://gradschool.umd.edu/admissions/english-language-proficiency-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE/GMAT not required; optional.",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Supplementary statement on your reasons for studying public policy at UMD SPP (paraphrased; no word limit)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose (one statement can serve both SPP supplement and Graduate School SOP)",
+        "note": "",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "English test scores (TOEFL/IELTS/PTE)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://spp.umd.edu/node/39"
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition not listed on admissions page",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "Maryland Global estimate for most grad programs (12 months, no assistantship): $62,500 total incl. living",
+        "source_url": "https://marylandglobal.umd.edu/global-learning-all/international-students-scholars/getting-started/international-students/admitted-f-1j-1-students/proof-financial-resources/estimated-cost-attendance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "SPP merit funding",
+            "amount_text": "Not specified; apply by Jan 15 for consideration",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://spp.umd.edu/node/39"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months/credits: not stated",
+          "costs.tuition_per_year: not captured",
+          "funding amounts: not published on page",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

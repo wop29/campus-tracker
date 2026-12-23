@@ -1,0 +1,892 @@
+{
+  "school": "University of California, Los Angeles",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-california-los-angeles-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of California, Los Angeles",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "public",
+        "website": "https://www.ucla.edu",
+        "international_page_url": "https://admission.ucla.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admission.ucla.edu",
+        "source_url": "https://admission.ucla.edu/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UC Application filing period (Fall 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Filing period Oct 1 - Nov 30, 2026 (application opened Aug 1). Decisions released Mar 1-31, 2027 (some campuses earlier). SIR (acceptance) deadline May 1, 2027. Deadline time not stated on the page; UC traditionally uses 11:59 pm Pacific but confirm in the application. "
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of California application ($95 per campus for international applicants). No early rounds.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCE A-levels",
+          "other national certificates"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "UC Indonesia entry: you must complete SMP and SMA to be considered; report SMP and SMA subjects and results on the International Exams page of the UC application. Report grades exactly as on your school record (no conversion). Nonresident academic baseline: 15 year-long A-G-equivalent courses with a 3.4 GPA. Official records required only if admitted. UCLA: submit secondary records with subjects and grades plus any national certificates; report external exams in 'International External Exams'.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "UCLA competitive benchmarks: revised TOEFL (from 2026-01-21) 5+ with subscores 5+; old scale above 100 with subscores above 24. UC systemwide minimum is lower (80 / 4.5) but UCLA looks for these.",
+        "duolingo": 135,
+        "pte": null,
+        "other": "UC alternatives (AP/IB English, SAT W&L 31+, ACT ELA 24+) meet UC minimum",
+        "waiver_note": "Test needed if secondary schooling was not entirely in English and you had under 3 years of English instruction. Admitted non-native speakers may sit the ESLPE placement exam.",
+        "source_url": "https://admission.ucla.edu/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "note": "UCLA: SAT and ACT not considered for admission or scholarships.",
+        "source_url": "https://admission.ucla.edu/apply/international-applicants",
+        "gmat_gre": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Describe an example of your leadership experience in which you have positively influenced others, helped resolve disputes or contributed to group efforts over time. [first sentence verbatim; remainder paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you express your creative side.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What would you say is your greatest talent or skill? How have you developed and demonstrated that talent over time? [second sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you have taken advantage of a significant educational opportunity or worked to overcome an educational barrier you have faced. [partly paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe the most significant challenge you have faced and the steps you have taken to overcome this challenge. How has this challenge affected your academic achievement? [last sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Think about an academic subject that inspires you. Describe how you have furthered this interest inside and/or outside of the classroom. [second sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What have you done to make your school or your community a better place?",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Beyond what has already been shared in your application, what do you believe makes you a strong candidate for admissions to the University of California? [partly paraphrased]",
+            "word_limit": 350,
+            "required": false
+          }
+        ],
+        "personal_statement": "UC Personal Insight Questions: 4 of 8, 350 words each",
+        "note": "Answer any 4 of the 8 personal insight questions, max 350 words each. Optional 'additional comments' field is not an essay. Items marked paraphrased should be checked against the official page before display as verbatim.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not part of the UC application; UCLA international page does not mention letters.",
+        "source_url": "https://admission.ucla.edu/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Self-reported academic record (SMP and SMA)",
+        "National certificates/external exam results",
+        "English test score",
+        "Proof of funds after admission (Fall 2026: about $80,739 + $5,000 recommended)",
+        "Medical insurance"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on UCLA international page.",
+        "source_url": "https://admission.ucla.edu/apply/international-applicants",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "International applicants pay $95 per campus.",
+        "tuition_per_year": 55700,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "On-campus nonresident 2026-27: university fees $16,430 + Nonresident Supplemental Tuition $39,270. Health insurance $3,885 (waivable). UCOP 2027-28 proposed systemwide charges for new nonresidents: $57,300 before campus fees. Figures may not be final.",
+        "living_cost_per_year": 25185,
+        "living_currency": "USD",
+        "living_source_note": "University estimate 2026-27 (on campus): housing $12,299 + food $7,568 + books $1,588 + transport $969 + personal $2,761",
+        "source_url": "https://financialaid.ucla.edu/cost",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "UCLA does not award scholarships or financial aid to undergraduates who are not US citizens or permanent residents."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "UCLA English benchmarks are higher than the UC system minimum.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: some PIQ text paraphrased",
+          "application.rounds: deadline time not stated",
+          "costs: 2026-27 figures; 2027-28 not final",
+          "outcomes: not collected",
+          "undergrad_faculty_notes: major-specific requirements (e.g. Engineering, Arts) not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-los-angeles-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Los Angeles",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "public",
+        "website": "https://www.ucla.edu",
+        "international_page_url": "https://admission.ucla.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Science in Business Analytics (MSBA), UCLA Anderson",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 15,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-08",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision date on page carries an old year label; check."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-07",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Application opened September 2026 for Class of 2028. $2,000 non-refundable enrollment deposit.",
+        "source_url": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's or equivalent with strong quant background and programming experience; expected prep in linear algebra, multivariate calculus, statistics, probability, statistical modeling. UCLA Graduate Division requires a 4-year degree for international applicants.",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "iBT 100 with section minimums Writing 25, Speaking 24, Reading 21, Listening 17; new-scale minimum listed as 5.0 for tests on/after 2026-01-21 (page wording unclear). PBT 560. Home Edition and IELTS Indicator accepted for 2026-27.",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE and Duolingo not mentioned",
+        "waiver_note": "Bachelor's from US/English-medium country university, 2 years full-time study there, or (from Fall 2025) a WHED-verified institution where English is the sole language of instruction.",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "waivable",
+        "note": "Expected scores: GMAT 710, GMAT Focus 665, or GRE Quant 167. Case-by-case waiver for extenuating circumstances. Class of 2026 averages: GMAT 668, GRE 169 (as published).",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Paraphrase] Describe a project that demonstrates analytical and creative problem-solving",
+            "word_limit": 750,
+            "required": true
+          },
+          {
+            "prompt": "Statement of purpose",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Three required essays (project essay up to 750 words, statement of purpose, personal statement)",
+        "note": "Exact prompts not captured.",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Two required (third optional), ideally assessing quantitative skills and management potential.",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Resume",
+        "GMAT/GRE",
+        "English test score",
+        "Three essays"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interview by invitation only.",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 200,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate Division lists MSBA among $200-fee programs.",
+        "tuition_per_year": 75445,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program cost for Class of 2027 is $75,445 (program charges only). 2026-27 budget lists program charges $61,125 + fees $1,989 + health insurance $7,515 for the year.",
+        "living_cost_per_year": 28767,
+        "living_currency": "USD",
+        "living_source_note": "Program's 2026-27 budget: food and housing $28,767 (total budget $108,438)",
+        "source_url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSBA merit scholarships",
+            "amount_text": "Varies",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "US federal loans only for eligible students; merit awards at admission."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2026: avg GPA 3.7, GMAT 668, GRE 169. Target class size for Class of 2028: 120. No international quota.",
+          "source_url": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-designated: international students eligible for 24-month OPT extension (36 months total).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds: decision dates on page carry old year labels",
+          "essays.items: prompts paraphrased",
+          "outcomes.employment: not collected",
+          "costs.tuition_per_year: total program cost (15 months), Class of 2027 figure"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-los-angeles-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Los Angeles",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "public",
+        "website": "https://www.ucla.edu",
+        "international_page_url": "https://admission.ucla.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.ucla.edu/graduate-admissions/",
+        "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closed. Fall quarter entry only."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 cycle closed on 2026-12-15.",
+        "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Graduate Division: international applicants need a degree representing at least four years of university-level study with above-average results; minimum GPA 3.0/4.0 or equivalent. A 4-year Indonesian S1 meets the length rule. CS: competitive applicants have 3.5+ undergraduate GPA; average admit 3.60. No conditional admission or pre-master's.",
+        "source_url": "https://grad.ucla.edu/admissions/research-requirements",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 87,
+        "toefl_note": "Tests before 2026-01-21: iBT 87. Tests on/after 2026-01-21: 4.5 overall. Most recent score counts; MyBest not accepted. Below 5 (new scale) / 7.5 IELTS must take ESLPE on arrival.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted (only TOEFL iBT and IELTS Academic)",
+        "waiver_note": "Exempt with a bachelor's from an accredited US university or from a country where English is the sole language of instruction (WHED).",
+        "source_url": "https://grad.ucla.edu/admissions/english-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE not required for 2027-28 cycle; optional scores reviewed without extra weight.",
+        "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose (also serves as writing sample)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose (500 words) + personal statement (500 words)",
+        "note": "",
+        "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "At least three; letters from professors who taught you in junior/senior years recommended.",
+        "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts (one per institution)",
+        "Statement of purpose",
+        "Personal statement",
+        "TOEFL/IELTS",
+        "CV optional"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers follow Graduate Division criteria (US-only).",
+        "tuition_per_year": 30710,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "UCLA graduate budget (nonresident, all grad academic programs): fees $15,608 + NRST $15,102. Health insurance $7,515 extra (waivable). Not CS-specific.",
+        "living_cost_per_year": 37809,
+        "living_currency": "USD",
+        "living_source_note": "University graduate estimate 2026-27: housing $18,221 + food $10,546 + books $2,004 + transport $3,819 + personal $3,219",
+        "source_url": "https://financialaid.ucla.edu/Graduate/Cost-of-Attendance",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "MS applicants not eligible for departmental support. International applicants must show at least $65,000 for the first year."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average admitted GPA 3.60.",
+          "source_url": "https://www.cs.ucla.edu/graduate-requirements/",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated on admissions page",
+          "program.stem_designated: not stated",
+          "application.rounds: Fall 2027 deadline already passed",
+          "outcomes.employment: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-los-angeles-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Los Angeles",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "public",
+        "website": "https://www.ucla.edu",
+        "international_page_url": "https://admission.ucla.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Civil Engineering (Civil and Environmental Engineering Department)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "2026-27 cycle deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closed. Page labels it the 2026-2027 application cycle (read as Fall 2027 entry)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Most MS students finish in one year (at least nine courses, about three per quarter). Areas: structural/earthquake, geotechnical, water resources and coastal, environmental, transportation, materials.",
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Graduate Division: international applicants need a degree representing at least four years of university-level study with above-average results; minimum GPA 3.0/4.0 or equivalent. A 4-year Indonesian S1 meets the length rule. CEE: enter GPA on your own institution's scale; do not convert.",
+        "source_url": "https://grad.ucla.edu/admissions/research-requirements",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 87,
+        "toefl_note": "Tests before 2026-01-21: iBT 87. Tests on/after 2026-01-21: 4.5 overall. Most recent score counts; MyBest not accepted. Below 5 (new scale) / 7.5 IELTS must take ESLPE on arrival.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted (only TOEFL iBT and IELTS Academic)",
+        "waiver_note": "Exempt with a bachelor's from an accredited US university or from a country where English is the sole language of instruction (WHED).",
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE optional for MS; no minimum; valid 5 years.",
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose (500 words) + personal statement",
+        "note": "Resume/CV strongly encouraged.",
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three required.",
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Statement of purpose",
+        "Personal statement",
+        "Resume (strongly encouraged)",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": null,
+        "source_url": "https://www.cee.ucla.edu/graduate-admissions/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "International applicants cannot get fee waivers.",
+        "tuition_per_year": 30710,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "UCLA graduate budget (nonresident, grad academic programs): fees $15,608 + NRST $15,102; one-year program typical. Not department-specific.",
+        "living_cost_per_year": 37809,
+        "living_currency": "USD",
+        "living_source_note": "University graduate estimate 2026-27: housing $18,221 + food $10,546 + books $2,004 + transport $3,819 + personal $3,219",
+        "source_url": "https://financialaid.ucla.edu/Graduate/Cost-of-Attendance",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "All applicants automatically considered for department TA/RA/fellowships, but most funding goes to PhD students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Thesis track mentioned; comprehensive-exam (non-thesis) option not described on admissions page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline passed; cycle label not explicit",
+          "program.duration_months: 'most finish in one year' (approx.)",
+          "program.stem_designated: not stated",
+          "funding, outcomes: limited"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-los-angeles-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Los Angeles",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "public",
+        "website": "https://www.ucla.edu",
+        "international_page_url": "https://admission.ucla.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP), UCLA Luskin School of Public Affairs",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "source_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Funding consideration deadline (2026 cycle)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-01-09",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "2026-entry date; Fall 2027 date not yet captured."
+          },
+          {
+            "name": "Rolling admission (2026 cycle)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2026-04-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "2026-entry date; may close early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Only the 2025-26 cycle (Fall 2026 entry) was readable. Expect similar timing (early January funding deadline) for Fall 2027; verify.",
+        "source_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's from accredited institution; minimum 3.0 GPA in upper-division courses; no specific major. Graduate Division requires 4-year degree for internationals. GPA worksheet and Academic Preparation Form required.",
+        "source_url": "https://grad.ucla.edu/admissions/research-requirements",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 87,
+        "toefl_note": "Tests before 2026-01-21: iBT 87. Tests on/after 2026-01-21: 4.5 overall. Most recent score counts; MyBest not accepted. Below 5 (new scale) / 7.5 IELTS must take ESLPE on arrival.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted (only TOEFL iBT and IELTS Academic)",
+        "waiver_note": "Exempt with a bachelor's from an accredited US university or from a country where English is the sole language of instruction (WHED).",
+        "source_url": "https://grad.ucla.edu/admissions/english-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "required",
+        "note": "GRE required for international applicants (recommended, not required, for domestic). 2026-cycle rule.",
+        "source_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose",
+            "word_limit": 1000,
+            "required": true
+          },
+          {
+            "prompt": "Personal history statement",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose (800-1,000 words) + personal history (up to 500 words)",
+        "note": "2026-cycle requirements.",
+        "source_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three letters (2026 cycle).",
+        "source_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Unofficial transcripts",
+        "GPA worksheet",
+        "Academic Preparation Form",
+        "GRE",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://luskin.ucla.edu/public-policy/apply-now",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 46103,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2024-25",
+        "tuition_note": "Luskin page shows 2024-25 nonresident total mandatory fees $46,103.15 (new students), including tuition $12,762, NRST $12,245 and PDST $12,663. 2026-27 figures not published on the page.",
+        "living_cost_per_year": 37809,
+        "living_currency": "USD",
+        "living_source_note": "UCLA graduate estimate 2026-27 (housing, food, books, transport, personal)",
+        "source_url": "https://luskin.ucla.edu/public-policy/tuition-and-financial-aid",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Luskin MPP need-based award for international students",
+            "amount_text": "USD 1,000-10,000 (past range)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://luskin.ucla.edu/public-policy/tuition-and-financial-aid"
+          },
+          {
+            "name": "Graduate Opportunity Fellowship Program",
+            "amount_text": "USD 20,000 stipend + tuition and NRST (not PDST)",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://luskin.ucla.edu/public-policy/tuition-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "International need-based award requires a 500-word finances statement; not for students fully funded by employer or government."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: only 2026-entry dates found",
+          "costs.tuition_per_year: 2024-25 figure",
+          "program.duration_months: not stated (MPP is normally 2 years; unconfirmed)",
+          "english: no MPP-specific minimum; Graduate Division minimums used",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

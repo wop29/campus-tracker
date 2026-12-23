@@ -1,0 +1,788 @@
+{
+  "school": "University of Guelph",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-guelph-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Guelph",
+        "country": "Canada",
+        "city": "Guelph",
+        "control": "public",
+        "website": "https://www.uoguelph.ca",
+        "international_page_url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uoguelph.ca/programs/undergraduate",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/apply/deadlines"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "OUAC",
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international high school deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Bachelor of Landscape Architecture closes 2027-02-01. International high school documents due 2027-05-22; English test soft deadline 2027-03-01."
+          },
+          {
+            "name": "Vaccarino President's Scholarship (competitive)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-03-08",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Separate scholarship application."
+          }
+        ],
+        "rolling": false,
+        "notes": "Three routes: direct U of G application (CAD 100), OUAC (if applying to several Ontario universities), or Common App (USD 75). Canadian citizens/PRs abroad must use OUAC. Student Profile Form (if required by program) due 2027-04-01. Acceptance due 2027-06-01; CAD 2,000 tuition deposit by 2027-06-15. Fall entry only for most programs.",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "British-patterned GCE/A-levels",
+          "US high school diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific requirement found (international requirements page is rendered dynamically). Calendar's general 'other countries' clause accepts a secondary school graduation certificate that qualifies for university admission in the home country. Minimum average for Indonesian applicants not verified.",
+        "source_url": "https://calendar.uoguelph.ca/undergraduate-calendar/admission-information/admission-information.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 89,
+        "toefl_note": "No section below 21; for tests from 2026-01-21 on the new scale: overall 4.5, no score below 4.0.",
+        "duolingo": 110,
+        "pte": 60,
+        "other": "Duolingo 110; PTE 60 (no component below 60); CAEL 70; Cambridge C1/C2 176 (no band below 169)",
+        "waiver_note": "Not required if you completed 4+ years full-time study at an English-language secondary/post-secondary institution, or IB Diploma taught in English. Tests max 2 years old.",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/international/english-proficiency"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT requirement found for international applicants on pages read.",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/international/apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay for most programs. Some programs require a Student Profile Form (due 2027-04-01); BLA and DVM have extra forms.",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/apply/deadlines"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for most programs.",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/international/apply"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test score",
+        "Student Profile Form (some programs)",
+        "passport",
+        "Provincial Attestation Letter (study permit step)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed for general admission.",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/international/apply"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Direct application CAD 100; Common App fee USD 75; OUAC fee applies if using OUAC.",
+        "tuition_per_year": 46780,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time tuition for many programs (Arts, Science, etc.). Commerce CAD 57,112; Computing CAD 58,807; Engineering/AI CAD 66,099.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "University total annual expense estimate CAD 67,513-92,836 incl. tuition; residence CAD 8,387-11,742 + meal plan CAD 5,750-7,850 + personal CAD 2,500 + health insurance CAD 948 (2026-27 figures).",
+        "source_url": "https://www.uoguelph.ca/admission/undergraduate/international/funding"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "President's International Entrance Scholarship",
+            "amount_text": "CAD 10,000-20,000 in year 1 (by admission average 70%+ to 95%+) plus CAD 7,500/yr in years 2-4 if 80% average maintained; total CAD 32,500-42,500",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uoguelph.ca/admission/undergraduate/international/funding"
+          },
+          {
+            "name": "Dr. Franco J. Vaccarino President's Scholarship",
+            "amount_text": "CAD 42,500 (2 awards) plus guaranteed residence",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-03-08",
+            "url": "https://www.uoguelph.ca/admission/undergraduate/international/funding"
+          },
+          {
+            "name": "College Dean's International Scholarships (CSAHS, Arts)",
+            "amount_text": "Up to CAD 10,000 over 4 years",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uoguelph.ca/admission/undergraduate/international/funding"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Several smaller automatic awards (CAD 1,000-2,000) also listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering / AI",
+          "note": "Highest international tuition (CAD 66,099 for 2027-28). Specific prerequisites not verified for Indonesian curriculum."
+        },
+        {
+          "faculty": "Commerce",
+          "note": "Tuition CAD 57,112 (2027-28). Guaranteed Admission Pathway with ELCP available for BComm/BA."
+        },
+        {
+          "faculty": "Landscape Architecture (BLA)",
+          "note": "Earlier deadline 2027-02-01 with supplementary form."
+        }
+      ],
+      "notes": "Guelph's international requirements page body did not load; country requirements unverified.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia: Indonesia-specific requirements and minimum average not verified",
+          "undergrad_faculty_notes: subject prerequisites for international curricula not verified"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-guelph-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Guelph",
+        "country": "Canada",
+        "city": "Guelph",
+        "control": "public",
+        "website": "https://www.uoguelph.ca",
+        "international_page_url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements"
+      },
+      "program": {
+        "name": "MBA (In-person, 1-year)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "May 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uoguelph.ca/programs/lang/mba",
+        "source_url": "https://www.uoguelph.ca/programs/lang/mba"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Summer 2027 intake (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Supporting documents due 2027-02-01."
+          },
+          {
+            "name": "Fall 2027 intake (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Supporting documents due 2027-03-17. Page is inconsistent: elsewhere says program starts each May."
+          }
+        ],
+        "rolling": false,
+        "notes": "Qualifies for study permit and PGWP per program page.",
+        "source_url": "https://www.uoguelph.ca/programs/lang/mba"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year degree from accredited university, minimum B- (70-72%) in final two years. Work experience not required but preferred (co-op, internships, consulting).",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/apply/requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 89,
+        "toefl_note": "No component below 21.",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE 60 (60 in each skill); CAEL 70; MELAB 85; Oxford ELLT 7",
+        "waiver_note": "Required if English is not first language or degree not taught in English; waivable for citizens of approved exempt countries.",
+        "source_url": "https://calendar.uoguelph.ca/graduate-calendar/general-regulations/admission/application-admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not mentioned on program page.",
+        "source_url": "https://www.uoguelph.ca/programs/lang/mba"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Program page does not list essay/statement requirements.",
+        "source_url": "https://www.uoguelph.ca/programs/lang/mba"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic preferred; employers acceptable",
+        "note": "University minimum; MBA-specific number not stated.",
+        "source_url": "https://calendar.uoguelph.ca/graduate-calendar/general-regulations/admission/application-admission"
+      },
+      "other_documents": [
+        "transcripts",
+        "supporting documents (not itemized on page)",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/lang/mba"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-waivable.",
+        "tuition_per_year": 59037,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total for required credits (billed per credit); 2026-27 figure CAD 57,318. Includes Lang Grad Conference costs.",
+        "living_cost_per_year": 22494,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate of total cost of living per year (plus UHIP CAD 792/yr for international students).",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/cost"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Lang Graduate Executive Programs Entrance Scholarship",
+            "amount_text": "CAD 20,000 each, 2 recipients",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.uoguelph.ca/programs/lang/mba"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students advised to seek outside loans."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Program cites 26% average graduate salary increase and 96% alumni recommendation rate.",
+          "source_url": "https://www.uoguelph.ca/programs/lang/mba"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays: not listed on program page",
+          "recommendations: MBA-specific count not stated",
+          "interview: not stated",
+          "outcomes.class_profile: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-guelph-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Guelph",
+        "country": "Canada",
+        "city": "Guelph",
+        "control": "public",
+        "website": "https://www.uoguelph.ca",
+        "international_page_url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements"
+      },
+      "program": {
+        "name": "Master of Data Science (MDS)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uoguelph.ca/programs/master-of-data-science/",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Vector Scholarship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 international deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-14",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "FAQ says portal closes Feb 13; apply by Feb 13 to be safe."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open Sept 2026; review Dec 2026-Apr 2027; decisions by end of June 2027. Fall intake only. Course-based, optional project.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Honours bachelor's or equivalent, min 75% (B) in last four semesters; major/minor in data science, CS, math, stats or related, or equivalent of applied regression and intermediate programming.",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/apply/requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 89,
+        "toefl_note": "No component below 21.",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE 60 (60 in each skill); CAEL 70; MELAB 85; Oxford ELLT 7",
+        "waiver_note": "Required if first language is not English. Program pages say waivers generally only for degrees from English-speaking countries (Canada, USA, UK, Australia, NZ) with committee approval. Tests max 2 years old.",
+        "source_url": "https://calendar.uoguelph.ca/graduate-calendar/general-regulations/admission/application-admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page statement of interest",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts with grading scale",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on program page.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Cannot be waived.",
+        "tuition_per_year": 48620,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International annual tuition (3 semesters); 2026-27 figure CAD 46,305.",
+        "living_cost_per_year": 22494,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate of total cost of living per year (plus UHIP CAD 792/yr for international students).",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/cost"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vector Scholarship in Artificial Intelligence",
+            "amount_text": "Amount not stated on page read; apply by Dec 15",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": "2026-12-15",
+            "url": "https://www.uoguelph.ca/programs/master-of-data-science/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english.ielts_min_band: not stated in calendar section read",
+          "funding: Vector Scholarship amount/eligibility not verified"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-guelph-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Guelph",
+        "country": "Canada",
+        "city": "Guelph",
+        "control": "public",
+        "website": "https://www.uoguelph.ca",
+        "international_page_url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng, e.g. Water Resources or Environmental Engineering)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uoguelph.ca/programs/master-of-engineering",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Summer (May) 2027 international",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists Dec 15 for international summer entry (no year); for May 2027 this has likely passed."
+          },
+          {
+            "name": "Fall 2027 international",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due one month after application."
+          },
+          {
+            "name": "Winter 2028 international",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Eight fields: Biological, Biomedical, Computer, Engineering Systems & Computing, Environmental, Mechanical, Mechatronics, Water Resources (no Civil). Course-based, 8 courses; optional work-experience term. Page gives deadlines without year.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Honours engineering degree with min 70% over last four semesters, adequate math/physical sciences, background in chosen discipline. WES evaluations not accepted.",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/apply/requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 89,
+        "toefl_note": "No component below 21 (university calendar).",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE 60 (60 in each skill); CAEL 70; MELAB 85; Oxford ELLT 7",
+        "waiver_note": "Required if first language is not English. Program pages say waivers generally only for degrees from English-speaking countries (Canada, USA, UK, Australia, NZ) with committee approval. Tests max 2 years old.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE/GMAT not required.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest (half to one page, single-spaced)",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts with grading scale",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.uoguelph.ca/programs/master-of-engineering"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 43241,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International annual tuition (billed per credit); 2026-27 CAD 39,325.",
+        "living_cost_per_year": 22494,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate of total cost of living per year (plus UHIP CAD 792/yr for international students).",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/cost"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Self-funded; TA positions may be available."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "program: no civil engineering MEng; water resources/environmental closest for infrastructure interest"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-guelph-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Guelph",
+        "country": "Canada",
+        "city": "Guelph",
+        "control": "public",
+        "website": "https://www.uoguelph.ca",
+        "international_page_url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uoguelph.ca/programs/public-health-mph",
+        "source_url": "https://www.uoguelph.ca/programs/public-health-mph"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-25",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Program table lists Jan 25 without year; page also defers to graduate studies site. No separate international deadline listed."
+          }
+        ],
+        "rolling": false,
+        "notes": "5 semesters, 12 courses plus 12-16 week practicum. Fall only.",
+        "source_url": "https://www.uoguelph.ca/programs/public-health-mph"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "4-year honours degree in science/applied science (min 77% B+) or professional degree e.g. DVM, BScN, MD (min 70%). Non-biology graduates may need PATH*3610 first.",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/apply/requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 89,
+        "toefl_note": "No component below 21.",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE 60 (60 in each skill); CAEL 70; MELAB 85; Oxford ELLT 7",
+        "waiver_note": "Required if first language is not English. Program pages say waivers generally only for degrees from English-speaking countries (Canada, USA, UK, Australia, NZ) with committee approval. Tests max 2 years old.",
+        "source_url": "https://calendar.uoguelph.ca/graduate-calendar/general-regulations/admission/application-admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not listed on program page.",
+        "source_url": "https://www.uoguelph.ca/programs/public-health-mph"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page statement of interest in public health",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/public-health-mph"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": null,
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/public-health-mph"
+      },
+      "other_documents": [
+        "CV (public health experience)",
+        "transcripts",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.uoguelph.ca/programs/public-health-mph"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 38808,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International annual tuition; 2026-27 CAD 35,280. 20-month program so total is higher than one year.",
+        "living_cost_per_year": 22494,
+        "living_currency": "CAD",
+        "living_source_note": "University estimate of total cost of living per year (plus UHIP CAD 792/yr for international students).",
+        "source_url": "https://graduatestudies.uoguelph.ca/future/cost"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline year/international deadline not confirmed",
+          "interview: not stated",
+          "english: program-specific not listed; university minimums used"
+        ]
+      }
+    }
+  ]
+}

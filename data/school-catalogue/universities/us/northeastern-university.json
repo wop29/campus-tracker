@@ -1,0 +1,812 @@
+{
+  "school": "Northeastern University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-northeastern-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Northeastern University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.northeastern.edu",
+        "international_page_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.northeastern.edu/apply/first-year-applicants/",
+        "source_url": "https://admissions.northeastern.edu/application-information/admissions-deadlines-decisions"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision I",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-01-01",
+            "applies_to_international": true,
+            "note": "Supporting materials due Nov 15; CSS Profile Nov 15"
+          },
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-15",
+            "applies_to_international": true,
+            "note": "Supporting materials due Dec 15; CSS Profile Dec 1"
+          },
+          {
+            "name": "Early Decision II",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-01",
+            "applies_to_international": true,
+            "note": "Supporting materials due Jan 15"
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Supporting materials due Feb 1"
+          },
+          {
+            "name": "General Fall deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-06-30",
+            "applies_to_international": true,
+            "note": "Rolling decisions through June 30"
+          }
+        ],
+        "rolling": false,
+        "notes": "Page lists month/day only; years inferred for Fall 2027. Optional virtual interview submission dates: ED I Nov 15, EA Dec 1, ED II Jan 15, RD Feb 1.",
+        "source_url": "https://admissions.northeastern.edu/application-information/admissions-deadlines-decisions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Secondary transcripts required; no Indonesia-specific guidance on the international page.",
+        "source_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No minimum. Middle 50% of admits: TOEFL iBT 102-110 (tests to 2026-01-20) or 5.0-5.5 (new scale).",
+        "duolingo": null,
+        "pte": null,
+        "other": "No minimums; admit middle 50%: IELTS 7.5-8.0, Duolingo 130-140, PTE 79-86, Cambridge C1/C2 195-202.",
+        "waiver_note": "Waiver request via Application Status Check; requires 4 consecutive full-time years with English as primary language of instruction.",
+        "source_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional; superscored (SAT 3667, ACT 1880).",
+        "source_url": "https://admissions.northeastern.edu/apply/first-year-applicants/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "No Northeastern supplement listed on the first-year page; CAMD portfolio includes a 500-word statement.",
+        "source_url": "https://admissions.northeastern.edu/apply/first-year-applicants/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one teacher and one school counselor",
+        "note": "1-2 extra letters optional.",
+        "source_url": "https://admissions.northeastern.edu/apply/first-year-applicants/"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Declaration and Certification of Finances (DCF)",
+        "Financial documents for at least one year",
+        "English test or waiver",
+        "Portfolio for College of Arts, Media and Design"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Optional virtual interview can be submitted.",
+        "source_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 71050,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$35,525 per term x 2 terms (2026-27). Plus comprehensive fee $1,576/yr and health plan $3,049/yr (waivable).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://studentfinance.northeastern.edu/billing-payments/tuition-and-fees/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Northeastern merit scholarships",
+            "amount_text": "Extremely competitive; do not cover full cost",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://admissions.northeastern.edu/apply/international-applicants/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students are not eligible for need-based grants or federal aid."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "College of Arts, Media and Design",
+          "note": "Portfolio (with 500-word personal statement) for portfolio-based majors."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: years not printed on page",
+          "english: no minimum published (admit ranges only)",
+          "costs.living_cost_per_year: not retrieved",
+          "essays: no supplement listed (confirm in Common App)",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northeastern-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Northeastern University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.northeastern.edu",
+        "international_page_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "program": {
+        "name": "MS in Business Analytics (D'Amore-McKim School of Business, Boston)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Deadline 1",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Deadline 2",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final deadline (international needing new F-1/J-1)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling decisions. Page does not label the entry year; dates fit Fall 2027.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree; full-semester undergraduate statistics course is a prerequisite.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS, Duolingo or PTE accepted; no minimums on page.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, 500 words or fewer",
+        "note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts from all institutions",
+        "Personal statement",
+        "English test if applicable",
+        "Passport"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira online interview by invitation.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 57930,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated tuition for 2026-27 (30 credits), excluding fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://graduate.northeastern.edu/programs/ms-business-analytics/master-of-science-in-business-analytics-boston/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits, 12-16 months, STEM-designated (OPT + STEM extension).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated",
+          "english: minimums not stated",
+          "costs.living: not retrieved",
+          "funding: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northeastern-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Northeastern University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.northeastern.edu",
+        "international_page_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "program": {
+        "name": "MS in Computer Science (Khoury College, Boston)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://graduate.northeastern.edu/programs/mscs-computer-science/master-of-science-in-computer-science-boston",
+        "source_url": "https://graduate.northeastern.edu/programs/mscs-computer-science/master-of-science-in-computer-science-boston"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall international (outside U.S.)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall international (in U.S.)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling review; page lists month/day only (year inferred). Apply early for visa and scholarship timing.",
+        "source_url": "https://graduate.northeastern.edu/programs/mscs-computer-science/master-of-science-in-computer-science-boston"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Min GPA 3.0/4.0 (or 8/10, 80/100); Foreign Credential Evaluation required for non-U.S. degrees.",
+        "source_url": "https://graduate.northeastern.edu/programs/mscs-computer-science/master-of-science-in-computer-science-boston"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Program page 'recommends' TOEFL 4.5 (new scale); Khoury gives no minimum. One test only, no superscoring.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted (since spring 2024).",
+        "waiver_note": "Waiver with a 4+ year bachelor's from an English-official country or taught in English.",
+        "source_url": "https://www.khoury.northeastern.edu/apply/masters-admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE waived indefinitely; GMAT not accepted.",
+        "source_url": "https://www.khoury.northeastern.edu/apply/masters-admissions/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 1,000 words (career goals and expected outcomes)",
+        "note": "",
+        "source_url": "https://www.khoury.northeastern.edu/apply/masters-admissions/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Submitted via Slate.",
+        "source_url": "https://graduate.northeastern.edu/programs/mscs-computer-science/master-of-science-in-computer-science-boston"
+      },
+      "other_documents": [
+        "Resume",
+        "Unofficial transcripts",
+        "Foreign credential evaluation",
+        "Statement of purpose",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee charged for the first program; amount not stated.",
+        "tuition_per_year": 30752,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated total tuition $61,504 (32 credits x $1,922, 2026-27) over about 2 years; per-year figure is half. Excludes fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://graduate.northeastern.edu/programs/mscs-computer-science/master-of-science-in-computer-science-boston"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Khoury merit scholarship",
+            "amount_text": "Not stated",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.khoury.northeastern.edu/apply/masters-admissions/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "No assistantships offered. 25% Double Husky discount for Northeastern alumni."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "32 credits, 2-2.5 years with optional co-op. All Khoury master's programs eligible for post-graduation OPT (STEM).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated",
+          "english: no firm minimum",
+          "costs.living_cost_per_year: not retrieved",
+          "application.rounds: year not printed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northeastern-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Northeastern University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.northeastern.edu",
+        "international_page_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "program": {
+        "name": "MS in Civil Engineering (College of Engineering, Boston)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall international (outside U.S.)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall international (in U.S.)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Page lists month/day without year.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Non-U.S. transcripts need a Foreign Credential Evaluation.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo required unless waived; no minimums on page.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE not mentioned on program page.",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose",
+        "note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts",
+        "Foreign credential evaluation",
+        "Statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 31632,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Page: estimated tuition $63,264 (matches 32 credits x $1,977/credit 2026-27, i.e. whole degree); per-year figure is half for a 2-year plan. Excludes fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://graduate.northeastern.edu/programs/ms-civil-engr-environmental/master-of-science-in-civil-engineering/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "32 semester hours; 2-4 semesters depending on pace; optional co-op concentrations exist.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated",
+          "english: minimums not stated",
+          "tests.gmat_gre: not stated",
+          "program.stem_designated: not stated",
+          "costs.living: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northeastern-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Northeastern University",
+        "country": "United States",
+        "city": "Boston",
+        "control": "private",
+        "website": "https://www.northeastern.edu",
+        "international_page_url": "https://admissions.northeastern.edu/apply/international-applicants/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH, Urban Health), Bouvé College of Health Sciences, Boston",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "International priority (Fall)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists month/day without year"
+          },
+          {
+            "name": "Domestic final (Fall)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via SOPHAS.",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Undergraduate GPA 3.0 or higher.",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Preferred minimum 100 (tests before 2026-01-21) or 5 on the new 1-6 scale.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required with a U.S. degree or if native English speaker.",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE not mentioned.",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement on interest in and commitment to urban public health",
+        "note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional only",
+        "note": "",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Transcripts",
+        "Personal statement",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Possible interview with the Admissions Committee.",
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS fee applies (amount not stated).",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated total program tuition $83,790 (2026-27 rates), excluding fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://graduate.northeastern.edu/programs/mph-public-health/master-of-public-health-boston/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "1.5-5 years (full- or part-time); 200-hour practicum and capstone. Meets F-1 requirements.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated",
+          "costs.tuition_per_year: only total program tuition published ($83,790)",
+          "english.ielts: minimum not stated",
+          "tests.gmat_gre: not mentioned",
+          "costs.living: not retrieved"
+        ]
+      }
+    }
+  ]
+}

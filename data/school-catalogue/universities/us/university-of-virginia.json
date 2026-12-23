@@ -1,0 +1,948 @@
+{
+  "school": "University of Virginia",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-virginia-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Virginia",
+        "country": "United States",
+        "city": "Charlottesville",
+        "control": "public",
+        "website": "https://www.virginia.edu",
+        "international_page_url": "https://admission.virginia.edu/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admission.virginia.edu/admission/instructions",
+        "source_url": "https://admission.virginia.edu/admission/instructions",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-15",
+            "applies_to_international": true,
+            "note": "Counselor/teacher materials due Nov 8. Deposit due Jan 15. Can switch ED/EA by 5 pm Nov 6."
+          },
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-02-15",
+            "applies_to_international": true,
+            "note": "Counselor/teacher materials due Nov 8. Reply by May 1."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Counselor/teacher materials due Jan 10. Reply by May 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Decision dates are 'by' dates. Optional InitialView/Vericant evaluation deadlines match the rounds (Nov 1, Nov 1, Jan 5). UVA does not work with paid agents. Instructions page does not state deadline time.",
+        "source_url": "https://admission.virginia.edu/admission/instructions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "SAT/ACT (optional)",
+          "AP",
+          "IB"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "International page does not list country-specific credentials or mention Indonesia.",
+        "source_url": "https://admission.virginia.edu/international",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Non-native speakers strongly encouraged to submit TOEFL, IELTS, Cambridge C1/C2 or Duolingo; no minimum scores published.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Cambridge C1 Advanced or C2 Proficiency accepted (no minimum published)",
+        "waiver_note": "Not required, strongly encouraged for non-native speakers.",
+        "source_url": "https://admission.virginia.edu/international",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional for fall 2027 entry; UVA superscores. Scores due by Jan 15 (Common Data Set).",
+        "source_url": "https://admission.virginia.edu/admission/instructions",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "UVA-specific supplement prompts for 2026-27 could not be read on an official UVA page (essay page failed to load).",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "1 school counselor (secondary school report) + 1 academic teacher",
+        "note": "Another administrator or teacher may substitute if counselor cannot write.",
+        "source_url": "https://admission.virginia.edu/admission/instructions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Secondary school report and transcript",
+        "Financial Guarantee for Foreign National Applicants (after admission, for visa)",
+        "Optional SlideRoom arts portfolio"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No UVA interview. Optional third-party InitialView or Vericant evaluation is the only interview accepted.",
+        "source_url": "https://admission.virginia.edu/international",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivable for applicants with financial need (Common Data Set).",
+        "tuition_per_year": 62054,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-Virginian, College of Arts & Sciences first year: tuition $57,432 + fees $4,622. Engineering: $73,582 incl. fees.",
+        "living_cost_per_year": 22922,
+        "living_currency": "USD",
+        "living_source_note": "SFS estimate (upper end with max travel): housing $8,730, food $7,340, books $1,540, personal $3,000, loan fees $72, travel $550-2,240.",
+        "source_url": "https://sfs.virginia.edu/node/3686",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Davis Foundation (United World College) Scholarship",
+            "amount_text": "Need-based support for UWC graduates only",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://admission.virginia.edu/international"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "UVA states it has no scholarship or loan funds for foreign nationals and asks applicants unable to self-fund not to apply (exception: UWC graduates)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Architecture",
+          "note": "SlideRoom portfolio required for transfer applicants; optional arts portfolio for first-years."
+        },
+        {
+          "faculty": "Nursing / Kinesiology",
+          "note": "Only programs where you declare the major at entry; all others enter a school."
+        },
+        {
+          "faculty": "Engineering",
+          "note": "Higher non-Virginian tuition ($68,948 + fees)."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays: UVA supplement prompts for 2026-27 not read on official page",
+          "english: no minimum scores published",
+          "application_fee: $75 from Common Data Set, not admission page",
+          "ijazah_sma_accepted: Indonesia/credentials not addressed",
+          "outcomes not collected",
+          "deadline time not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-virginia-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Virginia",
+        "country": "United States",
+        "city": "Charlottesville",
+        "control": "public",
+        "website": "https://www.virginia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "M.S. in Commerce (McIntire School of Commerce)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.commerce.virginia.edu/ms-commerce",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-11-13",
+            "applies_to_international": true,
+            "note": "Interview completion by Oct 21, 2026; deposit Dec 11, 2026."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-11",
+            "applies_to_international": true,
+            "note": "Interview by Nov 24, 2026."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-02-19",
+            "applies_to_international": true,
+            "note": "Interview by Jan 28, 2027."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-09",
+            "applies_to_international": true,
+            "note": "Interview by Mar 24, 2027. Scholarship priority deadline is also Mar 5."
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Then space-available rolling."
+          },
+          {
+            "name": "Round 6 (final)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Tracks: Biotechnology, Business Analytics, Finance, Marketing & Management. Deposits total $2,500 (non-refundable). Deadline time not stated.",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/admissions/deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in liberal arts or STEM (business majors NOT eligible), completed no more than 18 months before matriculation. Prereqs (micro, statistics) by Aug 1. Non-US degrees need a NACES course-by-course evaluation.",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/eligibility",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 100 (0-120 scale) or 5.5 (1-6 scale). Code B626.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived only for a US bachelor's with 2+ years full-time US residence. Duolingo/PTE not listed.",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/admissions/requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required for the 2026-27 admissions season; may be submitted (GMAT KC7-K3-31, GRE 5829).",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/admissions/requirements",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Goals essay: your motivation for the program and how it fits your short- and long-term goals (paraphrased).",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Impact essay: an experience that led you to pursue graduate study at McIntire and what you hope to achieve through the degree (paraphrased).",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay to clarify background or application details (paraphrased).",
+            "word_limit": 350,
+            "required": false
+          }
+        ],
+        "personal_statement": "Two 500-word essays",
+        "note": "Prompts paraphrased; check exact wording on page.",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/admissions/requirements",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/admissions/requirements",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts (unofficial to apply)",
+        "NACES course-by-course credential evaluation for non-US degrees",
+        "Scholarship application (optional)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interview required for admission; qualified applicants invited after committee review.",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/admissions/application-process",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for military, financial need (email mcintiregrad), AmeriCorps/Peace Corps/TFA etc.",
+        "tuition_per_year": 56670,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Out-of-state/international. Plus Global Immersion Fee $5,604, University Fee $4,552, activity fees $162; health insurance ~$3,877 (2025-26 figure).",
+        "living_cost_per_year": 27156,
+        "living_currency": "USD",
+        "living_source_note": "McIntire estimate (shared 2-bedroom); books $2,500 and travel $1,500-2,000 extra.",
+        "source_url": "https://www.commerce.virginia.edu/ms-commerce/tuition-fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "McIntire departmental scholarships",
+            "amount_text": "Typically $5,000-$25,000+; about 1 in 4 students receive one",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2027-03-05",
+            "url": "https://www.commerce.virginia.edu/ms-commerce/tuition-fees"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Separate scholarship application with the program application; priority by Mar 5."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": "Class of 2025: 89% received employment offers; average base salary $82,000; average signing bonus $7,358.",
+          "source_url": "https://www.commerce.virginia.edu/ms-commerce",
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Designed for non-business majors; many Indonesian applicants with business/management S1 degrees are ineligible.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "scholarship international eligibility not stated",
+          "class profile not collected",
+          "essay prompts paraphrased",
+          "tuition 2027-28 not yet set",
+          "deadline time not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-virginia-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Virginia",
+        "country": "United States",
+        "city": "Charlottesville",
+        "control": "public",
+        "website": "https://www.virginia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "M.S. in Data Science (Residential)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://datascience.virginia.edu/msds/admissions",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority Decision",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-01",
+            "applies_to_international": true,
+            "note": "Recommendations/transcripts due Dec 22, 2026; accept by Mar 1."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-15",
+            "applies_to_international": true,
+            "note": "Recs/transcripts due Mar 8; accept by Apr 15."
+          },
+          {
+            "name": "Rolling",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Space-available decisions May-July."
+          }
+        ],
+        "rolling": false,
+        "notes": "One-year program running fall, spring and summer.",
+        "source_url": "https://datascience.virginia.edu/degrees/info/deadlines-and-events",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's degree; if instruction was not in English, NACES course-by-course evaluation required. Prereqs Calculus II, Linear Algebra, Programming, Statistics before matriculation.",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 100,
+        "toefl_note": "Before 2026-01-21: 100 (S22 W22 R23 L23). After: 5 overall (S4 W4.5 R4.5 L5).",
+        "duolingo": 130,
+        "pte": null,
+        "other": "IELTS: 6.5 speaking/writing, 7.0 reading/listening. DET subscores 125-130.",
+        "waiver_note": "Waived only if undergraduate degree was taught in English; graduate degree or citizenship do not count.",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE/GMAT not reviewed.",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Excellence in data science requires collaboration; students and faculty succeed by working together... (about your background and how you will contribute; full prompt on page)",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "What skills and/or knowledge do you want to gain from UVA's M.S. in Data Science program... (full prompt on page)",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Optional: context for aspects not otherwise addressed, such as grades or gaps (paraphrased).",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "Two short essays (250 words each) plus 45-second audio response",
+        "note": "Prompts only partly captured; second essay is 150-250 words. A 45-second audio answer to a teamwork question replaces the interview.",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic (or supervisor if working) + one other",
+        "note": "",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume/CV (no high school info)",
+        "Unofficial transcripts",
+        "NACES credential evaluation (if non-English instruction)",
+        "45-second audio response"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview; 45-second recorded audio response instead.",
+        "source_url": "https://datascience.virginia.edu/msds/admissions",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Automatic waivers for military, Pell recipients, and citizens of UN Least Developed Countries (Indonesia is not on that list).",
+        "tuition_per_year": 55368,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-Virginian/F-1 rate for the whole 1-year program; fees $5,234; $120/semester international admin fee. Total COA $97,562.",
+        "living_cost_per_year": 36960,
+        "living_currency": "USD",
+        "living_source_note": "School estimate for fall+spring+summer (room, food, travel, misc).",
+        "source_url": "https://datascience.virginia.edu/degrees/info/tuition-and-fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No international scholarships listed on tuition page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "essay prompts only partially verbatim",
+          "stem_designated: page says STEM curriculum but OPT status not stated",
+          "scholarships not listed",
+          "outcomes not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-virginia-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Virginia",
+        "country": "United States",
+        "city": "Charlottesville",
+        "control": "public",
+        "website": "https://www.virginia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "M.E. in Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.virginia.edu/department/civil-and-environmental-engineering/academics/graduate-programs/me-civil-engineering",
+        "source_url": "https://engineering.virginia.edu/department/civil-and-environmental-engineering/academics/graduate-programs/me-civil-engineering",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 deadline (M.E.)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Internationals needing a visa should apply at least 5 months before term start. (MS Civil, research degree: Dec 15, 2026.)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Coursework-only, non-thesis; 30 credits (18 in CE); concentrations: construction mgmt, environmental/water, infrastructure systems, structural, transportation.",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's normally in engineering or applied science; at least a B average.",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Before 2026-01-21: 90 with 20 per section. After: 4.5 overall (4 S/W/R, 4.5 L). Paper 600. Code B875.",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if entire bachelor's was at an English-medium institution (including non-US).",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE waived for all 2027 applications; optional but strongly recommended for internationals (code 5820).",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement addressing: who you are beyond scores, graduate/career plans, research and leadership experience, hardships overcome, fit with faculty research",
+        "note": "",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Sent directly by recommenders; Interfolio accepted.",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Unofficial transcripts (official if admitted)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://engineering.virginia.edu/graduate-study/future-grad-students/graduate-admission",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No application fee for UVA Engineering graduate programs.",
+        "tuition_per_year": 39246,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "Non-Virginian Engineering master's tuition $34,822 + engineering activity fee $20 + comprehensive fee $4,404 (UVA Finance FY26 report). 2026-27 rate not found.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not found",
+        "source_url": "https://uvafinance.virginia.edu/sites/uvafinance/files/FY26%20Website%20Reports%20w.%20IS%20Credit%20(1).pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: only 2025-26 found",
+          "living cost not found",
+          "interview not mentioned",
+          "stem designation not stated",
+          "indonesian degree acceptance not stated",
+          "outcomes not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-virginia-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Virginia",
+        "country": "United States",
+        "city": "Charlottesville",
+        "control": "public",
+        "website": "https://www.virginia.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP), Batten School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://batten.virginia.edu/programs/graduate-programs/mpp/",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-13",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-01-08",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling until class is filled."
+          }
+        ],
+        "rolling": true,
+        "notes": "49 credits plus 400-hour summer policy internship. Page does not name the entry term but cycle opened Sept 1, 2026.",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 overall, at least 22 per section. Code B582. Valid two years.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo allowed only by waiver request if TOEFL <100 / IELTS <7",
+        "waiver_note": "Applicants below the TOEFL/IELTS minimum may request a waiver to use Duolingo.",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Test requirement removed; existing GRE may be emailed.",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What is the motivation behind your decision to pursue public policy and leadership? (opening line; full prompt on page)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Tell us about a time you had to work across lines of difference to navigate a challenge or improve some outcome. (opening line; full prompt on page)",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "No separate statement; optional one-page addendum letter",
+        "note": "",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "evaluation form (letter optional)",
+        "note": "",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Unofficial transcripts (official if admitted)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://batten.virginia.edu/admissions-aid/applying-batten/applying-graduate-programs/applying-master-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 61170,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Out-of-state tuition and fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Refers to UVA Estimated Graduate COA (not read)",
+        "source_url": "https://batten.virginia.edu/admissions-aid/mpp-tuition-and-aid/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Batten merit fellowships",
+            "amount_text": "Amount not stated",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://batten.virginia.edu/admissions-aid/mpp-tuition-and-aid/"
+          },
+          {
+            "name": "Graduate Teaching Assistantship (2nd year)",
+            "amount_text": "In-state tuition remission + stipend + health subsidy",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://batten.virginia.edu/admissions-aid/mpp-tuition-and-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit fellowships considered automatically at admission."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee not stated on current page",
+          "living cost not collected",
+          "interview not mentioned",
+          "merit fellowship international eligibility not stated",
+          "outcomes not collected"
+        ]
+      }
+    }
+  ]
+}

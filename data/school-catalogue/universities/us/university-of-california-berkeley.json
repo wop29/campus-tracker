@@ -1,0 +1,834 @@
+{
+  "school": "University of California, Berkeley",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-california-berkeley-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of California, Berkeley",
+        "country": "United States",
+        "city": "Berkeley",
+        "control": "public",
+        "website": "https://www.berkeley.edu",
+        "international_page_url": "https://admissions.berkeley.edu/requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.berkeley.edu",
+        "source_url": "https://admissions.berkeley.edu/requirements",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UC Application filing period (Fall 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Filing period Oct 1 - Nov 30, 2026 (application opened Aug 1). Decisions released Mar 1-31, 2027 (some campuses earlier). SIR (acceptance) deadline May 1, 2027. Deadline time not stated on the page; UC traditionally uses 11:59 pm Pacific but confirm in the application. "
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of California application (one application, $95 per campus for international applicants). No early decision/early action. Berkeley does not use the Common App.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCE A-levels (three exams)",
+          "French Baccalaureate"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "UC Indonesia entry: you must complete SMP and SMA to be considered; report SMP and SMA subjects and results on the International Exams page of the UC application. Report grades exactly as on your school record (no conversion). Nonresident academic baseline: 15 year-long A-G-equivalent courses with a 3.4 GPA. Official records required only if admitted. Berkeley: must finish secondary school with a certificate that allows university entry at home; IGCSE/O-level alone is not enough.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Berkeley lists '90/4.5' (old scale 90 / new Jan-2026 scale 4.5). UC systemwide minimum is 80 / 4.5.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "Also: AP English 3+, IB English A SL 6-7 or HL 5-7, ACT ELA 24+, SAT Writing & Language 31+, or 3+ years of English-medium instruction",
+        "waiver_note": "Must be met by January 31; scores valid 2 years. InitialView optional (due Nov 30) but cannot replace the English test.",
+        "source_url": "https://admissions.berkeley.edu/requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "note": "UC does not consider SAT or ACT scores in admission decisions (Regents action, Nov 2020 update). SAT/ACT section scores can still be used to meet the English requirement.",
+        "source_url": "https://universityofcalifornia.edu/press-room/university-california-board-regents-approves-changes-standardized-testing-requirement",
+        "gmat_gre": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Describe an example of your leadership experience in which you have positively influenced others, helped resolve disputes or contributed to group efforts over time. [first sentence verbatim; remainder paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you express your creative side.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What would you say is your greatest talent or skill? How have you developed and demonstrated that talent over time? [second sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you have taken advantage of a significant educational opportunity or worked to overcome an educational barrier you have faced. [partly paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe the most significant challenge you have faced and the steps you have taken to overcome this challenge. How has this challenge affected your academic achievement? [last sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Think about an academic subject that inspires you. Describe how you have furthered this interest inside and/or outside of the classroom. [second sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What have you done to make your school or your community a better place?",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Beyond what has already been shared in your application, what do you believe makes you a strong candidate for admissions to the University of California? [partly paraphrased]",
+            "word_limit": 350,
+            "required": false
+          }
+        ],
+        "personal_statement": "UC Personal Insight Questions: 4 of 8, 350 words each",
+        "note": "Answer any 4 of the 8 personal insight questions, max 350 words each. Optional 'additional comments' field is not an essay. Items marked paraphrased should be checked against the official page before display as verbatim.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required in the UC application; Berkeley's international requirements page does not mention letters.",
+        "source_url": "https://admissions.berkeley.edu/requirements",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Self-reported academic record (SMP and SMA grades as on school record)",
+        "English test score",
+        "Proof of funds for visa (after admission)",
+        "Official records if admitted"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Berkeley has no alumni or officer interviews.",
+        "source_url": "https://admissions.berkeley.edu/requirements",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "UC fee waivers are tied to US family income; international applicants pay $95 per campus.",
+        "tuition_per_year": 57484,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "New nonresident 2026-27: tuition and fees $18,214 + Nonresident Supplemental Tuition $39,270. UCOP 2027-28 schedule (dated 2026-12-08, may not be final) lists systemwide charges for new nonresidents of $57,300 before campus fees (tuition $14,832, SSF $1,446, NRST $41,022). Health insurance (SHIP) $5,066 extra unless waived.",
+        "living_cost_per_year": 31394,
+        "living_currency": "USD",
+        "living_source_note": "University estimate 2026-27 (residence hall): housing $16,640 + meal plan $7,000 + books $1,342 + personal food $2,388 + misc $3,270 + transport $754",
+        "source_url": "https://financialaid.berkeley.edu/cost-attendance",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Not researched beyond cost page; UC need-based grants are generally tied to US residency/FAFSA. Verify on admissions.berkeley.edu."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "College of Engineering / EECS",
+          "note": "Students apply to a specific college and major on the UC application; not checked for extra subject rules."
+        }
+      ],
+      "notes": "UC campuses share one application; facts marked UC-wide come from admission.universityofcalifornia.edu.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: some PIQ text paraphrased (tool quote limit)",
+          "application.rounds: deadline time not stated on UC page",
+          "costs.tuition_per_year: 2026-27 actual; 2027-28 systemwide figure proposed, campus fees not added",
+          "funding: international scholarships not researched (fetch budget)",
+          "outcomes: class profile not collected",
+          "undergrad_faculty_notes: major-specific requirements not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-berkeley-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Berkeley",
+        "country": "United States",
+        "city": "Berkeley",
+        "control": "public",
+        "website": "https://www.berkeley.edu",
+        "international_page_url": "https://admissions.berkeley.edu/requirements"
+      },
+      "program": {
+        "name": "Full-time MBA, Haas School of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mba.haas.berkeley.edu",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/apply",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-10",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-10",
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-25",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-05-06",
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Haas is Berkeley's main business degree for internationals (its other master's, the MFE, starts only in spring). Deadline times not shown.",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Campus Graduate Division rule: bachelor's or recognized equivalent from an accredited institution. Haas-specific academic rules sit in collapsed sections not captured.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "New TOEFL (6-point scale): 5 overall, Speaking and Writing 4.5+. Older scale: iBT 90. TOEFL preferred. For Fall 2027 only tests on/after 2025-06-01 accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE and Duolingo not listed",
+        "waiver_note": "Waived only for a degree from a country where English is the primary official language (Southeast Asian institutions do not qualify) or 1+ year full-time coursework with B or better in US/UK/Australia/English-speaking Canada/Singapore.",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/language-proficiency-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "required",
+        "note": "Application lists a GMAT or GRE score report as a required component. Waiver policy and Executive Assessment acceptance not captured.",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/apply",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Required Essay #1: Video essay (prompt not captured)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Required Essay #2 (prompt not captured)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Video essay plus one written essay, plus supplemental information",
+        "note": "Prompts are in expandable sections that our tool could not read; check mba.haas.berkeley.edu/admissions/essays.",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/essays",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Two professional letters of recommendation.",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Resume",
+        "GMAT or GRE score report",
+        "English test score",
+        "Video essay"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interviews listed as an application step; FAQ refers to interview invitations. Details not captured.",
+        "source_url": "https://mba.haas.berkeley.edu/admissions/apply",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 101079,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar estimate for new nonresident full-time MBA: $50,599.25 first semester + $50,480.25 continuing semester. Program is two years. Figures may not be final.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Haas cost of attendance page not captured",
+        "source_url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "FAQ asks whether aid is available for non-US citizens but the answer was not captured."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Haas admissions pages hide most details in accordions; several fields need manual check.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "costs.application_fee: not captured",
+          "essays.items: prompts not captured",
+          "tests: waiver/EA policy not captured",
+          "costs.living_cost_per_year: not captured",
+          "program.duration_months: 21 is standard 2-year MBA length, not confirmed on page",
+          "program.stem_designated: not checked",
+          "funding and outcomes: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-berkeley-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Berkeley",
+        "country": "United States",
+        "city": "Berkeley",
+        "control": "public",
+        "website": "https://www.berkeley.edu",
+        "international_page_url": "https://admissions.berkeley.edu/requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Electrical Engineering and Computer Sciences",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+        "source_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "20:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Most admits notified by mid-April (Fung Institute)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UC Berkeley Graduate Division application. Concentrations include Data Science, Computer Systems, Robotics and Embedded Software, Visual Computing, Signal Processing, Physical Electronics/ICs.",
+        "source_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree or recognized equivalent from an accredited institution, usually 3.0/4.0 GPA. Foreign grades are not converted; upload transcript and degree certificate (certified translations or WES ICAP for non-English records). Graduate Division does not state 3- vs 4-year rules; a 4-year Indonesian S1 is the standard equivalent. EECS MEng: minimum GPA 3.0 (average admit 3.7); background equivalent to a CS bachelor's (programming, algorithms, data structures, systems).",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Tests 2025-06-01 to 2026-01-20: iBT 90. Tests on/after 2026-01-21: 5 overall with Speaking and Writing 4.5. Tests before 2025-06-01 not accepted for Fall 2027. MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo NOT accepted by Graduate Division",
+        "waiver_note": "Exempt with a bachelor's from an English-primary country or an English-taught degree from an accredited US institution, or 1 year full-time US coursework with B or better.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on the EECS MEng page; treat as not required but confirm in application.",
+        "source_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Purpose + Personal History Statement (Graduate Division), plus any program essays",
+        "note": "Program-specific essays not captured.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Letters required; number for EECS MEng not captured (3 is the common Berkeley requirement, unconfirmed).",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts and degree certificate",
+        "Statement of Purpose",
+        "Personal History Statement",
+        "Resume",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate Division fee: $135 US / $155 international, plus 4.22% processing fee.",
+        "tuition_per_year": 73885,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar estimate, nonresident Master of Engineering: $37,002.25 (new, first semester) + $36,883.25; one-year program so this is roughly total tuition and fees. May not be final.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured for graduate students",
+        "source_url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Fung Institute MEng merit grant",
+            "amount_text": "Not captured",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "http://funginstitute.berkeley.edu/programs-centers/full-time-program/learn-more/tuition-financial-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average admission rate 12%; average admitted GPA 3.7.",
+          "source_url": "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations.count: not confirmed for EECS MEng",
+          "essays: program-specific prompts not captured",
+          "costs.living_cost_per_year: not captured",
+          "program.stem_designated: not stated",
+          "english: Duolingo not accepted (Graduate Division)"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-berkeley-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Berkeley",
+        "country": "United States",
+        "city": "Berkeley",
+        "control": "public",
+        "website": "https://www.berkeley.edu",
+        "international_page_url": "https://admissions.berkeley.edu/requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Civil and Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ce.berkeley.edu/grad/admissions",
+        "source_url": "https://funginstitute.berkeley.edu/programs-centers/full-time-program/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "MEng deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "MS/PhD deadline is 2026-12-15 20:59 PST; MEng time not stated. Most admits notified by mid-April."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall start only; Fung Institute MEng (two semesters).",
+        "source_url": "https://ce.berkeley.edu/grad/admissions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree or recognized equivalent from an accredited institution, usually 3.0/4.0 GPA. Foreign grades are not converted; upload transcript and degree certificate (certified translations or WES ICAP for non-English records). Graduate Division does not state 3- vs 4-year rules; a 4-year Indonesian S1 is the standard equivalent. CEE: minimum GPA 3.0. MEng needs a bachelor's in engineering or related science/math, or quantitative background with prerequisites.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Tests 2025-06-01 to 2026-01-20: iBT 90. Tests on/after 2026-01-21: 5 overall with Speaking and Writing 4.5. Tests before 2025-06-01 not accepted for Fall 2027. MyBest not accepted. CEE page text on new-scale scores appears garbled; Graduate Division figures used.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo NOT accepted by Graduate Division",
+        "waiver_note": "Exempt with a bachelor's from an English-primary country or an English-taught degree from an accredited US institution, or 1 year full-time US coursework with B or better.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "CEE no longer requires or accepts the GRE.",
+        "source_url": "https://ce.berkeley.edu/grad/admissions",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Purpose + Personal History Statement (Graduate Division)",
+        "note": "Program essays not captured.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Letters required by Graduate Division; number not captured for CEE MEng.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts and degree certificate",
+        "Statement of Purpose",
+        "Personal History Statement",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://ce.berkeley.edu/grad/admissions",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate Division fee: $135 US / $155 international, plus 4.22% processing fee.",
+        "tuition_per_year": 73885,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar lists one nonresident rate for all M.Eng degrees: $37,002.25 + $36,883.25 for two semesters. May not be final.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured",
+        "source_url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Department programs: Construction Systems; Energy, Civil Infrastructure and Climate; Environmental; GeoSystems; Structural Engineering, Mechanics and Materials; Systems; Transportation.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations.count: not captured",
+          "essays: not captured",
+          "costs.living_cost_per_year: not captured",
+          "program.duration_months: two semesters per Fung Institute; exact months not stated",
+          "application.rounds: MEng deadline time not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-berkeley-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Berkeley",
+        "country": "United States",
+        "city": "Berkeley",
+        "control": "public",
+        "website": "https://www.berkeley.edu",
+        "international_page_url": "https://admissions.berkeley.edu/requirements"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP), Goldman School of Public Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://gspp.berkeley.edu/programs/masters-of-public-policy-mpp",
+        "source_url": "https://grad.berkeley.edu/program/public-policy-mpp/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Graduate Division page does not name entry year or time; Fall admit term."
+          }
+        ],
+        "rolling": false,
+        "notes": "Summer policy internship after year 1; second-year policy analysis project. Deadline has passed for Fall 2027.",
+        "source_url": "https://grad.berkeley.edu/program/public-policy-mpp/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree or recognized equivalent from an accredited institution, usually 3.0/4.0 GPA. Foreign grades are not converted; upload transcript and degree certificate (certified translations or WES ICAP for non-English records). Graduate Division does not state 3- vs 4-year rules; a 4-year Indonesian S1 is the standard equivalent.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Tests 2025-06-01 to 2026-01-20: iBT 90. Tests on/after 2026-01-21: 5 overall with Speaking and Writing 4.5. Tests before 2025-06-01 not accepted for Fall 2027. MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo NOT accepted by Graduate Division",
+        "waiver_note": "Exempt with a bachelor's from an English-primary country or an English-taught degree from an accredited US institution, or 1 year full-time US coursework with B or better.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "required",
+        "note": "GRE general test required (Graduate Division program page).",
+        "source_url": "https://grad.berkeley.edu/program/public-policy-mpp/",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Purpose + Personal History Statement (Graduate Division), plus program essays",
+        "note": "Goldman-specific essays not captured (school site unreachable).",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Letters required; number not captured.",
+        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts and degree certificate",
+        "Statement of Purpose",
+        "Personal History Statement",
+        "GRE",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": null,
+        "source_url": "https://grad.berkeley.edu/program/public-policy-mpp/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate Division fee: $135 US / $155 international, plus 4.22% processing fee.",
+        "tuition_per_year": 53762,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar estimate nonresident MPP: $26,940.25 (new) + $26,821.25 per year; 2-year program. May not be final.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured",
+        "source_url": "https://registrar.berkeley.edu/tuition-fees-residency/tuition-fees/fee-schedule/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: Dec 1 deadline already passed; year inferred",
+          "essays and recommendations: not captured",
+          "costs.living_cost_per_year: not captured",
+          "funding and outcomes not captured",
+          "gspp.berkeley.edu could not be fetched"
+        ]
+      }
+    }
+  ]
+}

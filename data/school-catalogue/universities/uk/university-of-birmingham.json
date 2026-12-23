@@ -1,0 +1,758 @@
+{
+  "school": "University of Birmingham",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-birmingham-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Birmingham",
+        "country": "United Kingdom",
+        "city": "Birmingham",
+        "control": "public",
+        "website": "https://www.birmingham.ac.uk",
+        "international_page_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.birmingham.ac.uk/study/undergraduate",
+        "source_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applies to most courses; 15 Oct 2026 (18:00) for Oxford/Cambridge, medicine, dentistry, veterinary."
+          },
+          {
+            "name": "UCAS late deadline (30 June)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may still apply until 30 June 2027 if places remain; not guaranteed equal consideration."
+          }
+        ],
+        "rolling": false,
+        "notes": "Course pages give the UCAS deadline as 13 January 2027, 18:00 GMT.",
+        "source_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/international-business-bsc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "A-levels (3 subjects)",
+          "IB Diploma (32 points)",
+          "Indonesian Diploma D3/D4 with good grades",
+          "Foundation programme"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia page lists A-levels, IB 32, or a Diploma (D3/D4) with good grades; SMA/Ijazah is not listed, so SMA graduates normally need a foundation year.",
+        "source_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Business example: 88 overall (R21, L20, S22, W22)",
+        "duolingo": null,
+        "pte": 67,
+        "other": "Business example: IELTS 6.5 with Writing/Speaking 6.5 and Reading/Listening 6.0; PTE 67 (W/S 67, R/L 64); Cambridge C1 176 (W/S 176, R/L 169)",
+        "waiver_note": "Varies by course; values shown are for International Business BSc. Presessional English accepted.",
+        "source_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/international-business-bsc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/international-business-bsc"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement for 2027 entry: three questions, 4,000 characters total (min 350 per question)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school/teacher)",
+        "note": "One UCAS reference",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "other_documents": [
+        "school transcripts",
+        "predicted grades",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not stated for most courses",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle",
+        "tuition_per_year": 28680,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Example: BSc Business Management international fee £28,680/yr (2027/28); science/engineering likely higher, check course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/business-and-management-courses/business-management-bsc?location=Indonesia"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Course pages link to a general international scholarships page; no named UG award recorded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business",
+          "note": "AAB / IB 32 (6,6,5 HL); GCSE Maths grade 5/B; higher English (IELTS 6.5 with 6.5 in Writing and Speaking)"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: university-wide standard not retrieved; Business example used",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "funding: UG international scholarships not itemised",
+          "interview: not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-birmingham-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Birmingham",
+        "country": "United Kingdom",
+        "city": "Birmingham",
+        "control": "public",
+        "website": "https://www.birmingham.ac.uk",
+        "international_page_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "program": {
+        "name": "MSc International Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (UK / non-visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-27",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Visa-needing international applicants must apply earlier to allow CAS/visa; separate international date not shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications close early once full. International students pay a tuition deposit before CAS.",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia page: 4-year Sarjana (S1) from a recognised institution considered, minimum GPA 2.8 (higher for 2:1-level programmes likely; programme-specific GPA not shown). Programme asks: 2:1 honours or a UK postgraduate diploma (or overseas equivalent) in any subject",
+        "source_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Before Jan 2026: 88 (R21, L20, S22, W21); from Jan 2026: 4.5 overall, 4.5 in two skills and 4 in the other two",
+        "duolingo": null,
+        "pte": 67,
+        "other": "PTE 67 (no skill below 64); Cambridge C1 Advanced 176 (no component below 169); LanguageCert SELT B2",
+        "waiver_note": "Presessional English course accepted as alternative; Duolingo not listed",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not list required documents; supporting documents are uploaded online",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on programme page",
+        "tuition_per_year": 34830,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027 entry (whole 1-year programme). Tuition deposit required before CAS (amount on separate page).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Birmingham Business School Masters Scholarship",
+            "amount_text": "Up to £25,000",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-03-01",
+            "url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+          },
+          {
+            "name": "Alumni Scholarship",
+            "amount_text": "£3,000 tuition discount for returning Birmingham undergraduate alumni (2027 Masters)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-07-31",
+            "url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Birmingham states over £10.5m of international scholarships; see scholarships pages."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates go into international marketing, management consulting, business development, financial control roles at multinationals",
+          "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/international-business-msc?location=Indonesia"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international (visa) deadline not published on programme page",
+          "application_fee: not stated",
+          "recommendations: count not stated",
+          "living_cost_per_year: not retrieved (web-fetch limit)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-birmingham-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Birmingham",
+        "country": "United Kingdom",
+        "city": "Birmingham",
+        "control": "public",
+        "website": "https://www.birmingham.ac.uk",
+        "international_page_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (UK / non-visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-27",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Visa-needing international applicants must apply earlier to allow CAS/visa; separate international date not shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications close early if full. International students pay a tuition deposit before CAS.",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia page: 4-year Sarjana (S1) from a recognised institution considered, minimum GPA 2.8 (higher for 2:1-level programmes likely; programme-specific GPA not shown). Programme asks: 2:1 honours in any subject other than computing (conversion programme)",
+        "source_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 for tests before Jan 2026; 4.5 on new TOEFL scale from Jan 2026",
+        "duolingo": null,
+        "pte": 67,
+        "other": "PTE 67 (no skill below 64); Cambridge C1 Advanced 176 (no component below 169); LanguageCert SELT B2",
+        "waiver_note": "Presessional English course accepted as alternative; Duolingo not listed",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not list required documents; supporting documents are uploaded online",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on programme page",
+        "tuition_per_year": 36000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027 entry (whole 1-year programme). Tuition deposit required before CAS (amount on separate page).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Alumni Scholarship",
+            "amount_text": "£3,000 tuition discount for returning Birmingham undergraduate alumni (2027 Masters)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-07-31",
+            "url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Birmingham states over £10.5m of international scholarships; see scholarships pages."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Roles: data analyst, data scientist, data engineer, BI analyst; employers include IBM, Microsoft, Google DeepMind, Samsung AI Center",
+          "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc?location=Indonesia"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Conversion course for non-computing graduates.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international (visa) deadline not published on programme page",
+          "application_fee: not stated",
+          "recommendations: count not stated",
+          "living_cost_per_year: not retrieved (web-fetch limit)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-birmingham-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Birmingham",
+        "country": "United Kingdom",
+        "city": "Birmingham",
+        "control": "public",
+        "website": "https://www.birmingham.ac.uk",
+        "international_page_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (UK / non-visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-27",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Visa-needing international applicants must apply earlier to allow CAS/visa; separate international date not shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications close early once full. International students pay a tuition deposit before CAS.",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia page: 4-year Sarjana (S1) from a recognised institution considered, minimum GPA 2.8 (higher for 2:1-level programmes likely; programme-specific GPA not shown). Programme asks: 2:2 honours in Civil Engineering or a relevant subject; industrial experience and CEng/IEng considered",
+        "source_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 for tests before Jan 2026; 4.5 on new TOEFL scale from Jan 2026",
+        "duolingo": null,
+        "pte": 67,
+        "other": "PTE 67 (no skill below 64); Cambridge C1 Advanced 176 (no component below 169); LanguageCert SELT B2",
+        "waiver_note": "Presessional English course accepted as alternative; Duolingo not listed",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not list required documents; supporting documents are uploaded online",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on programme page",
+        "tuition_per_year": 33750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027 entry (whole 1-year programme). Tuition deposit required before CAS (amount on separate page).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Alumni Scholarship",
+            "amount_text": "£3,000 tuition discount for returning Birmingham undergraduate alumni (2027 Masters)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-07-31",
+            "url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Birmingham states over £10.5m of international scholarships; see scholarships pages."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Roles with design consultancies, contractors, structural firms; employers include Mott MacDonald, Atkins, Network Rail; counts toward CEng",
+          "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc?location=Indonesia"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international (visa) deadline not published on programme page",
+          "application_fee: not stated",
+          "recommendations: count not stated",
+          "living_cost_per_year: not retrieved (web-fetch limit)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-birmingham-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Birmingham",
+        "country": "United Kingdom",
+        "city": "Birmingham",
+        "control": "public",
+        "website": "https://www.birmingham.ac.uk",
+        "international_page_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "program": {
+        "name": "MSc International Development",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (UK / non-visa applicants)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-27",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Visa-needing international applicants must apply earlier to allow CAS/visa; separate international date not shown"
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications close once full; apply early. International students pay a tuition deposit before CAS.",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia page: 4-year Sarjana (S1) from a recognised institution considered, minimum GPA 2.8 (higher for 2:1-level programmes likely; programme-specific GPA not shown). Programme asks: Upper 2:1 honours or equivalent in a relevant field, or lower 2:1 with excellent work experience",
+        "source_url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Programme page says a recognised English test is required but gives no scores; Birmingham's standard PG level elsewhere is IELTS 6.5 (6.0) but this programme's level not confirmed",
+        "waiver_note": "Presessional English accepted for conditional offers",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Programme page does not list required documents; supporting documents are uploaded online",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Not stated on programme page",
+        "tuition_per_year": 30150,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for 2027 entry (whole 1-year programme). Tuition deposit required before CAS (amount on separate page).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Alumni Scholarship",
+            "amount_text": "£3,000 tuition discount for returning Birmingham undergraduate alumni (2027 Masters)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-07-31",
+            "url": "https://www.birmingham.ac.uk/study/international/country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Birmingham states over £10.5m of international scholarships; see scholarships pages."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Careers in international organisations, government, think tanks, NGOs, consultancies",
+          "source_url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/politics-development-and-international-relations-courses/international-development-msc?location=Indonesia"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international (visa) deadline not published on programme page",
+          "application_fee: not stated",
+          "recommendations: count not stated",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "english: scores not shown on programme page"
+        ]
+      }
+    }
+  ]
+}

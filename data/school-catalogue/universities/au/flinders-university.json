@@ -1,0 +1,944 @@
+{
+  "school": "Flinders University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-flinders-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Flinders University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://www.flinders.edu.au",
+        "international_page_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (March)",
+          "Semester 2 2027 (July)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "SATAC (only for international Year 12 students in Australia)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (March)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications accepted at any time for available intakes, directly online or through a registered agent; some courses list specific deadlines on their course pages. No 2027 international closing date published for the courses below.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "Flinders University Academy (foundation) if requirements not met",
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesian SMA (Ijazah / SKHUN) accepted. Minimum entry is comparable to ATAR 60, which Flinders' equivalency table maps to an Indonesian score of 7 (out of 10); some courses require more.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "Speaking 18, Writing 18",
+        "duolingo": 105,
+        "pte": 50,
+        "other": "IELTS sub-bands: Speaking 6.0 and Writing 6.0. PTE S/W 50; Duolingo S/W 110; Cambridge B2; LanguageCert 61; OET 300 each",
+        "waiver_note": "Tests must be taken at a registered test centre; TOEFL must be 'Taking TOEFL for Australia'; results no more than 5 years old at commencement; IELTS One Skill Retake accepted.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests listed.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement listed in the official application steps.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "other_documents": [
+        "Certified academic transcripts and certificates",
+        "English test results",
+        "Passport / ID"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international commencing fees range A$37,200 (e.g. Arts) to A$49,600 (Engineering Honours), excluding medicine; Business A$40,900, Computer Science A$45,700. Fee basis assumed annual (schedule lists one 'commencing fee' per course).",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Flinders 2027 international course guide recommends budgeting about A$30,000 per year",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Flinders Kickstart Scholarship",
+            "amount_text": "20% tuition reduction for new commencing international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Scholarship",
+            "amount_text": "25% tuition reduction (UG: ATAR-equivalent 70-79.95 and 5 points above course minimum; PG threshold shown as GPA 5.5/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Excellence Scholarship",
+            "amount_text": "30% tuition reduction (UG: ATAR-equivalent 80+; PG threshold shown as GPA 6.0/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Vice-Chancellor's Excellence Scholarship",
+            "amount_text": "50% tuition reduction (UG: ATAR-equivalent 95+; PG threshold shown as GPA 6.5/7); VC Scholarship Form required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Assessed automatically with the admission application (VC Excellence needs a form). PG GPA thresholds come from a course-guide table whose headings were out of order; verify on the scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering (Honours)",
+          "note": "A$49,600 (2027); subject prerequisites not verified."
+        },
+        {
+          "faculty": "Education, Nursing, Health, Law",
+          "note": "Higher English (IELTS 6.5-7.0) required for some courses."
+        }
+      ],
+      "notes": "Undergraduate English ranges from IELTS 6.0 to 7.0 depending on course; the record shows the general 6.0 level.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "faculty subject prerequisites not verified",
+          "fee basis (annual vs per year of 36 units) not stated on schedule",
+          "application deadlines: no international closing dates published (applications accepted any time)",
+          "application_fee: not published",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected",
+          "scholarship terms/closing dates: scholarships page not read directly"
+        ]
+      }
+    },
+    {
+      "record_id": "au-flinders-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Flinders University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://www.flinders.edu.au",
+        "international_page_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "program": {
+        "name": "Master of Business Analytics (listed as Master of Applied Business Analytics in the 2027 fee schedule)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027",
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.flinders.edu.au/study/courses/postgraduate-applied-business-analytics",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-applied-business-analytics"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "SATAC (only for international Year 12 students in Australia)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          },
+          {
+            "name": "July 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          },
+          {
+            "name": "October 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications accepted at any time for available intakes, directly online or through a registered agent; some courses list specific deadlines on their course pages. No 2027 international closing date published for the courses below.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree or equivalent from an approved tertiary institution (or Flinders Graduate Diploma in Business Administration). No GPA stated.",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-applied-business-analytics"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Speaking 18, Writing 21, Reading 13, Listening 12",
+        "duolingo": 120,
+        "pte": 58,
+        "other": "PTE 50 each skill; Duolingo subs 110/110/110/105; Cambridge C1; LanguageCert 67; OET 300 each",
+        "waiver_note": "Tests must be taken at a registered test centre; TOEFL must be 'Taking TOEFL for Australia'; results no more than 5 years old at commencement; IELTS One Skill Retake accepted.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement listed in the official application steps.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "other_documents": [
+        "Certified academic transcripts and degree certificate",
+        "English test results",
+        "Passport / ID",
+        "CV (resume)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 46400,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international commencing fee.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Flinders 2027 international course guide recommends budgeting about A$30,000 per year",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Flinders Kickstart Scholarship",
+            "amount_text": "20% tuition reduction for new commencing international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Scholarship",
+            "amount_text": "25% tuition reduction (UG: ATAR-equivalent 70-79.95 and 5 points above course minimum; PG threshold shown as GPA 5.5/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Excellence Scholarship",
+            "amount_text": "30% tuition reduction (UG: ATAR-equivalent 80+; PG threshold shown as GPA 6.0/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Vice-Chancellor's Excellence Scholarship",
+            "amount_text": "50% tuition reduction (UG: ATAR-equivalent 95+; PG threshold shown as GPA 6.5/7); VC Scholarship Form required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Assessed automatically with the admission application (VC Excellence needs a form). PG GPA thresholds come from a course-guide table whose headings were out of order; verify on the scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "City campus (Adelaide CBD). CRICOS 121227H. Start months shown on course page (Feb/Jul/Oct) differ slightly from the course guide (S1/S2/S3). Flinders also offers an MBA (A$46,400; up to 50% scholarships).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: course guide gives IELTS 6.5 without sub-bands; sub-bands assumed per the 6.5 table level",
+          "application deadlines: no international closing dates published (applications accepted any time)",
+          "application_fee: not published",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected",
+          "scholarship terms/closing dates: scholarships page not read directly"
+        ]
+      }
+    },
+    {
+      "record_id": "au-flinders-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Flinders University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://www.flinders.edu.au",
+        "international_page_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "program": {
+        "name": "Master of Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.flinders.edu.au/study/courses/postgraduate-data-science",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-data-science"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "SATAC (only for international Year 12 students in Australia)"
+        ],
+        "rounds": [
+          {
+            "name": "March 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          },
+          {
+            "name": "July 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications accepted at any time for available intakes, directly online or through a registered agent; some courses list specific deadlines on their course pages. No 2027 international closing date published for the courses below.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor in computer science, IT, ICT-based mathematics, statistics or a closely related field (or Flinders Graduate Diploma in Data Science). Assumes second-year CS and high-school maths. No GPA stated.",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-data-science"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "Speaking 18, Writing 18",
+        "duolingo": 105,
+        "pte": 50,
+        "other": "IELTS sub-bands: Speaking 6.0 and Writing 6.0. PTE S/W 50; Duolingo S/W 110; Cambridge B2; LanguageCert 61; OET 300 each",
+        "waiver_note": "Tests must be taken at a registered test centre; TOEFL must be 'Taking TOEFL for Australia'; results no more than 5 years old at commencement; IELTS One Skill Retake accepted.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement listed in the official application steps.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "other_documents": [
+        "Certified academic transcripts and degree certificate",
+        "English test results",
+        "Passport / ID",
+        "CV (resume)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 45000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international commencing fee (course page label says 2026 for the master's; fee schedule confirms A$45,000 for 2027).",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Flinders 2027 international course guide recommends budgeting about A$30,000 per year",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Flinders Kickstart Scholarship",
+            "amount_text": "20% tuition reduction for new commencing international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Scholarship",
+            "amount_text": "25% tuition reduction (UG: ATAR-equivalent 70-79.95 and 5 points above course minimum; PG threshold shown as GPA 5.5/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Excellence Scholarship",
+            "amount_text": "30% tuition reduction (UG: ATAR-equivalent 80+; PG threshold shown as GPA 6.0/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Vice-Chancellor's Excellence Scholarship",
+            "amount_text": "50% tuition reduction (UG: ATAR-equivalent 95+; PG threshold shown as GPA 6.5/7); VC Scholarship Form required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Assessed automatically with the admission application (VC Excellence needs a form). PG GPA thresholds come from a course-guide table whose headings were out of order; verify on the scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "City campus. CRICOS 105119A. Requires a related (computing/maths) bachelor.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: no international closing dates published (applications accepted any time)",
+          "application_fee: not published",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected",
+          "scholarship terms/closing dates: scholarships page not read directly"
+        ]
+      }
+    },
+    {
+      "record_id": "au-flinders-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Flinders University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://www.flinders.edu.au",
+        "international_page_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (Civil)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-civil",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-civil"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "SATAC (only for international Year 12 students in Australia)"
+        ],
+        "rounds": [
+          {
+            "name": "March 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          },
+          {
+            "name": "July 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications accepted at any time for available intakes, directly online or through a registered agent; some courses list specific deadlines on their course pages. No 2027 international closing date published for the courses below.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor of Engineering / Engineering Technology / Engineering Science in civil or closely related discipline, or equivalent overseas qualification (or Flinders Graduate Diploma in Engineering Science). Others should apply for the Master of Engineering Science (Civil).",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-engineering-civil"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "Speaking 18, Writing 18",
+        "duolingo": 105,
+        "pte": 50,
+        "other": "IELTS sub-bands: Speaking 6.0 and Writing 6.0. PTE S/W 50; Duolingo S/W 110; Cambridge B2; LanguageCert 61; OET 300 each",
+        "waiver_note": "Tests must be taken at a registered test centre; TOEFL must be 'Taking TOEFL for Australia'; results no more than 5 years old at commencement; IELTS One Skill Retake accepted.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement listed in the official application steps.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "other_documents": [
+        "Certified academic transcripts and degree certificate",
+        "English test results",
+        "Passport / ID",
+        "CV (resume)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 50100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international annual fee.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Flinders 2027 international course guide recommends budgeting about A$30,000 per year",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Flinders Kickstart Scholarship",
+            "amount_text": "20% tuition reduction for new commencing international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Scholarship",
+            "amount_text": "25% tuition reduction (UG: ATAR-equivalent 70-79.95 and 5 points above course minimum; PG threshold shown as GPA 5.5/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Excellence Scholarship",
+            "amount_text": "30% tuition reduction (UG: ATAR-equivalent 80+; PG threshold shown as GPA 6.0/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Vice-Chancellor's Excellence Scholarship",
+            "amount_text": "50% tuition reduction (UG: ATAR-equivalent 95+; PG threshold shown as GPA 6.5/7); VC Scholarship Form required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Assessed automatically with the admission application (VC Excellence needs a form). PG GPA thresholds come from a course-guide table whose headings were out of order; verify on the scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Tonsley campus. CRICOS 091861A. Accredited by Engineers Australia (Washington Accord).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: no international closing dates published (applications accepted any time)",
+          "application_fee: not published",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected",
+          "scholarship terms/closing dates: scholarships page not read directly"
+        ]
+      }
+    },
+    {
+      "record_id": "au-flinders-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Flinders University",
+        "country": "Australia",
+        "city": "Adelaide",
+        "control": "public",
+        "website": "https://www.flinders.edu.au",
+        "international_page_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+      },
+      "program": {
+        "name": "Master of Public Health (2-year; 1.5-year version also offered)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.flinders.edu.au/study/courses/postgraduate-public-health",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-public-health"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "SATAC (only for international Year 12 students in Australia)"
+        ],
+        "rounds": [
+          {
+            "name": "March 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          },
+          {
+            "name": "July 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Adelaide",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No closing date published; apply early to allow time for visa."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications accepted at any time for available intakes, directly online or through a registered agent; some courses list specific deadlines on their course pages. No 2027 international closing date published for the courses below.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree or equivalent (normally). No GPA or work experience stated. A 1.5-year version (CRICOS 020926K) is also offered.",
+        "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-public-health"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Speaking 18, Writing 21, Reading 13, Listening 12",
+        "duolingo": 120,
+        "pte": 58,
+        "other": "PTE 50 each skill; Duolingo subs 110/110/110/105; Cambridge C1; LanguageCert 67; OET 300 each",
+        "waiver_note": "Tests must be taken at a registered test centre; TOEFL must be 'Taking TOEFL for Australia'; results no more than 5 years old at commencement; IELTS One Skill Retake accepted.",
+        "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement listed in the official application steps.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "other_documents": [
+        "Certified academic transcripts and degree certificate",
+        "English test results",
+        "Passport / ID",
+        "CV (resume)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 43400,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international commencing fee from the 2027 fee schedule (course page still shows 2025 fee A$39,400).",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Flinders 2027 international course guide recommends budgeting about A$30,000 per year",
+        "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Flinders Kickstart Scholarship",
+            "amount_text": "20% tuition reduction for new commencing international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Scholarship",
+            "amount_text": "25% tuition reduction (UG: ATAR-equivalent 70-79.95 and 5 points above course minimum; PG threshold shown as GPA 5.5/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Flinders Global Excellence Scholarship",
+            "amount_text": "30% tuition reduction (UG: ATAR-equivalent 80+; PG threshold shown as GPA 6.0/7)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          },
+          {
+            "name": "Vice-Chancellor's Excellence Scholarship",
+            "amount_text": "50% tuition reduction (UG: ATAR-equivalent 95+; PG threshold shown as GPA 6.5/7); VC Scholarship Form required",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.flinders.edu.au/international/apply/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Assessed automatically with the admission application (VC Excellence needs a form). PG GPA thresholds come from a course-guide table whose headings were out of order; verify on the scholarships page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Bedford Park campus, in person. CRICOS 0100951 (2-year). English level from the 2027 international course guide (IELTS 6.5, no band below 6.0).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "course page fee outdated (2025); 2027 figure from fee schedule",
+          "application deadlines: no international closing dates published (applications accepted any time)",
+          "application_fee: not published",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected",
+          "scholarship terms/closing dates: scholarships page not read directly"
+        ]
+      }
+    }
+  ]
+}

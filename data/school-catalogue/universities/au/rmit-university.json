@@ -1,0 +1,778 @@
+{
+  "school": "RMIT University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-rmit-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "RMIT University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.rmit.edu.au",
+        "international_page_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.rmit.edu.au/study-with-us/international-students",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "VTAC"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February/March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Application outcome by 2027-03-05; last day to accept offer 2027-03-05. Change of program/credit by 2027-02-24."
+          }
+        ],
+        "rolling": false,
+        "notes": "Students who finished high school outside Australia apply via the RMIT Application Portal (directly or through an authorised agent). VTAC is only for internationals doing Australian Year 12 or IB in Australia/NZ. RMIT's Indonesia page suggests the July (Semester 2) intake often suits SMA graduates.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "Australian Year 12 (VCE etc.)",
+          "Foundation Studies (RMIT)",
+          "University Pathways Fast Track"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Direct bachelor entry with Ijazah + Ujian Sekolah results (SMA3 report alone not accepted). RMIT table: programs needing 65-70% Australian standard need Ujian Sekolah average 80%; 75-80% need average 90%; 85-90% need average 100%. Most programs (e.g. Bachelor of Business) set 65%. Foundation Studies entry: SMA2 average 65% or SMA3 average 50%.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Section minimums: Reading 13, Listening 12, Speaking 18, Writing 21. TOEFL iBT taken on or after 21 Jan 2026 must be the TOEFL iBT Australia test; 1-6 scale results not accepted.",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced (CAE) 176, no component below 169. At-home/online tests not accepted; Duolingo not listed as accepted. Test must be within 2 years of course start.",
+        "waiver_note": "Requirements set per program; RMIT UP English pathway available.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp343"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT required for Indonesian applicants.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/indonesia"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Most programs have no selection task (e.g. Bachelor of Business); some creative programs need a selection task/portfolio.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp343"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for standard bachelor programs.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp343"
+      },
+      "other_documents": [
+        "passport",
+        "Ijazah SMA",
+        "Ujian Sekolah results",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview for standard programs; check creative programs' selection tasks.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp343"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "AU$100 fee applies only to applicants from listed countries; Indonesia is not on the list.",
+        "tuition_per_year": 47040,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Bachelor of Business 2027 annual fee (total AU$146,880). Other examples: Computer Science AU$45,120, Engineering (Civil) Honours AU$48,960/yr. Excludes SSAF and OSHC.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "RMIT Indonesia page: AU$30,000 to AU$45,000 a year in Melbourne (lower bound shown).",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bp343"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Academic Merit Scholarship (Southeast Asia)",
+            "amount_text": "20% off total course tuition; Indonesia eligible; needs Australian-equivalent GPA 2.5 / 70% average / ATAR 75; limited places, first-come first-served",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-southeast-asia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Bachelor of Engineering (Civil and Infrastructure) (Honours): Maths prerequisite (VCE Maths study score 20 or equivalent); 65% equivalent average; 4-year honours."
+        },
+        {
+          "faculty": "Business / Commerce",
+          "note": "Bachelor of Business: no prerequisites, 65% equivalent. RMIT Indonesia page lists Commerce as needing a higher minimum (90% listed)."
+        },
+        {
+          "faculty": "Design / Creative",
+          "note": "Some creative programs require a selection task or portfolio; check program page."
+        }
+      ],
+      "notes": "RMIT Indonesia study page lists minimum percentages (Architectural Design 60%; Business, Engineering, Nursing, Computer Science, Science, Interior Design 80%; Commerce 90%) that appear to be Ujian Sekolah averages; this conflicts slightly with the equivalency table. Confirm per program with RMIT's equivalency calculator.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility: Indonesia study page percentages vs equivalency table are ambiguous (which scale is meant)",
+          "July 2027 (Semester 2) undergraduate deadline not captured",
+          "outcomes: no class profile or employment data captured"
+        ]
+      }
+    },
+    {
+      "record_id": "au-rmit-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "RMIT University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.rmit.edu.au",
+        "international_page_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+      },
+      "program": {
+        "name": "Master of Business Analytics and AI Strategy (MC274)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February/March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Change of program, selection tasks and credit assessment must be submitted by 2027-02-24. Applications with missing documents are not assessed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via RMIT Application Portal directly or through an authorised agent. A July 2027 intake also exists.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree (or higher) in any discipline; no GPA stated on program page. 1.5-year version with a business-related bachelor completed in last 10 years. RMIT's Indonesia page says a 4-year Sarjana may allow direct master's entry, subject to GPA and course requirements. (GPA is on RMIT's 4-point scale; conversion of Indonesian IPK not published.)",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Section minimums: Reading 13, Listening 12, Speaking 18, Writing 21. TOEFL iBT taken on or after 21 Jan 2026 must be the TOEFL iBT Australia test; 1-6 scale results not accepted.",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced (CAE) 176, no component below 169. At-home/online tests not accepted; Duolingo not listed as accepted. Test must be within 2 years of course start.",
+        "waiver_note": "RMIT UP Academic English Advanced is an alternative English pathway.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Program page states no selection task is required.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required: program page lists no selection task.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree certificate",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No selection task listed on program page.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "AU$100 fee applies only to applicants from listed countries; Indonesia is not on the list (fee is credited to tuition deposit where paid).",
+        "tuition_per_year": 50880,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International annual fee for 2027 commencement; total indicative tuition AU$103,680. Excludes SSAF (max AU$386 in 2027) and OSHC. RMIT may raise fees up to 7.5% per calendar year.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "RMIT Indonesia page: most international students budget AU$30,000 to AU$45,000 a year in Melbourne (lower bound shown).",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-analytics-and-ai-strategy-mc274"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Academic Merit Scholarship (Southeast Asia)",
+            "amount_text": "20% off total course tuition; Indonesia eligible; needs Australian-equivalent GPA 2.5 / 70% average / ATAR 75; limited places, first-come first-served",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-southeast-asia"
+          },
+          {
+            "name": "LPDP-RMIT Scholarship",
+            "amount_text": "Co-funded by LPDP and RMIT for Indonesian students; up to 2 years for Masters. Must meet LPDP eligibility.",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/fees-and-scholarships/scholarships/lpdp-rmit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "LPDP selection runs in four periods (March, June, September, December)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no program-level class profile or employment data found on official pages",
+          "application deadline for July 2027 (Semester 2) intake not yet checked/published",
+          "decision_date: not published for postgraduate coursework",
+          "minimum GPA: not stated on program page",
+          "need_based_aid_for_international: no need-based aid found; set to 'no' based on absence"
+        ]
+      }
+    },
+    {
+      "record_id": "au-rmit-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "RMIT University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.rmit.edu.au",
+        "international_page_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+      },
+      "program": {
+        "name": "Master of Data Science and Artificial Intelligence (MC292)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February/March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Change of program, selection tasks and credit assessment must be submitted by 2027-02-24. Applications with missing documents are not assessed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via RMIT Application Portal directly or through an authorised agent. A July 2027 intake also exists.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree in any discipline with GPA at least 2.0/4.0, or 5+ years relevant work experience (programming, software engineering, ICT management etc.). RMIT's Indonesia page says a 4-year Sarjana may allow direct master's entry, subject to GPA and course requirements. (GPA is on RMIT's 4-point scale; conversion of Indonesian IPK not published.)",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Section minimums: Reading 13, Listening 12, Speaking 18, Writing 21. TOEFL iBT taken on or after 21 Jan 2026 must be the TOEFL iBT Australia test; 1-6 scale results not accepted.",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced (CAE) 176, no component below 169. At-home/online tests not accepted; Duolingo not listed as accepted. Test must be within 2 years of course start.",
+        "waiver_note": "RMIT UP Academic English Advanced is an alternative English pathway.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Program page states no selection task is required.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required: program page lists no selection task.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree certificate",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No selection task listed on program page.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "AU$100 fee applies only to applicants from listed countries; Indonesia is not on the list (fee is credited to tuition deposit where paid).",
+        "tuition_per_year": 47040,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International annual fee for 2027 commencement; total indicative tuition not captured. Excludes SSAF (max AU$386 in 2027) and OSHC. RMIT may raise fees up to 7.5% per calendar year.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "RMIT Indonesia page: most international students budget AU$30,000 to AU$45,000 a year in Melbourne (lower bound shown).",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-data-science-and-artificial-intelligence-mc292"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Academic Merit Scholarship (Southeast Asia)",
+            "amount_text": "20% off total course tuition; Indonesia eligible; needs Australian-equivalent GPA 2.5 / 70% average / ATAR 75; limited places, first-come first-served",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-southeast-asia"
+          },
+          {
+            "name": "LPDP-RMIT Scholarship",
+            "amount_text": "Co-funded by LPDP and RMIT for Indonesian students; up to 2 years for Masters. Must meet LPDP eligibility.",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/fees-and-scholarships/scholarships/lpdp-rmit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "LPDP selection runs in four periods (March, June, September, December)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no program-level class profile or employment data found on official pages",
+          "application deadline for July 2027 (Semester 2) intake not yet checked/published",
+          "decision_date: not published for postgraduate coursework",
+          "total indicative tuition: not captured",
+          "need_based_aid_for_international: no need-based aid found; set to 'no' based on absence"
+        ]
+      }
+    },
+    {
+      "record_id": "au-rmit-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "RMIT University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.rmit.edu.au",
+        "international_page_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+      },
+      "program": {
+        "name": "Master of Engineering (Civil Engineering) (MC257)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February/March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Change of program, selection tasks and credit assessment must be submitted by 2027-02-24. Applications with missing documents are not assessed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via RMIT Application Portal directly or through an authorised agent. A July 2027 intake also exists.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor in Engineering/Science/Technology with a Civil, Environmental, Engineering systems, Structural or Mining major and GPA at least 2.0/4.0; or relevant degree GPA 1.5 + 3 years industry experience. RMIT's Indonesia page says a 4-year Sarjana may allow direct master's entry, subject to GPA and course requirements. (GPA is on RMIT's 4-point scale; conversion of Indonesian IPK not published.)",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Section minimums: Reading 13, Listening 12, Speaking 18, Writing 21. TOEFL iBT taken on or after 21 Jan 2026 must be the TOEFL iBT Australia test; 1-6 scale results not accepted.",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced (CAE) 176, no component below 169. At-home/online tests not accepted; Duolingo not listed as accepted. Test must be within 2 years of course start.",
+        "waiver_note": "RMIT UP Academic English Advanced is an alternative English pathway.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Program page states no selection task is required.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required: program page lists no selection task.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree certificate",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No selection task listed on program page.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "AU$100 fee applies only to applicants from listed countries; Indonesia is not on the list (fee is credited to tuition deposit where paid).",
+        "tuition_per_year": 49920,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International annual fee for 2027 commencement; total indicative tuition AU$101,760. Excludes SSAF (max AU$386 in 2027) and OSHC. RMIT may raise fees up to 7.5% per calendar year.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "RMIT Indonesia page: most international students budget AU$30,000 to AU$45,000 a year in Melbourne (lower bound shown).",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc257"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Academic Merit Scholarship (Southeast Asia)",
+            "amount_text": "20% off total course tuition; Indonesia eligible; needs Australian-equivalent GPA 2.5 / 70% average / ATAR 75; limited places, first-come first-served",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-southeast-asia"
+          },
+          {
+            "name": "LPDP-RMIT Scholarship",
+            "amount_text": "Co-funded by LPDP and RMIT for Indonesian students; up to 2 years for Masters. Must meet LPDP eligibility.",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/fees-and-scholarships/scholarships/lpdp-rmit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "LPDP selection runs in four periods (March, June, September, December)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited by Engineers Australia (Washington Accord).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no program-level class profile or employment data found on official pages",
+          "application deadline for July 2027 (Semester 2) intake not yet checked/published",
+          "decision_date: not published for postgraduate coursework",
+          "need_based_aid_for_international: no need-based aid found; set to 'no' based on absence"
+        ]
+      }
+    },
+    {
+      "record_id": "au-rmit-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "RMIT University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.rmit.edu.au",
+        "international_page_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Policy (MC290)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February/March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Change of program, selection tasks and credit assessment must be submitted by 2027-02-24. Applications with missing documents are not assessed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via RMIT Application Portal directly or through an authorised agent. A July 2027 intake also exists.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree in any discipline with GPA at least 2.5/4.0, or 3+ years in a designated policy position. RMIT's Indonesia page says a 4-year Sarjana may allow direct master's entry, subject to GPA and course requirements. (GPA is on RMIT's 4-point scale; conversion of Indonesian IPK not published.)",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Section minimums: Reading 13, Listening 12, Speaking 18, Writing 21. TOEFL iBT taken on or after 21 Jan 2026 must be the TOEFL iBT Australia test; 1-6 scale results not accepted.",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced (CAE) 176, no component below 169. At-home/online tests not accepted; Duolingo not listed as accepted. Test must be within 2 years of course start.",
+        "waiver_note": "RMIT UP Academic English Advanced is an alternative English pathway.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Program page states no selection task is required.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required: program page lists no selection task.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree certificate",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No selection task listed on program page.",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "AU$100 fee applies only to applicants from listed countries; Indonesia is not on the list (fee is credited to tuition deposit where paid).",
+        "tuition_per_year": 41280,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International annual fee for 2027 commencement; total indicative tuition AU$84,480. Excludes SSAF (max AU$386 in 2027) and OSHC. RMIT may raise fees up to 7.5% per calendar year.",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "RMIT Indonesia page: most international students budget AU$30,000 to AU$45,000 a year in Melbourne (lower bound shown).",
+        "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-public-policy-mc290"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Academic Merit Scholarship (Southeast Asia)",
+            "amount_text": "20% off total course tuition; Indonesia eligible; needs Australian-equivalent GPA 2.5 / 70% average / ATAR 75; limited places, first-come first-served",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-southeast-asia"
+          },
+          {
+            "name": "LPDP-RMIT Scholarship",
+            "amount_text": "Co-funded by LPDP and RMIT for Indonesian students; up to 2 years for Masters. Must meet LPDP eligibility.",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/fees-and-scholarships/scholarships/lpdp-rmit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "LPDP selection runs in four periods (March, June, September, December)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no program-level class profile or employment data found on official pages",
+          "application deadline for July 2027 (Semester 2) intake not yet checked/published",
+          "decision_date: not published for postgraduate coursework",
+          "need_based_aid_for_international: no need-based aid found; set to 'no' based on absence"
+        ]
+      }
+    }
+  ]
+}

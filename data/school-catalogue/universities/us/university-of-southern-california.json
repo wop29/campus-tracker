@@ -1,0 +1,831 @@
+{
+  "school": "University of Southern California",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-southern-california-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Southern California",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "private",
+        "website": "https://www.usc.edu",
+        "international_page_url": "https://admission.usc.edu/apply/international-students/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admission.usc.edu/apply/first-year-students/",
+        "source_url": "https://admission.usc.edu/apply/first-year-students/"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision mid-December. Not offered for performing arts majors."
+          },
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Non-binding; decision late January."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-10",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Decision by April 1."
+          },
+          {
+            "name": "Performing arts majors (Dance, Dramatic Arts, Music)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No ED/EA for these majors."
+          },
+          {
+            "name": "World Bachelor in Business (Marshall)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Nov 1 only; no Regular Decision."
+          }
+        ],
+        "rolling": false,
+        "notes": "Years inferred from the page's financial aid dates (Nov 1/Nov 15, 2026; Feb 3, 2027). Deadline time of day not stated. International applicants must upload the Financial Statement of Personal or Family Support plus proof of funds within two weeks of the deadline.",
+        "source_url": "https://admission.usc.edu/apply/first-year-students/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific entry. USC wants records covering the equivalent of U.S. grades 9-12 from all secondary schools, with certified English translations, plus external exam results/predictions; each application is read in the context of the student's own school system.",
+        "source_url": "https://admission.usc.edu/academic-expectations-for-international-students/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 with 20+ per section for tests before 2026-01-21; 5 with 4+ per section on the new scale.",
+        "duolingo": 130,
+        "pte": 68,
+        "other": "Cambridge C1 Advanced 185 (169 each skill); SAT EBRW 650; ACT English 27. Admits with only Duolingo must sit USC's International Student Exam on arrival.",
+        "waiver_note": "USC states it grants no waivers or exceptions. Lower scores may still be admitted, at reduced rates.",
+        "source_url": "https://admission.usc.edu/apply/international-students/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional for Fall 2027; highest section scores used if submitted; official scores only (SAT code 4852, ACT 0470).",
+        "source_url": "https://admission.usc.edu/apply/first-year-students/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay (650 words) plus USC writing supplement in the Common App",
+        "note": "USC's admission site does not publish the 2026-27 supplement prompts; they are in the Common App. Some majors add writing samples, portfolios or auditions.",
+        "source_url": "https://admission.usc.edu/apply/first-year-students/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "school counselor or teacher",
+        "note": "Some programs require additional letters.",
+        "source_url": "https://admission.usc.edu/apply/first-year-students/"
+      },
+      "other_documents": [
+        "Official transcripts (grades 9-12 equivalent) with certified translation",
+        "External exam results or predictions",
+        "Financial Statement of Personal or Family Support",
+        "Proof of funds (bank statement/letter, sponsor, approved loan)",
+        "Passport copy",
+        "Portfolio/audition for arts majors"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on the first-year page.",
+        "source_url": "https://admission.usc.edu/apply/first-year-students/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver can be requested in the Common App Profile section.",
+        "tuition_per_year": 77336,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "2026-27 tuition $75,384 + fees $1,952 (plus $450 one-time new student fee). 2027-28 not published.",
+        "living_cost_per_year": 25826,
+        "living_currency": "USD",
+        "living_source_note": "USC 2026-27 on-campus estimate: housing $13,510, food $8,442, books $670, personal $2,016, transport $1,188. Total COA $103,162.",
+        "source_url": "https://financialaid.usc.edu/cost-of-attendance/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "USC merit scholarships",
+            "amount_text": "Competitive; none covers full cost of attendance",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://admission.usc.edu/apply/international-students/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "USC offers no need-based aid to international applicants. All international applicants who apply by the deadline are eligible for merit scholarships. (Merit consideration historically tied to the Dec 1 / EA timing; not confirmed on the page.)"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Arts schools (Architecture, Roski, Cinematic Arts, Iovine and Young, Dance, Dramatic Arts, Music)",
+          "note": "Extra materials: portfolios, resumes, writing samples or auditions per school."
+        },
+        {
+          "faculty": "Marshall World Bachelor in Business",
+          "note": "Single November 1 deadline."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated on USC first-year page",
+          "essays.items: 2026-27 USC supplement prompts not published on an official USC page reviewed",
+          "application.rounds.deadline_time: not stated",
+          "outcomes: class profile not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-southern-california-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southern California",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "private",
+        "website": "https://www.usc.edu",
+        "international_page_url": "https://admission.usc.edu/apply/international-students/"
+      },
+      "program": {
+        "name": "MS Business Analytics (MSBA), Marshall School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics",
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-01-15",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-03-30",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-06-15",
+            "applies_to_international": true,
+            "note": "International applicants urged to use Round 1 or 2; Round 3 decision not guaranteed in time for visas."
+          }
+        ],
+        "rolling": false,
+        "notes": "Scholarship priority in Rounds 1 and 2.",
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree required; USC publishes a country requirements document for degree equivalency (Indonesia entry not checked).",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Master's: TOEFL iBT 90 with 20+ per section (tests before 2026-01-21); 4.5 with 4+ per section on the new scale. These are the levels that exempt admits from USC's on-arrival International Student English exam; USC sets no university-wide admission minimum and programs may set higher ones.",
+        "duolingo": null,
+        "pte": 61,
+        "other": "Cambridge C1 Advanced 176 (169 each skill); PTE 61 with 53 each band",
+        "waiver_note": "Exempt only with a degree from a U.S. regionally accredited university or from a country where English is the only official language and language of instruction. Indonesian degrees do not qualify. Scores must be within 24 months.",
+        "source_url": "https://gradadm.usc.edu/english-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required.",
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Essay requirements not listed on the admissions page.",
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Letters of recommendation not required.",
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "other_documents": [
+        "Professional resume",
+        "Transcripts",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "KIRA video interview by invitation after submission.",
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "costs": {
+        "application_fee": 175,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition on separate Marshall tuition page (not retrieved).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Marshall MSBA scholarship",
+            "amount_text": "Limited, holistic; notified within 10 days of admission",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM certified per Marshall page. English: program minimums not listed; USC graduate levels shown.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "essays: requirements not listed",
+          "costs.tuition_per_year and living cost: not retrieved",
+          "english: Marshall-specific minimums not published on page",
+          "outcomes: class profile page not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-southern-california-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southern California",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "private",
+        "website": "https://www.usc.edu",
+        "international_page_url": "https://admission.usc.edu/apply/international-students/"
+      },
+      "program": {
+        "name": "MS in Computer Science (Viterbi)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": true,
+        "program_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/computer-science/ms-computer-science/",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/computer-science/ms-computer-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 scholarship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "USC Graduate Application. Spring 2028 deadline is October 15. One $120 fee covers two Viterbi programs.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree; most admits have CS or closely related degrees, others need strong CS and math coursework. USC country requirements document governs equivalency.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Master's: TOEFL iBT 90 with 20+ per section (tests before 2026-01-21); 4.5 with 4+ per section on the new scale. These are the levels that exempt admits from USC's on-arrival International Student English exam; USC sets no university-wide admission minimum and programs may set higher ones. Viterbi accepts TOEFL, IELTS, PTE, Cambridge C1; does NOT accept Duolingo or TOEFL MyBest.",
+        "duolingo": null,
+        "pte": 61,
+        "other": "Cambridge C1 Advanced 176 (169 each skill); PTE 61 with 53 each band",
+        "waiver_note": "Exempt only with a degree from a U.S. regionally accredited university or from a country where English is the only official language and language of instruction. Indonesian degrees do not qualify. Scores must be within 24 months.",
+        "source_url": "https://gradadm.usc.edu/english-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required for 2027 master's applicants; scores sent will not be reviewed.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no length stated)",
+        "note": "",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "academic or professional",
+        "note": "Letters optional for MS CS.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/computer-science/ms-computer-science/"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Transcripts on university letterhead (scanned; portal printouts not accepted)",
+        "Personal statement",
+        "TOEFL/IELTS/PTE"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Second Viterbi program fee waived via code.",
+        "tuition_per_year": 49356,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$2,742 per unit (2026-27). Estimate for a 9+9 unit year = $49,356, plus about $922/semester mandatory fees. 32-unit degree = $87,744 tuition.",
+        "living_cost_per_year": 15600,
+        "living_currency": "USD",
+        "living_source_note": "Viterbi cost sheet: housing only, $1,300/month ($15,600/yr) in graduate engineering housing; health insurance about $3,522/yr (2025-26 rates). Food and other costs not included.",
+        "source_url": "https://viterbigradadmission.usc.edu/wp-content/uploads/2026/03/2026-2027-Tuition-and-Fees-33.pdf"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Apply by Dec 15 for scholarship consideration; amounts not published."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "32 units (thesis option adds 4). Typical full-time completion about 3-4 semesters (duration estimate, not stated). STEM OPT eligible.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated (estimated 18)",
+          "english: Viterbi minimum scores not published",
+          "costs.living_cost_per_year: housing only",
+          "funding: scholarship details not published",
+          "eligibility_indonesia.indonesian_bachelor_accepted: country requirements doc not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-southern-california-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southern California",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "private",
+        "website": "https://www.usc.edu",
+        "international_page_url": "https://admission.usc.edu/apply/international-students/"
+      },
+      "program": {
+        "name": "MS in Civil Engineering (General Option), Viterbi",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": true,
+        "program_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/civil-environmental-engineering/ms-civil-engineering/",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/civil-environmental-engineering/ms-civil-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 scholarship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "USC Graduate Application. Spring 2028 deadline is October 15. One $120 fee covers two Viterbi programs.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree; most admits have engineering degrees; others need strong engineering, math and physics coursework.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Master's: TOEFL iBT 90 with 20+ per section (tests before 2026-01-21); 4.5 with 4+ per section on the new scale. These are the levels that exempt admits from USC's on-arrival International Student English exam; USC sets no university-wide admission minimum and programs may set higher ones. Viterbi accepts TOEFL, IELTS, PTE, Cambridge C1; does NOT accept Duolingo or TOEFL MyBest.",
+        "duolingo": null,
+        "pte": 61,
+        "other": "Cambridge C1 Advanced 176 (169 each skill); PTE 61 with 53 each band",
+        "waiver_note": "Exempt only with a degree from a U.S. regionally accredited university or from a country where English is the only official language and language of instruction. Indonesian degrees do not qualify. Scores must be within 24 months.",
+        "source_url": "https://gradadm.usc.edu/english-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required for 2027 applications.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/civil-environmental-engineering/ms-civil-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no length stated)",
+        "note": "",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Two letters highly recommended.",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/civil-environmental-engineering/ms-civil-engineering/"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Transcripts on university letterhead",
+        "Personal statement",
+        "TOEFL/IELTS/PTE"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://viterbigradadmission.usc.edu/programs/masters/apply/ready-to-apply"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 49356,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$2,742 per unit (2026-27, Viterbi). 9+9 unit year estimate = $49,356; 28-unit degree = $76,776 tuition, plus fees.",
+        "living_cost_per_year": 15600,
+        "living_currency": "USD",
+        "living_source_note": "Viterbi cost sheet housing estimate only ($1,300/month).",
+        "source_url": "https://viterbigradadmission.usc.edu/wp-content/uploads/2026/03/2026-2027-Tuition-and-Fees-33.pdf"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Dec 15 deadline for scholarship consideration."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "28 units. Specialised options also exist (structural, construction, transportation, water/waste).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "english: Viterbi minimum scores not published",
+          "costs.living_cost_per_year: housing only",
+          "funding: no details"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-southern-california-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southern California",
+        "country": "United States",
+        "city": "Los Angeles",
+        "control": "private",
+        "website": "https://www.usc.edu",
+        "international_page_url": "https://admission.usc.edu/apply/international-students/"
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA), Price School of Public Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://priceschool.usc.edu/mpa",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Scholarship priority (recommended)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply before Dec 15 for best scholarship consideration"
+          },
+          {
+            "name": "International final deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Domestic final deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "USC Graduate Application. Scholarship essays are part of the application.",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree required; USC publishes a country requirements document for degree equivalency (Indonesia entry not checked).",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Master's: TOEFL iBT 90 with 20+ per section (tests before 2026-01-21); 4.5 with 4+ per section on the new scale. These are the levels that exempt admits from USC's on-arrival International Student English exam; USC sets no university-wide admission minimum and programs may set higher ones.",
+        "duolingo": null,
+        "pte": 61,
+        "other": "Cambridge C1 Advanced 176 (169 each skill); PTE 61 with 53 each band",
+        "waiver_note": "Exempt only with a degree from a U.S. regionally accredited university or from a country where English is the only official language and language of instruction. Indonesian degrees do not qualify. Scores must be within 24 months.",
+        "source_url": "https://gradadm.usc.edu/english-proficiency/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE/GMAT discontinued.",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about 1,000 words, covering: why the MPA, how it affects career goals, and how your background shapes your role in the Price community",
+        "note": "Undisclosed generative AI use leads to rejection. Separate Price scholarship essays for scholarship consideration.",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts in native language with English translation",
+        "TOEFL/IELTS (within 24 months of start)",
+        "Financial guarantee statement"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview in review process.",
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "On separate MPA tuition page (not retrieved).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://priceschool.usc.edu/mpa/admission/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Price School scholarships",
+            "amount_text": "Not stated",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2026-12-15",
+            "url": "https://priceschool.usc.edu/mpa/admission/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Requires scholarship essays in the application."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "costs.tuition and living: not retrieved",
+          "english: no program minimum stated",
+          "funding: amounts/international eligibility not stated"
+        ]
+      }
+    }
+  ]
+}

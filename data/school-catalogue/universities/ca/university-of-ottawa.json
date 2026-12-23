@@ -1,0 +1,764 @@
+{
+  "school": "University of Ottawa",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-ottawa-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Ottawa",
+        "country": "Canada",
+        "city": "Ottawa",
+        "control": "public",
+        "website": "https://www.uottawa.ca",
+        "international_page_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uottawa.ca/study/undergraduate-studies",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended application date",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications opened 2026-09-17; programs may close early when full; most programs close to international applicants in May"
+          },
+          {
+            "name": "Documents and test results",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Or 30 days after applying, whichever is later"
+          }
+        ],
+        "rolling": false,
+        "notes": "Competitive programs (most Engineering and Health Sciences, Acting, Visual Arts, Music, Social Work) fill early; apply as soon as the portal opens. Documents submitted through uoZone.",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "STTB from an SMA (or in progress). Minimum averages: Computer Science/Data Science/Software Eng 90%; Computer Eng 87%; Mechanical 83%; Civil/Electrical/Chemical 80%; Telfer B.Com 78%; most Science 78%; Arts and most Social Sciences 70%. Program prerequisites apply.",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "Before 2026-01-21: 86 overall, writing 22. After: 4.5 overall, writing 4.5.",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "IELTS writing 6.5; Duolingo literacy 120; PTE writing 60; Cambridge 176; CAEL 60 (60 each). Lower scores may get conditional admission with English Intensive Program. Tests < 2 years old.",
+        "waiver_note": "Exempt with 3+ years full-time study in English at an English-only institution in an eligible country (e.g., Canada, US, UK, Australia); other exemptions listed.",
+        "source_url": "https://uottawa.ca/study/undergraduate-studies/language-requirements",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT not mentioned on the Indonesia page.",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No general essay listed for Indonesian high school applicants.",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "None listed for high school applicants.",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts for last 3 years of high school",
+        "first-term final-year results (if still in school)",
+        "proof of diploma (if graduated)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None listed.",
+        "source_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 159,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "OUAC fee for 3 choices; +CAD 51 per extra choice; uOttawa document evaluation fee CAD 93 for Group B applicants (per OUAC fee page).",
+        "tuition_per_year": 65166,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University's example estimate for a first-year international undergraduate (two terms, tuition CAD 31,582.15/term plus compulsory fees and UHIP). Faculty-specific rates not retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.uottawa.ca/study/fees-financial-support/university-fees/estimating-total-university-fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Differential Tuition Fee Exemption Scholarship",
+            "amount_text": "Per term: CAD 18,000 (Engineering), 16,000 (Telfer), 12,500 (Arts, Social Sciences, most Science, Health Sciences); up to 12 terms. Requires French-taught program or French Immersion stream with 3+ French courses per term.",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.uottawa.ca/study/fees-financial-support/differential-tuition-fee-exemption-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Exemption tied to offer of admission; English-only programs not eligible."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Min averages 80-90% depending on program; competitive, fills early"
+        },
+        {
+          "faculty": "Telfer (B.Com)",
+          "note": "Min 78% (85% for B.Com + MSc Management or JD)"
+        },
+        {
+          "faculty": "Science",
+          "note": "Min 78% (Biomedical Science 83%)"
+        }
+      ],
+      "notes": "Bilingual university; French Immersion stream can unlock large tuition reductions for international students.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "tuition: faculty-specific international rates not retrieved; example estimate used",
+          "living_cost: not found",
+          "subject prerequisites: on separate page not reviewed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-ottawa-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Ottawa",
+        "country": "Canada",
+        "city": "Ottawa",
+        "control": "public",
+        "website": "https://www.uottawa.ca",
+        "international_page_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia"
+      },
+      "program": {
+        "name": "Telfer MSc in Management (research project option)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://telfer.uottawa.ca/en/mscmgt/",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "First consideration (scholarships)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Completed files"
+          },
+          {
+            "name": "International applicants outside Canada",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling deadline"
+          }
+        ],
+        "rolling": true,
+        "notes": "uOttawa graduate applications are paid through OUAC (non-refundable).",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Four-year honours degree, min 75% (B+) over last 20 courses.",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": 68,
+        "other": "IELTS: 7 in three sections and 6 in the fourth (Academic only).",
+        "waiver_note": "Recent degree from English-language university or long residence in English-speaking country may qualify.",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT 600 (Focus 555) or GRE 310, 50th percentile verbal and quant; waived only for uOttawa/Canadian degree holders with 80%+.",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of research interest, 800-1,000 words (concentration, research topic, motivation)",
+        "note": "",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "School is flexible on this requirement.",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "GMAT/GRE",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "May be required to assess fit.",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable, cannot be waived; amount not stated.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International tuition roughly CAD 11,300 per term (Telfer page); annual total not stated.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://telfer.uottawa.ca/en/mscmgt/fees-and-financing/tuition-fees/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Differential Tuition Fee Exemption (master's, Management)",
+            "amount_text": "CAD 7,000 per term (only French-only programs or applicants with 2+ years study in French)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.uottawa.ca/study/fees-financial-support/differential-tuition-fee-exemption-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Limited admission scholarships for files complete by Dec 1."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "MSc includes a research project (1 year) or thesis (2 years); co-op option available.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: amount not stated",
+          "tuition_per_year: only approx per-term figure",
+          "duration: 1-year research project option, 2-year thesis option",
+          "program has research component; check if fits 'taught' scope"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-ottawa-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Ottawa",
+        "country": "Canada",
+        "city": "Ottawa",
+        "control": "public",
+        "website": "https://www.uottawa.ca",
+        "international_page_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia"
+      },
+      "program": {
+        "name": "Master of Computer Science (coursework and project option)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "uOttawa graduate applications are paid through OUAC (non-refundable).",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Honours BSc in computer science or equivalent, min B (70%). Catalogue also lists an identified supervisor (relevant to thesis options).",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 84,
+        "toefl_note": "uOttawa general graduate minimum: before 2026-01-21 iBT 84 (writing 24); later tests 4.5 or 86 overall, writing 4.5 or 21. Program may require more.",
+        "duolingo": null,
+        "pte": 60,
+        "other": "IELTS writing 6.5; Cambridge 170 (no part below 160); PTE no part below 59; CAEL 70 (no part below 60).",
+        "waiver_note": "Required if first language is neither English nor French.",
+        "source_url": "https://www.uottawa.ca/study/graduate-studies/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not mentioned.",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed in catalogue.",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned in catalogue; required only if program asks.",
+        "source_url": "https://www.uottawa.ca/study/graduate-studies/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 units: 9 compulsory, 15 elective, 6-unit project (CSI 6900); co-op available. Applied AI concentration exists.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "deadlines: not found",
+          "application_fee: not found",
+          "tuition: not retrieved",
+          "references/statement: not listed in catalogue",
+          "supervisor requirement may apply only to thesis option (unclear)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-ottawa-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Ottawa",
+        "country": "Canada",
+        "city": "Ottawa",
+        "control": "public",
+        "website": "https://www.uottawa.ca",
+        "international_page_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "uOttawa graduate applications are paid through OUAC (non-refundable).",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's in civil engineering (or closely related), min B (70%); other engineering/science may need qualifying courses.",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 84,
+        "toefl_note": "uOttawa general graduate minimum: before 2026-01-21 iBT 84 (writing 24); later tests 4.5 or 86 overall, writing 4.5 or 21. Program may require more.",
+        "duolingo": null,
+        "pte": 60,
+        "other": "IELTS writing 6.5; Cambridge 170 (no part below 160); PTE no part below 59; CAEL 70 (no part below 60).",
+        "waiver_note": "Required if first language is neither English nor French.",
+        "source_url": "https://www.uottawa.ca/study/graduate-studies/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not mentioned.",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed in catalogue.",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned in catalogue.",
+        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Differential Tuition Fee Exemption (MEng)",
+            "amount_text": "CAD 934 per unit (only French-only programs or applicants with 2+ years study in French)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.uottawa.ca/study/fees-financial-support/differential-tuition-fee-exemption-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 units, finishing with a report, industry project or extra courses; within two years full-time.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "deadlines: not found",
+          "application_fee: not found",
+          "tuition: not retrieved",
+          "references/statement: not listed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-ottawa-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Ottawa",
+        "country": "Canada",
+        "city": "Ottawa",
+        "control": "public",
+        "website": "https://www.uottawa.ca",
+        "international_page_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia"
+      },
+      "program": {
+        "name": "MA in Public and International Affairs (MPIA)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "International applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Already passed for Fall 2027; late applications considered only if spaces remain"
+          },
+          {
+            "name": "Canadian applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "uOttawa graduate applications are paid through OUAC (non-refundable).",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Honours degree in social sciences, arts, management or law, min 75% (B+); basic micro and macro economics required (or remedial course in first term).",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL 'or equivalent' required if degree not from an English or French university; minimum not stated on page.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not mentioned.",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not on essential-info page.",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "International students compete for awards; automatic CAD 7,500 scholarship is for Canadian students only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Includes Major Research Paper; minimum four semesters. International deadline (Dec 1, 2026) has passed for Fall 2027.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "english minimum: not stated",
+          "references/statement/CV: on separate page not reviewed",
+          "application_fee and tuition: not retrieved"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,960 @@
+{
+  "school": "University of Canberra",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-university-of-canberra-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Canberra",
+        "country": "Australia",
+        "city": "Canberra",
+        "control": "public",
+        "website": "https://www.canberra.edu.au",
+        "international_page_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (Feb)",
+          "Semester 2 2027 (Jul)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications",
+        "source_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published; UC says Semester 1 2027 applications are open. Teaching starts 2027-02-15 (orientation 2027-02-08)."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published. Teaching starts 2027-08-09."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly to UC (international@canberra.edu.au) or through an agent; no fixed international closing date published.",
+        "source_url": "https://www.canberra.edu.au/future-students/key-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "UC College foundation/diploma pathways"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "2026 table: Indonesian SMA 3 (GPA based) - 75% or GPA 7.5 for courses with selection rank 60-65; GPA 8.0 for rank 75-80; not accepted (N/A) for rank 85 courses.",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/admissions/international-admission-requirements.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 67,
+        "toefl_note": "TOEFL iBT only, 67 overall; PTE 50 (R48/L47/S54/W51)",
+        "duolingo": null,
+        "pte": 50,
+        "other": "Cambridge English Scale 169 (no score below 169)",
+        "waiver_note": "Results within 2 years of start; IELTS Online, PTE Online, TOEFL Home Edition not accepted. Duolingo not listed. Initial teacher education: IELTS 7.5 (8.0 L/S, 7.0 R/W).",
+        "source_url": "https://uac.edu.au/institutions/university-of-canberra/english-language-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admission tests mentioned.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/school certificates (with English translation)",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 39500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2026",
+        "tuition_note": "Example: Bachelor of Business (MGB109), 2026 annual international fee from UC's 2027 International Course Guide; 2027 fee not yet confirmed.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UC lists on-campus accommodation AUD 210-506/week (48 weeks, utilities incl., Dec 2025 rates); no total living estimate.",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UC Excellence Scholarship",
+            "amount_text": "30% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC High Achievers Scholarship",
+            "amount_text": "20% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Merit Scholarship",
+            "amount_text": "10% tuition reduction; GPA 5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Partners Scholarship",
+            "amount_text": "Up to 30% (GPA 5.5/7 or 75%) for students from UC partner institutions",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Per UC's 2027 International Course Guide; subject to regional eligibility and conditions not detailed in the guide. Check whether Indonesia qualifies for Excellence vs High Achievers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "High-rank courses (selection rank 85)",
+          "note": "Indonesian SMA not accepted directly; pathway needed."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility: SMA table is the 2026 version",
+          "tuition: 2026 fee (2027 not confirmed)",
+          "application deadlines",
+          "living_cost_per_year",
+          "outcomes"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-canberra-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Canberra",
+        "country": "Australia",
+        "city": "Canberra",
+        "control": "public",
+        "website": "https://www.canberra.edu.au",
+        "international_page_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications"
+      },
+      "program": {
+        "name": "Master of Business Administration",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.canberra.edu.au/course/723AA/7",
+        "source_url": "https://www.canberra.edu.au/course/723AA/7",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published; UC says Semester 1 2027 applications are open. Teaching starts 2027-02-15 (orientation 2027-02-08)."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published. Teaching starts 2027-08-09."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly to UC (international@canberra.edu.au) or through an agent; no fixed international closing date published.",
+        "source_url": "https://www.canberra.edu.au/future-students/key-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in a related field; or unrelated bachelor's plus 3 years work experience; or unrelated bachelor's plus Graduate Certificate in Business. No GPA stated.",
+        "source_url": "https://www.canberra.edu.au/course/723AA/7",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 81,
+        "toefl_note": "TOEFL 81 (R/L 16, S/W 19); PTE 58 (L47/R48/S54/W51)",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1/C2 176 (no score below 169); OET 300 each",
+        "waiver_note": "UC course pages confirm IELTS 6.5 with no band below 6.0. Results within 2 years of start; online-only tests not accepted. Duolingo not listed. Table read from UAC's UC page.",
+        "source_url": "https://uac.edu.au/institutions/university-of-canberra/english-language-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission tests mentioned.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/school certificates (with English translation)",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 41500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2026",
+        "tuition_note": "2026 annual international fee from UC's 2027 International Course Guide. MBA (723AA), 1.5 years; MBA (Plus) 2-year version also offered at same annual fee.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UC lists on-campus accommodation AUD 210-506/week (48 weeks, utilities incl., Dec 2025 rates); no total living estimate.",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UC Excellence Scholarship",
+            "amount_text": "30% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC High Achievers Scholarship",
+            "amount_text": "20% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Merit Scholarship",
+            "amount_text": "10% tuition reduction; GPA 5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Partners Scholarship",
+            "amount_text": "Up to 30% (GPA 5.5/7 or 75%) for students from UC partner institutions",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Per UC's 2027 International Course Guide; subject to regional eligibility and conditions not detailed in the guide. Check whether Indonesia qualifies for Excellence vs High Achievers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: 2026 fee only",
+          "application deadlines",
+          "application_fee",
+          "living_cost_per_year",
+          "outcomes"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-canberra-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Canberra",
+        "country": "Australia",
+        "city": "Canberra",
+        "control": "public",
+        "website": "https://www.canberra.edu.au",
+        "international_page_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications"
+      },
+      "program": {
+        "name": "Master of Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.canberra.edu.au/course/ITM001/2",
+        "source_url": "https://www.canberra.edu.au/course/ITM001/2",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published; UC says Semester 1 2027 applications are open. Teaching starts 2027-02-15 (orientation 2027-02-08)."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published. Teaching starts 2027-08-09."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly to UC (international@canberra.edu.au) or through an agent; no fixed international closing date published.",
+        "source_url": "https://www.canberra.edu.au/future-students/key-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree in any field or equivalent; assumed knowledge Year 12 maths and computer systems. Professional Pathway Entry for experienced applicants.",
+        "source_url": "https://www.canberra.edu.au/course/ITM001/2",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 81,
+        "toefl_note": "TOEFL 81 (R/L 16, S/W 19); PTE 58 (L47/R48/S54/W51)",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1/C2 176 (no score below 169); OET 300 each",
+        "waiver_note": "UC course pages confirm IELTS 6.5 with no band below 6.0. Results within 2 years of start; online-only tests not accepted. Duolingo not listed. Table read from UAC's UC page.",
+        "source_url": "https://uac.edu.au/institutions/university-of-canberra/english-language-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission tests mentioned.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/school certificates (with English translation)",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 42000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2026",
+        "tuition_note": "2026 annual international fee from UC's 2027 International Course Guide. Master of Data Science (ITM001), 2 years.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UC lists on-campus accommodation AUD 210-506/week (48 weeks, utilities incl., Dec 2025 rates); no total living estimate.",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UC Excellence Scholarship",
+            "amount_text": "30% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC High Achievers Scholarship",
+            "amount_text": "20% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Merit Scholarship",
+            "amount_text": "10% tuition reduction; GPA 5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Partners Scholarship",
+            "amount_text": "Up to 30% (GPA 5.5/7 or 75%) for students from UC partner institutions",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Per UC's 2027 International Course Guide; subject to regional eligibility and conditions not detailed in the guide. Check whether Indonesia qualifies for Excellence vs High Achievers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: 2026 fee only",
+          "application deadlines",
+          "application_fee",
+          "living_cost_per_year",
+          "outcomes"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-canberra-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Canberra",
+        "country": "Australia",
+        "city": "Canberra",
+        "control": "public",
+        "website": "https://www.canberra.edu.au",
+        "international_page_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications"
+      },
+      "program": {
+        "name": "Master of Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.canberra.edu.au/course/354JA/2",
+        "source_url": "https://www.canberra.edu.au/course/354JA/2",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published; UC says Semester 1 2027 applications are open. Teaching starts 2027-02-15 (orientation 2027-02-08)."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published. Teaching starts 2027-08-09."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly to UC (international@canberra.edu.au) or through an agent; no fixed international closing date published.",
+        "source_url": "https://www.canberra.edu.au/future-students/key-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year Bachelor of Engineering or equivalent, or a 3-year bachelor's accredited by Engineers Australia at Technologist level. Award is Master of Engineering (Network Engineering); Engineers Australia accreditation being pursued (not yet held).",
+        "source_url": "https://www.canberra.edu.au/course/354JA/2",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 81,
+        "toefl_note": "TOEFL 81 (R/L 16, S/W 19); PTE 58 (L47/R48/S54/W51)",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1/C2 176 (no score below 169); OET 300 each",
+        "waiver_note": "UC course pages confirm IELTS 6.5 with no band below 6.0. Results within 2 years of start; online-only tests not accepted. Duolingo not listed. Table read from UAC's UC page.",
+        "source_url": "https://uac.edu.au/institutions/university-of-canberra/english-language-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission tests mentioned.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/school certificates (with English translation)",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 42000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2026",
+        "tuition_note": "2026 annual international fee from UC's 2027 International Course Guide. Master of Engineering (354JA), 2 years.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UC lists on-campus accommodation AUD 210-506/week (48 weeks, utilities incl., Dec 2025 rates); no total living estimate.",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UC Excellence Scholarship",
+            "amount_text": "30% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC High Achievers Scholarship",
+            "amount_text": "20% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Merit Scholarship",
+            "amount_text": "10% tuition reduction; GPA 5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Partners Scholarship",
+            "amount_text": "Up to 30% (GPA 5.5/7 or 75%) for students from UC partner institutions",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Per UC's 2027 International Course Guide; subject to regional eligibility and conditions not detailed in the guide. Check whether Indonesia qualifies for Excellence vs High Achievers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition: 2026 fee only",
+          "no civil/infrastructure specialisation at UC",
+          "application deadlines",
+          "application_fee",
+          "living_cost_per_year",
+          "outcomes"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-canberra-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Canberra",
+        "country": "Australia",
+        "city": "Canberra",
+        "control": "public",
+        "website": "https://www.canberra.edu.au",
+        "international_page_url": "https://www.canberra.edu.au/future-students/entry-requirements-options/academic-entry-requirements/international-qualifications"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published; UC says Semester 1 2027 applications are open. Teaching starts 2027-02-15 (orientation 2027-02-08)."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published. Teaching starts 2027-08-09."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly to UC (international@canberra.edu.au) or through an agent; no fixed international closing date published.",
+        "source_url": "https://www.canberra.edu.au/future-students/key-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 81,
+        "toefl_note": "TOEFL 81 (R/L 16, S/W 19); PTE 58 (L47/R48/S54/W51)",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1/C2 176 (no score below 169); OET 300 each",
+        "waiver_note": "UC course pages confirm IELTS 6.5 with no band below 6.0. Results within 2 years of start; online-only tests not accepted. Duolingo not listed. Table read from UAC's UC page.",
+        "source_url": "https://uac.edu.au/institutions/university-of-canberra/english-language-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission tests mentioned.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/school certificates (with English translation)",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 36000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2026",
+        "tuition_note": "2026 annual international fee from UC's 2027 International Course Guide. Master of Public Health (HLM101), 1.5 years; 2-year Extended version also offered.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "UC lists on-campus accommodation AUD 210-506/week (48 weeks, utilities incl., Dec 2025 rates); no total living estimate.",
+        "source_url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UC Excellence Scholarship",
+            "amount_text": "30% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC High Achievers Scholarship",
+            "amount_text": "20% tuition reduction; GPA 5.5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Merit Scholarship",
+            "amount_text": "10% tuition reduction; GPA 5/7 or equivalent",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          },
+          {
+            "name": "UC Partners Scholarship",
+            "amount_text": "Up to 30% (GPA 5.5/7 or 75%) for students from UC partner institutions",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Per UC's 2027 International Course Guide; subject to regional eligibility and conditions not detailed in the guide. Check whether Indonesia qualifies for Excellence vs High Achievers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements: course page blocked (redirects to catalogue)",
+          "tuition: 2026 fee only",
+          "application deadlines",
+          "application_fee",
+          "living_cost_per_year",
+          "outcomes"
+        ]
+      }
+    }
+  ]
+}

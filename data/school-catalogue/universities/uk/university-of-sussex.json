@@ -1,0 +1,823 @@
+{
+  "school": "University of Sussex",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-sussex-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Sussex",
+        "country": "United Kingdom",
+        "city": "Brighton",
+        "control": "public",
+        "website": "https://www.sussex.ac.uk",
+        "international_page_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sussex.ac.uk/study/undergraduate/apply",
+        "source_url": "https://www.sussex.ac.uk/study/undergraduate/courses/business-and-management-bsc-hons"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "Medicine (BSMS) deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Brighton and Sussex Medical School only"
+          },
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Most courses. UCAS accepts later applications until 30 June but some courses may close; Sussex advises internationals not to apply late (visa, housing)."
+          }
+        ],
+        "rolling": false,
+        "notes": "UCAS institution code S90 (SUSX). Up to 5 choices on one UCAS form.",
+        "source_url": "https://www.sussex.ac.uk/study/undergraduate/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "International Foundation Year (Sussex International Study Centre)",
+          "Diploma III (D3) GPA 3.0/4.0",
+          "2 years of a Sarjana degree with cGPA 3.0/4.0 (Year 2 entry)",
+          "A-levels",
+          "IB Diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "STTB SMA (typical 80%+) qualifies for a Foundation Year, not Year 1. Year 1 needs SMA plus a foundation year or D3 with GPA 3.0/4.0. Year 2 direct entry (not Law, Psychology, Social Work) needs 2 years of a Sarjana with cGPA 3.0/4.0.",
+        "source_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "Standard level. TOEFL iBT tests from 21 Jan 2026 (new 1-6 scale): 4 overall, 4 in each skill. Older TOEFL: 80 overall with L17 R18 S20 W17. Some courses need the higher level (IELTS 6.5, 6.0 each).",
+        "duolingo": 110,
+        "pte": 59,
+        "other": "Duolingo 110 (105 each); PTE 59 in all skills; Cambridge CAE/CPE 169 (162 each)",
+        "waiver_note": "Indonesia is not on the exemption list; a test, accepted qualification, or Sussex pre-sessional English is needed.",
+        "source_url": "https://www.sussex.ac.uk/study/undergraduate/apply/international-qualifications/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests for general entry (BSMS Medicine has its own test requirements, not covered).",
+        "source_url": "https://www.sussex.ac.uk/study/undergraduate/apply"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer",
+        "note": "Limits are in characters, not words. One statement goes to all UCAS choices.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher, adviser or professional (not family or friends)",
+        "note": "UCAS requires one reference on every application",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "passport",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Some courses interview as part of selection; Sussex does not list which on the main apply page.",
+        "source_url": "https://www.sussex.ac.uk/study/undergraduate/apply"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 entry, covers up to 5 choices",
+        "tuition_per_year": 24200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for Business and Management BSc (Sept 2027 course page); fees vary by course and may rise each year",
+        "living_cost_per_year": 17303,
+        "living_currency": "GBP",
+        "living_source_note": "Sussex cost-of-attendance estimate for a first-year UG in university housing: accommodation 7,744 + living 9,559 (excludes 2,167 transport). Academic year not stated.",
+        "source_url": "https://www.sussex.ac.uk/study/undergraduate/courses/business-and-management-bsc-hons"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Flourishing Scholarship (UG)",
+            "amount_text": "GBP 5,000 off first-year tuition; Indonesian nationals eligible; self-funded overseas-fee students with a full-time bachelor's offer",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1960-Global-Flourishing-Scholarship"
+          },
+          {
+            "name": "Chancellor's International Scholarship (UG)",
+            "amount_text": "GBP 5,000 off first-year tuition for top grades (e.g. A*A*A or IB 36); apply 15-30 April 2027 after an offer; cannot combine with Global Flourishing",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-04-30",
+            "url": "https://www.sussex.ac.uk/study/fees-funding/undergraduate-scholarships/view/1968-Chancellor-s-International-Scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Sussex IFY Progression Scholarship: GBP 3,000 per year for students progressing from the International Foundation Year (listed on course pages)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business and Management",
+          "note": "Typical offer ABB-BBB / IB 32; GCSE Maths grade 4 (or equivalent) required"
+        },
+        {
+          "faculty": "Medicine (BSMS)",
+          "note": "Earlier UCAS deadline 15 Oct 2026"
+        },
+        {
+          "faculty": "Law, Psychology, Social Work",
+          "note": "No direct Year 2 entry from Indonesian Sarjana study"
+        }
+      ],
+      "notes": "Indonesian SMA leavers normally enter via the International Foundation Year run by the Sussex International Study Centre (isc.sussex.ac.uk).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: academic year of cost-of-attendance estimate not stated",
+          "outcomes: no UG class profile published",
+          "interview: list of interviewing courses not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sussex-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sussex",
+        "country": "United Kingdom",
+        "city": "Brighton",
+        "control": "public",
+        "website": "https://www.sussex.ac.uk",
+        "international_page_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "program": {
+        "name": "MSc International Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Sussex recommends applying earlier; applications considered from late November"
+          }
+        ],
+        "rolling": true,
+        "notes": "Masters application portal. Self-funded internationals pay a tuition fee deposit after offer (amount on separate deposits page).",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 equivalent (avg 57%), any subject. Indonesia: Sarjana from 'A'/'Unggul' university cGPA 2.8/4.0, or 'B'/'Baik Sekali' cGPA 3.0/4.0, depending on course.",
+        "source_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT (tests from 21 Jan 2026, new 1-6 scale): 4 overall, 4 in each skill. Older TOEFL (before 21 Jan 2026): 80 overall with L17 R18 S20 W17.",
+        "duolingo": 110,
+        "pte": 59,
+        "other": "Duolingo 110 (105 each); PTE 59 in all skills; Cambridge CAE/CPE 169 (162 each)",
+        "waiver_note": "Indonesia is not on the exemption list; Indonesian applicants need a test or Sussex pre-sessional English.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/international-qualifications/english-language-postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required (no prompt or length on course page)",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Online application has a references section; number not stated",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/tips-for-masters/online-application-guide"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee mentioned on Sussex pages",
+        "tuition_per_year": 25700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, 1-year course (total)",
+        "living_cost_per_year": 25214,
+        "living_currency": "GBP",
+        "living_source_note": "Sussex cost-of-attendance estimate, one-year Masters in university housing: accommodation 11,285 + living 13,929. Year not stated.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Flourishing Scholarship (Masters)",
+            "amount_text": "GBP 5,000 off first-year tuition; Indonesian nationals eligible; Sept 2027 or Jan 2028 start; self-funded overseas-fee students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1959-Global-Flourishing-Scholarship"
+          },
+          {
+            "name": "Chancellor's International Scholarship (Masters)",
+            "amount_text": "GBP 5,000 tuition reduction for overseas-fee students with exceptional grades; separate application after offer. Page currently shows the 2026 round (closed 30 April 2026); 2027 round not yet published",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1871-Chancellor-s-International-Scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "91% of Sussex postgraduates completed work experience by end of course (2023/24). Strategy and Marketing graduates work at Accenture, Deloitte, HSBC, IBM, Unilever.",
+          "source_url": "https://www.sussex.ac.uk/study/masters/courses/international-management-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations: number of references not stated",
+          "application_fee: not mentioned (likely none, unconfirmed)",
+          "interview: not stated",
+          "living_cost: year not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sussex-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sussex",
+        "country": "United Kingdom",
+        "city": "Brighton",
+        "control": "public",
+        "website": "https://www.sussex.ac.uk",
+        "international_page_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence and Adaptive Systems",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Masters application portal; deposit for self-funded internationals.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:1 equivalent in a scientific/technical or numerate subject (computing, cognitive science etc.). Indonesia general rule: Sarjana cGPA 2.8-3.0/4.0 depending on accreditation and course; 2:1 courses likely at the higher end.",
+        "source_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT (tests from 21 Jan 2026, new 1-6 scale): 4 overall, 4 in each skill. Older TOEFL (before 21 Jan 2026): 80 overall with L17 R18 S20 W17.",
+        "duolingo": 110,
+        "pte": 59,
+        "other": "Duolingo 110 (105 each); PTE 59 in all skills; Cambridge CAE/CPE 169 (162 each)",
+        "waiver_note": "Indonesia is not on the exemption list; Indonesian applicants need a test or Sussex pre-sessional English.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/international-qualifications/english-language-postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/tips-for-masters/online-application-guide"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 28100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, 1-year course",
+        "living_cost_per_year": 25214,
+        "living_currency": "GBP",
+        "living_source_note": "Sussex cost-of-attendance estimate, one-year Masters in university housing (11,285 + 13,929). Year not stated.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Flourishing Scholarship (Masters)",
+            "amount_text": "GBP 5,000 off first-year tuition; Indonesian nationals eligible; Sept 2027 or Jan 2028 start; self-funded overseas-fee students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1959-Global-Flourishing-Scholarship"
+          },
+          {
+            "name": "Chancellor's International Scholarship (Masters)",
+            "amount_text": "GBP 5,000 tuition reduction for overseas-fee students with exceptional grades; separate application after offer. Page currently shows the 2026 round (closed 30 April 2026); 2027 round not yet published",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1871-Chancellor-s-International-Scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Jenny and Peter Kingsland Scholarship (GBP 5,000, women in STEM) listed on STEM course pages."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Informatics graduates (15 months after) work at Microsoft, NHS, PwC, Dyson; 91% of PGs did work experience (2023/24).",
+          "source_url": "https://www.sussex.ac.uk/study/masters/courses/artificial-intelligence-and-adaptive-systems-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Chosen over MSc Data Science because the Data Science page still shows the 2026 cycle (GBP 24,200, deadline 1 Aug 2026).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations: not stated",
+          "application_fee: not mentioned",
+          "interview: not stated",
+          "Indonesian GPA for 2:1 courses not specified"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sussex-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sussex",
+        "country": "United Kingdom",
+        "city": "Brighton",
+        "control": "public",
+        "website": "https://www.sussex.ac.uk",
+        "international_page_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Advanced Electronic and Electrical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UK deadline 1 Sept 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "A version with an industrial placement year also exists.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 equivalent in electrical/electronic engineering (computer engineering, physics, maths case by case). Indonesia: Sarjana cGPA 2.8 ('A'/'Unggul') or 3.0 ('B'/'Baik Sekali').",
+        "source_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT (tests from 21 Jan 2026, new 1-6 scale): 4 overall, 4 in each skill. Older TOEFL (before 21 Jan 2026): 80 overall with L17 R18 S20 W17.",
+        "duolingo": 110,
+        "pte": 59,
+        "other": "Duolingo 110 (105 each); PTE 59 in all skills; Cambridge CAE/CPE 169 (162 each)",
+        "waiver_note": "Indonesia is not on the exemption list; Indonesian applicants need a test or Sussex pre-sessional English.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/international-qualifications/english-language-postgraduate"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/tips-for-masters/online-application-guide"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 25700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, 1-year course",
+        "living_cost_per_year": 25214,
+        "living_currency": "GBP",
+        "living_source_note": "Sussex cost-of-attendance estimate, one-year Masters in university housing. Year not stated.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Flourishing Scholarship (Masters)",
+            "amount_text": "GBP 5,000 off first-year tuition; Indonesian nationals eligible; Sept 2027 or Jan 2028 start; self-funded overseas-fee students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1959-Global-Flourishing-Scholarship"
+          },
+          {
+            "name": "Chancellor's International Scholarship (Masters)",
+            "amount_text": "GBP 5,000 tuition reduction for overseas-fee students with exceptional grades; separate application after offer. Page currently shows the 2026 round (closed 30 April 2026); 2027 round not yet published",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1871-Chancellor-s-International-Scholarships"
+          },
+          {
+            "name": "John Kinghorn Scholarship in Engineering",
+            "amount_text": "Two awards of GBP 10,000 for Engineering Masters applicants",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.sussex.ac.uk/study/masters/courses/advanced-electronic-and-electrical-engineering-msc"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Sussex has no civil engineering MSc; electrical/electronic chosen (Advanced Mechanical Engineering MSc also offered).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations: not stated",
+          "application_fee: not mentioned",
+          "John Kinghorn Scholarship eligibility details not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-sussex-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Sussex",
+        "country": "United Kingdom",
+        "city": "Brighton",
+        "control": "public",
+        "website": "https://www.sussex.ac.uk",
+        "international_page_url": "https://www.sussex.ac.uk/study/international-students/information-by-country/indonesia"
+      },
+      "program": {
+        "name": "MA Development Studies (Institute of Development Studies)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:1 equivalent in social sciences or related; about 1 year of development-related work experience preferred (volunteering counts).",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": null,
+        "toefl_note": "Advanced level. TOEFL iBT (from 21 Jan 2026): 5 overall, 4.5 each skill.",
+        "duolingo": null,
+        "pte": 67,
+        "other": "Cambridge CAE/CPE 185",
+        "waiver_note": "Indonesia not on exemption list.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Personal statement explaining why you are applying and the relevance of previous development-related work experience",
+            "word_limit": 800,
+            "required": true
+          }
+        ],
+        "personal_statement": "About 800 words",
+        "note": "Prompt summarised from course page",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated",
+        "source_url": "https://www.sussex.ac.uk/study/masters/apply/tips-for-masters/online-application-guide"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 24200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee; fieldwork costs extra",
+        "living_cost_per_year": 25214,
+        "living_currency": "GBP",
+        "living_source_note": "Sussex cost-of-attendance estimate, one-year Masters in university housing. Year not stated.",
+        "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Global Flourishing Scholarship (Masters)",
+            "amount_text": "GBP 5,000 off first-year tuition; Indonesian nationals eligible; Sept 2027 or Jan 2028 start; self-funded overseas-fee students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1959-Global-Flourishing-Scholarship"
+          },
+          {
+            "name": "Chancellor's International Scholarship (Masters)",
+            "amount_text": "GBP 5,000 tuition reduction for overseas-fee students with exceptional grades; separate application after offer. Page currently shows the 2026 round (closed 30 April 2026); 2027 round not yet published",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.sussex.ac.uk/study/fees-funding/masters-scholarships/view/1871-Chancellor-s-International-Scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "No IDS-specific scholarship listed on course page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates at Greenpeace, UN FAO among others; 91% of PGs did work experience (2023/24).",
+          "source_url": "https://www.sussex.ac.uk/study/masters/courses/development-studies-ma"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations: not stated",
+          "application_fee: not mentioned",
+          "duolingo: score for advanced level not shown",
+          "Global Flourishing eligibility on this course not explicitly confirmed on course page"
+        ]
+      }
+    }
+  ]
+}
