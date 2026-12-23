@@ -1,0 +1,953 @@
+{
+  "school": "UNSW Sydney",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-unsw-sydney-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "UNSW Sydney",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.unsw.edu.au",
+        "international_page_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Term 1 (February) 2027",
+          "Term 2 (May/June) 2027",
+          "Term 3 (September) 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.unsw.edu.au/study/how-to-apply/international",
+        "source_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "UAC"
+        ],
+        "rounds": [
+          {
+            "name": "Term 1 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore applicants: 14 Jan 2027. Offshore deadline has passed as of 2026-12-22."
+          },
+          {
+            "name": "Term 2 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 29 Apr 2027."
+          },
+          {
+            "name": "Term 3 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-10",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 12 Aug 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UNSW Applicant Portal (apply.unsw.edu.au). UNSW moves to a new Flex-Semester calendar from 2028, so later dates and durations may change.",
+        "source_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "UNSW College Foundation Studies",
+          "Group of Eight university foundation year",
+          "IB Diploma",
+          "GCE A-levels / NCUK",
+          "SAT/ACT (listed in entry table; whether accepted with SMA not stated)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "In the 2027 international UG entry table, Indonesia is listed without a recognised high-school entry, so the SMA is not a direct-entry qualification. Typical routes: UNSW Foundation Studies (e.g. Commerce UFS GPA 8.2, Engineering 7.8), IB (Commerce 36) or A-levels.",
+        "source_url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-int-ug-entry-table.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Writing 23, other sections 22",
+        "duolingo": null,
+        "pte": 64,
+        "other": "PTE 54 each; C1 Advanced 176 (169 each); C2 Proficiency 180",
+        "waiver_note": "Waiver possible if any two listed conditions are met (e.g. recent test results, prior study in English); request with a personal statement in the application. Duolingo not listed.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT is a listed column (Commerce SAT 1300 / ACT 29; Engineering 1260/27; Computer Science 1240/26; Science 1150/23). Not stated whether this works alongside the Indonesian SMA.",
+        "source_url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-int-ug-entry-table.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay for general admission; International Student Award needs a 500-word statement.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/international"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/international"
+      },
+      "other_documents": [
+        "academic transcripts and certificates",
+        "English test results",
+        "passport",
+        "Genuine Student assessment and financial declaration (where applicable)",
+        "sponsorship documents if sponsored"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None listed for general admission.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Application fee amount not stated on the pages read.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2026 guide gives only accommodation-type annual totals, e.g. share house AUD 27,300-34,320; on-campus apartment AUD 25,740-43,680.",
+        "tuition_per_year": 59500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Bachelor of Commerce 2027 indicative first-year full fee AUD 59,500; AUD 190,000 to complete (page did not label which set is international; higher set assumed).",
+        "source_url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce?studentType=International"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Scientia Coursework Scholarship",
+            "amount_text": "Full tuition or AUD 20,000 per year for minimum program duration (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          },
+          {
+            "name": "International Student Award",
+            "amount_text": "15% of tuition each term for the program duration (2026 starters per 2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1585"
+          },
+          {
+            "name": "Australia's Global University Award",
+            "amount_text": "AUD 10,000 for one year towards tuition (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Amounts from the 2026 international guide; 2027 terms not confirmed. International Student Award needs a 500-word statement and citizenship of an eligible country (list not confirmed for Indonesia); official award page still shows a 2022 intake."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Commerce/Business",
+          "note": "Assumed knowledge Mathematics Advanced; higher English (IELTS 7.0, 6.0 each). INT ATAR 92 / IB 36."
+        },
+        {
+          "faculty": "Engineering (Hons)",
+          "note": "INT ATAR 89 / IB 35 / UFS GPA 7.8."
+        },
+        {
+          "faculty": "Computer Science",
+          "note": "INT ATAR 88 / IB 34."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility: Indonesia SMA not a direct-entry qualification; SAT-with-SMA route unconfirmed",
+          "costs.application_fee: not stated on pages read",
+          "living_cost_per_year: no single official annual estimate",
+          "funding: scholarship values from 2026 guide, 2027 terms not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-unsw-sydney-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "UNSW Sydney",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.unsw.edu.au",
+        "international_page_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "program": {
+        "name": "Master of Commerce",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "Term 1 2027",
+          "Term 2 2027",
+          "Term 3 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Term 1 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore applicants: 14 Jan 2027. Offshore deadline has passed as of 2026-12-22."
+          },
+          {
+            "name": "Term 2 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 29 Apr 2027."
+          },
+          {
+            "name": "Term 3 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-10",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 12 Aug 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "Central international closing dates (offshore). Duration may vary for intakes before 2028 due to calendar change.",
+        "source_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor degree with credit average (WAM 65% or higher) as assessed by UNSW Business School; WAM 60-64% may be considered with GMAT 600 (GMAT Focus 565). Otherwise start via Graduate Certificate in Commerce.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 94,
+        "toefl_note": "Writing 25, other sections 23",
+        "duolingo": null,
+        "pte": 65,
+        "other": "C1 Advanced 185; C2 Proficiency 185",
+        "waiver_note": "Same waiver routes as general level. Duolingo not listed.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT only needed if WAM is 60-64%.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Application fee amount not stated on the pages read.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2026 guide gives only accommodation-type annual totals, e.g. share house AUD 27,300-34,320; on-campus apartment AUD 25,740-43,680.",
+        "tuition_per_year": 65000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative first-year full fee; AUD 100,500 to complete. Page shows two fee sets without labels; higher set taken as international. Confirm.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Scientia Coursework Scholarship",
+            "amount_text": "Full tuition or AUD 20,000 per year for minimum program duration (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          },
+          {
+            "name": "International Student Award",
+            "amount_text": "15% of tuition each term for the program duration (2026 starters per 2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1585"
+          },
+          {
+            "name": "Australia's Global University Award",
+            "amount_text": "AUD 10,000 for one year towards tuition (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Amounts from the 2026 international guide; 2027 terms not confirmed. International Student Award needs a 500-word statement and citizenship of an eligible country (list not confirmed for Indonesia); official award page still shows a 2022 intake."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: fee set not labelled international",
+          "english: course selector not readable; Business faculty level (7.0/6.0) assumed from English requirements page",
+          "costs.application_fee: not stated on pages read",
+          "living_cost_per_year: no single official annual estimate",
+          "funding: scholarship values from 2026 guide, 2027 terms not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-unsw-sydney-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "UNSW Sydney",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.unsw.edu.au",
+        "international_page_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "program": {
+        "name": "Master of Information Technology",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Term 1 2027",
+          "Term 2 2027",
+          "Term 3 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Term 1 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore applicants: 14 Jan 2027. Offshore deadline has passed as of 2026-12-22."
+          },
+          {
+            "name": "Term 2 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 29 Apr 2027."
+          },
+          {
+            "name": "Term 3 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-10",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 12 Aug 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "Central international closing dates (offshore). Duration may vary for intakes before 2028 due to calendar change.",
+        "source_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree in a cognate discipline with minimum 65% average; non-cognate 3-year bachelor with 65% enters via Graduate Certificate in IT packaged pathway (pass 18 UOC first).",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Writing 23, other sections 22",
+        "duolingo": null,
+        "pte": 64,
+        "other": "PTE 54 each; C1 Advanced 176 (169 each); C2 Proficiency 180",
+        "waiver_note": "Waiver possible if any two listed conditions are met (e.g. recent test results, prior study in English); request with a personal statement in the application. Duolingo not listed.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE listed.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Application fee amount not stated on the pages read.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2026 guide gives only accommodation-type annual totals, e.g. share house AUD 27,300-34,320; on-campus apartment AUD 25,740-43,680.",
+        "tuition_per_year": 65500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative first-year full fee; AUD 136,500 to complete. Page shows two fee sets without labels; higher set taken as international. Confirm.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Scientia Coursework Scholarship",
+            "amount_text": "Full tuition or AUD 20,000 per year for minimum program duration (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          },
+          {
+            "name": "International Student Award",
+            "amount_text": "15% of tuition each term for the program duration (2026 starters per 2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1585"
+          },
+          {
+            "name": "Australia's Global University Award",
+            "amount_text": "AUD 10,000 for one year towards tuition (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Amounts from the 2026 international guide; 2027 terms not confirmed. International Student Award needs a 500-word statement and citizenship of an eligible country (list not confirmed for Indonesia); official award page still shows a 2022 intake."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: page shows conflicting fee sets (65,500/136,500 vs 47,000/96,000)",
+          "english: program selector not readable; general level assumed",
+          "costs.application_fee: not stated on pages read",
+          "living_cost_per_year: no single official annual estimate",
+          "funding: scholarship values from 2026 guide, 2027 terms not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-unsw-sydney-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "UNSW Sydney",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.unsw.edu.au",
+        "international_page_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "program": {
+        "name": "Master of Engineering (Civil Engineering)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Term 1 2027",
+          "Term 2 2027",
+          "Term 3 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Term 1 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore applicants: 14 Jan 2027. Offshore deadline has passed as of 2026-12-22."
+          },
+          {
+            "name": "Term 2 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 29 Apr 2027."
+          },
+          {
+            "name": "Term 3 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-10",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 12 Aug 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "Central international closing dates (offshore). Duration may vary for intakes before 2028 due to calendar change.",
+        "source_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "4-year Bachelor of Engineering (or equivalent) in a cognate discipline (civil, structural, geotechnical, water) completed outside Australia with credit average (WAM 65), or a 3-year Engineering Science degree in a cognate discipline with the same average.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Writing 23, other sections 22",
+        "duolingo": null,
+        "pte": 64,
+        "other": "PTE 54 each; C1 Advanced 176 (169 each); C2 Proficiency 180",
+        "waiver_note": "Waiver possible if any two listed conditions are met (e.g. recent test results, prior study in English); request with a personal statement in the application. Duolingo not listed.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE listed.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Application fee amount not stated on the pages read.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2026 guide gives only accommodation-type annual totals, e.g. share house AUD 27,300-34,320; on-campus apartment AUD 25,740-43,680.",
+        "tuition_per_year": 64000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative first-year full fee; AUD 133,000 to complete. Page shows two fee sets without labels; higher set taken as international. Confirm.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-civil-engineering?studentType=International"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Scientia Coursework Scholarship",
+            "amount_text": "Full tuition or AUD 20,000 per year for minimum program duration (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          },
+          {
+            "name": "International Student Award",
+            "amount_text": "15% of tuition each term for the program duration (2026 starters per 2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1585"
+          },
+          {
+            "name": "Australia's Global University Award",
+            "amount_text": "AUD 10,000 for one year towards tuition (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Amounts from the 2026 international guide; 2027 terms not confirmed. International Student Award needs a 500-word statement and citizenship of an eligible country (list not confirmed for Indonesia); official award page still shows a 2022 intake."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: fee set not labelled international",
+          "english: Engineering uses general level per English page; program selector not readable",
+          "costs.application_fee: not stated on pages read",
+          "living_cost_per_year: no single official annual estimate",
+          "funding: scholarship values from 2026 guide, 2027 terms not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-unsw-sydney-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "UNSW Sydney",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.unsw.edu.au",
+        "international_page_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Term 1 2027",
+          "Term 2 2027",
+          "Term 3 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Term 1 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore applicants: 14 Jan 2027. Offshore deadline has passed as of 2026-12-22."
+          },
+          {
+            "name": "Term 2 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 29 Apr 2027."
+          },
+          {
+            "name": "Term 3 2027 (offshore applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-10",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Onshore: 12 Aug 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "Central international closing dates (offshore). Duration may vary for intakes before 2028 due to calendar change.",
+        "source_url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Pathway 1: 3-year bachelor in any field plus 2 years full-time relevant professional or volunteer experience. Pathway 2: honours degree in a relevant field or relevant postgraduate degree. Pathway 3: exceptional cases with 5+ years relevant experience (may include interview). No minimum average stated.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Writing 23, other sections 22",
+        "duolingo": null,
+        "pte": 64,
+        "other": "PTE 54 each; C1 Advanced 176 (169 each); C2 Proficiency 180",
+        "waiver_note": "Waiver possible if any two listed conditions are met (e.g. recent test results, prior study in English); request with a personal statement in the application. Duolingo not listed.",
+        "source_url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+        "waiver": "Waiver possible if any two listed conditions are met (e.g. recent test results, prior study in English); request with a personal statement in the application. Duolingo not listed."
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on program page.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "CV / evidence of work experience",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Application fee amount not stated on the pages read.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "2026 guide gives only accommodation-type annual totals, e.g. share house AUD 27,300-34,320; on-campus apartment AUD 25,740-43,680.",
+        "tuition_per_year": 63500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative first-year full fee; AUD 64,500 to complete. Page shows two fee sets without labels; higher set taken as international. Confirm.",
+        "source_url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-health?studentType=International"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Scientia Coursework Scholarship",
+            "amount_text": "Full tuition or AUD 20,000 per year for minimum program duration (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          },
+          {
+            "name": "International Student Award",
+            "amount_text": "15% of tuition each term for the program duration (2026 starters per 2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.scholarships.unsw.edu.au/scholarships/id/1585"
+          },
+          {
+            "name": "Australia's Global University Award",
+            "amount_text": "AUD 10,000 for one year towards tuition (2026 guide)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2026-INT-UG-Guide.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Amounts from the 2026 international guide; 2027 terms not confirmed. International Student Award needs a 500-word statement and citizenship of an eligible country (list not confirmed for Indonesia); official award page still shows a 2022 intake."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: page also lists AUD 41,000 in a fees section (conflict)",
+          "english: Medicine & Health may have higher levels for some programs; MPH level not confirmed",
+          "costs.application_fee: not stated on pages read",
+          "living_cost_per_year: no single official annual estimate",
+          "funding: scholarship values from 2026 guide, 2027 terms not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

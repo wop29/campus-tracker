@@ -1,0 +1,846 @@
+{
+  "school": "Macquarie University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-macquarie-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Macquarie University",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.mq.edu.au",
+        "international_page_url": "https://mq.edu.au/academic-requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Session 1)",
+          "July 2027 (Session 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mq.edu.au/academic-requirements",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Session 1 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on pages read"
+          },
+          {
+            "name": "Session 2 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on pages read"
+          }
+        ],
+        "rolling": false,
+        "notes": "Overseas applicants apply directly or via an authorised agent (some cases agent-only). Those doing Australian Year 12, IB in Australia or NCEA apply through UAC.",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCE A Levels",
+          "recognised foundation program",
+          "recognised diploma",
+          "first year of a recognised bachelor's"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Ijazah SMA listed as an accepted Indonesian qualification; score = average of final marks (out of 100) of all Grade 12 subjects, converted to Macquarie's international selection rank. 2027 selection ranks: Commerce 80, Business 75, Engineering (Hons) 80, IT 75. Exact SMA minimums not retrieved. International Academic Entry Program may admit those just below cut-off (automatic).",
+        "source_url": "https://mq.edu.au/academic-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "For tests from 1 Mar 2026: TOEFL iBT old scale 86 (R18, W20, L17, S20) or new 1-6 scale 4.5 (4 in each). Tests to 28 Feb 2026: 83 (R13, W21, L12, S18).",
+        "duolingo": null,
+        "pte": 60,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 180 (169 each skill)",
+        "waiver_note": "PTE 60 (R51, W55, L50, S54) for tests from 1 Mar 2026. Duolingo 125 listed but accepted only for foundation, exchange, hardship and approved TNE cases. Tests under 2 years old at course start. ",
+        "source_url": "https://mq.edu.au/english-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admission test listed",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "other_documents": [
+        "academic transcripts and certificates (certified)",
+        "English test results",
+        "passport",
+        "supplementary forms where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Not stated on pages read",
+        "tuition_per_year": 49200,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee from Macquarie's 2027 International Student Guide; charged per credit point, reviewed yearly. Commencement fee AUD 16,000-23,500 deducted from first-session tuition. Bachelor of Commerce/Business/Engineering (Hons) AUD 49,200; Bachelor of IT AUD 48,900.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Macquarie refers to the Study Australia calculator; on-campus Central Courtyard AUD 293-613/week",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship",
+            "amount_text": "Up to AUD 10,000 off tuition; merit-based",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+          },
+          {
+            "name": "ASEAN $10,000 Early Acceptance Scholarship",
+            "amount_text": "AUD 10,000 per year (5,000 per session) for course duration; ASEAN citizens incl. Indonesia; must accept offer and pay commencement fee by the acceptance deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/asean-10-000-early-acceptance-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "ASEAN scholarship page still refers to 2024-2025 commencements; confirm it runs for 2027. VC scholarship requires an online application after a full offer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Commerce",
+          "note": "2027 selection rank 80"
+        },
+        {
+          "faculty": "Engineering (Honours)",
+          "note": "2027 selection rank 80; 4 years; maths prerequisites not retrieved"
+        }
+      ],
+      "notes": "Single bachelor's typically 3 years (Engineering Hons 4).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "eligibility_indonesia.academic_requirement_note: exact SMA minimum per course not readable from Macquarie's PDF",
+          "application.rounds.deadline: international closing dates not found",
+          "application_fee: not stated",
+          "costs.living_cost_per_year: no own estimate",
+          "engineering prerequisites not retrieved",
+          "outcomes: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "au-macquarie-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Macquarie University",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.mq.edu.au",
+        "international_page_url": "https://mq.edu.au/academic-requirements"
+      },
+      "program": {
+        "name": "Master of Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Session 1)",
+          "July 2027 (Session 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mq.edu.au/study/find-a-course/courses/master-of-business-analytics",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Session 1 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not retrieved"
+          },
+          {
+            "name": "Session 2 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not retrieved"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly or via an authorised Macquarie agent.",
+        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-business-analytics"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's equivalent to AQF level 7; length (1.5 or 2 years) depends on prior study. Course-specific WAM not retrieved.",
+        "source_url": "https://mq.edu.au/academic-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "For tests from 1 Mar 2026: TOEFL iBT old scale 86 (R18, W20, L17, S20) or new 1-6 scale 4.5 (4 in each). Tests to 28 Feb 2026: 83 (R13, W21, L12, S18).",
+        "duolingo": null,
+        "pte": 60,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 180 (169 each skill)",
+        "waiver_note": "PTE 60 (R51, W55, L50, S54) for tests from 1 Mar 2026. Duolingo 125 listed but accepted only for foundation, exchange, hardship and approved TNE cases. Tests under 2 years old at course start. ",
+        "source_url": "https://mq.edu.au/english-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "other_documents": [
+        "academic transcripts and certificates (certified)",
+        "English test results",
+        "passport",
+        "supplementary forms where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Not stated on pages read",
+        "tuition_per_year": 49900,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee from Macquarie's 2027 International Student Guide; charged per credit point, reviewed yearly. Commencement fee AUD 16,000-23,500 deducted from first-session tuition. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Macquarie refers to the Study Australia calculator; on-campus Central Courtyard AUD 293-613/week",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship",
+            "amount_text": "Up to AUD 10,000 off tuition; merit-based",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+          },
+          {
+            "name": "ASEAN $10,000 Early Acceptance Scholarship",
+            "amount_text": "AUD 10,000 per year (5,000 per session) for course duration; ASEAN citizens incl. Indonesia; must accept offer and pay commencement fee by the acceptance deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/asean-10-000-early-acceptance-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "ASEAN scholarship page still refers to 2024-2025 commencements; confirm it runs for 2027. VC scholarship requires an online application after a full offer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "2027 guide: 1.5 or 2 years, AUD 49,900/yr. Alternatives: Master of Professional Accounting AUD 49,200; MBA AUD 47,900 (IELTS 7.0, Jan/Apr/Jun/Sep intakes).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application_fee: not stated",
+          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
+          "costs.living_cost_per_year: no own estimate",
+          "essays/recommendations: not listed on pages read",
+          "outcomes: not retrieved",
+          "program page could not be fetched; details from 2027 guide",
+          "application deadlines not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "au-macquarie-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Macquarie University",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.mq.edu.au",
+        "international_page_url": "https://mq.edu.au/academic-requirements"
+      },
+      "program": {
+        "name": "Master of Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Session 1)",
+          "July 2027 (Session 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mq.edu.au/study/find-a-course/courses/master-of-data-science",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Session 1 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not retrieved"
+          },
+          {
+            "name": "Session 2 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not retrieved"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly or via an authorised Macquarie agent.",
+        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-data-science"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's equivalent to AQF level 7; 1 or 2 years depending on prior study. Course-specific prerequisites not retrieved.",
+        "source_url": "https://mq.edu.au/academic-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "For tests from 1 Mar 2026: TOEFL iBT old scale 86 (R18, W20, L17, S20) or new 1-6 scale 4.5 (4 in each). Tests to 28 Feb 2026: 83 (R13, W21, L12, S18).",
+        "duolingo": null,
+        "pte": 60,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 180 (169 each skill)",
+        "waiver_note": "PTE 60 (R51, W55, L50, S54) for tests from 1 Mar 2026. Duolingo 125 listed but accepted only for foundation, exchange, hardship and approved TNE cases. Tests under 2 years old at course start. ",
+        "source_url": "https://mq.edu.au/english-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "other_documents": [
+        "academic transcripts and certificates (certified)",
+        "English test results",
+        "passport",
+        "supplementary forms where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Not stated on pages read",
+        "tuition_per_year": 48900,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee from Macquarie's 2027 International Student Guide; charged per credit point, reviewed yearly. Commencement fee AUD 16,000-23,500 deducted from first-session tuition. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Macquarie refers to the Study Australia calculator; on-campus Central Courtyard AUD 293-613/week",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship",
+            "amount_text": "Up to AUD 10,000 off tuition; merit-based",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+          },
+          {
+            "name": "ASEAN $10,000 Early Acceptance Scholarship",
+            "amount_text": "AUD 10,000 per year (5,000 per session) for course duration; ASEAN citizens incl. Indonesia; must accept offer and pay commencement fee by the acceptance deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/asean-10-000-early-acceptance-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "ASEAN scholarship page still refers to 2024-2025 commencements; confirm it runs for 2027. VC scholarship requires an online application after a full offer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "2027 guide: 1 or 2 years, AUD 48,900/yr. Alternatives: Master of IT and Master of AI, 2 years, AUD 48,900/yr.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application_fee: not stated",
+          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
+          "costs.living_cost_per_year: no own estimate",
+          "essays/recommendations: not listed on pages read",
+          "outcomes: not retrieved",
+          "program page could not be fetched; details from 2027 guide",
+          "application deadlines not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "au-macquarie-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Macquarie University",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.mq.edu.au",
+        "international_page_url": "https://mq.edu.au/academic-requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (Professional), Civil and Construction Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Session 1)",
+          "July 2027 (Session 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mq.edu.au/study/find-a-course/courses/master-of-engineering-professional",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Session 1 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-08",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Course page closing date (applications open 2026-09-02); page may show the domestic view, so confirm the international date"
+          },
+          {
+            "name": "Session 2 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-12",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Course page closing date; confirm for internationals"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly or via an authorised Macquarie agent.",
+        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-engineering-professional"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's (AQF 7 or recognised equivalent); no WAM stated. 1-year Core-only entry for relevant degrees (civil, environmental, construction engineering); 2-year entry otherwise.",
+        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-engineering-professional"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "For tests from 1 Mar 2026: TOEFL iBT old scale 86 (R18, W20, L17, S20) or new 1-6 scale 4.5 (4 in each). Tests to 28 Feb 2026: 83 (R13, W21, L12, S18).",
+        "duolingo": null,
+        "pte": 60,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 180 (169 each skill)",
+        "waiver_note": "PTE 60 (R51, W55, L50, S54) for tests from 1 Mar 2026. Duolingo 125 listed but accepted only for foundation, exchange, hardship and approved TNE cases. Tests under 2 years old at course start. ",
+        "source_url": "https://mq.edu.au/english-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "other_documents": [
+        "academic transcripts and certificates (certified)",
+        "English test results",
+        "passport",
+        "supplementary forms where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Not stated on pages read",
+        "tuition_per_year": 49200,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee from Macquarie's 2027 International Student Guide; charged per credit point, reviewed yearly. Commencement fee AUD 16,000-23,500 deducted from first-session tuition. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Macquarie refers to the Study Australia calculator; on-campus Central Courtyard AUD 293-613/week",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship",
+            "amount_text": "Up to AUD 10,000 off tuition; merit-based",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+          },
+          {
+            "name": "ASEAN $10,000 Early Acceptance Scholarship",
+            "amount_text": "AUD 10,000 per year (5,000 per session) for course duration; ASEAN citizens incl. Indonesia; must accept offer and pay commencement fee by the acceptance deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/asean-10-000-early-acceptance-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "ASEAN scholarship page still refers to 2024-2025 commencements; confirm it runs for 2027. VC scholarship requires an online application after a full offer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "1 or 2 years. Discipline courses provisionally accredited by Engineers Australia. CRICOS not shown on page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
+          "costs.living_cost_per_year: no own estimate",
+          "essays/recommendations: not listed on pages read",
+          "outcomes: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "au-macquarie-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Macquarie University",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.mq.edu.au",
+        "international_page_url": "https://mq.edu.au/academic-requirements"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Session 1)",
+          "July 2027 (Session 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mq.edu.au/study/find-a-course/courses/master-of-public-health",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Session 1 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-08",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Course page closing date (applications open 2026-09-02); page may show the domestic view, so confirm the international date"
+          },
+          {
+            "name": "Session 2 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-12",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Course page closing date; confirm for internationals"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply directly or via an authorised Macquarie agent.",
+        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-public-health"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's (AQF 7 or equivalent); 1-year or 1.5-year entry for relevant fields (e.g. health, social sciences, commerce, economics), otherwise 2 years. Full criteria partly truncated on page; no WAM stated.",
+        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-public-health"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "For tests from 1 Mar 2026: TOEFL iBT old scale 86 (R18, W20, L17, S20) or new 1-6 scale 4.5 (4 in each). Tests to 28 Feb 2026: 83 (R13, W21, L12, S18).",
+        "duolingo": null,
+        "pte": 60,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 180 (169 each skill)",
+        "waiver_note": "PTE 60 (R51, W55, L50, S54) for tests from 1 Mar 2026. Duolingo 125 listed but accepted only for foundation, exchange, hardship and approved TNE cases. Tests under 2 years old at course start. ",
+        "source_url": "https://mq.edu.au/english-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No admission test listed",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed on pages read",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "other_documents": [
+        "academic transcripts and certificates (certified)",
+        "English test results",
+        "passport",
+        "supplementary forms where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Not stated on pages read",
+        "tuition_per_year": 44100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee from Macquarie's 2027 International Student Guide; charged per credit point, reviewed yearly. Commencement fee AUD 16,000-23,500 deducted from first-session tuition. ",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Macquarie refers to the Study Australia calculator; on-campus Central Courtyard AUD 293-613/week",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship",
+            "amount_text": "Up to AUD 10,000 off tuition; merit-based",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/__data/assets/pdf_file/0006/1386492/2027-International-Student-Guide-SINGLE.pdf"
+          },
+          {
+            "name": "ASEAN $10,000 Early Acceptance Scholarship",
+            "amount_text": "AUD 10,000 per year (5,000 per session) for course duration; ASEAN citizens incl. Indonesia; must accept offer and pay commencement fee by the acceptance deadline",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/asean-10-000-early-acceptance-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "ASEAN scholarship page still refers to 2024-2025 commencements; confirm it runs for 2027. VC scholarship requires an online application after a full offer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "1, 1.5 or 2 years depending on background. North Ryde campus.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
+          "costs.living_cost_per_year: no own estimate",
+          "essays/recommendations: not listed on pages read",
+          "outcomes: not retrieved"
+        ]
+      }
+    }
+  ]
+}

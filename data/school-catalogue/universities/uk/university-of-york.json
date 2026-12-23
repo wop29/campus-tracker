@@ -1,0 +1,861 @@
+{
+  "school": "University of York",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-york-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of York",
+        "country": "United Kingdom",
+        "city": "York",
+        "control": "public",
+        "website": "https://www.york.ac.uk",
+        "international_page_url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.york.ac.uk/study/undergraduate/",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Courses with a 15 October deadline (medicine, dentistry, vet, Oxford/Cambridge) excluded"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications through UCAS; UCAS fee £34.50 for the 2027 cycle. York's international handbook says some courses have different deadlines and the international deadline is published on the website (not captured).",
+        "source_url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "A-levels",
+          "IB Diploma",
+          "Ambright Aptitude Scholastic Tests (certain courses)",
+          "Recognised foundation course (e.g. York International Pathway College Foundation / International Year One)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia page: with STTB/SMA you must take an additional course before applying for a York undergraduate degree. Course offers given as A-level/IB (e.g. Business & Management AAB / IB 35).",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 87,
+        "toefl_note": "Equivalent for IELTS 6.5/6.0: TOEFL iBT 87 with 21 per component (tests before Jan 2026); new-format TOEFL (after Jan 2026) 4.5 with Listening 5 and others 4.5",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "Cambridge 176 (169 each); LanguageCert Academic 70 (65 each); PTE components L52 R53 S65 W59; Duolingo components 105",
+        "waiver_note": "Exemptions include nationals of UKVI majority-English-speaking countries and degree holders taught in English within 7 years. Requirement varies by course (e.g. MEng Engineering IELTS 6.0/5.5).",
+        "source_url": "https://www.york.ac.uk/study/international/applying/ielts-equivalencies-undergraduate/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "Admission on school qualifications; SAT/ACT not mentioned",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "UCAS personal statement (3 questions, 4,000 characters)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (UCAS reference)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "school transcripts / predicted grades",
+        "foundation course results",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on Business & Management or MEng Engineering course pages",
+        "source_url": "https://www.york.ac.uk/study/undergraduate/courses/bsc-business-management/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee, up to 5 choices",
+        "tuition_per_year": 28600,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Example: BSc Business & Management international fee; MEng Engineering £33,500",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "York's living-costs pages give categories but no total",
+        "source_url": "https://www.york.ac.uk/study/undergraduate/courses/bsc-business-management/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "York International Undergraduate Scholarship",
+            "amount_text": "£5,000 per year of full-time study; Indonesia eligible; offer needed by 1 July 2027; September 2027 start",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-01",
+            "url": "https://www.york.ac.uk/study/undergraduate/fees-funding/international/scholarships/york-international-ug-scholarship/"
+          },
+          {
+            "name": "International Undergraduate Achievement Scholarship",
+            "amount_text": "Listed on Indonesia page; details not collected",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+          },
+          {
+            "name": "Equal Access Scholarship",
+            "amount_text": "Listed on Indonesia page; details not collected",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Equal Access Scholarship is listed for international students; criteria not collected. Must accept the York International UG Scholarship via link in offer email."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business & Management (BSc)",
+          "note": "AAB / IB 35; GCSE Maths grade 5 (B) or equivalent; IELTS 6.5 with 6.0 each"
+        },
+        {
+          "faculty": "Engineering (MEng)",
+          "note": "AAA including Maths / IB 36 with HL Maths 5 (AI) or HL/SL Maths AA 5; IELTS 6.0 with 5.5 each; fee £33,500"
+        }
+      ],
+      "notes": "Indonesian SMA graduates need a foundation / additional course first (International Pathway College offers Foundation and International Year One).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: York-specific international UG deadline not captured",
+          "costs.living_cost_per_year: no total published",
+          "funding: Achievement and Equal Access scholarship details not collected",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-york-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of York",
+        "country": "United Kingdom",
+        "city": "York",
+        "control": "public",
+        "website": "https://www.york.ac.uk",
+        "international_page_url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Excludes online courses; some courses may close earlier. York aims to respond within ~3 weeks of a complete application."
+          }
+        ],
+        "rolling": true,
+        "notes": "Free online application. International students needing a visa pay a £3,000 tuition deposit (2027/28), due by 23:59 BST 1 September 2027.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 or equivalent, any subject. York Indonesia page: bachelor's from a recognised institution, at least UK 2:2 equivalent; GPA 3.0/4.0 ~ UK 2:1, 2.8/4.0 ~ UK 2:2.",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 87,
+        "toefl_note": "Course page lists new-format TOEFL 4.5 (Listening 5, others 4.5); older-scale iBT 87 (21 each) per York's IELTS 6.5/6.0 equivalence table",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE components L52 R53 S65 W59; Duolingo subscores 105",
+        "waiver_note": "Pre-sessional English available.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not mentioned on course page",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement optional for most courses (some courses use it in assessment)",
+        "note": "",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic if graduated within last 5 years",
+        "note": "One referee required at submission",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "CV (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page; scholarship may need a credibility interview",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application is free",
+        "tuition_per_year": 32900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, 2027/28 course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total published",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "York International Masters Scholarship",
+            "amount_text": "£8,000 for Indonesian nationals/domiciled students (2027/28); offer or application by 31 Aug 2027; full-time on campus; not if fully sponsored",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/"
+          },
+          {
+            "name": "Chevening Scholarships",
+            "amount_text": "Fully funded one-year master's (UK government)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/"
+          },
+          {
+            "name": "LPDP (Indonesia, external)",
+            "amount_text": "Listed on York Indonesia page as external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Equal Access Scholarship and International Masters Achievement Scholarship are also listed on the Indonesia page (details not collected). York International Masters Scholarship excluded if on 100% scholarship or partnership agreement."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Career roles listed (bank associate, business development, HR); no statistics.",
+          "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements from 2027-28 course page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds: some courses may close before 25 August 2027; no course-specific deadline on page",
+          "costs.living_cost_per_year: no total published",
+          "interview: not mentioned",
+          "outcomes: no employment statistics published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-york-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of York",
+        "country": "United Kingdom",
+        "city": "York",
+        "control": "public",
+        "website": "https://www.york.ac.uk",
+        "international_page_url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Excludes online courses; some courses may close earlier. York aims to respond within ~3 weeks of a complete application."
+          }
+        ],
+        "rolling": true,
+        "notes": "Free online application. International students needing a visa pay a £3,000 tuition deposit (2027/28), due by 23:59 BST 1 September 2027.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 or equivalent in Computer Science or relevant discipline, with programming, maths and basic algorithms. York Indonesia page: bachelor's from a recognised institution, at least UK 2:2 equivalent; GPA 3.0/4.0 ~ UK 2:1, 2.8/4.0 ~ UK 2:2.",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 87,
+        "toefl_note": "Course page lists new-format TOEFL 4.5 (Listening 5, others 4.5); older-scale iBT 87 (21 each) per York's IELTS 6.5/6.0 equivalence table",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE components L52 R53 S65 W59; Duolingo subscores 105",
+        "waiver_note": "Pre-sessional English available.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not mentioned on course page",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement optional for most courses (some courses use it in assessment)",
+        "note": "",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic if graduated within last 5 years",
+        "note": "One referee required at submission",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "CV (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page; scholarship may need a credibility interview",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application is free",
+        "tuition_per_year": 33900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, 2027/28 course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total published",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "York International Masters Scholarship",
+            "amount_text": "£8,000 for Indonesian nationals/domiciled students (2027/28); offer or application by 31 Aug 2027; full-time on campus; not if fully sponsored",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/"
+          },
+          {
+            "name": "Chevening Scholarships",
+            "amount_text": "Fully funded one-year master's (UK government)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-artificial-intelligence/"
+          },
+          {
+            "name": "LPDP (Indonesia, external)",
+            "amount_text": "Listed on York Indonesia page as external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Equal Access Scholarship and International Masters Achievement Scholarship are also listed on the Indonesia page (details not collected). York International Masters Scholarship excluded if on 100% scholarship or partnership agreement."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements from 2027-28 course page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds: some courses may close before 25 August 2027; no course-specific deadline on page",
+          "costs.living_cost_per_year: no total published",
+          "interview: not mentioned",
+          "outcomes: no employment statistics published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-york-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of York",
+        "country": "United Kingdom",
+        "city": "York",
+        "control": "public",
+        "website": "https://www.york.ac.uk",
+        "international_page_url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Engineering Management",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Excludes online courses; some courses may close earlier. York aims to respond within ~3 weeks of a complete application."
+          }
+        ],
+        "rolling": true,
+        "notes": "Free online application. International students needing a visa pay a £3,000 tuition deposit (2027/28), due by 23:59 BST 1 September 2027.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 or equivalent in an engineering subject (electronics/electrical, computer science, civil, mechanical, automation) or engineering management. York Indonesia page: bachelor's from a recognised institution, at least UK 2:2 equivalent; GPA 3.0/4.0 ~ UK 2:1, 2.8/4.0 ~ UK 2:2.",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "Equivalents for this IELTS level not collected",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Pre-sessional English available.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not mentioned on course page",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement optional for most courses (some courses use it in assessment)",
+        "note": "",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic if graduated within last 5 years",
+        "note": "One referee required at submission",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "CV (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page; scholarship may need a credibility interview",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application is free",
+        "tuition_per_year": 33900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, 2027/28 course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total published",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "York International Masters Scholarship",
+            "amount_text": "£8,000 for Indonesian nationals/domiciled students (2027/28); offer or application by 31 Aug 2027; full-time on campus; not if fully sponsored",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/"
+          },
+          {
+            "name": "Chevening Scholarships",
+            "amount_text": "Fully funded one-year master's (UK government)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/"
+          },
+          {
+            "name": "LPDP (Indonesia, external)",
+            "amount_text": "Listed on York Indonesia page as external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Equal Access Scholarship and International Masters Achievement Scholarship are also listed on the Indonesia page (details not collected). York International Masters Scholarship excluded if on 100% scholarship or partnership agreement."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Alumni in senior roles at Huawei, Samsung, Amazon, Jaguar Land Rover (no statistics).",
+          "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-engineering-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements from 2027-28 course page. IET-accredited. York has no taught civil/electrical MSc on its engineering taught list; Engineering Management chosen.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: some courses may close before 25 August 2027; no course-specific deadline on page",
+          "costs.living_cost_per_year: no total published",
+          "interview: not mentioned",
+          "outcomes: no employment statistics published",
+          "english.toefl/duolingo/pte: equivalents for IELTS 6.0/5.5 not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-york-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of York",
+        "country": "United Kingdom",
+        "city": "York",
+        "control": "public",
+        "website": "https://www.york.ac.uk",
+        "international_page_url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+      },
+      "program": {
+        "name": "MPH Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-25",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Excludes online courses; some courses may close earlier. York aims to respond within ~3 weeks of a complete application."
+          }
+        ],
+        "rolling": true,
+        "notes": "Free online application. International students needing a visa pay a £3,000 tuition deposit (2027/28), due by 23:59 BST 1 September 2027.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 or equivalent (incl. medical degrees), or at least 2 years relevant work experience (health, humanitarian, social development). York Indonesia page: bachelor's from a recognised institution, at least UK 2:2 equivalent; GPA 3.0/4.0 ~ UK 2:1, 2.8/4.0 ~ UK 2:2.",
+        "source_url": "https://www.york.ac.uk/study/international/your-country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 87,
+        "toefl_note": "Course page lists new-format TOEFL 4.5 (Listening 5, others 4.5); older-scale iBT 87 (21 each) per York's IELTS 6.5/6.0 equivalence table",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "PTE components L52 R53 S65 W59; Duolingo subscores 105",
+        "waiver_note": "Pre-sessional English available.",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not mentioned on course page",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement optional for most courses (some courses use it in assessment)",
+        "note": "",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic if graduated within last 5 years",
+        "note": "One referee required at submission",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/apply/documents/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test certificate",
+        "CV (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page; scholarship may need a credibility interview",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application is free",
+        "tuition_per_year": 30950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee (1 year), 2027/28 course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total published",
+        "source_url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "York International Masters Scholarship",
+            "amount_text": "£8,000 for Indonesian nationals/domiciled students (2027/28); offer or application by 31 Aug 2027; full-time on campus; not if fully sponsored",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-08-31",
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/"
+          },
+          {
+            "name": "Chevening Scholarships",
+            "amount_text": "Fully funded one-year master's (UK government)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/mph-public-health/"
+          },
+          {
+            "name": "LPDP (Indonesia, external)",
+            "amount_text": "Listed on York Indonesia page as external funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.york.ac.uk/study/international/your-country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Equal Access Scholarship and International Masters Achievement Scholarship are also listed on the Indonesia page (details not collected). York International Masters Scholarship excluded if on 100% scholarship or partnership agreement."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements from 2027-28 course page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds: some courses may close before 25 August 2027; no course-specific deadline on page",
+          "costs.living_cost_per_year: no total published",
+          "interview: not mentioned",
+          "outcomes: no employment statistics published"
+        ]
+      }
+    }
+  ]
+}

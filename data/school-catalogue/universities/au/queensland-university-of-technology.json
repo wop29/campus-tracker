@@ -1,0 +1,806 @@
+{
+  "school": "Queensland University of Technology",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-queensland-university-of-technology-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Queensland University of Technology",
+        "country": "Australia",
+        "city": "Brisbane",
+        "control": "public",
+        "website": "https://www.qut.edu.au",
+        "international_page_url": "https://www.qut.edu.au/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qut.edu.au/international",
+        "source_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25). QUT says apply as early as possible; key-dates page shows an old 'last updated' stamp, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
+          },
+          {
+            "name": "Semester 2 2027 (July intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published; teaching starts 2027-07-19."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the QUT Application Portal (StudyLink), open year-round, or through a QUT official representative. QUT's page says a representative is required for some applicants (outside Australia seeking a student visa / from listed nations); the nation list was not visible, so check whether this applies to Indonesia.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "Ijazah Madrasah Aliyah",
+          "SAT",
+          "QUT College foundation/diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "QUT recognises Indonesian SMA (since 2020) and Ijazah Madrasah Aliyah (shown in scholarship criteria). The general minimum SMA average for direct entry was not found; QUT College foundation/diploma available for those below entry.",
+        "source_url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Typical undergraduate requirement IELTS Academic 6.5 (no band below 6); other standardised tests accepted.",
+        "waiver_note": "",
+        "source_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT accepted as an alternative qualification (SAT 1290 meets merit-scholarship threshold); not required with SMA.",
+        "source_url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "other_documents": [
+        "passport",
+        "award certificates",
+        "academic transcripts",
+        "English test results (if available)",
+        "certified English translations"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not listed for standard courses.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable; paid in QUT Application Portal.",
+        "tuition_per_year": 46800,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 Bachelor of Business annual fee A$46,800 (Bachelor of IT A$46,700). Range across courses up to A$59,500.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Accommodation only: student apartments A$419-550/week, residential colleges A$620-770/week, rentals from ~A$300/week (QUT 2027 international quick guide).",
+        "source_url": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "QUT International Merit Scholarship",
+            "amount_text": "25% of tuition per semester, ongoing; UG eligibility for Indonesian SMA (since 2020): 91.00% average of best 5 Grade 12 academic subjects (or SAT 1290)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+          },
+          {
+            "name": "International Talent Scholarship",
+            "amount_text": "20% of tuition per semester (criteria not verified)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application fee currency not stated (shown as $100, presumably AUD)",
+          "living_cost_per_year: QUT gives only accommodation ranges (student apartments A$419-550/week; rentals from ~A$300/week)",
+          "decision_date: not published",
+          "outcomes: no class profile or employment data captured",
+          "ijazah minimum average for general entry: not found on official pages",
+          "faculty prerequisites (maths for engineering/IT/business): not captured",
+          "english: TOEFL/PTE equivalents not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "au-queensland-university-of-technology-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Queensland University of Technology",
+        "country": "Australia",
+        "city": "Brisbane",
+        "control": "public",
+        "website": "https://www.qut.edu.au",
+        "international_page_url": "https://www.qut.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Business (Management, Innovation and Analytics)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics",
+        "source_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25). QUT says apply as early as possible; key-dates page shows an old 'last updated' stamp, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
+          },
+          {
+            "name": "Semester 2 2027 (July intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published; teaching starts 2027-07-19."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the QUT Application Portal (StudyLink), open year-round, or through a QUT official representative. QUT's page says a representative is required for some applicants (outside Australia seeking a student visa / from listed nations); the nation list was not visible, so check whether this applies to Indonesia.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree (or higher) in any discipline with GPA 4.00 on QUT's 7-point scale (2-year). Shorter 1.5/1-year options with business degree and/or 2 years business work experience.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Tests must be taken no more than 2 years before course start.",
+        "waiver_note": "",
+        "source_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement required; applicants may explain why they chose the course in the application.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "other_documents": [
+        "passport",
+        "award certificates",
+        "academic transcripts",
+        "English test results (if available)",
+        "certified English translations"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable; paid in QUT Application Portal.",
+        "tuition_per_year": 51500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Page shows two 2027 fee blocks (A$38,300 and A$51,500 per year); A$51,500 is most likely the international fee but is not labelled. Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Accommodation only: student apartments A$419-550/week, residential colleges A$620-770/week, rentals from ~A$300/week (QUT 2027 international quick guide).",
+        "source_url": "https://www.qut.edu.au/courses/master-of-business-management-innovation-and-analytics"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "QUT International Merit Scholarship",
+            "amount_text": "25% of tuition per semester, ongoing; PG eligibility: GPA 5.50/7 for non-Australian bachelor degrees",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Also: Australia Awards Scholarships (apply directly)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Applications for 2027 opened 4 Aug 2026. QUT's older Master of Business majors show a 'last intake 2026' page, so this is the current 2027 option.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application fee currency not stated (shown as $100, presumably AUD)",
+          "living_cost_per_year: QUT gives only accommodation ranges (student apartments A$419-550/week; rentals from ~A$300/week)",
+          "decision_date: not published",
+          "outcomes: no class profile or employment data captured",
+          "english: TOEFL/PTE equivalents not captured for this course",
+          "tuition_per_year: international fee block not explicitly labelled"
+        ]
+      }
+    },
+    {
+      "record_id": "au-queensland-university-of-technology-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Queensland University of Technology",
+        "country": "Australia",
+        "city": "Brisbane",
+        "control": "public",
+        "website": "https://www.qut.edu.au",
+        "international_page_url": "https://www.qut.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qut.edu.au/courses/master-of-data-science",
+        "source_url": "https://www.qut.edu.au/courses/master-of-data-science"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25). QUT says apply as early as possible; key-dates page shows an old 'last updated' stamp, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
+          },
+          {
+            "name": "Semester 2 2027 (July intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published; teaching starts 2027-07-19."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the QUT Application Portal (StudyLink), open year-round, or through a QUT official representative. QUT's page says a representative is required for some applicants (outside Australia seeking a student visa / from listed nations); the nation list was not visible, so check whether this applies to Indonesia.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree (or higher) in any discipline with GPA 4.00 on QUT's 7-point scale (2-year). 1.5-year option with IT, mathematics or biomedical science degree.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-data-science"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Tests must be taken no more than 2 years before course start.",
+        "waiver_note": "",
+        "source_url": "https://www.qut.edu.au/courses/master-of-data-science"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-data-science"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement required; applicants may explain why they chose the course in the application.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "other_documents": [
+        "passport",
+        "award certificates",
+        "academic transcripts",
+        "English test results (if available)",
+        "certified English translations"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-data-science"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable; paid in QUT Application Portal.",
+        "tuition_per_year": 46500,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international fee A$46,500 per year full-time (also in QUT 2027 international guide). Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Accommodation only: student apartments A$419-550/week, residential colleges A$620-770/week, rentals from ~A$300/week (QUT 2027 international quick guide).",
+        "source_url": "https://www.qut.edu.au/courses/master-of-data-science"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "QUT International Merit Scholarship",
+            "amount_text": "25% of tuition per semester, ongoing; PG eligibility: GPA 5.50/7 for non-Australian bachelor degrees",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Also: Australia Awards Scholarships (apply directly)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application fee currency not stated (shown as $100, presumably AUD)",
+          "living_cost_per_year: QUT gives only accommodation ranges (student apartments A$419-550/week; rentals from ~A$300/week)",
+          "decision_date: not published",
+          "outcomes: no class profile or employment data captured",
+          "english: TOEFL/PTE equivalents not captured for this course"
+        ]
+      }
+    },
+    {
+      "record_id": "au-queensland-university-of-technology-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Queensland University of Technology",
+        "country": "Australia",
+        "city": "Brisbane",
+        "control": "public",
+        "website": "https://www.qut.edu.au",
+        "international_page_url": "https://www.qut.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Professional Engineering (Civil)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil",
+        "source_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25). QUT says apply as early as possible; key-dates page shows an old 'last updated' stamp, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
+          },
+          {
+            "name": "Semester 2 2027 (July intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published; teaching starts 2027-07-19."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the QUT Application Portal (StudyLink), open year-round, or through a QUT official representative. QUT's page says a representative is required for some applicants (outside Australia seeking a student visa / from listed nations); the nation list was not visible, so check whether this applies to Indonesia.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Civil engineering bachelor with GPA 4.00 on QUT's 7-point scale: 4-year civil degree for 1.5-year program; 3-year engineering/engineering technology (civil) or 4-year civil degree for 2-year program.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Tests must be taken no more than 2 years before course start.",
+        "waiver_note": "",
+        "source_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement required; applicants may explain why they chose the course in the application.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "other_documents": [
+        "passport",
+        "award certificates",
+        "academic transcripts",
+        "English test results (if available)",
+        "certified English translations"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed.",
+        "source_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable; paid in QUT Application Portal.",
+        "tuition_per_year": 51100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Page shows A$51,100 and A$38,200 per year for 2027; A$51,100 is most likely international but not labelled. Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Accommodation only: student apartments A$419-550/week, residential colleges A$620-770/week, rentals from ~A$300/week (QUT 2027 international quick guide).",
+        "source_url": "https://www.qut.edu.au/courses/master-of-professional-engineering-civil"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "QUT International Merit Scholarship",
+            "amount_text": "25% of tuition per semester, ongoing; PG eligibility: GPA 5.50/7 for non-Australian bachelor degrees",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Also: Australia Awards Scholarships (apply directly)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited by Engineers Australia (Washington Accord). Gardens Point campus.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application fee currency not stated (shown as $100, presumably AUD)",
+          "living_cost_per_year: QUT gives only accommodation ranges (student apartments A$419-550/week; rentals from ~A$300/week)",
+          "decision_date: not published",
+          "outcomes: no class profile or employment data captured",
+          "english: TOEFL/PTE equivalents not captured for this course",
+          "tuition_per_year: international fee block not explicitly labelled"
+        ]
+      }
+    },
+    {
+      "record_id": "au-queensland-university-of-technology-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Queensland University of Technology",
+        "country": "Australia",
+        "city": "Brisbane",
+        "control": "public",
+        "website": "https://www.qut.edu.au",
+        "international_page_url": "https://www.qut.edu.au/international"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health",
+        "source_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25). QUT says apply as early as possible; key-dates page shows an old 'last updated' stamp, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
+          },
+          {
+            "name": "Semester 2 2027 (July intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published; teaching starts 2027-07-19."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via the QUT Application Portal (StudyLink), open year-round, or through a QUT official representative. QUT's page says a representative is required for some applicants (outside Australia seeking a student visa / from listed nations); the nation list was not visible, so check whether this applies to Indonesia.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Recognised bachelor degree (or higher) in any discipline; no GPA stated on international page.",
+        "source_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT listed as 4.5 on the new 1-6 scale.",
+        "duolingo": null,
+        "pte": 59,
+        "other": "Cambridge C1 Advanced 169 overall. Tests within 2 years of start.",
+        "waiver_note": "",
+        "source_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement required; applicants may explain why they chose the course in the application.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed.",
+        "source_url": "https://qut.edu.au/study/applying/international-applying"
+      },
+      "other_documents": [
+        "passport",
+        "award certificates",
+        "academic transcripts",
+        "English test results (if available)",
+        "certified English translations"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed.",
+        "source_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Non-refundable; paid in QUT Application Portal.",
+        "tuition_per_year": 42400,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international fee A$42,400 per year full-time. Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Accommodation only: student apartments A$419-550/week, residential colleges A$620-770/week, rentals from ~A$300/week (QUT 2027 international quick guide).",
+        "source_url": "https://www.qut.edu.au/study/international-courses/master-of-public-health"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "QUT International Merit Scholarship",
+            "amount_text": "25% of tuition per semester, ongoing; PG eligibility: GPA 5.50/7 for non-Australian bachelor degrees",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Also: Australia Awards Scholarships (apply directly)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Kelvin Grove campus.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application fee currency not stated (shown as $100, presumably AUD)",
+          "living_cost_per_year: QUT gives only accommodation ranges (student apartments A$419-550/week; rentals from ~A$300/week)",
+          "decision_date: not published",
+          "outcomes: no class profile or employment data captured"
+        ]
+      }
+    }
+  ]
+}

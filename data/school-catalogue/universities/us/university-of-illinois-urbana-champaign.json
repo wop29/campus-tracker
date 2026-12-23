@@ -1,0 +1,820 @@
+{
+  "school": "University of Illinois Urbana-Champaign",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-illinois-urbana-champaign-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Illinois Urbana-Champaign",
+        "country": "United States",
+        "city": "Champaign/Urbana",
+        "control": "public",
+        "website": "https://illinois.edu",
+        "international_page_url": "https://www.admissions.illinois.edu/international-requirements/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.admissions.illinois.edu/first-year-apply/",
+        "source_url": "https://www.admissions.illinois.edu/first-year-dates/"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-01-29",
+            "applies_to_international": true,
+            "note": "Non-binding. Supporting materials due Nov 7 by 11:59 pm CT."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-02-26",
+            "applies_to_international": true,
+            "note": "Materials due Jan 11 by 11:59 pm CT."
+          }
+        ],
+        "rolling": false,
+        "notes": "Application opens Sep 1. After submitting the Common App, applicants self-report courses and grades via an Illinois link. Honors/scholarship notification by Apr 1; commit deadline May 1. Page lists dates without a year; years inferred for the Fall 2027 cycle.",
+        "source_url": "https://www.admissions.illinois.edu/first-year-dates/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCSE/GCE A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Coursework and exam results are self-reported; official transcripts only if enrolling. Country guidance lists Canada, China, GCSE-GCE, India, IB, Malaysia, New Zealand, Singapore, South Korea and Year 11 systems; Indonesia not listed.",
+        "source_url": "https://www.admissions.illinois.edu/international-requirements/"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL minimum 100 with all subscores 20+ (tests before Jan 21, 2026) or 5.0 with subscores 4.5+ (new scale). IELTS 'typical' 7.5-8 with at least 6 per module; Duolingo typical 135-145 (listed as typical scores, not hard minimums).",
+        "duolingo": 135,
+        "pte": null,
+        "other": "ACT/SAT may satisfy English if last three years of school were in an approved English-speaking country.",
+        "waiver_note": "Required unless grades 10-12 completed in an approved English-speaking country; page says requirement cannot be waived otherwise. Scores within 2 years of entry.",
+        "source_url": "https://www.admissions.illinois.edu/apply/freshman/profile"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional. If submitted, highest ACT composite / SAT total (no superscoring). Campus middle 50% (past three years of admits): SAT 1440-1540, ACT 31-35; 63% submitted scores.",
+        "source_url": "https://www.admissions.illinois.edu/first-year-apply/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Explain, in detail, an experience you've had in the past 3 to 4 years related to your first-choice major.",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Describe your personal and/or career goals after graduating from Illinois ... (continues: and how your first-choice major will help you achieve them; see source for exact wording)",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Please explain your interest in your second-choice major or your overall academic or career goals.",
+            "word_limit": 150,
+            "required": false
+          }
+        ],
+        "personal_statement": "Common App essay (250-650 words)",
+        "note": "Illinois essays are about 150 words each. Undeclared applicants answer: 'What are your future career or academic goals?' and 'What are your academic interests? Please include 2-3 majors you're considering at Illinois and why.' Second-choice prompt only if applying with a second-choice major. Prompt 2 text is truncated here; copy exact wording from source.",
+        "source_url": "https://www.admissions.illinois.edu/essays/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "not accepted",
+        "note": "Illinois does not accept letters of recommendation for first-year applicants.",
+        "source_url": "https://www.admissions.illinois.edu/faq/applicant-freshman"
+      },
+      "other_documents": [
+        "self-reported academic record (SRAR)",
+        "English proficiency test",
+        "official transcripts and financial documents only after admission/enrollment"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not required; Fine and Applied Arts programs may require audition, portfolio or interview.",
+        "source_url": "https://www.admissions.illinois.edu/faq/applicant-freshman"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee $75 (no separate international fee stated). Waivers stated for domestic applicants.",
+        "tuition_per_year": 36970,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Base 'Other International' tuition for students entering Summer 2026-Spring 2027 (rate guaranteed 4 years). Mandatory fees about $5,182/yr extra. Engineering and Business have higher differential tuition (international Grainger/Gies shown at $42,868 in the cost calculator, which may reflect an earlier entry cohort). LAS international rate $38,576. Fall 2027 entrant rates not yet published.",
+        "living_cost_per_year": 19898,
+        "living_currency": "USD",
+        "living_source_note": "University cost calculator 2026-27: food & housing $15,858 + books $1,200 + other $2,840.",
+        "source_url": "https://cost.illinois.edu/Home/UgradBase?DiffCode=BASE&TermCode=120268&TableType=1"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "College/department scholarships",
+            "amount_text": "Varies; no amounts published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.osfa.illinois.edu/types-of-aid/other-aid/international-students/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students are not eligible for federal/state aid; limited to institutional and outside scholarships, generally no separate application."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Middle 50% of admits (past 3 years): SAT 1440-1540, ACT 31-35; 63% submitted tests.",
+          "source_url": "https://www.admissions.illinois.edu/apply/freshman/profile"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "All majors",
+          "note": "Applicants choose a first-choice major; a second-choice major is strongly recommended for competitive programs such as engineering or business. Computer Science and Mechanical Engineering are not available as second choices."
+        },
+        {
+          "faculty": "Fine and Applied Arts",
+          "note": "Art & Design requires a portfolio; Dance an audition; Music a separate application plus audition/interview; Theatre an interview plus audition or portfolio."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: international-specific amount not confirmed (only $75 stated)",
+          "tuition: Fall 2027 entrant rate not published; 2026-27 entrant rate used",
+          "eligibility_indonesia: Indonesian SMA not addressed on international requirements page",
+          "essays: prompt 2 exact wording truncated by retrieval tool"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-illinois-urbana-champaign-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Illinois Urbana-Champaign",
+        "country": "United States",
+        "city": "Champaign/Urbana",
+        "control": "public",
+        "website": "https://illinois.edu",
+        "international_page_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "program": {
+        "name": "MS in Business Analytics (MSBA)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-28",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2026-12-18",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-02-26",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-04-23",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-05",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-05-21",
+            "applies_to_international": true,
+            "note": "Final round for international applicants needing a visa."
+          },
+          {
+            "name": "Round 5",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-09",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Domestic applicants and internationals not needing a new visa; rolling."
+          }
+        ],
+        "rolling": false,
+        "notes": "Two tracks: Traditional (2 semesters) or Foundational (3 semesters), chosen at application. Letters/scores arriving more than 7 days after a deadline roll to next round.",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (typically 4 years) is comparable to a US bachelor's; minimum B average / 3.0 of 4 listed on Graduate College Indonesia page. Unofficial transcripts with grade scale accepted for review; WES not needed.",
+        "source_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 103,
+        "toefl_note": "Full status: TOEFL 103 (before 1/21/26) or 5.0 (new scale), IELTS 7.5, Duolingo 135. Limited status (English placement test on arrival): TOEFL 79 / 4.0, IELTS 6.5, Duolingo 115. Scores must be dated after Aug 1, 2025.",
+        "duolingo": 135,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Graduate College exemptions (degree/2 years study or work in US or approved English-speaking country): https://grad.illinois.edu/admissions/international-applicants",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional.",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Academic Statement of Purpose (answers three questions; see application)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Short Personal Statement 1 (prompt in application)",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Short Personal Statement 2 (prompt in application)",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Optional essays (two prompts; first strongly recommended if GPA 3.0 or lower)",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "500-word academic statement of purpose",
+        "note": "Required video essay: three random questions, about 3 minutes each. Page states AI-generated responses will not be accepted. Exact prompt wording not published on admissions page.",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic and/or professional",
+        "note": "Signed and dated.",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "other_documents": [
+        "resume (max 2 pages)",
+        "unofficial transcripts with grade scale",
+        "degree certificate",
+        "coursework form (quant/coding skills)",
+        "video essay",
+        "financial proof if admitted"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Limited interviews by invitation; plus required video essay.",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 58052,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "International Traditional Track (2 semesters) total tuition $58,052 plus campus fees; Foundational Track (3 semesters) $77,786. Cohort year not stated on page. $1,000 deposit.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Gies MSBA merit/need scholarships",
+            "amount_text": "Limited partial tuition; none cover 50%+ of tuition",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Opt in via Financial Aid section and submit scholarship acknowledgment."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "program.duration_months: 2 or 3 semesters depending on track (not in months)",
+          "program.stem_designated: not stated",
+          "costs.tuition_academic_year: not stated on tuition page",
+          "costs.living_cost_per_year: only via cost estimator",
+          "essays: exact prompts appear only in application"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-illinois-urbana-champaign-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Illinois Urbana-Champaign",
+        "country": "United States",
+        "city": "Champaign/Urbana",
+        "control": "public",
+        "website": "https://illinois.edu",
+        "international_page_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "program": {
+        "name": "Master of Computer Science (MCS), Urbana-Champaign",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/campus-master-computer-science",
+        "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/app-info"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-06-30",
+            "applies_to_international": true,
+            "note": "International applicants recommended to submit by Mar 15 for visa timing. 11:59 pm Central."
+          }
+        ],
+        "rolling": false,
+        "notes": "Spring intake deadline Oct 15. MCS becomes self-supporting from Fall 2027.",
+        "source_url": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (typically 4 years) is comparable to a US bachelor's; minimum B average / 3.0 of 4 listed on Graduate College Indonesia page. Recommended undergraduate GPA 3.2/4.0 or higher.",
+        "source_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Graduate College minimum (limited status): TOEFL 79 old / 4.0 new, IELTS 6.5, Duolingo 115; full status TOEFL 103 / 5.0, IELTS 7.5, Duolingo 135. Siebel notes TOEFL speaking below 22 gives low chance of admission. Program-specific minimum page not retrieved.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Graduate College exemptions apply.",
+        "source_url": "https://grad.illinois.edu/admissions/international-applicants"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Siebel School does not require GRE for any graduate program.",
+        "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/app-info"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Personal statement",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "Academic statement of purpose, generally 1-2 pages (goals and background in CS, past work, interests, reasons for graduate degree)",
+        "note": "",
+        "source_url": "https://siebelschool.illinois.edu/admissions/graduate/applications-process-requirements"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "not required",
+        "note": "Not required; considered if included.",
+        "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/app-info"
+      },
+      "other_documents": [
+        "resume/CV",
+        "scanned transcripts with grading scale",
+        "statement of purpose",
+        "personal statement",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://siebelschool.illinois.edu/admissions/graduate/applications-process-requirements"
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "MCS becomes self-supporting from Fall 2027; rates only via cost.illinois.edu calculator, not retrieved. Fee $90 for all applicants (waivers available).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Students first enrolling Fall 2027 or later generally cannot hold waiver-generating assistantships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: Fall 2027 self-supporting rate not retrieved",
+          "english: MCS-specific minimum page not retrieved (Graduate College minimum used)",
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-illinois-urbana-champaign-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Illinois Urbana-Champaign",
+        "country": "United States",
+        "city": "Champaign/Urbana",
+        "control": "public",
+        "website": "https://illinois.edu",
+        "international_page_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "program": {
+        "name": "MS in Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://cee.illinois.edu/academics/graduate-programs/ms-degree-and-curriculum",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Funding priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended for fellowship, scholarship and RA consideration; year inferred."
+          },
+          {
+            "name": "Final deadline (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants outside the US; May 15 for domestic and internationals already at a US university. Year inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/information-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (typically 4 years) is comparable to a US bachelor's; minimum B average / 3.0 of 4 listed on Graduate College Indonesia page. Graduate College minimum 3.0/4.0 for last two years of a 4-year degree.",
+        "source_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Graduate College minimum (limited status): TOEFL 79 old / 4.0 new, IELTS 6.5, Duolingo 115; full status TOEFL 103 / 5.0, IELTS 7.5, Duolingo 135. CEE gives no separate thresholds.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Graduate College exemptions apply.",
+        "source_url": "https://grad.illinois.edu/admissions/international-applicants"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; recommended for international MS applicants and those seeking funding. Admitted averages V155, Q165, AW 4.0.",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose / personal statement (no length published); no program-specific statement required",
+        "note": "",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts and degree certificate",
+        "statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition not retrieved; Grainger Engineering graduate rates via cost.illinois.edu calculator.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Fellowships, scholarships and RA positions considered for applications by Dec 1 (no amounts published on admissions pages)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not retrieved (web fetch limit)",
+          "costs.living_cost_per_year: not retrieved",
+          "program.duration_months: not stated",
+          "english: CEE-specific minimum not stated (Graduate College minimum used)",
+          "interview: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-illinois-urbana-champaign-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Illinois Urbana-Champaign",
+        "country": "United States",
+        "city": "Champaign/Urbana",
+        "control": "public",
+        "website": "https://illinois.edu",
+        "international_page_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "program": {
+        "name": "MS in Policy Economics (MSPE)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://economics.illinois.edu/academics/master-science-policy-economics",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page says deadline April 1 with no year; year inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana (typically 4 years) is comparable to a US bachelor's; minimum B average / 3.0 of 4 listed on Graduate College Indonesia page.",
+        "source_url": "https://www.grad.illinois.edu/admissions/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 103,
+        "toefl_note": "TOEFL below 103 iBT or IELTS below 6.5 (any section below 6.0) leads to limited admission with English placement test on arrival; absolute minimum per Graduate College (TOEFL 79 / IELTS 6.5).",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Graduate College exemptions apply: https://grad.illinois.edu/admissions/international-applicants",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/mspe-admissions-frequently-asked-questions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE recommended but not required (required only for PhD-track consideration). GRE home edition not accepted.",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: reasons for pursuing the degree and personal/professional goals (no length published)",
+        "note": "",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic and/or professional supervisor",
+        "note": "Personal and co-worker letters not accepted.",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "other_documents": [
+        "personal statement",
+        "transcripts",
+        "English test",
+        "financial certification (Declaration and Certification of Finances)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Cost-recovery program; students pay all assessed tuition and fees. Current year program costs page could not be retrieved.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "No fellowships or assistantships; small merit pool only for Illinois-resident US citizens."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "costs: tuition, living and application fee not retrieved",
+          "program.duration_months: not stated",
+          "english: exact program minimums in separate PDF (Fall 2024 version linked)",
+          "interview: not stated"
+        ]
+      }
+    }
+  ]
+}

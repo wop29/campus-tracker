@@ -1,0 +1,739 @@
+{
+  "school": "University of British Columbia",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-university-of-british-columbia-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://you.ubc.ca",
+        "source_url": "https://you.ubc.ca/applying-ubc/dates-deadlines/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International scholarship deadline (International Major Entrance Scholarship / International Scholars)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-02",
+            "deadline_time": "12:00",
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Extended from Nov 15, 2026. Scholarship applicants submit documents and meet English standard by Jan 31, 2027"
+          },
+          {
+            "name": "Regular deadline (Winter Session 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions for high school applicants made continuously Nov 2026 to Jun 2027"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened early Oct 2026. English Language Admission Standard documents due Feb 15, 2027; documents for non-Canadian high school applicants due Mar 15, 2027. Scholarship announcements Mar-Apr 2027.",
+        "source_url": "https://you.ubc.ca/applying-ubc/dates-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "US high school"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "UBC's Indonesia requirements load dynamically and could not be read; check the country selector on the international high schools page.",
+        "source_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "90 overall (R22 L22 W21 S21); 1-6 scale: 4.5 (R4.5 L5 W4.5 S4). Single sitting. Scores from Jan 1, 2025 onward for 2027/28.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo 125 (R115 L115 W120 S120); PTE 65 (60 each); Cambridge B2/C1/C2 180; CAEL 70",
+        "waiver_note": "Met by e.g. 4+ consecutive years full-time in an eligible English-medium international secondary school (even in a non-English country), IB English A 5+, AP English 4+. Waiver request possible. ELAS documents due Feb 15.",
+        "source_url": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "Not stated on pages checked",
+        "source_url": null
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Tell us about who you are. How would your family, friends, and/or members of your community describe you?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What is important to you? And why?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Describe up to five activities that you have pursued or accomplishments achieved in one or more of the following areas.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Tell us more about one or two activities listed above that are most important to you.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "You may wish to use the space below to provide UBC with more information on your academic history to date",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "UBC Personal Profile: answers 500-2,100 characters each (about 50-500 words); applicants answer some or all depending on degree",
+        "note": "Required for high school applicants to most degrees (not Architecture/Landscape/Urbanism, Dental Hygiene, Music). Prompt 3 lists areas in full in the application; text here is truncated as published. Commerce adds 2 questions and a video interview. Cycle not named on page (updated Sept 2026).",
+        "source_url": "https://you.ubc.ca/how-to-apply/personal-profile/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "referees who know you well (one school official if in high school; not family/friends/agents)",
+        "note": "Names and contact details submitted in Personal Profile; UBC may contact them",
+        "source_url": "https://you.ubc.ca/how-to-apply/personal-profile/"
+      },
+      "other_documents": [
+        "Personal Profile",
+        "high school transcripts",
+        "English test or ELAS proof",
+        "program supplements where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No general interview; Commerce (Vancouver) has a video interview in the personal profile",
+        "source_url": "https://you.ubc.ca/applying-ubc/how-to-apply/application"
+      },
+      "costs": {
+        "application_fee": 173.25,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International applicants needing a study permit; credit card only; no waiver mentioned",
+        "tuition_per_year": 51530,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Vancouver Arts, international, students starting 2026 or later: $1,717.68/credit x 30 credits (computed). Science about $53,082; Commerce about $66,678; Applied Science about $53,675. Increase capped at 3%/yr for 4 years.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "UBC cost page gives only partial items (U-Pass $43.35/month); no total",
+        "source_url": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/undergraduate"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Major Entrance Scholarship / International Scholars Program",
+            "amount_text": "Not stated on pages checked",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": "2026-12-02",
+            "url": "https://you.ubc.ca/applying-ubc/dates-deadlines/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarship deadline Dec 2, 2026 (passed). Award details not read due to fetch limits."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Sauder (Commerce, Vancouver)",
+          "note": "Two extra personal profile questions plus a video interview"
+        },
+        {
+          "faculty": "Architecture/Landscape/Urbanism, Music",
+          "note": "No personal profile; program-specific supplements"
+        }
+      ],
+      "notes": "2027 cycle dates confirmed.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia: Indonesia requirements page loads dynamically; Ijazah SMA status not confirmed",
+          "tests.sat_act: not stated",
+          "costs.living_cost_per_year: no official total",
+          "funding.scholarships: amounts not captured",
+          "essays.word_limit: per-question limits shown only in application system"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Master of Business Analytics (MBAN), Sauder",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-analytics",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-analytics"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Only an older cycle was found (2025 entry: R1 Oct 15, R2 Jan 10, R3 Mar 11 final for internationals). 2027 dates not confirmed; do not use old dates.",
+        "source_url": "https://org-www.sauder.ubc.ca/programs/masters-degrees/mban/admissions-finance/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "English test required if applicable (older cycle page)",
+        "source_url": "https://org-www.sauder.ubc.ca/programs/masters-degrees/mban/admissions-finance/deadlines"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required unless an approved waiver (from older-cycle page)",
+        "source_url": "https://org-www.sauder.ubc.ca/programs/masters-degrees/mban/admissions-finance/deadlines"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Essay/video requirements not found",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "not specified",
+        "note": "At least two references (older-cycle page)",
+        "source_url": "https://org-www.sauder.ubc.ca/programs/masters-degrees/mban/admissions-finance/deadlines"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "degree certificates",
+        "GMAT/GRE or waiver",
+        "English test if applicable"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 168.25,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "UBC graduate application fee for international applicants (Sept 2027-Aug 2028); waived only for UN least developed countries (Indonesia is not one)",
+        "tuition_per_year": 75435.24,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "First-year international tuition as listed on UBC Grad Studies program page (year not stated); 12-month program incl. 4-month experiential learning",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-analytics"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Sauder MBAN merit entrance scholarships",
+            "amount_text": "Not stated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-analytics"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "99.2% graduation rate; average completion 1 year",
+          "source_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-analytics"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: 2027 deadlines not found",
+          "english: minimums not found",
+          "eligibility: academic minimums not found",
+          "essays: not found",
+          "interview: not found",
+          "costs.tuition_academic_year: not stated",
+          "program.start_terms: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Master of Data Science (MDS), Vancouver",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://masterdatascience.ubc.ca",
+        "source_url": "https://masterdatascience.ubc.ca/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline (Vancouver, Sept 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Dec 15, 2026 early round applies only to MDS Computational Linguistics"
+          }
+        ],
+        "rolling": false,
+        "notes": "Recorded virtual interview instructions emailed early February.",
+        "source_url": "https://masterdatascience.ubc.ca/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Four-year bachelor's equivalent with B+ (76% at UBC) in 3rd/4th-year courses and in prerequisites: 3 credits each of programming, probability/statistics, and calculus or linear algebra.",
+        "source_url": "https://masterdatascience.ubc.ca/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 100,
+        "toefl_note": "Vancouver MDS: TOEFL 100, IELTS 7.0 (6.5 each)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required if last degree was taught in a language other than English; scores within 24 months",
+        "source_url": "https://mds.science.ubc.ca/admissions/international-students"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required",
+        "source_url": "https://masterdatascience.ubc.ca/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not found on pages checked",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on pages checked",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded virtual interview after applying (Vancouver)",
+        "source_url": "https://masterdatascience.ubc.ca/admissions"
+      },
+      "costs": {
+        "application_fee": 168.25,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "UBC graduate application fee for international applicants",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found on pages checked",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/application-admission/online-application-fee"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MDS entrance scholarships",
+            "amount_text": "Up to CAD 25,000",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://masterdatascience.ubc.ca/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Program described as 'year-long'; 10 months is the usual length but duration_months inferred from 'year-long' description only.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not found",
+          "recommendations: not stated",
+          "essays: not stated",
+          "eligibility.indonesian_bachelor_accepted: not stated",
+          "program.duration_months: page says 'year-long' only"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 8,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://civil.ubc.ca/graduate-programs/",
+        "source_url": "https://civil.ubc.ca/?p=13618"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September intake deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not stated on page; supporting documents by Feb 15; decisions in April. No January or May intake."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open July 1. Confirm 2027 dates on program site.",
+        "source_url": "https://civil.ubc.ca/?p=13618"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "GPA minimum not stated on page read",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "UBC grad default: 90 (Reading/Listening 22, Writing/Speaking 21) for tests before 21 Jan 2026; new 1-6 scale 4.5 overall (L 5, R 4.5, W 4.5, S 4). Some programs require more.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo 125 (R115 L115 W120 S120), accepted for Sept 2027; PTE 65 (60 each); CAEL 70",
+        "waiver_note": "Not required if prior degree instruction was in English; tests within 24 months",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/application-admission/english-language-test"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Referees invited via portal; count not stated",
+        "source_url": "https://civil.ubc.ca/?p=13618"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test unless prior degree taught in English (stated on transcript)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 168.25,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "No waiver for MEng except UN least developed countries",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/application-admission/online-application-fee"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "MEng minimum 8 months. Department pages partly blocked by a browser check.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: year not stated on deadline page",
+          "eligibility: GPA minimum not found",
+          "costs.tuition_per_year: not found",
+          "recommendations.count: not stated",
+          "tests.gmat_gre: not stated",
+          "english: program-specific minimums not confirmed (UBC grad default used)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Master of Public Policy and Global Affairs (MPPGA)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sppga.ubc.ca/admissions/",
+        "source_url": "https://sppga.ubc.ca/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Only the Sept 2026 cycle was published: primary (scholarship-eligible) deadline Jan 20, 2026; secondary Mar 20, 2026. Expect a similar pattern for 2027 but dates not confirmed.",
+        "source_url": "https://sppga.ubc.ca/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Four-year bachelor's (UBC equivalent) with B+ (76%) in 3rd/4th-year courses, or 12+ upper-level credits at 80%+. Intro statistics in last 5 years required; micro/macro economics strongly encouraged. Ideally 2+ years relevant work experience.",
+        "source_url": "https://sppga.ubc.ca/admissions/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL 100 with no component below 22",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Only for non-English-medium degrees; scores within 24 months",
+        "source_url": "https://sppga.ubc.ca/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE not mentioned",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Essay prompts not found",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least 1-2 academic depending on years out of school; max one community",
+        "note": "",
+        "source_url": "https://sppga.ubc.ca/admissions/"
+      },
+      "other_documents": [
+        "transcripts",
+        "resume",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 168.25,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/application-admission/online-application-fee"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MPPGA entrance scholarships",
+            "amount_text": "Merit-based, limited, varying amounts",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://sppga.ubc.ca/admissions/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Only primary-round applicants are scholarship-eligible (2026 cycle)"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Data from Sept 2026 cycle page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: 2027 dates not published at time of check",
+          "costs.tuition_per_year: not found",
+          "essays: not found",
+          "tests.gmat_gre: not mentioned",
+          "interview: not mentioned"
+        ]
+      }
+    }
+  ]
+}

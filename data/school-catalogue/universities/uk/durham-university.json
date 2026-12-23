@@ -1,0 +1,767 @@
+{
+  "school": "Durham University",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-durham-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Durham University",
+        "country": "United Kingdom",
+        "city": "Durham",
+        "control": "public",
+        "website": "https://www.durham.ac.uk",
+        "international_page_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.durham.ac.uk/study/undergraduate/",
+        "source_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applies to most courses; 15 Oct 2026 (18:00) for Oxford/Cambridge, medicine, dentistry, veterinary."
+          },
+          {
+            "name": "UCAS late deadline (30 June)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may still apply until 30 June 2027 if places remain; not guaranteed equal consideration."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UCAS. Most bachelor's degrees are 3 years (integrated master's 4).",
+        "source_url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "A-levels",
+          "IB Diploma",
+          "Year 1 of an Indonesian bachelor's degree (average 3/4 in relevant subjects)",
+          "Diploma II/III or Associate degree (GPA 6-8/10 depending on offer)",
+          "Durham University International Study Centre International Foundation Year"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Durham's Indonesia requirements list only post-secondary qualifications (Year 1 of S1 with 3/4 average, or Diploma II/III at 6/10-8/10). SMA/Ijazah alone is not listed, so SMA graduates normally need a foundation year (ISC) or one year of university.",
+        "source_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Durham uses English bands per department. Band B: IELTS 6.5 (no component <6.0), TOEFL (from 21 Jan 2026) 4.5 overall/4 per component, PTE 62 (59), Duolingo 120 (110), Cambridge 176 (169). Band A: IELTS 7.0 (6.5), TOEFL 5/4.5, PTE 68 (62), Duolingo 130 (120), Cambridge 185 (176).",
+        "waiver_note": "The band for this programme was not shown in readable page text; confirm on the programme page or 'English Language Levels Required' page.",
+        "source_url": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/english-language-levels-required/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions test for most programmes",
+        "source_url": "https://www.durham.ac.uk/study/courses/computer-science-g400/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement for 2027 entry: three questions, 4,000 characters total (min 350 per question)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school/teacher)",
+        "note": "One UCAS reference",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "other_documents": [
+        "school transcripts",
+        "predicted grades",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not stated on pages read",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle (up to 5 choices)",
+        "tuition_per_year": 35000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Example: BSc Computer Science international fee £35,000/yr (first year only; international fees rise each year by up to the higher of 6% or CPI). Fees vary by course.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.durham.ac.uk/study/courses/computer-science-g400/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Inspiring Excellence Scholarships",
+            "amount_text": "£5,000 or £10,000 (UG and PG, outstanding international students)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Computer Science",
+          "note": "A*AA incl. A in Mathematics (IB 37 with 766 HL incl. Maths); Indonesia: Year 1 S1 avg 3/4 or Diploma 8/10"
+        },
+        {
+          "faculty": "Engineering/Sciences",
+          "note": "Typically require Mathematics (and Physics for engineering); check course page"
+        }
+      ],
+      "notes": "Indonesian SMA graduates should plan for Durham ISC International Foundation Year or apply after one year of an Indonesian bachelor's.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: programme English band not shown in readable text (Band A/B values recorded in note)",
+          "tuition: international fee list by subject not published on fees page; one course example used",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "interview: not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-durham-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Durham University",
+        "country": "United Kingdom",
+        "city": "Durham",
+        "control": "public",
+        "website": "https://www.durham.ac.uk",
+        "international_page_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.durham.ac.uk/business/courses/management-n2p109/",
+        "source_url": "https://www.durham.ac.uk/business/courses/management-n2p109/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended deadline for visa applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; applicants needing a student visa should normally apply by end of July 2027; programmes may close early if oversubscribed"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply as early as possible; offer-condition evidence due by mid-August for visa applicants.",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia: bachelor's degree or Diploma IV (D4) from a recognised institution with minimum GPA 3.3/4.0 (general PG guidance). Programme asks: UK first or upper second (2:1) equivalent in any subject; no prior business study needed",
+        "source_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Durham uses English bands per department. Band B: IELTS 6.5 (no component <6.0), TOEFL (from 21 Jan 2026) 4.5 overall/4 per component, PTE 62 (59), Duolingo 120 (110), Cambridge 176 (169). Band A: IELTS 7.0 (6.5), TOEFL 5/4.5, PTE 68 (62), Duolingo 130 (120), Cambridge 185 (176).",
+        "waiver_note": "The band for this programme was not shown in readable page text; confirm on the programme page or 'English Language Levels Required' page.",
+        "source_url": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/english-language-levels-required/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page",
+        "source_url": "https://www.durham.ac.uk/business/courses/management-n2p109/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: reasons for the course, areas of interest, skills hoped to gain, relevant experience",
+        "note": "",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "Application guidance lists 'an academic reference' (number not stated)",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "other_documents": [
+        "transcripts/certificates",
+        "English test certificate",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.durham.ac.uk/business/courses/management-n2p109/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application fee not mentioned on PGT application guidance",
+        "tuition_per_year": 34500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the September 2027 course page (academic year not labelled); 1-year programme so this is the total fee. Deposit required (amount not found).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.durham.ac.uk/business/courses/management-n2p109/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Inspiring Excellence Scholarships",
+            "amount_text": "£5,000 or £10,000 (UG and PG, outstanding international students)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Check Durham scholarships search for programme-specific awards."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Applications open 1 Oct for following year; apply early.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: programme's English band (A/B) not shown in readable text",
+          "application.rounds: no fixed deadline; 'normally end of July' for visa applicants",
+          "application_fee: not published",
+          "deposit amount: not found",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "tuition_academic_year: fee shown on 2027-entry course page but year not labelled"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-durham-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Durham University",
+        "country": "United Kingdom",
+        "city": "Durham",
+        "control": "public",
+        "website": "https://www.durham.ac.uk",
+        "international_page_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "program": {
+        "name": "MSc Applied Artificial Intelligence and Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/",
+        "source_url": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended deadline for visa applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; applicants needing a student visa should normally apply by end of July 2027; programmes may close early if oversubscribed"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply as early as possible; offer-condition evidence due by mid-August for visa applicants.",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia: bachelor's degree or Diploma IV (D4) from a recognised institution with minimum GPA 3.3/4.0 (general PG guidance). Programme asks: 2:1 honours or international equivalent in any subject",
+        "source_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Durham uses English bands per department. Band B: IELTS 6.5 (no component <6.0), TOEFL (from 21 Jan 2026) 4.5 overall/4 per component, PTE 62 (59), Duolingo 120 (110), Cambridge 176 (169). Band A: IELTS 7.0 (6.5), TOEFL 5/4.5, PTE 68 (62), Duolingo 130 (120), Cambridge 185 (176).",
+        "waiver_note": "The band for this programme was not shown in readable page text; confirm on the programme page or 'English Language Levels Required' page.",
+        "source_url": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/english-language-levels-required/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page",
+        "source_url": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: reasons for the course, areas of interest, skills hoped to gain, relevant experience",
+        "note": "",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "Application guidance lists 'an academic reference' (number not stated)",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "other_documents": [
+        "transcripts/certificates",
+        "English test certificate",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application fee not mentioned on PGT application guidance",
+        "tuition_per_year": 35000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the September 2027 course page (academic year not labelled); 1-year programme so this is the total fee. Deposit required (amount not found).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Inspiring Excellence Scholarships",
+            "amount_text": "£5,000 or £10,000 (UG and PG, outstanding international students)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Check Durham scholarships search for programme-specific awards."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Prepares for data and AI roles in tech, healthcare, finance, public policy (no figures)",
+          "source_url": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Open to any-subject graduates; those with strong maths/data background may prefer MSc Computer Science.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: programme's English band (A/B) not shown in readable text",
+          "application.rounds: no fixed deadline; 'normally end of July' for visa applicants",
+          "application_fee: not published",
+          "deposit amount: not found",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "tuition_academic_year: fee shown on 2027-entry course page but year not labelled"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-durham-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Durham University",
+        "country": "United Kingdom",
+        "city": "Durham",
+        "control": "public",
+        "website": "https://www.durham.ac.uk",
+        "international_page_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.durham.ac.uk/study/courses/civil-engineering-h1kb09/",
+        "source_url": "https://www.durham.ac.uk/study/courses/civil-engineering-h1kb09/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended deadline for visa applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; applicants needing a student visa should normally apply by end of July 2027; programmes may close early if oversubscribed"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply as early as possible; offer-condition evidence due by mid-August for visa applicants.",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia: bachelor's degree or Diploma IV (D4) from a recognised institution with minimum GPA 3.3/4.0 (general PG guidance). Programme asks: 2:1 honours or international equivalent in engineering, physics or related subject",
+        "source_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Durham uses English bands per department. Band B: IELTS 6.5 (no component <6.0), TOEFL (from 21 Jan 2026) 4.5 overall/4 per component, PTE 62 (59), Duolingo 120 (110), Cambridge 176 (169). Band A: IELTS 7.0 (6.5), TOEFL 5/4.5, PTE 68 (62), Duolingo 130 (120), Cambridge 185 (176).",
+        "waiver_note": "The band for this programme was not shown in readable page text; confirm on the programme page or 'English Language Levels Required' page.",
+        "source_url": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/english-language-levels-required/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page",
+        "source_url": "https://www.durham.ac.uk/study/courses/civil-engineering-h1kb09/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: reasons for the course, areas of interest, skills hoped to gain, relevant experience",
+        "note": "",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "Application guidance lists 'an academic reference' (number not stated)",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "other_documents": [
+        "transcripts/certificates",
+        "English test certificate",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.durham.ac.uk/study/courses/civil-engineering-h1kb09/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application fee not mentioned on PGT application guidance",
+        "tuition_per_year": 34000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the September 2027 course page (academic year not labelled); 1-year programme so this is the total fee. Deposit required (amount not found).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.durham.ac.uk/study/courses/civil-engineering-h1kb09/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Inspiring Excellence Scholarships",
+            "amount_text": "£5,000 or £10,000 (UG and PG, outstanding international students)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Check Durham scholarships search for programme-specific awards."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: programme's English band (A/B) not shown in readable text",
+          "application.rounds: no fixed deadline; 'normally end of July' for visa applicants",
+          "application_fee: not published",
+          "deposit amount: not found",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "tuition_academic_year: fee shown on 2027-entry course page but year not labelled"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-durham-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Durham University",
+        "country": "United Kingdom",
+        "city": "Durham",
+        "control": "public",
+        "website": "https://www.durham.ac.uk",
+        "international_page_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "program": {
+        "name": "MA Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.durham.ac.uk/study/courses/education-x9k907/",
+        "source_url": "https://www.durham.ac.uk/study/courses/education-x9k907/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended deadline for visa applicants",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; applicants needing a student visa should normally apply by end of July 2027; programmes may close early if oversubscribed"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply as early as possible; offer-condition evidence due by mid-August for visa applicants.",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesia: bachelor's degree or Diploma IV (D4) from a recognised institution with minimum GPA 3.3/4.0 (general PG guidance). Programme asks: Typically 2:1 honours (or overseas equivalent) in any subject; significant relevant experience considered",
+        "source_url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Durham uses English bands per department. Band B: IELTS 6.5 (no component <6.0), TOEFL (from 21 Jan 2026) 4.5 overall/4 per component, PTE 62 (59), Duolingo 120 (110), Cambridge 176 (169). Band A: IELTS 7.0 (6.5), TOEFL 5/4.5, PTE 68 (62), Duolingo 130 (120), Cambridge 185 (176).",
+        "waiver_note": "The band for this programme was not shown in readable page text; confirm on the programme page or 'English Language Levels Required' page.",
+        "source_url": "https://www.durham.ac.uk/study/international/entry-requirements/english-language-requirements/english-language-levels-required/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on programme page",
+        "source_url": "https://www.durham.ac.uk/study/courses/education-x9k907/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: reasons for the course, areas of interest, skills hoped to gain, relevant experience",
+        "note": "Personal statement required (programme page)",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic",
+        "note": "Application guidance lists 'an academic reference' (number not stated)",
+        "source_url": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/postgraduate-taught-applications/"
+      },
+      "other_documents": [
+        "transcripts/certificates",
+        "English test certificate",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.durham.ac.uk/study/courses/education-x9k907/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Application fee not mentioned on PGT application guidance",
+        "tuition_per_year": 27500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the September 2027 course page (academic year not labelled); 1-year programme so this is the total fee. Deposit required (amount not found).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": null,
+        "source_url": "https://www.durham.ac.uk/study/courses/education-x9k907/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Inspiring Excellence Scholarships",
+            "amount_text": "£5,000 or £10,000 (UG and PG, outstanding international students)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.durham.ac.uk/study/international/regional-pages/south-east-asia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Check Durham scholarships search for programme-specific awards."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: programme's English band (A/B) not shown in readable text",
+          "application.rounds: no fixed deadline; 'normally end of July' for visa applicants",
+          "application_fee: not published",
+          "deposit amount: not found",
+          "living_cost_per_year: not retrieved (web-fetch limit)",
+          "tuition_academic_year: fee shown on 2027-entry course page but year not labelled"
+        ]
+      }
+    }
+  ]
+}

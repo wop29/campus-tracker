@@ -1,0 +1,782 @@
+{
+  "school": "Monash University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-monash-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Monash University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.monash.edu",
+        "international_page_url": "https://www.monash.edu/study/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.monash.edu/study/international/undergraduate",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/finance-b2034?international=true"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (February)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          },
+          {
+            "name": "Semester 2 2027 (July)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          }
+        ],
+        "rolling": null,
+        "notes": "Apply directly via myapp.monash.edu (or a Monash agent). No fixed international closing date is published; Monash advises applying as early as possible because some courses close months ahead and visas can take up to 6 months.",
+        "source_url": "https://www.monash.edu/study/how-to-apply/international-student-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCE A Levels",
+          "Pearson International A Levels",
+          "SAT",
+          "ACT",
+          "Advanced Placement",
+          "Monash University Foundation Year (MUFY)",
+          "Monash College Diploma"
+        ],
+        "academic_requirement_note": "Indonesia SMA 3 accepted directly; score is course-specific, based on the average of Grade 12 Semester 1 and 2 (e.g. Bachelor of Finance 83%, Bachelor of Engineering (Honours) 81% for 2027). Official grading scale and proof of completion required, in original and translated form. Students below the score can use MUFY, Monash College diplomas or MAPP.",
+        "indonesian_bachelor_accepted": null,
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/finance-b2034?international=true"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Minimums: Listening 12, Reading 13, Speaking 18, Writing 21 (Level A)",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 176 (169 each skill); LanguageCert Academic 67",
+        "waiver_note": "PTE minimum 50 in each skill. Tests must be within 3 years of course start. Duolingo not listed.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/finance-b2034?international=true"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT not required; accepted as an alternative admission basis (e.g. Finance SAT 1270 / ACT 27; Engineering SAT 1240)",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/finance-b2034?international=true"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay required for standard courses; some courses (e.g. Medicine) have extra requirements",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/completion certificates",
+        "passport",
+        "English test results",
+        "certified translations of non-English documents",
+        "Grade 11 and 12 report cards with official grading scale"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None for standard courses; some courses (e.g. Medicine) have interviews",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Waiver code possible via Monash staff or listed sponsors",
+        "tuition_per_year": 59140,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Bachelor of Finance 2027 international rate per 48 credit points; varies by course (Engineering Hons A$63,040)",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Monash estimate AUD 30,000-45,000 per year for a single student (lower bound shown)",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/finance-b2034?international=true"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Monash International Merit Scholarship",
+            "amount_text": "AUD 15,000 per year, up to AUD 75,000 total (20 per year)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Merit scholarship is automatic for international UG applicants with a full unconditional offer; excludes Monash pathway (MUFY/College) students. International Study Grants exclude Indonesia."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Prerequisites: English, Mathematics (Mathematical Methods or Specialist level) and Chemistry or Physics; Indonesia SMA 3 81% for 2027"
+        },
+        {
+          "faculty": "Business (Finance/Commerce)",
+          "note": "Prerequisites: English and Mathematics (Mathematical Methods or Specialist level); Finance requires SMA 3 83%"
+        },
+        {
+          "faculty": "All",
+          "note": "Minimum age 17 at enrolment"
+        }
+      ],
+      "notes": "Monash Australia (Clayton/Caulfield). Do not confuse with Monash University Indonesia (Tangerang), which has separate requirements and rupiah fees. Intakes also include November for some courses.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: Monash publishes no fixed international closing dates",
+          "duolingo: not listed as accepted",
+          "outcomes: class profile/employment not published",
+          "SMA score varies by course; only Finance and Engineering checked"
+        ]
+      }
+    },
+    {
+      "record_id": "au-monash-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Monash University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.monash.edu",
+        "international_page_url": "https://www.monash.edu/study/international"
+      },
+      "program": {
+        "name": "Master of Business (B6005)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)",
+          "November 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.monash.edu/study/courses/find-a-course/business-b6005?international=true",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/business-b6005?international=true"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 (Semester 1)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          },
+          {
+            "name": "July 2027 (Semester 2)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          },
+          {
+            "name": "November 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          }
+        ],
+        "rolling": null,
+        "notes": "Apply directly via myapp.monash.edu (or a Monash agent). No fixed international closing date is published; Monash advises applying as early as possible because some courses close months ahead and visas can take up to 6 months.",
+        "source_url": "https://www.monash.edu/study/how-to-apply/international-student-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Any bachelor degree (Australian or equivalent) with at least a credit (60%) average for the 2-year version; cognate degree (business, commerce, economics, finance etc.) or 2 years' experience can reduce to 1.5 or 1 year.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/business-b6005?international=true"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Minimums: Listening 12, Reading 13, Speaking 18, Writing 21 (Level A)",
+        "duolingo": null,
+        "pte": 58,
+        "other": null,
+        "waiver_note": "PTE minimum 50 in each skill. Tests must be within 3 years of course start. Duolingo not listed.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/business-b6005?international=true"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/business-b6005?international=true"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement of purpose listed as required",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/completion certificates",
+        "passport",
+        "English test results",
+        "certified translations of non-English documents",
+        "CV (if claiming work experience)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in application steps",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Waiver code possible via Monash staff or listed sponsors",
+        "tuition_per_year": 62140,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International rate per 48 credit points (one standard full-time year); fees change annually",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Monash estimate AUD 30,000-45,000 per year for a single student (lower bound shown)",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/business-b6005?international=true"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Monash International Study Grants are limited to students from Vietnam, India, Bangladesh, Sri Lanka and Nepal (not Indonesia)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Caulfield campus. Duration 1, 1.5 or 2 years depending on background; 24 months shown for a non-business bachelor.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: Monash publishes no fixed international closing dates",
+          "indonesian GPA conversion: Monash does not publish how an Indonesian IPK maps to its 60% credit average",
+          "outcomes: no program-level class profile or employment data found"
+        ]
+      }
+    },
+    {
+      "record_id": "au-monash-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Monash University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.monash.edu",
+        "international_page_url": "https://www.monash.edu/study/international"
+      },
+      "program": {
+        "name": "Master of Data Science (C6004)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 (Semester 1)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          },
+          {
+            "name": "July 2027 (Semester 2)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          }
+        ],
+        "rolling": null,
+        "notes": "Apply directly via myapp.monash.edu (or a Monash agent). No fixed international closing date is published; Monash advises applying as early as possible because some courses close months ahead and visas can take up to 6 months.",
+        "source_url": "https://www.monash.edu/study/how-to-apply/international-student-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Any bachelor degree with at least a credit (60%) average (2 years); an IT-related degree or IT major covering Python, databases, algorithms and maths reduces it to 1.5 years.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Minimums: Listening 12, Reading 13, Speaking 18, Writing 21 (Level A)",
+        "duolingo": null,
+        "pte": 58,
+        "other": null,
+        "waiver_note": "PTE minimum 50 in each skill. Tests must be within 3 years of course start. Duolingo not listed.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement of purpose listed as required",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/completion certificates",
+        "passport",
+        "English test results",
+        "certified translations of non-English documents",
+        "CV (if claiming work experience)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in application steps",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Waiver code possible via Monash staff or listed sponsors",
+        "tuition_per_year": 57540,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International rate per 48 credit points (one standard full-time year); fees change annually",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Monash estimate AUD 30,000-45,000 per year for a single student (lower bound shown)",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Monash International Study Grants are limited to students from Vietnam, India, Bangladesh, Sri Lanka and Nepal (not Indonesia)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Clayton campus. 1.5 or 2 years depending on background.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: Monash publishes no fixed international closing dates",
+          "indonesian GPA conversion: Monash does not publish how an Indonesian IPK maps to its 60% credit average",
+          "outcomes: no program-level class profile or employment data found"
+        ]
+      }
+    },
+    {
+      "record_id": "au-monash-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Monash University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.monash.edu",
+        "international_page_url": "https://www.monash.edu/study/international"
+      },
+      "program": {
+        "name": "Master of Professional Engineering (E6011), Civil specialisation",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 (Semester 1)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          }
+        ],
+        "rolling": null,
+        "notes": "Apply directly via myapp.monash.edu (or a Monash agent). No fixed international closing date is published; Monash advises applying as early as possible because some courses close months ahead and visas can take up to 6 months.",
+        "source_url": "https://www.monash.edu/study/how-to-apply/international-student-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree with at least a high credit (65%) average plus prior maths (and physics/chemistry by specialisation) for the 3-year version; a relevant 4-year Bachelor of Engineering with 65% gives the 2-year version.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Minimums: Listening 12, Reading 13, Speaking 18, Writing 21 (Level A)",
+        "duolingo": null,
+        "pte": 58,
+        "other": null,
+        "waiver_note": "PTE minimum 50 in each skill. Tests must be within 3 years of course start. Duolingo not listed.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement of purpose listed as required",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/completion certificates",
+        "passport",
+        "English test results",
+        "certified translations of non-English documents",
+        "CV (if claiming work experience)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in application steps",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Waiver code possible via Monash staff or listed sponsors",
+        "tuition_per_year": 59740,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International rate per 48 credit points (one standard full-time year); fees change annually",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Monash estimate AUD 30,000-45,000 per year for a single student (lower bound shown)",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Master of Professional Engineering merit scholarship",
+            "amount_text": "AUD 10,000 per year (as stated on course page)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.monash.edu/study/courses/find-a-course/professional-engineering-e6011?international=true"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Monash International Study Grants are limited to students from Vietnam, India, Bangladesh, Sri Lanka and Nepal (not Indonesia)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Clayton campus. Civil in the 3-year option starts only in February; other specialisations also start July. 2-year (24 months) version for relevant engineering graduates.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: Monash publishes no fixed international closing dates",
+          "indonesian GPA conversion: Monash does not publish how an Indonesian IPK maps to its 60% credit average",
+          "outcomes: no program-level class profile or employment data found"
+        ]
+      }
+    },
+    {
+      "record_id": "au-monash-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Monash University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.monash.edu",
+        "international_page_url": "https://www.monash.edu/study/international"
+      },
+      "program": {
+        "name": "Master of Public Health (M6024)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Semester 1)",
+          "July 2027 (Semester 2)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 (Semester 1)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          },
+          {
+            "name": "July 2027 (Semester 2)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date not published on official pages"
+          }
+        ],
+        "rolling": null,
+        "notes": "Apply directly via myapp.monash.edu (or a Monash agent). No fixed international closing date is published; Monash advises applying as early as possible because some courses close months ahead and visas can take up to 6 months.",
+        "source_url": "https://www.monash.edu/study/how-to-apply/international-student-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree (Australian or equivalent) with WAM of at least 60% for the 2-year version; relevant degree plus 2 years' relevant experience, or honours/medical degree, can reduce to 1.5 or 1 year.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "Minimums: Listening 12, Reading 13, Speaking 18, Writing 21 (Level A)",
+        "duolingo": null,
+        "pte": 58,
+        "other": null,
+        "waiver_note": "PTE minimum 50 in each skill. Tests must be within 3 years of course start. Duolingo not listed.",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed in entry requirements",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement of purpose listed as required",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not listed among required documents",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree/completion certificates",
+        "passport",
+        "English test results",
+        "certified translations of non-English documents",
+        "CV (if claiming work experience)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in application steps",
+        "source_url": "https://www.monash.edu/admissions/apply/online"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Waiver code possible via Monash staff or listed sponsors",
+        "tuition_per_year": 58740,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International rate per 48 credit points (one standard full-time year); fees change annually",
+        "living_cost_per_year": 30000,
+        "living_currency": "AUD",
+        "living_source_note": "Monash estimate AUD 30,000-45,000 per year for a single student (lower bound shown)",
+        "source_url": "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Monash International Study Grants are limited to students from Vietnam, India, Bangladesh, Sri Lanka and Nepal (not Indonesia)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Taught at the Alfred Hospital campus; international students must take the on-campus mode.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application deadlines: Monash publishes no fixed international closing dates",
+          "indonesian GPA conversion: Monash does not publish how an Indonesian IPK maps to its 60% credit average",
+          "outcomes: no program-level class profile or employment data found"
+        ]
+      }
+    }
+  ]
+}

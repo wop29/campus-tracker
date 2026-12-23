@@ -1,0 +1,903 @@
+{
+  "school": "Murdoch University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-murdoch-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Murdoch University",
+        "country": "Australia",
+        "city": "Perth",
+        "control": "public",
+        "website": "https://www.murdoch.edu.au",
+        "international_page_url": "https://www.murdoch.edu.au/study/international-students"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applicants from certain countries must apply through a Murdoch international agent; others may apply directly online (see Genuine Student requirements page). Bachelor of Business page directs international applicants to apply through an agent.",
+        "source_url": "https://www.murdoch.edu.au/study/how-to-apply/apply-to-murdoch",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Murdoch says overseas Year 12 requirements are listed per country in a dropdown on course pages; the Indonesia entry could not be read. Domestic benchmark e.g. Bachelor of Business ATAR 70. Pathways via university preparation courses.",
+        "source_url": "https://www.murdoch.edu.au/course/undergraduate/b1367?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 60,
+        "toefl_note": "TOEFL iBT 60 (R13/W21/S18/L12); TOEFL taken 26 Jul 2023 - 4 May 2024 not accepted. PTE 50 (R53/W54/S50/L50)",
+        "duolingo": 115,
+        "pte": 50,
+        "other": "Duolingo 115 (R110/W110/S110/L105); Cambridge Advanced 169 each section; LanguageCert Academic 65; Kaplan 444",
+        "waiver_note": "Can also be met via Murdoch university preparation/English courses or previous tertiary study. Higher levels for Education (IELTS 7.5), Law/Allied Health (6.5), Vet Medicine (7.0 each band).",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements/english-proficiency-tests",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admission tests.",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal Statement (SOP) with GS Form 2, where Genuine Student documents are required",
+        "note": "",
+        "source_url": "https://www.murdoch.edu.au/course/undergraduate/b1367?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.murdoch.edu.au/course/undergraduate/b1367?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official transcripts and certificates (original + English translation)",
+        "English proficiency evidence",
+        "passport",
+        "GS Form 2 (Genuine Student)",
+        "Personal Statement (SOP)",
+        "CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 37800,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International first-year indicative fee (24 credit points); total course AUD 113,400. Example: Bachelor of Business (B1367). Varies by course.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.murdoch.edu.au/study/fees/course-fees/2027-fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Futures Scholarship 2027",
+            "amount_text": "20% tuition reduction for degree duration (selected courses only)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new"
+          },
+          {
+            "name": "International Welcome Scholarship 2027",
+            "amount_text": "15% tuition reduction for degree duration (citizens of listed eligible countries)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2027-new"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Both automatic at admission for full-fee international students starting at Murdoch WA campuses in 2027. Not for students whose tuition is paid by a government sponsor (e.g. LPDP-funded students would likely be excluded). Whether Indonesia is on the Welcome Scholarship country list was not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business",
+          "note": "Bachelor of Business: domestic ATAR 70; no Maths prerequisite listed; eligible for International Futures Scholarship."
+        },
+        {
+          "faculty": "Education",
+          "note": "IELTS 7.5 (7.0 R/W, 8.0 S/L); Duolingo not accepted."
+        },
+        {
+          "faculty": "Veterinary Medicine",
+          "note": "IELTS 7.0 in each band."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "eligibility_indonesia: Indonesian SMA requirement not readable (dropdown)",
+          "application.rounds: international closing dates not found",
+          "application_fee: not published",
+          "living_cost_per_year: not retrieved",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-murdoch-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Murdoch University",
+        "country": "Australia",
+        "city": "Perth",
+        "control": "public",
+        "website": "https://www.murdoch.edu.au",
+        "international_page_url": "https://www.murdoch.edu.au/study/international-students"
+      },
+      "program": {
+        "name": "Master of Business Administration (M1256)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Trimester 1 2027",
+          "Trimester 2 2027",
+          "Trimester 3 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.murdoch.edu.au/course/postgraduate/m1256?studentType=international",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1256?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          },
+          {
+            "name": "Trimester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          },
+          {
+            "name": "Trimester 3, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applicants from certain countries must apply through a Murdoch international agent; others may apply directly online (see Genuine Student requirements page).",
+        "source_url": "https://www.murdoch.edu.au/study/how-to-apply/apply-to-murdoch",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor's degree or higher plus 2 years work experience; or Graduate Certificate in Business Administration; or prior learning approved by the Academic Chair. No GPA stated.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1256?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 60,
+        "toefl_note": "TOEFL iBT 60 (R13/W21/S18/L12); TOEFL taken 26 Jul 2023 - 4 May 2024 not accepted. PTE 50 (R53/W54/S50/L50)",
+        "duolingo": 115,
+        "pte": 50,
+        "other": "Duolingo 115 (R110/W110/S110/L105); Cambridge Advanced 169 each section; LanguageCert Academic 65; Kaplan 444",
+        "waiver_note": "Can also be met via Murdoch university preparation/English courses or previous tertiary study. ",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements/english-proficiency-tests",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal Statement (SOP) with GS Form 2, where Genuine Student documents are required",
+        "note": "",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1256?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1256?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official transcripts and certificates (original + English translation)",
+        "English proficiency evidence",
+        "passport",
+        "GS Form 2 (Genuine Student)",
+        "Personal Statement (SOP)",
+        "CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 61200,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International first-year indicative fee 2027 (2026: AUD 58,410). Course can be completed in 12 months (accelerated), so this is close to the full-course cost; total not confirmed.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1256?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Futures Scholarship 2027",
+            "amount_text": "20% tuition reduction for degree duration (selected courses only)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new"
+          },
+          {
+            "name": "International Welcome Scholarship 2027",
+            "amount_text": "15% tuition reduction for degree duration (citizens of listed eligible countries)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2027-new"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Both automatic at admission for full-fee international students starting at Murdoch WA campuses in 2027. Not for students whose tuition is paid by a government sponsor (e.g. LPDP-funded students would likely be excluded). Whether Indonesia is on the Welcome Scholarship country list was not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Murdoch's standalone MBA; requires 2 years work experience.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international closing dates not found",
+          "application_fee: not published",
+          "living_cost_per_year: not retrieved",
+          "outcomes: not published",
+          "costs: total MBA fee not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "au-murdoch-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Murdoch University",
+        "country": "Australia",
+        "city": "Perth",
+        "control": "public",
+        "website": "https://www.murdoch.edu.au",
+        "international_page_url": "https://www.murdoch.edu.au/study/international-students"
+      },
+      "program": {
+        "name": "Master of Information Technology (M1220) - Artificial Intelligence and Data Science major",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.murdoch.edu.au/course/postgraduate/m1220?studentType=international",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1220?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applicants from certain countries must apply through a Murdoch international agent; others may apply directly online (see Genuine Student requirements page).",
+        "source_url": "https://www.murdoch.edu.au/study/how-to-apply/apply-to-murdoch",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor's in IT; or non-IT bachelor's plus approved IT qualification (AQF 8); or non-IT honours plus 5+ years relevant experience.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1220?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 60,
+        "toefl_note": "TOEFL iBT 60 (R13/W21/S18/L12); TOEFL taken 26 Jul 2023 - 4 May 2024 not accepted. PTE 50 (R53/W54/S50/L50)",
+        "duolingo": 115,
+        "pte": 50,
+        "other": "Duolingo 115 (R110/W110/S110/L105); Cambridge Advanced 169 each section; LanguageCert Academic 65; Kaplan 444",
+        "waiver_note": "Can also be met via Murdoch university preparation/English courses or previous tertiary study. ",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements/english-proficiency-tests",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal Statement (SOP) with GS Form 2, where Genuine Student documents are required",
+        "note": "",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1220?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1220?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official transcripts and certificates (original + English translation)",
+        "English proficiency evidence",
+        "passport",
+        "GS Form 2 (Genuine Student)",
+        "Personal Statement (SOP)",
+        "CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 39600,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International first-year indicative fee (24 credit points); total course AUD 79,200. 2026: AUD 36,730.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1220?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Futures Scholarship 2027",
+            "amount_text": "20% tuition reduction for degree duration (selected courses only)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new"
+          },
+          {
+            "name": "International Welcome Scholarship 2027",
+            "amount_text": "15% tuition reduction for degree duration (citizens of listed eligible countries)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2027-new"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Both automatic at admission for full-fee international students starting at Murdoch WA campuses in 2027. Not for students whose tuition is paid by a government sponsor (e.g. LPDP-funded students would likely be excluded). Whether Indonesia is on the Welcome Scholarship country list was not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international closing dates not found",
+          "application_fee: not published",
+          "living_cost_per_year: not retrieved",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-murdoch-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Murdoch University",
+        "country": "Australia",
+        "city": "Perth",
+        "control": "public",
+        "website": "https://www.murdoch.edu.au",
+        "international_page_url": "https://www.murdoch.edu.au/study/international-students"
+      },
+      "program": {
+        "name": "Master of Engineering Practice (M1330)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.murdoch.edu.au/course/postgraduate/m1330?studentType=international",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1330?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applicants from certain countries must apply through a Murdoch international agent; others may apply directly online (see Genuine Student requirements page).",
+        "source_url": "https://www.murdoch.edu.au/study/how-to-apply/apply-to-murdoch",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year engineering degree accredited by Engineers Australia or Washington Accord equivalent in an approved field, or an AQF 7 bachelor's including engineering/engineering technology study; major depends on cognate field.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1330?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 60,
+        "toefl_note": "TOEFL iBT 60 (R13/W21/S18/L12); TOEFL taken 26 Jul 2023 - 4 May 2024 not accepted. PTE 50 (R53/W54/S50/L50)",
+        "duolingo": 115,
+        "pte": 50,
+        "other": "Duolingo 115 (R110/W110/S110/L105); Cambridge Advanced 169 each section; LanguageCert Academic 65; Kaplan 444",
+        "waiver_note": "Can also be met via Murdoch university preparation/English courses or previous tertiary study. ",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements/english-proficiency-tests",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal Statement (SOP) with GS Form 2, where Genuine Student documents are required",
+        "note": "",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1330?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1330?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official transcripts and certificates (original + English translation)",
+        "English proficiency evidence",
+        "passport",
+        "GS Form 2 (Genuine Student)",
+        "Personal Statement (SOP)",
+        "CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 46920,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International first-year indicative fee (24 credit points); total course AUD 93,840.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.murdoch.edu.au/study/fees/course-fees/2027-fees",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Futures Scholarship 2027",
+            "amount_text": "20% tuition reduction for degree duration (selected courses only)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new"
+          },
+          {
+            "name": "International Welcome Scholarship 2027",
+            "amount_text": "15% tuition reduction for degree duration (citizens of listed eligible countries)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2027-new"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Both automatic at admission for full-fee international students starting at Murdoch WA campuses in 2027. Not for students whose tuition is paid by a government sponsor (e.g. LPDP-funded students would likely be excluded). Whether Indonesia is on the Welcome Scholarship country list was not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Majors: Environmental and Sustainable Systems; Intelligent Industrial Control and Autonomous Systems; Smart and Renewable Electrical Power Systems. No civil major. Engineers Australia accredited (Professional Engineer). Eligible for International Futures Scholarship (20%).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international closing dates not found",
+          "application_fee: not published",
+          "living_cost_per_year: not retrieved",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-murdoch-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Murdoch University",
+        "country": "Australia",
+        "city": "Perth",
+        "control": "public",
+        "website": "https://www.murdoch.edu.au",
+        "international_page_url": "https://www.murdoch.edu.au/study/international-students"
+      },
+      "program": {
+        "name": "Master of Public Policy (M1394)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.murdoch.edu.au/course/postgraduate/m1394?studentType=international",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1394?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          },
+          {
+            "name": "Semester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Perth",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No international closing date found on official pages."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applicants from certain countries must apply through a Murdoch international agent; others may apply directly online (see Genuine Student requirements page).",
+        "source_url": "https://www.murdoch.edu.au/study/how-to-apply/apply-to-murdoch",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree (AQF level 7) or equivalent.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1394?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 60,
+        "toefl_note": "TOEFL iBT 60 (R13/W21/S18/L12); TOEFL taken 26 Jul 2023 - 4 May 2024 not accepted. PTE 50 (R53/W54/S50/L50)",
+        "duolingo": 115,
+        "pte": 50,
+        "other": "Duolingo 115 (R110/W110/S110/L105); Cambridge Advanced 169 each section; LanguageCert Academic 65; Kaplan 444",
+        "waiver_note": "Can also be met via Murdoch university preparation/English courses or previous tertiary study. ",
+        "source_url": "https://www.murdoch.edu.au/study/international-students/entry-requirements/english-proficiency-tests",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal Statement (SOP) with GS Form 2, where Genuine Student documents are required",
+        "note": "",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1394?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1394?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "official transcripts and certificates (original + English translation)",
+        "English proficiency evidence",
+        "passport",
+        "GS Form 2 (Genuine Student)",
+        "Personal Statement (SOP)",
+        "CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": null,
+        "tuition_per_year": 39600,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International first-year indicative fee (24 credit points); total course AUD 79,200.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.murdoch.edu.au/course/postgraduate/m1394?studentType=international",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Futures Scholarship 2027",
+            "amount_text": "20% tuition reduction for degree duration (selected courses only)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-futures-scholarship---2027-new"
+          },
+          {
+            "name": "International Welcome Scholarship 2027",
+            "amount_text": "15% tuition reduction for degree duration (citizens of listed eligible countries)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-09-01",
+            "url": "https://www.murdoch.edu.au/study/scholarship/international-welcome-scholarship-2027-new"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Both automatic at admission for full-fee international students starting at Murdoch WA campuses in 2027. Not for students whose tuition is paid by a government sponsor (e.g. LPDP-funded students would likely be excluded). Whether Indonesia is on the Welcome Scholarship country list was not confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: international closing dates not found",
+          "application_fee: not published",
+          "living_cost_per_year: not retrieved",
+          "outcomes: not published"
+        ]
+      }
+    }
+  ]
+}

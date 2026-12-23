@@ -1,0 +1,744 @@
+{
+  "school": "Emory University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-emory-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Emory University",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "private",
+        "website": "https://www.emory.edu",
+        "international_page_url": "https://apply.emory.edu/apply/international-applicants.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://apply.emory.edu/apply/first-year/index.html",
+        "source_url": "https://apply.emory.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision I",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-15",
+            "applies_to_international": true,
+            "note": "Decision 'by December 15'; financial aid documents due Dec 2"
+          },
+          {
+            "name": "Early Decision II",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-02-15",
+            "applies_to_international": true,
+            "note": "Decision 'by February 15'; financial aid documents due Jan 6"
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Decision 'by April 1'; financial aid documents due Feb 10"
+          }
+        ],
+        "rolling": false,
+        "notes": "Plans page lists month/day without year; assumed 2026-27 cycle. Apply to Emory College, Oxford College, or both. Emory Scholar Programs deadline Nov 15 (decision by Mar 1).",
+        "source_url": "https://apply.emory.edu/apply/plans-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "AP",
+          "A-levels",
+          "other national systems listed in Emory's curricula PDF"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Other national systems (which may include Indonesia) listed in a separate PDF not reviewed.",
+        "source_url": "https://apply.emory.edu/apply/international-applicants.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended (not strict) scores: TOEFL iBT 100 (old scale) or 5.5 on new 1-6 scale; TOEFL ITP CEFR C1",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with SAT EBRW 700+, ACT English 30+, or four recent years at a school teaching all academic subjects in English. Duolingo 'above 130' typical for competitive applicants.",
+        "source_url": "https://apply.emory.edu/apply/requirements/exams",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test optional for 2026-27; superscored; ACT Science optional.",
+        "source_url": "https://apply.emory.edu/apply/requirements/exams",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App personal essay plus two Emory short-answer questions",
+        "note": "Emory short-answer prompts are published on an Emory admission blog post; wording not collected.",
+        "source_url": "https://apply.emory.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic teachers (grades 10-12, core subjects or skill-based arts)",
+        "note": "Counselor recommendation not mentioned on page read.",
+        "source_url": "https://apply.emory.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Documentation of Finances or bank statement",
+        "English test scores (recommended)",
+        "optional supplemental materials via portal",
+        "optional InitialView interview"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No Emory interview; optional InitialView interview available for internationals (does not replace English test).",
+        "source_url": "https://apply.emory.edu/apply/international-applicants.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver option mentioned; eligibility for internationals not stated.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": null,
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://apply.emory.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Emory Scholar Programs",
+            "amount_text": "Not collected",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2026-11-15",
+            "url": "https://apply.emory.edu/apply/plans-deadlines"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Need-based aid for a select group of internationals each year; financial documentation still required but need not cover the full first year."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Collected under a web-fetch budget limit; several core fields missing.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: years not printed on plans page",
+          "essays: Emory short-answer prompts not collected",
+          "costs.tuition and living cost not collected",
+          "Emory Scholars amount and international eligibility not collected",
+          "counselor recommendation requirement unclear"
+        ]
+      }
+    },
+    {
+      "record_id": "us-emory-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Emory University",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "private",
+        "website": "https://www.emory.edu",
+        "international_page_url": "https://isss.emory.edu"
+      },
+      "program": {
+        "name": "MS in Business Analytics (Full-time, Goizueta)",
+        "degree_type": "master",
+        "duration_months": 10,
+        "start_terms": [
+          "July 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://goizueta.emory.edu/msba",
+        "source_url": "https://goizueta.emory.edu/msba/faq",
+        "field_group": "business",
+        "format": "full-time",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "priority",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "2025-26 cycle date was 2025-10-08 (decision 2025-12-04); 2027-entry dates not yet published"
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final round for international applicants and for full scholarship consideration. 2025-26 cycle date was 2026-01-14 (decision 2026-03-19)"
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Not open to international graduates per 2025-26 page. 2025-26 cycle date was 2026-03-11 (decision 2026-04-23)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open August 1 for a July start the following year. Only the 2025-26 cycle (July 2026 start) dates were published when checked; expect similar Oct/Jan rounds for July 2027.",
+        "source_url": "https://business.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's degree; 3-year non-US degrees considered (more competitive with work experience or further study). WES evaluation encouraged for transcripts not on a 4.0 scale. No minimum GPA published.",
+        "source_url": "https://goizueta.emory.edu/msba/faq",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Official scores must arrive by the round deadline",
+        "duolingo": null,
+        "pte": 68,
+        "other": null,
+        "waiver_note": "Not required if undergrad was taught in English and you work where business is conducted in English; waiver also for 3+ years of US undergrad study or US grad degree plus 2 years' work. Duolingo not listed.",
+        "source_url": "https://business.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "waivable",
+        "note": "GMAT/GRE required unless waiver criteria met (e.g. non-Emory STEM majors with GPA 3.5+/4.0, STEM master's with GPA 3.0+ and B in Statistics). MCAT/LSAT also accepted. Waiver rules stated for 2025-26 cycle.",
+        "source_url": "https://business.emory.edu/msba/admissions/application",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What are your short- & long-term professional goals and how do you think a MSBA will help you achieve these goals?",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "How did you arrive where you are today? Tell us about what or who has motivated you and shaped your decisions to date.",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "Choose one of three prompts (A, B or C) (prompt texts not captured)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Optional: brief explanation of gaps or other issues",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Three short essays plus a recorded video essay inside the application",
+        "note": "Prompts from the 2025-26 cycle; may change for July 2027 entry.",
+        "source_url": "https://business.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional (preferred)",
+        "note": "Submitted electronically through the application",
+        "source_url": "https://business.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume (1-2 pages)",
+        "Transcripts (scanned; official at deposit)",
+        "Video essay",
+        "English test scores",
+        "GMAT/GRE or waiver"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Invitation after file review",
+        "source_url": "https://business.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Automatic waiver only for US military/veterans",
+        "tuition_per_year": 69900,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "10-month program tuition. Plus MSBA program fee $1,250/term and $8,000 capstone fee; school lists mandatory fees $12,509 (total tuition+fees $82,629). 16-month option tuition $75,900.",
+        "living_cost_per_year": 36912,
+        "living_currency": "USD",
+        "living_source_note": "School's approximate annual living estimate (10-month); health insurance approx. $5,599 extra",
+        "source_url": "https://business.emory.edu/msba/admissions/tuition",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSBA merit awards",
+            "amount_text": "Typically 10-60% of tuition and fees",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.emory.edu/msba/admissions/tuition"
+          },
+          {
+            "name": "Named scholarships",
+            "amount_text": "Varies; apply by Round 2",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://business.emory.edu/msba/admissions/tuition"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Student Loan available without a US co-signer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Not published on pages checked (described only as a small cohort)",
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": "Not published on pages checked; every student gets a career coach",
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Goizueta tuition page shows mandatory fees totaling much more than the tuition schedule's program fees; confirm with school.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: 2027-entry deadlines not yet published (2025-26 dates noted)",
+          "essays: third essay prompt options not captured; prompts are 2025-26",
+          "english.duolingo: not listed",
+          "english.ielts_min_band: not published",
+          "outcomes: class profile and employment stats not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-emory-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Emory University",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "private",
+        "website": "https://www.emory.edu",
+        "international_page_url": "https://isss.emory.edu"
+      },
+      "program": {
+        "name": "MS in Computer Science",
+        "degree_type": "master",
+        "duration_months": 24,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://computerscience.emory.edu/graduate-ms/index.html",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/ms-faq.html",
+        "field_group": "cs_data_ai",
+        "format": "full-time",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Tuition deposit due 2027-05-15"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via Laney Connect (Laney Graduate School portal).",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No specific prerequisites; foundational CS/math expected (linear algebra, discrete structures, algorithms, data structures, programming). Unofficial English-language transcripts for review. No minimum GPA published.",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "90 recommended to be competitive",
+        "duolingo": 120,
+        "pte": 60,
+        "other": null,
+        "waiver_note": "Waived if undergrad (or 2+ year MS) was from a country where English is the primary language or medium of instruction.",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GRE not required; self-reporting encouraged, no penalty without it. Code 5187.",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page statement of purpose on why you want to attend",
+        "note": "May address low CS grades, gaps, or evidence of CS preparation.",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "instructor or professional with a CS orientation",
+        "note": "Additional letters optional",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV/resume",
+        "Unofficial transcripts (in English)",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/ms-faq.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Hardship waivers available through the application",
+        "tuition_per_year": 74700,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Laney Graduate School master's rate: $24,900 per term (fall, spring, summer); $2,767/credit. Fall+spring only = $49,800. Plus Laney $50 enrollment and $50 technology fees per term and university fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://studentfinancials.emory.edu/_includes/documents/website_eu_bot_2026-2027-tuition-and-fee-schedule_final-3_updated-7.16.26.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MS partial tuition scholarship",
+            "amount_text": "Partial tuition; amount varies by year",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "All admitted students (domestic and international) automatically considered for partial tuition scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Not published on pages checked",
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": "Not published on pages checked",
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Required practicum (usually a software engineering internship) the summer after year one. Most finish in 2 years; some in 3 semesters.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not captured from Laney cost of attendance",
+          "costs.tuition_per_year: annual figure assumes three terms; program-specific CS rate not listed",
+          "eligibility_indonesia: no statement on foreign/3-year degrees",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-emory-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Emory University",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "private",
+        "website": "https://www.emory.edu",
+        "international_page_url": "https://isss.emory.edu"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), Rollins School of Public Health",
+        "degree_type": "master",
+        "duration_months": 24,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sph.emory.edu/admissions/master/index.html",
+        "source_url": "https://studentfinancials.emory.edu/_includes/documents/website_eu_bot_2026-2027-tuition-and-fee-schedule_final-3_updated-7.16.26.pdf",
+        "field_group": "policy_education_health",
+        "format": "full-time",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Scholarship priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Completed and verified SOPHAS application for scholarship consideration"
+          },
+          {
+            "name": "Preferred international deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants after May 1 may be advised to defer"
+          }
+        ],
+        "rolling": false,
+        "notes": "SOPHAS fees start at $150.",
+        "source_url": "https://sph.emory.edu/admissions/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a US four-year bachelor's degree; foreign transcripts via WES International Credential Package (course-by-course).",
+        "source_url": "https://sph.emory.edu/admissions/master/intl-applicants/index.html",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "79-80 iBT (tests before Jan 21, 2026); 4 overall on the new iBT scale after that date. Scores max 2 years old.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for US degree holders and citizens of listed English-speaking countries; an English-taught foreign degree does NOT waive. Indonesia not on waiver list.",
+        "source_url": "https://sph.emory.edu/admissions/master/intl-applicants/index.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GRE optional for most programs",
+        "source_url": "https://sph.emory.edu/admissions/how-to-apply",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement tailored to your program (via SOPHAS)",
+        "note": "No prompt or length published on page checked",
+        "source_url": "https://sph.emory.edu/admissions/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Page says typically three",
+        "source_url": "https://sph.emory.edu/admissions/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume",
+        "Official transcripts (WES for international)",
+        "English test scores",
+        "Passport scan (for I-20)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://sph.emory.edu/admissions/how-to-apply",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS fee; 'starts at $150' (additional programs extra)",
+        "tuition_per_year": 43264,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Traditional 4-semester MPH: $21,632 per term. Plus Rollins fees (e.g. $1,100 resident fee per semester, $350 first-semester fee) and university fees.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://studentfinancials.emory.edu/_includes/documents/website_eu_bot_2026-2027-tuition-and-fee-schedule_final-3_updated-7.16.26.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Rollins merit scholarships",
+            "amount_text": "From full tuition to smaller grants",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-05",
+            "url": "https://sph.emory.edu/admissions/master/intl-applicants/index.html"
+          },
+          {
+            "name": "REAL funding (Rollins Earn and Learn)",
+            "amount_text": "Paid work opportunities; first-come, first-served",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://sph.emory.edu/admissions/master/intl-applicants/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "No funding available after arrival; proof of funds needed for I-20."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Not captured",
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": "Not captured",
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accelerated 3-semester MPH also offered ($86,958 total for 2026-27).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not captured",
+          "essays: personal statement prompt/length not published on pages checked",
+          "english.duolingo/pte: not listed",
+          "interview: not stated",
+          "outcomes: not captured"
+        ]
+      }
+    }
+  ]
+}

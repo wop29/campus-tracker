@@ -1,0 +1,631 @@
+{
+  "school": "University of Tasmania",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-university-of-tasmania-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Tasmania",
+        "country": "Australia",
+        "city": "Hobart",
+        "control": "public",
+        "website": "https://www.utas.edu.au",
+        "international_page_url": "https://www.utas.edu.au/study/international/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (February/March)",
+          "Semester 2 2027 (July)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.utas.edu.au/study/apply/admission-requirements/entry-requirements-by-country",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements/entry-requirements-by-country"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of Tasmania application portal (agents also used). The official application-dates pages list no 2027 international closing dates.",
+        "source_url": "https://www.utas.edu.au/study/apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "International Pathway College (foundation/pathway) if requirements not met"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SMA 3 Secondary School Certificate of Graduation with 78% overall from semesters 5 and 6, for most undergraduate programs.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements/entry-requirements-by-country"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL equivalents not found",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "IELTS level from the 2025 international course guide (2027 page not readable); confirm for 2027. Tests must be within 2 years; IELTS One Skill Retake generally accepted. Some courses need more, e.g. Education and Nursing up to 7.0-7.5.",
+        "source_url": "https://www.utas.edu.au/__data/assets/pdf_file/0009/1737576/university-of-tasmania-international-course-guide-2025.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests listed.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements/entry-requirements-by-country"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "other_documents": [
+        "Academic transcripts",
+        "Personal Competency Statement (if requested)",
+        "English test results",
+        "Passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Varies by course; not collected.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not collected",
+        "source_url": "https://www.utas.edu.au"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Tasmanian International Merit Scholarship",
+            "amount_text": "30% reduction in registered tuition fees for the course duration; assessed on highest qualification; not combinable with other UTAS scholarships or external sponsorship (e.g. LPDP). Indonesia page says scholarships up to 50% exist.",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "No taught engineering master's open for 2027: the Master of Professional Engineering (P7A) is in teach-out and not accepting 2027 applications. Campuses in Hobart, Launceston and Burnie; international-only study centres in Melbourne and Sydney (Ultimo) for some courses.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "english: only 2025-guide IELTS found; TOEFL/PTE equivalents not found",
+          "tuition_per_year: not collected",
+          "faculty prerequisites not collected",
+          "application deadlines: no 2027 international closing dates published",
+          "application_fee: not published",
+          "living_cost_per_year: not collected",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-tasmania-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Tasmania",
+        "country": "Australia",
+        "city": "Hobart",
+        "control": "public",
+        "website": "https://www.utas.edu.au",
+        "international_page_url": "https://www.utas.edu.au/study/international/indonesia"
+      },
+      "program": {
+        "name": "Master of Global Logistics and Supply Chain Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.utas.edu.au/courses/p7e",
+        "source_url": "https://www.utas.edu.au/courses/p7e"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of Tasmania application portal (agents also used). The official application-dates pages list no 2027 international closing dates.",
+        "source_url": "https://www.utas.edu.au/study/apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements are in a dynamic tab that could not be read; postgraduate courses generally need a qualification equivalent to an Australian bachelor's.",
+        "source_url": "https://www.utas.edu.au/courses/p7e"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL equivalents not found",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "IELTS level from the 2025 international course guide (2027 page not readable); confirm for 2027. Tests must be within 2 years; IELTS One Skill Retake generally accepted.",
+        "source_url": "https://www.utas.edu.au/__data/assets/pdf_file/0009/1737576/university-of-tasmania-international-course-guide-2025.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "other_documents": [
+        "Academic transcripts and degree certificate",
+        "English test results",
+        "Passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 39950,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee; indicative total A$81,898.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not collected",
+        "source_url": "https://www.utas.edu.au/courses/p7e"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Tasmanian International Merit Scholarship",
+            "amount_text": "30% reduction in registered tuition fees for the course duration; assessed on highest qualification; not combinable with other UTAS scholarships or external sponsorship (e.g. LPDP). Indonesia page says scholarships up to 50% exist.",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Launceston campus (also online, not available on a student visa as online-only). CRICOS 107498B. Listed on the UTAS Indonesia page as an LPDP-eligible course.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirement: not readable",
+          "english: only 2025-guide IELTS found; TOEFL/PTE equivalents not found",
+          "application deadlines: no 2027 international closing dates published",
+          "application_fee: not published",
+          "living_cost_per_year: not collected",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-tasmania-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Tasmania",
+        "country": "Australia",
+        "city": "Hobart",
+        "control": "public",
+        "website": "https://www.utas.edu.au",
+        "international_page_url": "https://www.utas.edu.au/study/international/indonesia"
+      },
+      "program": {
+        "name": "Master of Information Technology and Systems",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.utas.edu.au/courses/k7i",
+        "source_url": "https://www.utas.edu.au/courses/k7i"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of Tasmania application portal (agents also used). The official application-dates pages list no 2027 international closing dates.",
+        "source_url": "https://www.utas.edu.au/study/apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements are in a dynamic tab that could not be read; postgraduate courses generally need a qualification equivalent to an Australian bachelor's.",
+        "source_url": "https://www.utas.edu.au/courses/k7i"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL equivalents not found",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "IELTS level from the 2025 international course guide (2027 page not readable); confirm for 2027. Tests must be within 2 years; IELTS One Skill Retake generally accepted.",
+        "source_url": "https://www.utas.edu.au/__data/assets/pdf_file/0009/1737576/university-of-tasmania-international-course-guide-2025.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "other_documents": [
+        "Academic transcripts and degree certificate",
+        "English test results",
+        "Passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 41950,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee; indicative total A$85,998.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not collected",
+        "source_url": "https://www.utas.edu.au/courses/k7i"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Tasmanian International Merit Scholarship",
+            "amount_text": "30% reduction in registered tuition fees for the course duration; assessed on highest qualification; not combinable with other UTAS scholarships or external sponsorship (e.g. LPDP). Indonesia page says scholarships up to 50% exist.",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Offered in Hobart (S1, S2), Melbourne Study Centre (S1, internationals only) and Ultimo/Sydney Study Centre (S1, S2, internationals only). CRICOS 079193M.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirement: not readable",
+          "english: only 2025-guide IELTS found; TOEFL/PTE equivalents not found",
+          "application deadlines: no 2027 international closing dates published",
+          "application_fee: not published",
+          "living_cost_per_year: not collected",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-tasmania-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Tasmania",
+        "country": "Australia",
+        "city": "Hobart",
+        "control": "public",
+        "website": "https://www.utas.edu.au",
+        "international_page_url": "https://www.utas.edu.au/study/international/indonesia"
+      },
+      "program": {
+        "name": "Master of Teaching",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.utas.edu.au/courses/e7g",
+        "source_url": "https://www.utas.edu.au/courses/e7g"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Hobart",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International closing date not published on the application-dates page."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of Tasmania application portal (agents also used). The official application-dates pages list no 2027 international closing dates.",
+        "source_url": "https://www.utas.edu.au/study/apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements are in a dynamic tab that could not be read; postgraduate courses generally need a qualification equivalent to an Australian bachelor's.",
+        "source_url": "https://www.utas.edu.au/courses/e7g"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL equivalents not found",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "IELTS level from the 2025 international course guide (2027 page not readable); confirm for 2027. Tests must be within 2 years; IELTS One Skill Retake generally accepted. Master of Teaching: Reading and Writing no band below 7.0; Listening and Speaking no band below 8.0.",
+        "source_url": "https://www.utas.edu.au/__data/assets/pdf_file/0009/1737576/university-of-tasmania-international-course-guide-2025.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE listed.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "other_documents": [
+        "Academic transcripts and degree certificate",
+        "English test results",
+        "Passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 38250,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 annual international fee; indicative total A$78,413.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not collected",
+        "source_url": "https://www.utas.edu.au/courses/e7g"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Tasmanian International Merit Scholarship",
+            "amount_text": "30% reduction in registered tuition fees for the course duration; assessed on highest qualification; not combinable with other UTAS scholarships or external sponsorship (e.g. LPDP). Indonesia page says scholarships up to 50% exist.",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.utas.edu.au/study/scholarships-fees-and-costs/international-scholarships/tasmanian-international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Hobart campus, Semester 1 intake only. CRICOS 070429B. Listed on the UTAS Indonesia page as an LPDP-eligible course. IELTS One Skill Retake and combined scores (MyBest) not accepted for this course.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirement: not readable",
+          "english: only 2025-guide IELTS found; TOEFL/PTE equivalents not found",
+          "teaching-specific requirements beyond English not read",
+          "application deadlines: no 2027 international closing dates published",
+          "application_fee: not published",
+          "living_cost_per_year: not collected",
+          "recommendations: not listed",
+          "interview: not mentioned",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

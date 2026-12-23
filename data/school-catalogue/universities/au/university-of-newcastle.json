@@ -1,0 +1,816 @@
+{
+  "school": "University of Newcastle",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-university-of-newcastle-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Newcastle",
+        "country": "Australia",
+        "city": "Newcastle (NSW)",
+        "control": "public",
+        "website": "https://www.newcastle.edu.au",
+        "international_page_url": "https://www.newcastle.edu.au/study/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (22 Feb 2027)",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.newcastle.edu.au/study/international/study-with-us/undergraduate/undergraduate-entry-requirements",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (22 Feb 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the UON application portal, directly or through a contracted education agent. Some degrees use trimesters (Trimester 1 2027 starts 2027-02-01).",
+        "source_url": "https://www.newcastle.edu.au/study/postgraduate/apply/application-closing-dates/international-students"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "UNCIE (Newcastle International College) pathway",
+          "diploma/university study",
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia Sekolah Menengah Atas: program-specific score listed in 2027 International Prospectus, e.g. Bachelor of Business 75; Engineering (Honours) degrees 80 (scale not stated in prospectus, likely average out of 100). Below threshold: UNCIE pathway.",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 70,
+        "toefl_note": "sections R16 L16 S18 W21",
+        "duolingo": 110,
+        "pte": 52,
+        "other": "Cambridge C1 Advanced 169; LanguageCert Academic 61. Requirement varies by degree (most bachelor's IELTS 6.0, many master's 6.5, some education 7.5).",
+        "waiver_note": "Duolingo accepted only for domestic and some international applicants from 'low-risk' countries (Indonesia's status not stated). Test within 2 years of start. Waivers for English-medium study in recognised English-speaking countries.",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1165777/English_Language_Proficiency_Procedure.pdf"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": "https://www.newcastle.edu.au/study/international/study-with-us/undergraduate/undergraduate-entry-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not required for standard entry; some programs need audition or portfolio.",
+        "source_url": "https://www.newcastle.edu.au/study/international/study-with-us/undergraduate/undergraduate-entry-requirements"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for standard entry.",
+        "source_url": "https://www.newcastle.edu.au/study/international/study-with-us/undergraduate/undergraduate-entry-requirements"
+      },
+      "other_documents": [
+        "transcripts",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Audition/portfolio for some creative programs.",
+        "source_url": "https://www.newcastle.edu.au/study/international/study-with-us/undergraduate/undergraduate-entry-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on pages read.",
+        "tuition_per_year": 46116,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Example from 2027 prospectus: Bachelor of Computer Science A$46,116/yr; Bachelor of Civil Engineering (Honours) A$49,030/yr. Fees vary by degree; based on 80 units/yr.",
+        "living_cost_per_year": 34320,
+        "living_currency": "AUD",
+        "living_source_note": "Prospectus estimate for independent off-campus living A$18,460-34,320 per year (A$355-660/week); government minimum A$29,710; upper end of UON range used",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Scholarship",
+            "amount_text": "20% of indicative annual tuition (fee waiver) for the program; must keep GPA 4.0; must live within 50 km of campus",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0014/1136300/International-Excellence-Scholarship-2027-T-and-Cs.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excludes students sponsored by an external entity (e.g. government-sponsored students such as LPDP would likely be excluded) and Australia Awards recipients; some health programs excluded. Applies from Trimester 1 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business",
+          "note": "Indonesian SMA score 75"
+        },
+        {
+          "faculty": "Engineering (Honours)",
+          "note": "Indonesian SMA score 80; Bachelor of Civil Engineering (Honours) 4 yrs, IELTS 6.0 (6.0 each)"
+        }
+      ],
+      "notes": "Indonesia SMA scores are listed per degree in the prospectus; check each degree.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "SMA score scale not stated (assumed out of 100)",
+          "SMA scores for most degrees not captured",
+          "application_fee: not published",
+          "international closing dates: none fixed (12 weeks before start)",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-newcastle-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Newcastle",
+        "country": "Australia",
+        "city": "Newcastle (NSW)",
+        "control": "public",
+        "website": "https://www.newcastle.edu.au",
+        "international_page_url": "https://www.newcastle.edu.au/study/international"
+      },
+      "program": {
+        "name": "Master of Business Administration (Global)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Trimester 1 2027 (1 Feb 2027)",
+          "Trimester 2 2027",
+          "Trimester 3 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.newcastle.edu.au/degrees/master-business-administration-mba-global",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (1 Feb 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          },
+          {
+            "name": "Trimester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          },
+          {
+            "name": "Trimester 3 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the UON application portal, directly or through a contracted education agent. ",
+        "source_url": "https://www.newcastle.edu.au/study/postgraduate/apply/application-closing-dates/international-students"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Aimed at recent graduates in any discipline with limited work experience; detailed GPA rules in program handbook (not readable).",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-business-administration-mba-global"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 85,
+        "toefl_note": "sections R19 L20 S20 W24",
+        "duolingo": 120,
+        "pte": 59,
+        "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67.",
+        "waiver_note": "Duolingo accepted only for domestic and some international applicants from 'low-risk' countries (Indonesia's status not stated). Test within 2 years of start. Procedure effective 2026-12-08.",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1165777/English_Language_Proficiency_Procedure.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-business-administration-mba-global"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-business-administration-mba-global"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-business-administration-mba-global"
+      },
+      "other_documents": [
+        "transcripts",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-business-administration-mba-global"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on pages read.",
+        "tuition_per_year": 43465,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative annual fee (80 units, full-time), UON fee list published 2 Nov 2026.",
+        "living_cost_per_year": 34320,
+        "living_currency": "AUD",
+        "living_source_note": "Prospectus estimate for independent off-campus living A$18,460-34,320 per year (A$355-660/week); government minimum A$29,710; upper end of UON range used",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1159900/2027-International-Fee-Paying-Postgraduate-Coursework-Indicative-Annual-Fees.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Scholarship",
+            "amount_text": "20% of indicative annual tuition (fee waiver) for the program; must keep GPA 4.0; must live within 50 km of campus",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0014/1136300/International-Excellence-Scholarship-2027-T-and-Cs.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excludes students sponsored by an external entity (e.g. government-sponsored students such as LPDP would likely be excluded) and Australia Awards recipients; some health programs excluded. Applies from Trimester 1 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Newcastle City campus. CRICOS 096747G. 2 years full-time (prospectus). Designed for recent graduates, unlike UON's standard MBA (A$48,340). Master of Professional Accounting (A$41,420) is the other main business master's.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements (GPA): in handbook, which could not be read",
+          "application_fee: not published",
+          "recommendations/statement: not confirmed",
+          "class_profile/employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-newcastle-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Newcastle",
+        "country": "Australia",
+        "city": "Newcastle (NSW)",
+        "control": "public",
+        "website": "https://www.newcastle.edu.au",
+        "international_page_url": "https://www.newcastle.edu.au/study/international"
+      },
+      "program": {
+        "name": "Master of Data Science and Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (22 Feb 2027)",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.newcastle.edu.au/degrees/master-of-data-science-and-artificial-intelligence",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (22 Feb 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the UON application portal, directly or through a contracted education agent. ",
+        "source_url": "https://www.newcastle.edu.au/study/postgraduate/apply/application-closing-dates/international-students"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://www.newcastle.edu.au/degrees/master-of-data-science-and-artificial-intelligence"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 85,
+        "toefl_note": "sections R19 L20 S20 W24",
+        "duolingo": 120,
+        "pte": 59,
+        "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67.",
+        "waiver_note": "Duolingo accepted only for domestic and some international applicants from 'low-risk' countries (Indonesia's status not stated). Test within 2 years of start. Procedure effective 2026-12-08.",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1165777/English_Language_Proficiency_Procedure.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-of-data-science-and-artificial-intelligence"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-of-data-science-and-artificial-intelligence"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-of-data-science-and-artificial-intelligence"
+      },
+      "other_documents": [
+        "transcripts",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-of-data-science-and-artificial-intelligence"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on pages read.",
+        "tuition_per_year": 49100,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative annual fee (80 units, full-time), UON fee list published 2 Nov 2026.",
+        "living_cost_per_year": 34320,
+        "living_currency": "AUD",
+        "living_source_note": "Prospectus estimate for independent off-campus living A$18,460-34,320 per year (A$355-660/week); government minimum A$29,710; upper end of UON range used",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1159900/2027-International-Fee-Paying-Postgraduate-Coursework-Indicative-Annual-Fees.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Scholarship",
+            "amount_text": "20% of indicative annual tuition (fee waiver) for the program; must keep GPA 4.0; must live within 50 km of campus",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0014/1136300/International-Excellence-Scholarship-2027-T-and-Cs.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excludes students sponsored by an external entity (e.g. government-sponsored students such as LPDP would likely be excluded) and Australia Awards recipients; some health programs excluded. Applies from Trimester 1 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CRICOS 116512A (page). Callaghan campus or online. 2 years full-time (prospectus). Prospectus lists 2027 fee A$48,878; fee list (Nov 2026) shows A$49,100. Master of Information Technology (A$50,320, trimesters) also offered.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements (GPA): in handbook, which could not be read",
+          "application_fee: not published",
+          "recommendations/statement: not confirmed",
+          "class_profile/employment: not published",
+          "entry requirements: in 2027 handbook, not readable"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-newcastle-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Newcastle",
+        "country": "Australia",
+        "city": "Newcastle (NSW)",
+        "control": "public",
+        "website": "https://www.newcastle.edu.au",
+        "international_page_url": "https://www.newcastle.edu.au/study/international"
+      },
+      "program": {
+        "name": "Master of Professional Engineering (Civil)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (22 Feb 2027)",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.newcastle.edu.au/degrees/master-professional-engineering-civil",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (22 Feb 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the UON application portal, directly or through a contracted education agent. ",
+        "source_url": "https://www.newcastle.edu.au/study/postgraduate/apply/application-closing-dates/international-students"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://www.newcastle.edu.au/degrees/master-professional-engineering-civil"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 85,
+        "toefl_note": "sections R19 L20 S20 W24",
+        "duolingo": 120,
+        "pte": 59,
+        "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67.",
+        "waiver_note": "Duolingo accepted only for domestic and some international applicants from 'low-risk' countries (Indonesia's status not stated). Test within 2 years of start. Procedure effective 2026-12-08.",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1165777/English_Language_Proficiency_Procedure.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-professional-engineering-civil"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-professional-engineering-civil"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-professional-engineering-civil"
+      },
+      "other_documents": [
+        "transcripts",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.newcastle.edu.au/degrees/master-professional-engineering-civil"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on pages read.",
+        "tuition_per_year": 53370,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative annual fee (80 units, full-time), UON fee list published 2 Nov 2026.",
+        "living_cost_per_year": 34320,
+        "living_currency": "AUD",
+        "living_source_note": "Prospectus estimate for independent off-campus living A$18,460-34,320 per year (A$355-660/week); government minimum A$29,710; upper end of UON range used",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1159900/2027-International-Fee-Paying-Postgraduate-Coursework-Indicative-Annual-Fees.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Scholarship",
+            "amount_text": "20% of indicative annual tuition (fee waiver) for the program; must keep GPA 4.0; must live within 50 km of campus",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0014/1136300/International-Excellence-Scholarship-2027-T-and-Cs.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excludes students sponsored by an external entity (e.g. government-sponsored students such as LPDP would likely be excluded) and Australia Awards recipients; some health programs excluded. Applies from Trimester 1 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Callaghan campus. 2-year/4-semester version (CRICOS 113848A, page) and 6-semester version (098283G). Prospectus listed A$53,183; fee list (Nov 2026) A$53,370.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements (GPA): in handbook, which could not be read",
+          "application_fee: not published",
+          "recommendations/statement: not confirmed",
+          "class_profile/employment: not published",
+          "entry requirements: in handbook, not readable (prior engineering degree may be needed for the 2-year version; unconfirmed)"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-newcastle-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Newcastle",
+        "country": "Australia",
+        "city": "Newcastle (NSW)",
+        "control": "public",
+        "website": "https://www.newcastle.edu.au",
+        "international_page_url": "https://www.newcastle.edu.au/study/international"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Semester 1 2027 (22 Feb 2027)",
+          "Semester 2 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.newcastle.edu.au/degrees",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0020/1102565/2025-1079-International-Prospectus-2027-ROW.pdf"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Semester 1 2027 (22 Feb 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          },
+          {
+            "name": "Semester 2 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply at least 12 weeks before the semester/trimester start; late applications may be moved to the next intake."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the UON application portal, directly or through a contracted education agent. ",
+        "source_url": "https://www.newcastle.edu.au/study/postgraduate/apply/application-closing-dates/international-students"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://www.newcastle.edu.au/degrees"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 85,
+        "toefl_note": "sections R19 L20 S20 W24",
+        "duolingo": 120,
+        "pte": 59,
+        "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67.",
+        "waiver_note": "Duolingo accepted only for domestic and some international applicants from 'low-risk' countries (Indonesia's status not stated). Test within 2 years of start. Procedure effective 2026-12-08.",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1165777/English_Language_Proficiency_Procedure.pdf"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.newcastle.edu.au/degrees"
+      },
+      "other_documents": [
+        "transcripts",
+        "certificates",
+        "certified English translations",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.newcastle.edu.au/degrees"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee stated on pages read.",
+        "tuition_per_year": 48700,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 indicative annual fee (80 units, full-time), UON fee list published 2 Nov 2026.",
+        "living_cost_per_year": 34320,
+        "living_currency": "AUD",
+        "living_source_note": "Prospectus estimate for independent off-campus living A$18,460-34,320 per year (A$355-660/week); government minimum A$29,710; upper end of UON range used",
+        "source_url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1159900/2027-International-Fee-Paying-Postgraduate-Coursework-Indicative-Annual-Fees.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Scholarship",
+            "amount_text": "20% of indicative annual tuition (fee waiver) for the program; must keep GPA 4.0; must live within 50 km of campus",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0014/1136300/International-Excellence-Scholarship-2027-T-and-Cs.pdf"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excludes students sponsored by an external entity (e.g. government-sponsored students such as LPDP would likely be excluded) and Australia Awards recipients; some health programs excluded. Applies from Trimester 1 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Callaghan campus. 2 semesters (1 year), CRICOS 064408B. Prospectus A$48,699; fee list A$48,700.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "academic entry requirements (GPA): in handbook, which could not be read",
+          "application_fee: not published",
+          "recommendations/statement: not confirmed",
+          "class_profile/employment: not published",
+          "entry requirements and program URL: not captured"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,834 @@
+{
+  "school": "Imperial College London",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-imperial-college-london-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Imperial College London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.imperial.ac.uk",
+        "international_page_url": "https://www.imperial.ac.uk/study/international-students/information-by-region/south-east-asia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.imperial.ac.uk/study/apply/undergraduate/",
+        "source_url": "https://www.imperial.ac.uk/study/courses/undergraduate/mechanical-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS deadline (most courses)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Institution code I50"
+          },
+          {
+            "name": "UCAS deadline (Medicine MBBS)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Medicine only; passed"
+          }
+        ],
+        "rolling": false,
+        "notes": "BSc 3 years, MEng/MSci 4 years. Many courses require an admissions test and interview.",
+        "source_url": "https://www.imperial.ac.uk/study/courses/undergraduate/mechanical-engineering/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "IB Diploma (38-42, 6-7 in HL subjects)",
+          "A-levels (AAA to A*A*A)",
+          "AP (5 tests at 5,5,5,4,4)",
+          "Accepted Foundation programme"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesian SMA is not listed among accepted qualifications. Imperial says applicants whose school qualification is not accepted may be considered after an accepted Foundation programme. Contact Imperial to confirm.",
+        "source_url": "https://www.imperial.ac.uk/study/apply/undergraduate/entry-requirements/accepted-qualifications/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Standard level: min 20 per element (tests before 21 Jan 2026). Tests from 21 Jan 2026 use the new 1-6 band scale; thresholds not read.",
+        "duolingo": 115,
+        "pte": 62,
+        "other": "Standard level. Duolingo min 105 subscores; PTE min 56 per element.",
+        "waiver_note": "Exemption possible for some degree holders from listed countries (see exemption page).",
+        "source_url": "https://www.imperial.ac.uk/study/apply/english-language/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT 1460/ACT 31 only used in the AP route (3 APs + school-leaving qualification). Course tests e.g. ESAT required for Engineering.",
+        "source_url": "https://www.imperial.ac.uk/study/apply/undergraduate/entry-requirements/accepted-qualifications/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total (min 350 per answer)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school) via UCAS",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "other_documents": [
+        "predicted grades / transcripts",
+        "admissions test result (course-specific)",
+        "passport"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Course-dependent; e.g. Mechanical Engineering: 25-30 min online interview, Nov-Mar.",
+        "source_url": "https://www.imperial.ac.uk/study/courses/undergraduate/mechanical-engineering/"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee 2027 cycle (https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle)",
+        "tuition_per_year": 45500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Mechanical Engineering overseas fee guide for 2026-27; 2027-28 overseas fees not yet set on course page. Fees vary by course.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.imperial.ac.uk/study/courses/undergraduate/mechanical-engineering/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Imperial Inspires Scholarship (Undergraduate)",
+            "amount_text": "£15,000 per year of course; 150 awards; Engineering, Natural Sciences, Medicine, Business School",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-02-05",
+            "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-inspires-scholarships-undergraduate-20272028.php"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Apply via UCAS by 13 Jan 2027, then invited to scholarship application (due 5 Feb 2027, 23:59); outcomes by 30 Apr 2027."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Mechanical Engineering (MEng)",
+          "note": "A*A*A or A*AAA; IB 40; ESAT required; online interview"
+        }
+      ],
+      "notes": "English level (standard vs higher) is set per course; standard level shown. English page copy was undated.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia.ijazah_sma_accepted: Indonesia not listed; contact Imperial",
+          "costs.tuition_per_year: 2027-28 overseas fee not yet published (2026-27 shown)",
+          "costs.living_cost_per_year: not read",
+          "english: page copy undated; new TOEFL band thresholds not read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-imperial-college-london-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Imperial College London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.imperial.ac.uk",
+        "international_page_url": "https://www.imperial.ac.uk/study/international-students/information-by-region/south-east-asia/"
+      },
+      "program": {
+        "name": "MSc Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 intake (month not stated)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-29",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2026-11-25",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-10",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-05",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-28",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-06-16",
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Optional 16-month extended version at extra cost.",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "First or 2:1 in a quantitative discipline (calculus, probability, statistics, linear algebra). Indonesian Sarjana Satu (S1) from a mainstream university with overall 3/4 or better; departments may ask for a higher score from particular universities. Online maths test required.",
+        "source_url": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 100,
+        "toefl_note": "Tests before 21 Jan 2026: 100 (22 per element). Tests from 21 Jan 2026: 5.0 overall and 5.0 in all elements.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "Duolingo no band below 115",
+        "waiver_note": "",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required; recommended for less quantitative backgrounds, at 90th percentile.",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Please discuss your career plans after graduation.",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "Why do you want to study at Imperial Business School and how will you contribute to our community?",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "(Paraphrased) Describe a time you embodied one or more of Imperial's values (Respect, Collaboration, Integrity, Innovation, Excellence) and its impact.",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "Three essays plus quantitative experience statement (up to 5 modules)",
+        "note": "",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "two academic, or one academic and one professional (institutional emails only)",
+        "note": "",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "other_documents": [
+        "CV (school template)",
+        "transcripts",
+        "online maths test"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded online video interview (~20 min) for shortlisted candidates.",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 47000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "Programme fee (year not stated on page); £6,500 deposit after offer",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/admissions/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Business School scholarships",
+            "amount_text": "Auto-considered if applying before scholarship deadline (dates not read)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Most graduates go into finance, tech and consulting (percentages not shown on page)",
+          "source_url": "https://www.imperial.ac.uk/business-school/masters/business-analytics/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "program.start_terms: exact start month not stated on pages read",
+          "costs.tuition_academic_year: not stated",
+          "funding: scholarship deadlines not read",
+          "costs.living_cost_per_year: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-imperial-college-london-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Imperial College London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.imperial.ac.uk",
+        "international_page_url": "https://www.imperial.ac.uk/study/international-students/information-by-region/south-east-asia/"
+      },
+      "program": {
+        "name": "MSc Computing (conversion)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": "Opens 30 Sep 2026 (Round 1 is Business School only)"
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-10",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-05",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-28",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-01",
+            "applies_to_international": true,
+            "note": "Places may not be available in later rounds"
+          }
+        ],
+        "rolling": false,
+        "notes": "Conversion course for graduates without substantial computing content. One application per year, up to two courses.",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "First-class degree in a subject without substantial computing content. Indonesian Sarjana Satu (S1) from a mainstream university with overall 3/4 or better; departments may ask for a higher score from particular universities. (General 2:1 guidance; a First-equivalent is not published for Indonesia.)",
+        "source_url": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Course English level not stated on page",
+        "waiver_note": "Exemption possible for some degree holders from listed countries (see exemption page).",
+        "source_url": "https://www.imperial.ac.uk/study/apply/english-language/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned.",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (format per Imperial guidance; not read)",
+        "note": "",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Waiver for financial hardship",
+        "tuition_per_year": 48300,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee for 2027 entry",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Imperial Inspires Scholarship (Postgraduate taught)",
+            "amount_text": "£15,000 per award, for overseas-fee students",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.imperial.ac.uk/study/fees-and-funding/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: course level not stated",
+          "recommendations: not stated",
+          "essays: personal statement guidance not read",
+          "interview: not stated",
+          "costs.living_cost_per_year: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-imperial-college-london-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Imperial College London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.imperial.ac.uk",
+        "international_page_url": "https://www.imperial.ac.uk/study/international-students/information-by-region/south-east-asia/"
+      },
+      "program": {
+        "name": "MSc Advanced Structural Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time (part-time available)",
+        "start_terms": [
+          "October 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-structural-engineering/",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-structural-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-03-03",
+            "applies_to_international": true,
+            "note": "Opens 30 Sep 2026 (Round 1 is Business School only)"
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-10",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-05-05",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-28",
+            "deadline_time": "23:59",
+            "timezone": "Europe/London",
+            "decision_date": "2027-07-01",
+            "applies_to_international": true,
+            "note": "Places may not be available in later rounds"
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-structural-engineering/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "2:1 in Civil Engineering, Natural Sciences, Earth Sciences or another numerate subject. Indonesian Sarjana Satu (S1) from a mainstream university with overall 3/4 or better; departments may ask for a higher score from particular universities.",
+        "source_url": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Course English level not stated on page",
+        "waiver_note": "Exemption possible for some degree holders from listed countries (see exemption page).",
+        "source_url": "https://www.imperial.ac.uk/study/apply/english-language/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (format not read)",
+        "note": "",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 47250,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee by year of entry (2027 entry page)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-structural-engineering/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Imperial Inspires Scholarship (Postgraduate taught)",
+            "amount_text": "£15,000 per award, for overseas-fee students",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.imperial.ac.uk/study/fees-and-funding/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: course level not stated",
+          "recommendations: not stated",
+          "interview: not stated",
+          "costs.living_cost_per_year: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-imperial-college-london-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Imperial College London",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.imperial.ac.uk",
+        "international_page_url": "https://www.imperial.ac.uk/study/international-students/information-by-region/south-east-asia/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/public-health-masters/",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/public-health-masters/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Page copy read showed September 2025 start; 2027 rounds not confirmed for this course (Imperial master's normally use Rounds 2-4).",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/public-health-masters/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "2:1 in a science subject or MBBS (per older page copy). Indonesian Sarjana Satu (S1) from a mainstream university with overall 3/4 or better; departments may ask for a higher score from particular universities.",
+        "source_url": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/accepted-qualifications/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": "Not stated",
+        "waiver_note": "Exemption possible for some degree holders from listed countries (see exemption page).",
+        "source_url": "https://www.imperial.ac.uk/study/apply/english-language/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 90,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 45000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "Overseas fee from page copy showing 2025 start; likely outdated",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/public-health-masters/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "School of Public Health Master's Scholarships 2027-28",
+            "amount_text": "Amount not read",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/school-of-public-health-masters-scholarships-20272028.php"
+          },
+          {
+            "name": "Dean's Master's Scholarships (Faculty of Medicine)",
+            "amount_text": "£10,000 each",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/public-health-masters/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fetched page appeared to be an outdated cached copy (2025 start). Re-verify all fields.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: 2027 deadlines not confirmed",
+          "english: not stated",
+          "costs.tuition_per_year: may be 2025-26",
+          "recommendations, essays, interview: not read",
+          "costs.application_fee: £90 is the university-wide master's fee stated on other course pages"
+        ]
+      }
+    }
+  ]
+}

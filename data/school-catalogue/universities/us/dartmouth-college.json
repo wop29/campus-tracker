@@ -1,0 +1,800 @@
+{
+  "school": "Dartmouth College",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-dartmouth-college-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": "https://admissions.dartmouth.edu/glossary-term/international-students"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.dartmouth.edu/apply-dartmouth",
+        "source_url": "https://admissions.dartmouth.edu/apply-dartmouth"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "QuestBridge"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision mid-December."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-02",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives both January 1 and January 2; confirm in the Common App. Decision late March/early April; reply by May 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Class of 2031 cycle (Fall 2027 entry). Deadlines on the page have no year printed.",
+        "source_url": "https://admissions.dartmouth.edu/apply-dartmouth"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific guidance found.",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No minimum. Most successful applicants score above TOEFL 100, IELTS 7, Duolingo 130, Cambridge 185. MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Accepted: TOEFL, IELTS, Duolingo, Cambridge English",
+        "waiver_note": "Required if English is not your first language and your secondary curriculum was not taught in English for at least two years.",
+        "source_url": "https://admissions.dartmouth.edu/glossary-question/if-english-not-my-first-language-am-i-required-submit-language-proficiency-test"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required; latest test early November (ED) / December (RD). AP/IB scores optional.",
+        "source_url": "https://admissions.dartmouth.edu/apply-dartmouth"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "As you seek admission to Dartmouth's Class of 2031, what aspects of the college's academic program… (why Dartmouth)",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "Choose one: (A) \"There is a Quaker saying: Let your life speak.\" … or (B) \"Be yourself,\" Oscar Wilde advised. …",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Choose one: (A) \"What excites you?\" (B) Dolores Huerta and a life of purpose (C) Matt Haig on the impact of reading (D) Jane Goodall's chimpanzee research (E) \"Celebrate your nerdy side.\" (F) \"It's not easy being green…\"",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "Class of 2031 writing supplement (page updated 2026-07-22). Prompts shortened (…); copy full text from the source page.",
+        "source_url": "https://admissions.dartmouth.edu/glossary-term/writing-supplement"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "School counselor evaluation plus two teacher evaluations (stated in the QuestBridge context); optional Peer Recommendation encouraged for RD via the applicant portal.",
+        "source_url": "https://admissions.dartmouth.edu/apply-dartmouth"
+      },
+      "other_documents": [
+        "school report",
+        "transcripts",
+        "optional peer recommendation"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Not required; optional alumni interviews offered to Regular Decision applicants.",
+        "source_url": "https://admissions.dartmouth.edu/apply-dartmouth"
+      },
+      "costs": {
+        "application_fee": 80,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waiver available for unusual financial hardship; does not affect candidacy.",
+        "tuition_per_year": 73854,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition 71,697 + fees 2,157. Total budget USD 98,427; health insurance 5,216 and computer 1,700 extra.",
+        "living_cost_per_year": 24823,
+        "living_currency": "USD",
+        "living_source_note": "Dartmouth estimate: housing 13,032, food 8,496, books 1,005, personal 2,040, travel min 250",
+        "source_url": "https://financialaid.dartmouth.edu/cost-attendance/cost-attendance-2026-2027"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Dartmouth need-based scholarship",
+            "amount_text": null,
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://admissions.dartmouth.edu/glossary-question/will-my-financial-need-be-part-admissions-decision-made-college-if-i-am-not-us"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Need-blind admission for all applicants regardless of citizenship; same need-based aid for all. Full-need statement for internationals not confirmed on page read; aid form deadlines not captured."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: RD date given as both Jan 1 and Jan 2",
+          "english: page references Class of 2028 online-test rules (may be dated); PTE not listed",
+          "funding: aid forms/deadlines not captured",
+          "eligibility_indonesia: no guidance",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Tuck MBA (Tuck School of Business, full-time two-year)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-24",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-10",
+            "applies_to_international": true,
+            "note": "Deposit 2027-02-01. Complete by 2026-09-01 for a guaranteed interview."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-18",
+            "applies_to_international": true,
+            "note": "Deposit 2027-04-19. Complete by 2026-12-01 for a guaranteed interview. Test waiver request deadline 2026-11-09."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-24",
+            "deadline_time": "17:00",
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-29",
+            "applies_to_international": true,
+            "note": "Deposit 2027-05-14. Test waiver request deadline 2027-03-05."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-2027 cycle, Class of 2029. Consortium rounds (Oct 15, Jan 5) also exist. Duration 21 months approximate (two academic years).",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; no minimum test score. No Indonesia-specific note.",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Non-native speakers submit TOEFL iBT, IELTS Academic, PTE Academic or Duolingo; no preference, at-home versions accepted, no minimum published.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if bachelor's was taught solely in English (tick box in Degrees section).",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE, no minimum, no GMAT superscore. Waiver on request only with 2+ years post-graduate work AND native English speaker or English-only bachelor's AND first-time applicant.",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Goals and growth: What led you to those goals and to your understanding of where you need to grow? (and why Tuck)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "An experience not fully reflected in your resume that shaped you, and how your perspective will enrich the Tuck community",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Describe a time when supporting another person was not easy or straightforward. (how you responded and what you learned)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional additional information",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Three essays, each up to 2,000 characters; short- and long-term goals in 300 characters on the form",
+        "note": "Limits are in characters (2,000 each), not words. Reapplicants answer one extra essay.",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Two letters of reference using GMAC common questions.",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "other_documents": [
+        "one-page resume",
+        "transcripts"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Guaranteed interview if application completed by Sep 1 (R1) or Dec 1 (R2); otherwise by invitation.",
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+      },
+      "costs": {
+        "application_fee": 250,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Automatic once for active military, US veterans, first-generation graduates, recent Dartmouth alumni etc.; by request with documentation for Pell Grant recipients, Fulbright Scholars and others.",
+        "tuition_per_year": 93686,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "First-year tuition 87,536 + program fee 6,150. Total first-year cost USD 135,331.",
+        "living_cost_per_year": 41645,
+        "living_currency": "USD",
+        "living_source_note": "Tuck estimate: housing 16,700, food 10,910, books 1,500, personal 7,319, health insurance 5,216",
+        "source_url": "https://tuck.dartmouth.edu/admissions/finance-your-degree/cost-attendance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Tuck merit scholarships",
+            "amount_text": "USD 10,000 to full tuition; average USD 30,743 per year",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://tuck.dartmouth.edu/admissions/finance-your-degree/scholarships-fellowships-sponsorships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No separate scholarship application; reviewed with the admission application. International eligibility not explicitly stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english: no minimum scores",
+          "essays: prompts 1-2 summarized",
+          "funding: international eligibility not explicit",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Computer Science (coursework track), Guarini School of Graduate and Advanced Studies",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://web.cs.dartmouth.edu/graduate/graduate-admissions/masters-computer-science",
+        "source_url": "https://web.cs.dartmouth.edu/graduate/graduate-admissions/masters-computer-science"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall 2027 application is open; deadline date not shown on pages read (see apply.gs.dartmouth.edu programs and deadlines list).",
+        "source_url": "https://web.cs.dartmouth.edu/graduate/graduate-admissions/masters-computer-science"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted (ETS code 3351); minimums not shown on page read.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not needed with a degree from a US/Canadian institution or if primary language of instruction was English.",
+        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not accepted.",
+        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement up to 1,000 words (motivation and preparation, research interests, career goals)",
+        "note": "",
+        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "3 required, up to 4 accepted.",
+        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+      },
+      "other_documents": [
+        "transcripts",
+        "CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not captured.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "MS funding not described on pages read."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Coursework track requires 13 courses (thesis track: 9 courses plus thesis). Digital Arts concentration also offered.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: Fall 2027 deadline not found",
+          "english: minimums not found",
+          "costs.tuition_per_year: not found",
+          "program.duration_months: not stated",
+          "funding: not found",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Thayer School of Engineering (on campus)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1 (priority)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'December 15' without year; just passed."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling after Feb 15 possible; contact engineering admissions."
+          }
+        ],
+        "rolling": true,
+        "notes": "Designed for three terms (about 9 months, one academic year); winter/spring starts may take longer. Six specialized tracks; can switch after starting.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Accredited bachelor's in engineering or related science encouraged; others reviewed case by case and may need prerequisites (Launch into Engineering summer track).",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100+ for TOEFL before 2026-01-21; for tests on/after 2026-01-21: 5+ overall with no section below 5.",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with US/Canadian degree or degree from listed countries.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; self-reported accepted, official if admitted.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Brief essay on interests, career goals and reasons for graduate study at Dartmouth (1-2 pages if possible)",
+        "note": "",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Submitted online on institutional letterhead.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts",
+        "CSS Profile if selected for aid review"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for fellowship members, military, Dartmouth students/alumni, certain recruiting events.",
+        "tuition_per_year": 71697,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Three-term tuition (about the full program); fees 426 + 80 one-time + international student fee 375. Total COA USD 114,982 incl. international fee.",
+        "living_cost_per_year": 42404,
+        "living_currency": "USD",
+        "living_source_note": "Thayer estimate: housing 16,686, food 13,534, books 2,550, personal 2,100, transport 2,318, health insurance 5,216",
+        "source_url": "https://engineering.dartmouth.edu/about/financial-aid/tuition-cost-of-attendance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Thayer need-based partial-tuition scholarships",
+            "amount_text": "partial tuition",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://engineering.dartmouth.edu/graduate-admissions/on-campus-meng-admissions"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Must request aid in the application; CSS Profile required if selected."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "General MEng with tracks (no separate civil engineering degree).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds: deadline year not printed",
+          "program: track names not listed on page",
+          "english.pte: not listed",
+          "program.stem_designated: not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), accelerated on-campus (Dartmouth Health Sciences / Geisel)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 11,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://healthsciences.dartmouth.edu/education/degree-programs/masters-in-public-health",
+        "source_url": "https://healthsciences.dartmouth.edu/education/degree-programs/masters-in-public-health"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Already passed."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions typically 4-6 weeks after SOPHAS verification."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-2027 master's cycle via SOPHAS. Entry term not stated on pages read. Online MPH options (22 months) also exist.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100+ for TOEFL before 2026-01-21; '5 or above' for tests on/after that date. Scores max 2 years old.",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for degrees earned outside the US where instruction was in English.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; reviewed if submitted.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Purpose and Objectives in SOPHAS (background, goals, fit)",
+        "note": "",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Count implied by SOPHAS requirement of three; recent graduates use professors.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts via SOPHAS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS base fee only (amount not stated); no Dartmouth supplemental fee; limited SOPHAS fee waivers.",
+        "tuition_per_year": 79450,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Total program tuition for 11-month on-campus MPH; year of the rate not stated on page.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://healthsciences.dartmouth.edu/education/degree-programs/masters-in-public-health"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Dartmouth MPH merit scholarships",
+            "amount_text": null,
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://healthsciences.dartmouth.edu/education/degree-programs/masters-in-public-health"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.start_terms: not stated",
+          "costs.application_fee: SOPHAS fee amount not captured",
+          "costs.tuition_academic_year: not stated",
+          "costs.living_cost_per_year: not captured",
+          "eligibility_indonesia: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "school": "University of Surrey",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-surrey-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Surrey",
+        "country": "United Kingdom",
+        "city": "Guildford",
+        "control": "public",
+        "website": "https://www.surrey.ac.uk",
+        "international_page_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.surrey.ac.uk/apply/undergraduate",
+        "source_url": "https://www.surrey.ac.uk/undergraduate/business-management"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "Early UCAS deadline (Veterinary Medicine; home Graduate-Entry Medicine)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Vet Medicine BVMSci only for internationals"
+          },
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After this, applications considered first come, first served"
+          },
+          {
+            "name": "Final UCAS deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Later applications go to Clearing. Most offer conditions due 3 Sept 2027 (TBC); term starts 20 Sept 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "UCAS institution code S85.",
+        "source_url": "https://www.surrey.ac.uk/apply/undergraduate/how-to-apply-through-ucas"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "International Foundation Year (Surrey International Study Centre)",
+          "A-levels",
+          "IB Diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Surrey does not accept Indonesian school-leaving qualifications for direct entry; Indonesian SMA students apply to the International Foundation Year first.",
+        "source_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 4.5,
+        "toefl_note": "Business Management needs IELTS 6.5 overall with 6.0 writing and 5.5 other bands; levels vary by course. New TOEFL iBT scale (1-6): 4.5 overall for the IELTS 6.5 profile. Older 0-120 scores not listed on the table page.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "Surrey table for IELTS 6.5/6.0 profile: PTE 67 (64 each), Duolingo 120 (110 each), Cambridge CAE/CPE 176 (169 each). Tests valid 2 years (Cambridge 5).",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests for general entry",
+        "source_url": "https://www.surrey.ac.uk/undergraduate/business-management"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer",
+        "note": "Limits are in characters, not words. One statement goes to all UCAS choices.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher, adviser or professional (not family or friends)",
+        "note": "UCAS requires one reference on every application",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "passport",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Business Management: no interview; offer holders invited to an offer holder event. Some courses (e.g. health, vet) may differ.",
+        "source_url": "https://www.surrey.ac.uk/undergraduate/business-management"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 entry",
+        "tuition_per_year": 24600,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee for Business Management BSc 2027 entry; varies by course. Placement year about 20% of UK fee.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total estimate published. University housing 2027/28: GBP 3,427-12,328 per UG contract (38 weeks); food, travel, personal costs extra. Source: https://www.surrey.ac.uk/accommodation/prices-and-payment",
+        "source_url": "https://www.surrey.ac.uk/undergraduate/business-management"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Award (Undergraduate)",
+            "amount_text": "GBP 5,000 first-year fee waiver; self-funded overseas students with Surrey as UCAS firm choice; first come, first served",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-08-24",
+            "url": "https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-undergraduate"
+          },
+          {
+            "name": "Vice-Chancellor's Future Leaders Award (Undergraduate)",
+            "amount_text": "GBP 7,500 fee waiver for selected students showing academic excellence",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": "2027-08-24",
+            "url": "https://www.surrey.ac.uk/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "UCAS application must be in by 30 June 2027 for the Excellence Award."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "90% of Surrey Business School graduates in work or further study 15 months after graduating (Graduate Outcomes 2026, HESA)",
+          "source_url": "https://www.surrey.ac.uk/undergraduate/business-management"
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business Management",
+          "note": "Typical ABB; GCSE Maths grade 4 (C) or equivalent required at time of application; IELTS 6.5 (writing 6.0)"
+        },
+        {
+          "faculty": "Veterinary Medicine",
+          "note": "UCAS deadline 15 Oct 2026"
+        }
+      ],
+      "notes": "Optional professional placement year is a Surrey strength (4-year versions).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost: no total estimate published (accommodation range only)",
+          "english: TOEFL old-scale equivalents not on table page",
+          "VC Future Leaders Award: full eligibility truncated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-surrey-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Surrey",
+        "country": "United Kingdom",
+        "city": "Guildford",
+        "control": "public",
+        "website": "https://www.surrey.ac.uk",
+        "international_page_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc International Business Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.surrey.ac.uk/postgraduate/international-business-management-msc",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/international-business-management-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-11",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due 6 Jan 2027; CAS request by 8 Jan 2027; course starts 8 Feb 2027"
+          },
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; documents due 30 Jul 2027; CAS request by 20 Aug 2027; course starts 20 Sept 2027. May close early if full."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Applications considered as received; early application recommended.",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 equivalent. Indonesia (S1/D4): GPA 2.8-3.3 depending on BAN-PT accreditation of the institution (2:2 courses). Below this: Pre-Masters at Surrey ISC. Work experience (1 year full-time graduate role) may be considered.",
+        "source_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 4.5,
+        "toefl_note": "New TOEFL iBT scale (1-6): 4.5 overall for the IELTS 6.5 profile. Older 0-120 scores not listed on the table page.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "Surrey table for IELTS 6.5/6.0 profile: PTE 67 (64 each), Duolingo 120 (110 each), Cambridge CAE/CPE 176 (169 each). Tests valid 2 years (Cambridge 5).",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in entry requirements",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/international-business-management-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required for taught courses (no set prompt or length)",
+        "note": "",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional referees (contact details)",
+        "note": "Surrey asks for contact details of two referees",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "other_documents": [
+        "transcripts and certificates (signed/stamped scans)",
+        "personal statement",
+        "English test certificate",
+        "passport",
+        "fee status questionnaire"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/taught-frequently-asked-questions"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No charge to apply",
+        "tuition_per_year": 21500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee, Sept 2027 start, 1-year course",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total estimate published. University housing 2027/28: GBP 4,475-16,100 per PG contract (50 weeks); food, travel, personal costs extra. Source: https://www.surrey.ac.uk/accommodation/prices-and-payment",
+        "source_url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Surrey graduate discount",
+            "amount_text": "20% off tuition for Surrey alumni",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Course pages list only the Surrey graduate discount and a Vietnam-only merit award; no Indonesia-specific masters scholarship found."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No course-level stats published; example roles: international manager, consultant, business development",
+          "source_url": "https://www.surrey.ac.uk/postgraduate/international-business-management-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Surrey also offers MSc Master in Management (GBP 26,900) and MSc Business Analytics (GBP 26,900) for Sept 2027.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: no total estimate published (accommodation range only)",
+          "interview: not stated",
+          "outcomes: no course stats"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-surrey-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Surrey",
+        "country": "United Kingdom",
+        "city": "Guildford",
+        "control": "public",
+        "website": "https://www.surrey.ac.uk",
+        "international_page_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-11",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due 6 Jan 2027; CAS request by 8 Jan 2027; course starts 8 Feb 2027"
+          },
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; documents due 30 Jul 2027; CAS request by 20 Aug 2027; course starts 20 Sept 2027. May close early if full."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Applications considered as received; early application recommended.",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 equivalent. Indonesia (S1/D4): GPA 2.8-3.3 depending on BAN-PT accreditation of the institution (2:2 courses). Below this: Pre-Masters at Surrey ISC. Degree in computer science, electronic engineering, maths, physics, telecoms or similar.",
+        "source_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 4.5,
+        "toefl_note": "Course needs IELTS 6.5 overall, 6.0 writing, 5.5 other bands. New TOEFL iBT scale (1-6): 4.5 overall for the IELTS 6.5 profile. Older 0-120 scores not listed on the table page.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "Surrey table for IELTS 6.5/6.0 profile: PTE 67 (64 each), Duolingo 120 (110 each), Cambridge CAE/CPE 176 (169 each). Tests valid 2 years (Cambridge 5).",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in entry requirements",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required for taught courses (no set prompt or length)",
+        "note": "",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional referees (contact details)",
+        "note": "Surrey asks for contact details of two referees",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "other_documents": [
+        "transcripts and certificates (signed/stamped scans)",
+        "personal statement",
+        "English test certificate",
+        "passport",
+        "fee status questionnaire"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/taught-frequently-asked-questions"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No charge to apply",
+        "tuition_per_year": 29100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time, Sept 2027 (Feb 2027 start: 28,000; with placement: 30,400)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total estimate published. University housing 2027/28: GBP 4,475-16,100 per PG contract (50 weeks); food, travel, personal costs extra. Source: https://www.surrey.ac.uk/accommodation/prices-and-payment",
+        "source_url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Surrey graduate discount",
+            "amount_text": "20% off tuition for Surrey alumni",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Course pages list only the Surrey graduate discount and a Vietnam-only merit award; no Indonesia-specific masters scholarship found."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No stats; employers named include Google, Amazon, Samsung",
+          "source_url": "https://www.surrey.ac.uk/postgraduate/artificial-intelligence-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Placement (2-year) option available. Conversion MSc versions exist for non-CS graduates.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: no total estimate published (accommodation range only)",
+          "interview: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-surrey-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Surrey",
+        "country": "United Kingdom",
+        "city": "Guildford",
+        "control": "public",
+        "website": "https://www.surrey.ac.uk",
+        "international_page_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.surrey.ac.uk/postgraduate/civil-engineering-msc",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/civil-engineering-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "February 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-11",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due 6 Jan 2027; CAS request by 8 Jan 2027; course starts 8 Feb 2027"
+          },
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; documents due 30 Jul 2027; CAS request by 20 Aug 2027; course starts 20 Sept 2027. May close early if full."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Applications considered as received; early application recommended.",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 equivalent. Indonesia (S1/D4): GPA 2.8-3.3 depending on BAN-PT accreditation of the institution (2:2 courses). Below this: Pre-Masters at Surrey ISC. Related degree (e.g. civil engineering, engineering geology, construction management).",
+        "source_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 4.5,
+        "toefl_note": "Course needs IELTS 6.5 overall, 6.0 writing, 5.5 other bands. New TOEFL iBT scale (1-6): 4.5 overall for the IELTS 6.5 profile. Older 0-120 scores not listed on the table page.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "Surrey table for IELTS 6.5/6.0 profile: PTE 67 (64 each), Duolingo 120 (110 each), Cambridge CAE/CPE 176 (169 each). Tests valid 2 years (Cambridge 5).",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in entry requirements",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/civil-engineering-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required for taught courses (no set prompt or length)",
+        "note": "",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional referees (contact details)",
+        "note": "Surrey asks for contact details of two referees",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "other_documents": [
+        "transcripts and certificates (signed/stamped scans)",
+        "personal statement",
+        "English test certificate",
+        "passport",
+        "fee status questionnaire"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/taught-frequently-asked-questions"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No charge to apply",
+        "tuition_per_year": 26900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time, Sept 2027 (Feb 2027: 25,900; with placement 28,200)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total estimate published. University housing 2027/28: GBP 4,475-16,100 per PG contract (50 weeks); food, travel, personal costs extra. Source: https://www.surrey.ac.uk/accommodation/prices-and-payment",
+        "source_url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Surrey graduate discount",
+            "amount_text": "20% off tuition for Surrey alumni",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Course pages list only the Surrey graduate discount and a Vietnam-only merit award; no Indonesia-specific masters scholarship found."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "91% of Surrey civil and environmental engineering graduates in work or further study (Graduate Outcomes 2026, HESA)",
+          "source_url": "https://www.surrey.ac.uk/postgraduate/civil-engineering-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited by JBM (Further Learning for CEng) and EUR-ACE.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: no total estimate published (accommodation range only)",
+          "interview: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-surrey-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Surrey",
+        "country": "United Kingdom",
+        "city": "Guildford",
+        "control": "public",
+        "website": "https://www.surrey.ac.uk",
+        "international_page_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "program": {
+        "name": "MSc Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.surrey.ac.uk/postgraduate/public-health-msc",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/public-health-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 start (visa applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open 1 Oct 2026; documents due 30 Jul 2027; CAS request by 20 Aug 2027; course starts 20 Sept 2027. May close early if full."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee. Applications considered as received; early application recommended.",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:2 equivalent. Indonesia (S1/D4): GPA 2.8-3.3 depending on BAN-PT accreditation of the institution (2:2 courses). Below this: Pre-Masters at Surrey ISC. Relevant subject (health/life sciences, biology, psychology) or senior public health work experience.",
+        "source_url": "https://www.surrey.ac.uk/indonesia/entry-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 4.5,
+        "toefl_note": "New TOEFL iBT scale (1-6): 4.5 overall for the IELTS 6.5 profile. Older 0-120 scores not listed on the table page.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "Surrey table for IELTS 6.5/6.0 profile: PTE 67 (64 each), Duolingo 120 (110 each), Cambridge CAE/CPE 176 (169 each). Tests valid 2 years (Cambridge 5).",
+        "waiver_note": "No exemption listed for Indonesia.",
+        "source_url": "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in entry requirements",
+        "source_url": "https://www.surrey.ac.uk/postgraduate/public-health-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required for taught courses (no set prompt or length)",
+        "note": "",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional referees (contact details)",
+        "note": "Surrey asks for contact details of two referees",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/how-to-apply"
+      },
+      "other_documents": [
+        "transcripts and certificates (signed/stamped scans)",
+        "personal statement",
+        "English test certificate",
+        "passport",
+        "fee status questionnaire"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.surrey.ac.uk/apply/postgraduate/taught-frequently-asked-questions"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No charge to apply",
+        "tuition_per_year": 19300,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas fee, 2027-28 only",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No total estimate published. University housing 2027/28: GBP 4,475-16,100 per PG contract (50 weeks); food, travel, personal costs extra. Source: https://www.surrey.ac.uk/accommodation/prices-and-payment",
+        "source_url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/postgraduate-taught-course-fees-2027-entry"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Surrey graduate discount",
+            "amount_text": "20% off tuition for Surrey alumni",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": null
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Course pages list only the Surrey graduate discount and a Vietnam-only merit award; no Indonesia-specific masters scholarship found."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "100% of biosciences graduates in work or further study (Graduate Outcomes 2026) - school-level figure",
+          "source_url": "https://www.surrey.ac.uk/postgraduate/public-health-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "September start only.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: no total estimate published (accommodation range only)",
+          "interview: not stated",
+          "outcomes: school-level not course-level"
+        ]
+      }
+    }
+  ]
+}

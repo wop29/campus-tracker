@@ -1,0 +1,803 @@
+{
+  "school": "Newcastle University",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-newcastle-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Newcastle University",
+        "country": "United Kingdom",
+        "city": "Newcastle upon Tyne",
+        "control": "public",
+        "website": "https://www.ncl.ac.uk",
+        "international_page_url": "https://www.ncl.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ncl.ac.uk/undergraduate/",
+        "source_url": "https://www.ncl.ac.uk/undergraduate/applications-offers/entry-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Courses with a 15 October deadline (medicine, dentistry, vet, Oxford/Cambridge) excluded"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications via UCAS; UCAS fee £34.50 for the 2027 cycle. Newcastle-specific international deadline not found.",
+        "source_url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "A-levels / International A-levels",
+          "IB Diploma",
+          "Newcastle University International Study Centre pathway (foundation / International Year One)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "ABB at A-level typically the minimum; country equivalents are shown via a selector on course pages (not readable). Indonesia country page does not state whether SMA is accepted directly. Applicants not meeting academic/English requirements are pointed to International Study Centre pathways.",
+        "source_url": "https://www.ncl.ac.uk/undergraduate/applications-offers/entry-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Pre-21 Jan 2026 iBT 90 (R18 W17 L17 S20); new TOEFL scale from 21 Jan 2026: 4.5 (R3.5, W/L/S 3)",
+        "duolingo": 125,
+        "pte": 70,
+        "other": "Duolingo 125 with no sub-score below 100; Cambridge C1/C2 176 with 160 minimum",
+        "waiver_note": "Typical UG standard; course pages may require more. Exemptions for nationals of listed majority-English countries and English-taught degrees.",
+        "source_url": "https://www.ncl.ac.uk/international/language/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT not mentioned",
+        "source_url": "https://www.ncl.ac.uk/undergraduate/applications-offers/entry-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "UCAS personal statement (3 questions, 4,000 characters)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (UCAS reference)",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "school transcripts / predicted grades",
+        "English test",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Interview policy not stated",
+        "source_url": "https://www.ncl.ac.uk/undergraduate/applications-offers/entry-requirements/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee",
+        "tuition_per_year": 25750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "Example: Business Management BA (N200) Year 1 international fee from the official course summary PDF dated 23 April 2026 (lists next start September 2027); year of fee not explicit - verify on course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University gives monthly items only (Oct 2026): UG university rent £571-£970/month incl. bills, groceries £144, socialising £99, phone £16; no annual total",
+        "source_url": "https://pdf.ncl.ac.uk/ug/2026/n200.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship (Undergraduate, 2027)",
+            "amount_text": "£7,000 tuition fee award for the full degree; listed for Indonesian applicants; no closing date",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.ncl.ac.uk/international/country/indonesia/"
+          },
+          {
+            "name": "Vice-Chancellor's Excellence Scholarship (Undergraduate, 2027 entry)",
+            "amount_text": "Up to 50% of tuition fees",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-04-02",
+            "url": "https://www.ncl.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Scholarship terms read from the Indonesia country page summary; full criteria not verified."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business Management BA (N200)",
+          "note": "AAB / IB 34; 3 years"
+        }
+      ],
+      "notes": "Newcastle course pages load entry requirements and fees dynamically; most course-level values could not be read. Ask Newcastle's Southeast Asia office whether SMA is accepted directly.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "eligibility_indonesia.ijazah_sma_accepted: not stated on Indonesia page",
+          "application.rounds: Newcastle-specific international deadline not found",
+          "costs.tuition_per_year: year label uncertain (course summary PDF)",
+          "costs.living_cost_per_year: no annual total",
+          "interview: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-newcastle-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Newcastle University",
+        "country": "United Kingdom",
+        "city": "Newcastle upon Tyne",
+        "control": "public",
+        "website": "https://www.ncl.ac.uk",
+        "international_page_url": "https://www.ncl.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MSc International Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline for most PG programmes; some commit places earlier, apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via applyto.newcastle.ac.uk. Aim to respond within 10 working days. International deposit £3,000 (or sponsorship letter) by 30 July 2027 (13 Aug 2027 if ATAS needed).",
+        "source_url": "https://enquire.ncl.ac.uk/en/what-is-the-closing-date-for-postgraduate-applications-and-when-can-i-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements and Indonesia equivalents are behind a country selector on the course page that could not be read.",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Indonesia page: generally IELTS 6.5 or equivalent; some courses differ. Course-specific requirement not readable.",
+        "source_url": "https://www.ncl.ac.uk/international/country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required",
+        "note": "",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "Usually requested around the time of a conditional offer; signed, dated, on letterhead",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts (translated if needed)",
+        "degree certificate",
+        "English test",
+        "passport copy",
+        "CV",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/4047f/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Fee table on course page is dynamic and could not be read",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University gives monthly items only (Oct 2026): PG university rent £470-£959/month incl. bills, groceries £144, socialising £99, phone £16",
+        "source_url": "https://www.ncl.ac.uk/study/student-life/cost/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship (Postgraduate, 2027 entry)",
+            "amount_text": "£8,000 tuition fee award; listed for Indonesian applicants",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-31",
+            "url": "https://www.ncl.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Considered automatically after applying; offer must be accepted and deposit paid in full by 31 July 2027 (per Indonesia page)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "92% in work or further study 15 months after graduation (Graduate Outcomes Survey 2018/19-2023/24, as shown on course page)",
+          "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/4047f/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. 180 credits. Chosen as business flagship; Newcastle also offers Business Analytics MSc.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "program.duration_months: not shown",
+          "eligibility_indonesia: entry requirement not readable",
+          "english: course-specific requirement not readable",
+          "tests.gmat_gre: not readable",
+          "costs.tuition_per_year: not readable",
+          "costs.application_fee: not mentioned",
+          "costs.living_cost_per_year: no annual total"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-newcastle-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Newcastle University",
+        "country": "United Kingdom",
+        "city": "Newcastle upon Tyne",
+        "control": "public",
+        "website": "https://www.ncl.ac.uk",
+        "international_page_url": "https://www.ncl.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline for most PG programmes; some commit places earlier, apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via applyto.newcastle.ac.uk. Aim to respond within 10 working days. International deposit £3,000 (or sponsorship letter) by 30 July 2027 (13 Aug 2027 if ATAS needed).",
+        "source_url": "https://enquire.ncl.ac.uk/en/what-is-the-closing-date-for-postgraduate-applications-and-when-can-i-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements and Indonesia equivalents are behind a country selector on the course page that could not be read.",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Indonesia page: generally IELTS 6.5 or equivalent; some courses differ. Course-specific requirement not readable.",
+        "source_url": "https://www.ncl.ac.uk/international/country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required",
+        "note": "",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "Usually requested around the time of a conditional offer; signed, dated, on letterhead",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts (translated if needed)",
+        "degree certificate",
+        "English test",
+        "passport copy",
+        "CV",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5055f/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Fee table on course page is dynamic and could not be read",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University gives monthly items only (Oct 2026): PG university rent £470-£959/month incl. bills, groceries £144, socialising £99, phone £16",
+        "source_url": "https://www.ncl.ac.uk/study/student-life/cost/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship (Postgraduate, 2027 entry)",
+            "amount_text": "£8,000 tuition fee award; listed for Indonesian applicants",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-31",
+            "url": "https://www.ncl.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Considered automatically after applying; offer must be accepted and deposit paid in full by 31 July 2027 (per Indonesia page)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "93% in work or further study 15 months after graduation (Graduate Outcomes Survey 2018/19-2023/24); employers incl. Accenture, IBM UK, Microsoft",
+          "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5055f/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. About 9 months taught modules plus 3-month dissertation (180 credits).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "program.duration_months: not shown",
+          "eligibility_indonesia: entry requirement not readable",
+          "english: course-specific requirement not readable",
+          "tests.gmat_gre: not readable",
+          "costs.tuition_per_year: not readable",
+          "costs.application_fee: not mentioned",
+          "costs.living_cost_per_year: no annual total"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-newcastle-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Newcastle University",
+        "country": "United Kingdom",
+        "city": "Newcastle upon Tyne",
+        "control": "public",
+        "website": "https://www.ncl.ac.uk",
+        "international_page_url": "https://www.ncl.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ncl.ac.uk/postgraduate/degrees/5538f/",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5538f/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline for most PG programmes; some commit places earlier, apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via applyto.newcastle.ac.uk. Aim to respond within 10 working days. International deposit £3,000 (or sponsorship letter) by 30 July 2027 (13 Aug 2027 if ATAS needed).",
+        "source_url": "https://enquire.ncl.ac.uk/en/what-is-the-closing-date-for-postgraduate-applications-and-when-can-i-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements and Indonesia equivalents are behind a country selector on the course page that could not be read.",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5538f/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Indonesia page: generally IELTS 6.5 or equivalent; some courses differ. Course-specific requirement not readable.",
+        "source_url": "https://www.ncl.ac.uk/international/country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5538f/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required",
+        "note": "",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "Usually requested around the time of a conditional offer; signed, dated, on letterhead",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts (translated if needed)",
+        "degree certificate",
+        "English test",
+        "passport copy",
+        "CV",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5538f/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Fee table on course page is dynamic and could not be read",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University gives monthly items only (Oct 2026): PG university rent £470-£959/month incl. bills, groceries £144, socialising £99, phone £16",
+        "source_url": "https://www.ncl.ac.uk/study/student-life/cost/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship (Postgraduate, 2027 entry)",
+            "amount_text": "£8,000 tuition fee award; listed for Indonesian applicants",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-31",
+            "url": "https://www.ncl.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Considered automatically after applying; offer must be accepted and deposit paid in full by 31 July 2027 (per Indonesia page)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "92% in work or further study 15 months after graduation (School of Engineering, Graduate Outcomes Survey 2018/19-2023/24)",
+          "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5538f/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. Accreditation body not named on page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "program.duration_months: not shown",
+          "eligibility_indonesia: entry requirement not readable",
+          "english: course-specific requirement not readable",
+          "tests.gmat_gre: not readable",
+          "costs.tuition_per_year: not readable",
+          "costs.application_fee: not mentioned",
+          "costs.living_cost_per_year: no annual total"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-newcastle-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Newcastle University",
+        "country": "United Kingdom",
+        "city": "Newcastle upon Tyne",
+        "control": "public",
+        "website": "https://www.ncl.ac.uk",
+        "international_page_url": "https://www.ncl.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "MPH Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ncl.ac.uk/postgraduate/degrees/5898f/",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5898f/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline for most PG programmes; some commit places earlier, apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via applyto.newcastle.ac.uk. Aim to respond within 10 working days. International deposit £3,000 (or sponsorship letter) by 30 July 2027 (13 Aug 2027 if ATAS needed).",
+        "source_url": "https://enquire.ncl.ac.uk/en/what-is-the-closing-date-for-postgraduate-applications-and-when-can-i-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Entry requirements and Indonesia equivalents are behind a country selector on the course page that could not be read.",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5898f/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Indonesia page: generally IELTS 6.5 or equivalent; some courses differ. Course-specific requirement not readable.",
+        "source_url": "https://www.ncl.ac.uk/international/country/indonesia/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5898f/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement required",
+        "note": "",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "Usually requested around the time of a conditional offer; signed, dated, on letterhead",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/applications-offers/application-help/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts (translated if needed)",
+        "degree certificate",
+        "English test",
+        "passport copy",
+        "CV",
+        "personal statement"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/degrees/5898f/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Fee table on course page is dynamic and could not be read",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University gives monthly items only (Oct 2026): PG university rent £470-£959/month incl. bills, groceries £144, socialising £99, phone £16",
+        "source_url": "https://www.ncl.ac.uk/study/student-life/cost/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship (Postgraduate, 2027 entry)",
+            "amount_text": "£8,000 tuition fee award; listed for Indonesian applicants",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-07-31",
+            "url": "https://www.ncl.ac.uk/international/country/indonesia/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Considered automatically after applying; offer must be accepted and deposit paid in full by 31 July 2027 (per Indonesia page)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. MPH 1 year full-time (2-3 years part-time) per course page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "eligibility_indonesia: entry requirement not readable",
+          "english: course-specific requirement not readable",
+          "tests.gmat_gre: not readable",
+          "costs.tuition_per_year: not readable",
+          "costs.application_fee: not mentioned",
+          "costs.living_cost_per_year: no annual total"
+        ]
+      }
+    }
+  ]
+}

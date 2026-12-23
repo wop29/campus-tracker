@@ -1,0 +1,924 @@
+{
+  "school": "University of California, Davis",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-california-davis-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of California, Davis",
+        "country": "United States",
+        "city": "Davis",
+        "control": "public",
+        "website": "https://www.ucdavis.edu",
+        "international_page_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ucdavis.edu/admissions/undergraduate",
+        "source_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UC Application filing period (Fall 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": "Filing period Oct 1 - Nov 30, 2026 (application opened Aug 1). Decisions released Mar 1-31, 2027 (some campuses earlier). SIR (acceptance) deadline May 1, 2027. Deadline time not stated on the page; UC traditionally uses 11:59 pm Pacific but confirm in the application. "
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through the University of California application ($95 per campus for international applicants). No early rounds.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "GCE A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "UC Indonesia entry: you must complete SMP and SMA to be considered; report SMP and SMA subjects and results on the International Exams page of the UC application. Report grades exactly as on your school record (no conversion). Nonresident academic baseline: 15 year-long A-G-equivalent courses with a 3.4 GPA. Official records required only if admitted.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "UC Davis defers to UC systemwide minimums: TOEFL 4.5 (tests from Jan 2026) or 80 (before). No higher Davis-specific score found.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "AP English 3+, IB English A SL 6-7/HL 5-7, ACT ELA 24+, SAT W&L 31+, or UC-transferable English composition C+",
+        "waiver_note": "Needed if fewer than 3 years of US study with prior instruction in another language. Meets UC Entry Level Writing Requirement.",
+        "source_url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "note": "UC does not consider SAT or ACT scores in admission decisions (Regents action, Nov 2020 update). SAT/ACT section scores can still be used to meet the English requirement.",
+        "source_url": "https://universityofcalifornia.edu/press-room/university-california-board-regents-approves-changes-standardized-testing-requirement",
+        "gmat_gre": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Describe an example of your leadership experience in which you have positively influenced others, helped resolve disputes or contributed to group efforts over time. [first sentence verbatim; remainder paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you express your creative side.",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What would you say is your greatest talent or skill? How have you developed and demonstrated that talent over time? [second sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe how you have taken advantage of a significant educational opportunity or worked to overcome an educational barrier you have faced. [partly paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Describe the most significant challenge you have faced and the steps you have taken to overcome this challenge. How has this challenge affected your academic achievement? [last sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Think about an academic subject that inspires you. Describe how you have furthered this interest inside and/or outside of the classroom. [second sentence paraphrased]",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "What have you done to make your school or your community a better place?",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Beyond what has already been shared in your application, what do you believe makes you a strong candidate for admissions to the University of California? [partly paraphrased]",
+            "word_limit": 350,
+            "required": false
+          }
+        ],
+        "personal_statement": "UC Personal Insight Questions: 4 of 8, 350 words each",
+        "note": "Answer any 4 of the 8 personal insight questions, max 350 words each. Optional 'additional comments' field is not an essay. Items marked paraphrased should be checked against the official page before display as verbatim.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not part of the UC application.",
+        "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Self-reported academic record (SMP and SMA)",
+        "English test score",
+        "Official records if admitted",
+        "Passport and F-1/J-1 visa documents"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "International applicants pay $95 per campus.",
+        "tuition_per_year": 57348,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident first-year 2026-27: systemwide tuition and fees $15,588 + campus fees $2,490 + NRST $39,270. Health insurance $3,996 and $150 document fee extra. UCOP 2027-28 proposed systemwide: $57,300 before campus fees.",
+        "living_cost_per_year": 26785,
+        "living_currency": "USD",
+        "living_source_note": "University estimate 2026-27 (residence hall): room and board $22,252 + books $1,205 + personal $2,656 + transport $672",
+        "source_url": "https://www.ucdavis.edu/admissions/cost",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Cost page does not mention scholarships for international students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: Davis page gives no scores; UC systemwide minimums used",
+          "essays.items: some PIQ text paraphrased",
+          "funding: international scholarships not found",
+          "outcomes: not collected",
+          "undergrad_faculty_notes: major-specific requirements not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-davis-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Davis",
+        "country": "United States",
+        "city": "Davis",
+        "control": "public",
+        "website": "https://www.ucdavis.edu",
+        "international_page_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas"
+      },
+      "program": {
+        "name": "Master of Science in Business Analytics (MSBA), Graduate School of Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://gsm.ucdavis.edu/msba-admissions",
+        "source_url": "https://gsm.ucdavis.edu/msba-admissions",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Round 1 date not listed (likely passed)."
+          },
+          {
+            "name": "Round 3 (priority international and scholarship)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Priority deadline for international applicants and scholarships."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applications after Round 3 reviewed only if space remains."
+          }
+        ],
+        "rolling": false,
+        "notes": "In person at Davis campus; one August start per year.",
+        "source_url": "https://gsm.ucdavis.edu/msba-admissions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year-equivalent bachelor's (16 total years of education), or 3-year degree plus 1-year postgraduate diploma/graduate degree. Computing and statistics coursework required before start.",
+        "source_url": "https://gsm.ucdavis.edu/master-science-business-analytics-msba/admissions/application-process",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL or IELTS required if degree is from an institution whose official language is not English; MSBA minimum scores not captured.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Graduate Studies campus minimums: TOEFL 80 / 4.5, IELTS 7.0 (may differ for MSBA)",
+        "waiver_note": "",
+        "source_url": "https://gsm.ucdavis.edu/master-science-business-analytics-msba/admissions/application-process",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "Current admissions page: GMAT/GRE not considered for admission or scholarship decisions. An older application-process page still says a score is required (with waivers); confirm.",
+        "source_url": "https://gsm.ucdavis.edu/msba-admissions",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Required essay (prompt not captured)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay (prompt not captured)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One required essay + one optional",
+        "note": "Older page says two required + one optional; current admissions page says one required.",
+        "source_url": "https://gsm.ucdavis.edu/msba-admissions",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Number not stated.",
+        "source_url": "https://gsm.ucdavis.edu/msba-admissions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Resume (2 pages max, PDF)",
+        "Unofficial transcripts",
+        "English test score",
+        "One-way recorded Spark Hire interview"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "All applicants complete a one-way recorded interview; invited candidates may get a further online/Zoom interview.",
+        "source_url": "https://gsm.ucdavis.edu/master-science-business-analytics-msba/admissions/application-process",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for US military/veterans, MSBA event attendees, case by case.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "MSBA fees are in a PDF on the UC Davis professional tuition page that our tool could not open.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured",
+        "source_url": "https://afs.ucdavis.edu/student-resources/tuition-fees/professional",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSBA scholarships",
+            "amount_text": "Not captured",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": "2027-03-15",
+            "url": "https://gsm.ucdavis.edu/msba-admissions-faqs"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Round 3 is the priority deadline for scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition_per_year: not captured",
+          "english: MSBA-specific minimums not captured",
+          "essays: prompts not captured; count conflicts between pages",
+          "tests: conflicting GMAT/GRE statements between pages",
+          "program.duration_months and stem_designated: not stated on pages read"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-davis-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Davis",
+        "country": "United States",
+        "city": "Davis",
+        "control": "public",
+        "website": "https://www.ucdavis.edu",
+        "international_page_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas"
+      },
+      "program": {
+        "name": "MS in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "source_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All materials incl. transcripts by Dec 15; year read from 'opens each September for following year'. Closed. No spring admission."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree from an accredited international institution comparable to a UC bachelor's in subject distribution and level; minimum GPA 3.0/4.0 or equivalent (final/most recent cumulative GPA). CS: applications below 3.0 not considered; list 1-4 research areas.",
+        "source_url": "https://grad.ucdavis.edu/applying-uc-davis",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Tests before 2026-01-21: 80; on/after: 4.5 of 6.0. IELTS Academic or Indicator.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "Duolingo accepted but TOEFL/IELTS strongly recommended; DET-only admits must take UC Davis oral English test. PTE not accepted.",
+        "waiver_note": "Exempt with a degree from a regionally accredited US institution or a foreign institution listed in WHED with English as sole language of instruction.",
+        "source_url": "https://grad.ucdavis.edu/english-language-examinations",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on department how-to-apply page; confirm.",
+        "source_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Personal history statement",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose + personal history statement",
+        "note": "",
+        "source_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three, submitted electronically.",
+        "source_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "Scanned transcripts with translations",
+        "Statement of purpose",
+        "Personal history",
+        "TOEFL/IELTS"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": null,
+        "source_url": "https://cs.ucdavis.edu/graduate/prospective-students/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30168,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident graduate academic: tuition $13,722 + SSF $1,344 + NRST $15,102; plus campus fees $1,192 (total $31,360), health insurance $8,820, international admin fee $143/quarter. May not be final.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured",
+        "source_url": "https://afs.ucdavis.edu/student-resources/tuition-fees/graduate",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "tests: GRE policy not stated",
+          "application.rounds: deadline passed",
+          "costs.living_cost_per_year: not captured",
+          "funding and outcomes: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-davis-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Davis",
+        "country": "United States",
+        "city": "Davis",
+        "control": "public",
+        "website": "https://www.ucdavis.edu",
+        "international_page_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas"
+      },
+      "program": {
+        "name": "MS in Civil and Environmental Engineering (Plan II option)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (campus fellowships)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Submissions until 3:00 a.m. US Eastern the day after the deadline count as on time."
+          },
+          {
+            "name": "General (department fellowships automatic)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Space available",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "FAQ page is undated (updated July 2026); dates read as Fall 2027 cycle. Plan II (project/exam) can finish in 3 quarters; average time-to-degree 1.8 years across plans.",
+        "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree from an accredited international institution comparable to a UC bachelor's in subject distribution and level; minimum GPA 3.0/4.0 or equivalent (final/most recent cumulative GPA). CEE: admitted average GPA about 3.5; background courses vary by area.",
+        "source_url": "https://grad.ucdavis.edu/applying-uc-davis",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Tests before 2026-01-21: 80; on/after: 4.5 of 6.0. IELTS Academic or Indicator. CEE says about TOEFL 100 / IELTS 7.5 / DET 120 is typically competitive.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "Duolingo accepted but TOEFL/IELTS strongly recommended; DET-only admits must take UC Davis oral English test. PTE not accepted.",
+        "waiver_note": "Exempt with a degree from a regionally accredited US institution or a foreign institution listed in WHED with English as sole language of instruction.",
+        "source_url": "https://grad.ucdavis.edu/english-language-examinations",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE not required, accepted or reviewed since June 2022.",
+        "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose + personal statement, max 4,000 characters each",
+        "note": "No resume/CV for MS applicants.",
+        "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Exactly three.",
+        "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Statement of purpose",
+        "Personal statement",
+        "TOEFL/IELTS/DET"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": null,
+        "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30168,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident graduate academic: tuition $13,722 + SSF $1,344 + NRST $15,102; plus campus fees $1,192, health insurance $8,820.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured",
+        "source_url": "https://afs.ucdavis.edu/student-resources/tuition-fees/graduate",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "CEE department fellowships",
+            "amount_text": "Varies",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2027-02-01",
+            "url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions"
+          },
+          {
+            "name": "UC Davis campus fellowships",
+            "amount_text": "Varies",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2026-12-15",
+            "url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "About 90% of MS students partially funded at some point (GSR/TA/reader; 25%+ appointments include fee remission), but many get no initial offer."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Admitted MS students average about 3.5 GPA.",
+          "source_url": "https://cee.engineering.ucdavis.edu/graduate/prospective-graduate-students/frequently-asked-questions",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Areas: environmental, geotechnical, structural, transportation, water resources.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: FAQ undated; year inferred",
+          "costs.living_cost_per_year: not captured",
+          "program.stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-davis-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Davis",
+        "country": "United States",
+        "city": "Davis",
+        "control": "public",
+        "website": "https://www.ucdavis.edu",
+        "international_page_url": "https://www.ucdavis.edu/admissions/undergraduate/international/exams-visas"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 13,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027 (August)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (internal fellowships)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "General",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Supplemental materials due 2027-02-14."
+          },
+          {
+            "name": "Space available",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Review not guaranteed; supplemental materials due 2027-06-13."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UC Davis Graduate Studies portal (not SOPHAS). Starts Summer Session II, first week of August.",
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree from an accredited international institution comparable to a UC bachelor's in subject distribution and level; minimum GPA 3.0/4.0 or equivalent (final/most recent cumulative GPA). MPH: cumulative GPA 3.0+; one intro course with B or higher in math, biology, social science or public health by June 30.",
+        "source_url": "https://grad.ucdavis.edu/applying-uc-davis",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 104,
+        "toefl_note": "MPH requires TOEFL 104+ (old scale; new-scale equivalent not stated) or IELTS 7.0+.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo acceptance for MPH not stated",
+        "waiver_note": "Graduate Studies exemption rules apply (English-medium degree per WHED).",
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "sat_act": "not_applicable",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of purpose",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose + personal statement, up to 4,000 characters each",
+        "note": "",
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three letters.",
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Statement of purpose",
+        "Personal statement",
+        "TOEFL/IELTS",
+        "Supplemental materials"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": null,
+        "source_url": "https://health.ucdavis.edu/phs/academic/mph/prospective",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee fellowships only for US citizens/PR/AB540/DACA.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "MPH fees in a PDF on the UC Davis professional tuition page (not readable); program page does not list tuition. Students auto-enrolled in SHIP.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not captured",
+        "source_url": "https://afs.ucdavis.edu/student-resources/tuition-fees/professional",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MPH internal fellowships",
+            "amount_text": "Not stated",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2026-12-01",
+            "url": "https://health.ucdavis.edu/phs/academic/mph/prospective"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Federal aid for US citizens/PR only; internationals may apply for supplemental aid via UC Davis Health Financial Aid. Limited GSR/TA positions."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-22"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "56 units over 12-14 months (duration_months set to 13 as midpoint).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not captured",
+          "english: new-scale TOEFL equivalent not stated",
+          "application.rounds: priority deadline passed",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

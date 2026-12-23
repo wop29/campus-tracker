@@ -1,0 +1,843 @@
+{
+  "school": "Concordia University",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-concordia-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Concordia University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.concordia.ca",
+        "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.concordia.ca/admissions/undergraduate/programs.html",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/application-deadlines.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international recommended)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "General Fall deadline is March 1; international applicants are told to apply by February 1 to allow time for CAQ/study permit. Year not printed on page; assumed same dates for Fall 2027."
+          },
+          {
+            "name": "Fall 2027 international target date",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended date for international applicants (immigration processing)."
+          },
+          {
+            "name": "Winter 2028",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-02",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "General Winter deadline Nov 2; international applicants should apply by Aug 1. Not all programs accept Winter entry."
+          }
+        ],
+        "rolling": false,
+        "notes": "Up to three program choices per application. Late applications may be considered if space remains. Departments may have their own deadlines for portfolios/auditions/letters of intent.",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/application-deadlines.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels (two A-levels or four AS-levels)",
+          "American high school diploma",
+          "French Baccalaureate"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia country table lists Ijazah SMA (Upper Secondary School Diploma) as the accepted credential; 'good grades' required, no numeric minimum published. Program-specific averages in A-Z program list.",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 70,
+        "toefl_note": "For tests taken from Jan 2026 (new 1-6 scale): 4.0 overall, no section below 3.5. Institution code 0956.00. MyBest accepted.",
+        "duolingo": 105,
+        "pte": 50,
+        "other": "CAEL 50 (no part below 50); Cambridge C1 Advanced 175 (no part below 165); C2 Proficiency 190; PTE needs 46 in speaking and writing; Duolingo needs no subscore below 90.",
+        "waiver_note": "Exempt e.g. with 3+ years of study where English is the sole language of instruction at an accredited institution, IB Group 1 English, or 3+ years study in listed English-speaking countries. Scores must be under 2 years old. Some programs (Education, Creative Writing, Child Studies, TESL, etc.) need higher scores.",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/requirements/english-language-proficiency.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "ACT/SAT not required.",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/requirements/international.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No general essay. Some programs require a letter of intent, portfolio or audition (arranged with the department).",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/apply.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for general admission (only for applicants under 16 and home-schooled applicants).",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/apply.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "Ijazah SMA",
+        "English test scores",
+        "passport",
+        "CAQ and study permit after admission"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Some programs may interview as a departmental requirement.",
+        "source_url": "https://www.concordia.ca/admissions/undergraduate/apply.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 103,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; cannot be waived. Credit card required.",
+        "tuition_per_year": 34800,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International rate, 30 credits/year at $1,160/credit (Arts & Science). Engineering/CS $1,285/credit (~$38,550); John Molson business $1,400/credit (~$42,000). Excludes compulsory fees. Annual totals computed from per-credit rates.",
+        "source_url": "https://www.concordia.ca/students/financial/tuition-fees/rates/undergrad.html",
+        "living_cost_per_year": 26521,
+        "living_currency": "CAD",
+        "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Faculty entrance scholarships",
+            "amount_text": "Not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.concordia.ca/students/financial/scholarships-funding/scholarships.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Concordia Undergraduate Excellence Awards ($4,000) are only for students who studied in Canada. No international-specific undergraduate entrance scholarship found on the official page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "John Molson School of Business (BComm)",
+          "note": "Requires math (Calculus/Pre-Calculus or, for BComm, Algebra II/College Algebra for American curriculum); check program page for Indonesian equivalents."
+        },
+        {
+          "faculty": "Gina Cody School of Engineering and Computer Science",
+          "note": "Math-required programs; check A-Z program page for prerequisites."
+        },
+        {
+          "faculty": "Fine Arts / some departments",
+          "note": "Portfolio, audition, interview or letter of intent may be required with separate deadlines."
+        }
+      ],
+      "notes": "Quebec: CAQ (Quebec Acceptance Certificate) required before the federal study permit. Deadline year not printed; dates assumed to repeat for 2027.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline page does not state year; assumed unchanged for Fall 2027",
+          "eligibility_indonesia: no minimum SMA average published",
+          "funding: no international undergraduate entrance scholarship amounts published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-concordia-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Concordia University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.concordia.ca",
+        "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+      },
+      "program": {
+        "name": "MBA (John Molson School of Business)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 22,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.concordia.ca/jmsb/mba.html",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/faq.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (study permit applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed on FAQ; assumed for Fall 2027."
+          },
+          {
+            "name": "Winter 2028 (study permit applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open 12 months before the intake term. 45 credits over about 20-24 months; international students must study full-time.",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/faq.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Undergraduate degree with minimum overall B (or equivalent) from an accredited university; at least 2 years full-time post-graduation work experience (admitted average about 6 years).",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "No section below 20. For tests after Jan 2026: 4.5 overall, no section below 4.0.",
+        "duolingo": 120,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exempt with 3 years full-time study at an accredited university in an exempt country. Scores valid 2 years. Duolingo listed as 120 overall (page shows an odd 120 section minimum; confirm).",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT required (GRE accepted, GMAT 'highly preferred'). No minimum; successful applicants typically above 49th percentile. Waiver only for applicants with an eligible Canadian university degree. Scores within 5 years.",
+        "source_url": "https://concordia.ca/jmsb/mba/admissions/gmat.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about 500 words",
+        "note": "",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/application-guide.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional (at least two professional), senior to applicant",
+        "note": "Letters valid one academic year.",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "GMAT/GRE score report",
+        "passport",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Video interview for eligible applicants; 14 days to complete after invitation.",
+        "source_url": "https://www.concordia.ca/jmsb/mba/admissions/application-guide.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable. (General Concordia grad fee is $103; MBA pages state $100.) $250 deposit to confirm offer.",
+        "tuition_per_year": 30100,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated total program cost $60,200 for international full-time (45 credits, four terms); per-year figure is half of total, computed.",
+        "source_url": "https://www.concordia.ca/jmsb/mba/tuition-aid.html",
+        "living_cost_per_year": 26521,
+        "living_currency": "CAD",
+        "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MBA entrance scholarships (merit)",
+            "amount_text": "Not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.concordia.ca/jmsb/mba/tuition-aid.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Full-time admits automatically considered; amounts not published."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Successful applicants average 5.5 years of work experience; average grade above B.",
+          "source_url": "https://www.concordia.ca/jmsb/mba/admissions/faq.html"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Living cost from Concordia general estimate.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed; assumed unchanged for 2027",
+          "eligibility_indonesia: Indonesian S1 equivalence not published on pages reviewed",
+          "costs.tuition_academic_year: estimate may be for 2026-27 cohort",
+          "funding: scholarship amounts not published",
+          "outcomes.employment: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-concordia-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Concordia University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.concordia.ca",
+        "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+      },
+      "program": {
+        "name": "Master of Applied Computer Science (MApCompSc)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+        "source_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (US and international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Winter 2028 (US and international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Summer 2028 (US and international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "45 credits, course-based; normal duration 2 years full-time (1-2 years). Year not printed; dates assumed to repeat.",
+        "source_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Undergraduate degree in computer science (or graduate diploma in CS) with high standing; Concordia defines high standing as at least B average (3.00/4.30).",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "No part under 20 for no English courses; 79-85 may need English courses after placement test; below 79 refused. Applies to tests from Jan 2026.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "CAEL 70; Cambridge CAE/CPE 180. PTE 61 with no part under 53. Gina Cody: IELTS 6.0 (no part below 5.5), DET 110-115 or PTE 50-56 admitted with mandatory ENCS 5721/6721 English courses.",
+        "waiver_note": "IELTS 6.5 with 6.5 in every band avoids extra English courses. Waiver with 3 years of university study in a listed exempt country.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/english-language-proficiency.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on program or requirements page.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about 600 words",
+        "note": "",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Gina Cody course-based programs require two letters.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (unofficial at application)",
+        "proof of legal status/passport",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 103,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; no fee waivers.",
+        "tuition_per_year": 17888,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International course-based rate $795/credit (2026-27 cohort, fixed for program); 45 credits = $35,775 total, ~$17,888/yr over 2 years (computed). Excludes compulsory fees.",
+        "source_url": "https://www.concordia.ca/students/financial/tuition-fees/rates/grad.html",
+        "living_cost_per_year": 26521,
+        "living_currency": "CAD",
+        "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "International Tuition Award of Excellence is for doctoral students only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Tuition computed from per-credit rate; confirm with Concordia's fee estimator.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed; assumed unchanged",
+          "eligibility_indonesia: Indonesian S1 equivalence not published on pages reviewed",
+          "funding: no master's entrance scholarship identified",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-concordia-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Concordia University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.concordia.ca",
+        "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.concordia.ca/academics/graduate/civil-engineering-meng.html",
+        "source_url": "https://www.concordia.ca/academics/graduate/civil-engineering-meng.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Summer 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "45 credits, 2 years. Year not printed; dates assumed to repeat.",
+        "source_url": "https://www.concordia.ca/academics/graduate/civil-engineering-meng.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree in engineering or equivalent with high standing (at least B average, 3.00/4.30).",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "No part under 20 for no English courses; 79-85 may need English courses after placement test; below 79 refused. Applies to tests from Jan 2026.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "CAEL 70; Cambridge CAE/CPE 180. PTE 61 with no part under 53. Gina Cody: IELTS 6.0 (no part below 5.5), DET 110-115 or PTE 50-56 admitted with mandatory ENCS 5721/6721 English courses.",
+        "waiver_note": "IELTS 6.5 with 6.5 in every band avoids extra English courses. Waiver with 3 years of university study in a listed exempt country.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/english-language-proficiency.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about 600 words",
+        "note": "",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Gina Cody course-based programs require two letters.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (unofficial at application)",
+        "proof of legal status/passport",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.concordia.ca/academics/graduate/civil-engineering-meng.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 103,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; no fee waivers.",
+        "tuition_per_year": 17888,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International course-based rate $795/credit; 45 credits = $35,775 total, ~$17,888/yr (computed). Excludes compulsory fees.",
+        "source_url": "https://www.concordia.ca/students/financial/tuition-fees/rates/grad.html",
+        "living_cost_per_year": 26521,
+        "living_currency": "CAD",
+        "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed; assumed unchanged",
+          "eligibility_indonesia: Indonesian S1 equivalence not published",
+          "funding: none identified for course-based MEng",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-concordia-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Concordia University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.concordia.ca",
+        "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+      },
+      "program": {
+        "name": "MA in Public Policy and Public Administration (MPPPA)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.concordia.ca/academics/graduate/public-policy-administration.html",
+        "source_url": "https://www.concordia.ca/academics/graduate/public-policy-administration.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (all applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants strongly encouraged to apply early. Winter entry (Sept 1) is listed for Canadian residents only."
+          }
+        ],
+        "rolling": false,
+        "notes": "45 credits, course-based (Option A courses; Option B with 4-month internship).",
+        "source_url": "https://www.concordia.ca/academics/graduate/public-policy-administration.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Undergraduate degree in Political Science or related discipline; minimum GPA 3.30 (or equivalent) normally required.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "No part under 20 for no English courses; 79-85 may need English courses after placement test; below 79 refused. Applies to tests from Jan 2026.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "CAEL 70; Cambridge CAE/CPE 180. PTE 61 with no part under 53.",
+        "waiver_note": "IELTS 6.5 with 6.5 in every band avoids extra English courses. Waiver with 3 years of university study in a listed exempt country.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/english-language-proficiency.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, about 600 words (general Concordia guideline)",
+        "note": "",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Concordia default for non-Gina Cody programs is three letters.",
+        "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (unofficial at application)",
+        "proof of legal status/passport",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 103,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; no fee waivers.",
+        "tuition_per_year": 17888,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International course-based Arts & Science rate $795/credit; 45 credits = $35,775 total, ~$17,888/yr (computed). Excludes compulsory fees.",
+        "source_url": "https://www.concordia.ca/students/financial/tuition-fees/rates/grad.html",
+        "living_cost_per_year": 26521,
+        "living_currency": "CAD",
+        "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Program page points to donor awards; none specific found."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays/recommendations: program page does not list documents; Concordia defaults used",
+          "eligibility_indonesia: Indonesian S1 equivalence not published",
+          "interview: unknown",
+          "outcomes: not published"
+        ]
+      }
+    }
+  ]
+}

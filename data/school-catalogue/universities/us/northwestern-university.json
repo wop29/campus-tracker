@@ -1,0 +1,821 @@
+{
+  "school": "Northwestern University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-northwestern-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Northwestern University",
+        "country": "United States",
+        "city": "Evanston",
+        "control": "private",
+        "website": "https://www.northwestern.edu",
+        "international_page_url": "https://admissions.northwestern.edu/apply/international-students.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.northwestern.edu/",
+        "source_url": "https://admissions.northwestern.edu/apply/application-deadlines.html"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Coalition",
+          "QuestBridge"
+        ],
+        "rounds": [
+          {
+            "name": "QuestBridge",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": null,
+            "note": "QuestBridge National College Match; decisions December 2026. International eligibility not stated."
+          },
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": "23:59",
+            "timezone": "local (applicant's time zone)",
+            "decision_date": "2026-12-15",
+            "applies_to_international": true,
+            "note": "Decision mid-December 2026 (date approximate). Financial aid documents due 2026-12-01; deposit due Feb 1."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": "23:59",
+            "timezone": "local (applicant's time zone)",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision late March 2027. Financial aid documents due 2027-02-01; reply by May 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 entry. Common App or Coalition with Scoir (not both). Internationals follow the general deadlines; fall entry only.",
+        "source_url": "https://admissions.northwestern.edu/apply/application-deadlines.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "National curriculum transcripts",
+          "IB Diploma",
+          "A-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Certified English translations of original transcripts required. Applicants should complete a secondary program that allows university entry at home; other curricula evaluated individually.",
+        "source_url": "https://admissions.northwestern.edu/faqs/international-applicants"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT accepted (code 1565); no minimum set. TOEFL ITP Plus for China not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo English Test and IELTS (incl. IELTS Indicator) accepted; no minimum scores set; official scores only, no superscoring.",
+        "waiver_note": "Required if first language is not English or secondary schooling was not in English.",
+        "source_url": "https://admissions.northwestern.edu/faqs/international-applicants"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Test-optional for 2026-27; self-reporting allowed; ACT science optional.",
+        "source_url": "https://catalogs.northwestern.edu/undergraduate/admission"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App / Coalition essay plus Northwestern short-answer responses",
+        "note": "Supplemental prompt text not captured (Application Materials page did not load).",
+        "source_url": "https://admissions.northwestern.edu/faqs/application-process"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "teacher(s) and counselor",
+        "note": "Required count not stated on pages read.",
+        "source_url": "https://admissions.northwestern.edu/faqs/application-process"
+      },
+      "other_documents": [
+        "Transcript (certified English translation)",
+        "Extracurricular activities list",
+        "Optional Schoolhouse.world certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Optional InitialView interview for international applicants; considered if completed, no disadvantage if not.",
+        "source_url": "https://admissions.northwestern.edu/faqs/international-applicants"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": null,
+        "fee_waiver_note": "Fee waiver available for those who cannot afford the fee.",
+        "tuition_per_year": 71802,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition full-time; fees $1,260; total COA $99,375. Year not printed on page; assumed current (2026-27).",
+        "living_cost_per_year": 26313,
+        "living_currency": "USD",
+        "living_source_note": "University on-campus estimate: housing & meals $22,941 + books $1,239 + personal $2,079 + loan fees $54; transport varies.",
+        "source_url": "https://undergradaid.northwestern.edu/aid-basics-eligibility/cost-of-attendance.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "yes",
+        "note": "Meets 100% of demonstrated need for all admitted first-years, but admission is need-aware for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "McCormick School of Engineering",
+          "note": "Recommended 3.5-4 units of math incl. trigonometry (most have calculus) and 2 units of science, chemistry and physics recommended."
+        },
+        {
+          "faculty": "Bienen School of Music",
+          "note": "Supplemental application and audition required."
+        },
+        {
+          "faculty": "Integrated Science Program / MMSS (Weinberg)",
+          "note": "Separate special application required."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: amount not shown on pages read",
+          "essays: supplemental prompt not captured",
+          "recommendations.count: not stated",
+          "english: no minimum scores published",
+          "costs.tuition_academic_year: page undated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northwestern-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Northwestern University",
+        "country": "United States",
+        "city": "Evanston",
+        "control": "private",
+        "website": "https://www.northwestern.edu",
+        "international_page_url": "https://admissions.northwestern.edu/apply/international-students.html"
+      },
+      "program": {
+        "name": "Master in Management (MiM), Kellogg School of Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://kellogg.northwestern.edu/programs/master-in-management/",
+        "source_url": "https://kellogg.northwestern.edu/programs/master-in-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-28",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-16",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-10",
+            "applies_to_international": true,
+            "note": "Last round open to applicants who need a US visa."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-21",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-05-26",
+            "applies_to_international": false,
+            "note": "Only for applicants who will not need a visa."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-02",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-06-23",
+            "applies_to_international": false,
+            "note": "Only for applicants who will not need a visa."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-27 cycle. Video essay due 96 hours after the round deadline.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "For early-career applicants: graduated on/after Jan 2025 (or graduating before Jul 2027) with under 2 years full-time work by Sep 2027. Non-4.0 GPA scales need a NACES (e.g., WES) course-by-course evaluation.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted; no minimum scores published.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not needed with a US degree or a degree from an English-only institution; committee may still request a score.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required; waived only for Northwestern undergrads or undergrad GPA 3.4+/4.0. Single-sitting scores only.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Written essay in two parts: (I) the experiences and decisions that brought you here and why now; (II) what you hope to contribute to your classmates (paraphrased)",
+            "word_limit": 450,
+            "required": true
+          },
+          {
+            "prompt": "Video essay: three questions, 20 seconds to prepare and up to 1 minute each",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": null,
+        "note": "",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "1 academic (preferably professor) + 1 non-family supervisor/advisor",
+        "note": "Peer and family-friend references not recommended.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "other_documents": [
+        "One-page resume (PDF)",
+        "Transcripts",
+        "GMAT/GRE score or waiver",
+        "Course-by-course evaluation if non-4.0 GPA scale"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Virtual (Zoom) interviews by invitation on a rolling basis after the deadline.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for military and recent TFA/Title I/AmeriCorps/Peace Corps.",
+        "tuition_per_year": 71724,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program tuition; academic year not named on page. Total estimated COA $108,659.",
+        "living_cost_per_year": 31327,
+        "living_currency": "USD",
+        "living_source_note": "Kellogg estimate: food & housing $22,941 + books $1,692 + travel $1,551 + personal $2,835; health insurance $5,996 not included in this figure.",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-tuition-and-fin-aid/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Kellogg MiM merit scholarships",
+            "amount_text": "Varies",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-tuition-and-fin-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit consideration automatic; need-based requires MiM Optional Scholarship form. Internationals can use private loans (no federal loans). International eligibility for scholarships not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "85% of job-seekers in the Class of 2025 accepted a role within 6 months.",
+          "source_url": "https://kellogg.northwestern.edu/programs/master-in-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: no minimum scores published",
+          "costs.tuition_academic_year: not stated on page",
+          "stem_designated: not stated",
+          "funding: international eligibility not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northwestern-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Northwestern University",
+        "country": "United States",
+        "city": "Evanston",
+        "control": "private",
+        "website": "https://www.northwestern.edu",
+        "international_page_url": "https://admissions.northwestern.edu/apply/international-students.html"
+      },
+      "program": {
+        "name": "MS in Artificial Intelligence (MSAI), McCormick School of Engineering",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 15,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions/tuition-financial-aid.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Recommended deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page shows 'December 15' without a year; assumed 2026 for Fall 2027."
+          },
+          {
+            "name": "Final deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page shows 'April 15' without a year; late applications may not get full consideration if full."
+          }
+        ],
+        "rolling": false,
+        "notes": "Years not printed on the page; verify.",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "BA/BS in Computer Science or related field; 2+ years related work experience strongly preferred; GitHub/open-source evidence reviewed.",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL iBT 100+ (paper 600+) within two years of enrolment.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Accredited 4-year degree taught in English, or degree from an accredited US institution (some need approval).",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; considered if submitted.",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why this program, what you would add to classmates, and career goals (paraphrased)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Describe a significant problem AI systems will help solve in the next five years (paraphrased)",
+            "word_limit": 300,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two-section statement",
+        "note": "",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "undergraduate faculty or current employers/managers",
+        "note": "",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts",
+        "Optional portfolio evidence (GitHub etc.)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": null,
+        "fee_waiver_note": "",
+        "tuition_per_year": 70986,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$23,662 per quarter full-time; traditional track pays 4 quarters (~$94,648 total). Program estimates total cost ~$125,000.",
+        "living_cost_per_year": 24000,
+        "living_currency": "USD",
+        "living_source_note": "Program estimate ~$24,000/yr on-campus living, plus ~$5,000 personal/transport and $500-1,000 textbooks.",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions/tuition-financial-aid.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Program offers no grants, scholarships or TAships to any students; NU health insurance required for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Duration: four tuition quarters across ~15 months (fall, winter, spring, summer internship, fall). MSAI+X track starts in summer.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not on page",
+          "application.rounds: years not printed",
+          "interview: not mentioned",
+          "program.duration_months: derived from 4 quarters + summer",
+          "stem_designated: inferred from field; confirm on I-20"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northwestern-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Northwestern University",
+        "country": "United States",
+        "city": "Evanston",
+        "control": "private",
+        "website": "https://www.northwestern.edu",
+        "international_page_url": "https://admissions.northwestern.edu/apply/international-students.html"
+      },
+      "program": {
+        "name": "MS in Civil and Environmental Engineering, McCormick",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (encouraged)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling; decisions begin end of April."
+          },
+          {
+            "name": "Hard deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Portal may close early when cohort is full; too late for most visa timelines."
+          }
+        ],
+        "rolling": true,
+        "notes": "Fall 2027 rolling admission.",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "TOEFL iBT 85 (CBT 213, PBT 550). Page's score-age note still refers to Fall 2026.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required with a degree from an English-language institution.",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required or used for 2027 MS admission.",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement (500-1,000 words) + personal statement (125-250 words)",
+        "note": "",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Minimum two, submitted electronically.",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "other_documents": [
+        "Resume (highly recommended)",
+        "Transcripts"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": null,
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": null,
+        "tuition_academic_year": null,
+        "tuition_note": "Not listed on department page; not in McCormick SFS table (likely Graduate School rate).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Specializations: Environmental Engineering & Science; Underground Science & Engineering; Structural Engineering & Design; Transportation Systems Analysis & Planning; Architectural Engineering & Sustainable Design.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "costs: fee and tuition not found",
+          "program.duration_months: not stated",
+          "interview: not stated",
+          "funding: not captured",
+          "stem_designated: inferred from field"
+        ]
+      }
+    },
+    {
+      "record_id": "us-northwestern-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Northwestern University",
+        "country": "United States",
+        "city": "Evanston",
+        "control": "private",
+        "website": "https://www.northwestern.edu",
+        "international_page_url": "https://admissions.northwestern.edu/apply/international-students.html"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), Feinberg School of Medicine",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Early decision (priority)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; assumed for 2027 entry."
+          },
+          {
+            "name": "Summer start (full-time)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; full-time one-year option starts in summer."
+          }
+        ],
+        "rolling": false,
+        "notes": "May 1 fall start is part-time only (not visa-eligible). Years not printed; verify.",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL iBT 100 (PBT 600) within two years of entry.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Alternative: transcripts from an English-instruction degree.",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional (SOPHAS code 6981); MCAT also optional.",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose and objectives (SOPHAS)",
+        "note": "No prompt or limit given on program page.",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "SOPHAS asks for three names; file complete after two.",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "other_documents": [
+        "Transcripts (via SOPHAS)",
+        "CollegeNET verification"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Some applicants invited to interview (in person or phone).",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": null,
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": null,
+        "tuition_academic_year": null,
+        "tuition_note": "Not listed; refers to Student Financial Services.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Feinberg MPH partial tuition scholarship",
+            "amount_text": "Up to $20,000 (full-time one-year)",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No separate application. Full-time admits generally F-1 eligible with first-year funding proof."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Northwestern has no MPP; MPH chosen for this field group.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: years not printed",
+          "costs: fee, tuition and living not found",
+          "program.duration_months: 'one-year' full-time option, months not stated",
+          "funding: international eligibility not stated"
+        ]
+      }
+    }
+  ]
+}

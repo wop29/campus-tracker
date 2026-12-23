@@ -1,0 +1,739 @@
+{
+  "school": "McMaster University",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-mcmaster-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "McMaster University",
+        "country": "Canada",
+        "city": "Hamilton",
+        "control": "public",
+        "website": "https://www.mcmaster.ca",
+        "international_page_url": "https://future.mcmaster.ca/info-hub/international/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://future.mcmaster.ca",
+        "source_url": "https://www.ouac.on.ca/guide/undergrad-mcmaster"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline (most Level I programs)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Engineering I and Computer Science I supplementary due Jan 28, 2027 23:59 ET; Arts & Science and Integrated Science supplementary Feb 1; Health Sciences supplementary early Feb 2027"
+          }
+        ],
+        "rolling": false,
+        "notes": "International applicants use OUAC (105). Unofficial transcripts accepted for initial review; offers based on grades received by May 15; decisions by May 28, 2027 (Group A).",
+        "source_url": "https://www.ouac.on.ca/guide/undergrad-mcmaster"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "IB",
+          "A-levels (GCE)",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia-specific requirement not found (country page not reachable)",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "Before 21 Jan 2026: 86 with 20 in each section. New scale: 4.5 overall (R/W/S 4.0, L 4.5). Home Edition accepted; MyBest not.",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "Duolingo 120 (R115 W125 L110 S115); PTE 60 (W/S 60); Cambridge 180 (176 each). MELD/STEP pathway options for near-misses.",
+        "waiver_note": "Discretionary: 4+ years full-time non-ESL study in English-speaking country or English-medium institution, or 4+ years residence in English-speaking country",
+        "source_url": "https://future.mcmaster.ca/apply/requirements/english-proficiency/"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "Not stated",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No general essay; program supplementary applications (Engineering, CS, Arts & Science, Health Sciences, Integrated Science, Nursing Casper)",
+        "source_url": "https://www.ouac.on.ca/guide/undergrad-mcmaster"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "English test",
+        "supplementary applications where required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No general interview mentioned",
+        "source_url": "https://www.ouac.on.ca/guide/undergrad-mcmaster"
+      },
+      "costs": {
+        "application_fee": 159,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "OUAC base fee (3 choices); $51 per extra choice; McMaster Engineering +$50, Health Sciences +$30; document evaluation fee $95 for Group B",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "2026-27 schedule is a linked spreadsheet; not read",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://ouac.on.ca/guide/105-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Undergraduate Student Entrance Awards",
+            "amount_text": "Up to CAD 200,000 over four years",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://future.mcmaster.ca/info-hub/international/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering I",
+          "note": "Supplementary application due Jan 28, 2027; extra $50 OUAC fee"
+        },
+        {
+          "faculty": "Honours Health Sciences",
+          "note": "Supplementary application early Feb 2027; extra $30 OUAC fee"
+        },
+        {
+          "faculty": "Arts & Science (Honours)",
+          "note": "Supplementary application due Feb 1, 2027"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia: Indonesia requirement not found",
+          "costs.tuition_per_year: not read",
+          "costs.living_cost_per_year: not found",
+          "tests.sat_act: not stated",
+          "funding: award criteria/deadline not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcmaster-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "McMaster University",
+        "country": "Canada",
+        "city": "Hamilton",
+        "control": "public",
+        "website": "https://www.mcmaster.ca",
+        "international_page_url": "https://future.mcmaster.ca/info-hub/international/"
+      },
+      "program": {
+        "name": "Master of Management in AI and Analytics (MMAI), full-time, DeGroote",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Round 2 (Vector Scholarship consideration)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-25",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Round 3 (final international deadline)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-14",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions typically 4-6 weeks after deadline"
+          }
+        ],
+        "rolling": false,
+        "notes": "New program (launches Sept 2026). Applications reviewed only once complete.",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Honours bachelor's (Eng, Science, CS, Stats, Math, Business, Economics preferred); recommended B average (8/12) in last two years; one university course each in math, statistics and programming within 5 years.",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if prior degree taught in English plus residence/study conditions met",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required but encouraged",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal essay (prompt not published on admissions page)",
+        "note": "",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic and one professional encouraged",
+        "note": "",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "other_documents": [
+        "resume (DeGroote template encouraged)",
+        "transcripts",
+        "English test if required",
+        "Kira online interview"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira online interview required before submitting; possible one-on-one interview later",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not on admissions page",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vector Scholarship in AI (Round 2 consideration)",
+            "amount_text": "Not stated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-11-25",
+            "url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "8-month practicum and 4-month industry work term.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not found",
+          "essays.items: prompt not published",
+          "english.ielts_min_band: not stated",
+          "eligibility.indonesian_bachelor_accepted: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcmaster-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "McMaster University",
+        "country": "Canada",
+        "city": "Hamilton",
+        "control": "public",
+        "website": "https://www.mcmaster.ca",
+        "international_page_url": "https://future.mcmaster.ca/info-hub/international/"
+      },
+      "program": {
+        "name": "Master of Engineering (M.Eng.) in Computing and Software (course-based with project)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 20,
+        "format": "full-time (part-time permitted)",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.eng.mcmaster.ca//app/uploads/2026/09/CAS_reg_meng_2025.pdf",
+        "source_url": "https://www.eng.mcmaster.ca//app/uploads/2026/09/CAS_reg_meng_2025.pdf",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027, international applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-28",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Faculty of Engineering deadline for September 2027 start (domestic: July 31)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via McMaster School of Graduate Studies online application. Department info sheet says applicants must name 3 potential supervisors and that all programs require supervisor acceptance.",
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised bachelor's in Computer Science, Engineering or Mathematics (others with strong computing background considered); at least B average in 3rd- and 4th-year courses (department sheet: anticipated min B-, 70-72%). Expected background: data structures, algorithms, programming languages, software design, discrete math, automata, calculus, linear algebra, statistics.",
+        "source_url": "https://www.eng.mcmaster.ca//app/uploads/2026/09/CAS_reg_meng_2025.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "Faculty of Engineering minimum.",
+        "duolingo": null,
+        "pte": 70,
+        "other": "CAEL 70 (60 per band); MELAB 85",
+        "waiver_note": "Applicants whose previous studies were in English may be exempt.",
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned.",
+        "source_url": "https://www.eng.mcmaster.ca//app/uploads/2025/11/CAS-Graduate-Information-1.pdf",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Interest (no length given)",
+        "note": "",
+        "source_url": "https://www.eng.mcmaster.ca//app/uploads/2025/11/CAS-Graduate-Information-1.pdf",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "Two academic references via eReference.",
+        "source_url": "https://www.eng.mcmaster.ca//app/uploads/2025/11/CAS-Graduate-Information-1.pdf",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree completion certificate",
+        "CV",
+        "English test results",
+        "list of 3 potential supervisors"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": "https://www.eng.mcmaster.ca//app/uploads/2025/11/CAS-Graduate-Information-1.pdf",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; application not considered until paid.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International MEng fee is in the Registrar's 2026-27 graduate fee schedule spreadsheet (could not be opened); department sheet says pending Board approval.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://gs.mcmaster.ca/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No funding listed for the course-based MEng."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Six one-term graduate courses plus a project (no thesis). Courses within 16 months, project about 4 months; duration_months=20 is our sum of these, matching the department's '2 years (20 months)' note for full-time master's. Department info sheet and regulations PDF are undated/2025; check the department before applying.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: international fee not accessible",
+          "interview: not stated",
+          "essays: no length or prompt",
+          "english.duolingo: not listed",
+          "supervisor requirement for course-based MEng unclear",
+          "funding: none listed",
+          "costs.living_cost_per_year: not read",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcmaster-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "McMaster University",
+        "country": "Canada",
+        "city": "Hamilton",
+        "control": "public",
+        "website": "https://www.mcmaster.ca",
+        "international_page_url": "https://future.mcmaster.ca/info-hub/international/"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Civil Engineering (course-based)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/",
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 start (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-28",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Faculty of Engineering general graduate deadline; Civil listed under general table"
+          }
+        ],
+        "rolling": false,
+        "notes": "Faculty also lists January 2027 (intl deadline June 30, 2026) and May 2027 (intl Oct 31, 2026) starts; whether Civil MEng admits in those terms not confirmed.",
+        "source_url": "https://www.eng.mcmaster.ca/?p=3144"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Minimum average not stated on faculty page",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 88,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": 70,
+        "other": "CAEL 70 (60 per band); MELAB 85",
+        "waiver_note": "Applicants whose previous studies were in English may be exempt",
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest",
+        "note": "",
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic",
+        "note": "Count not stated",
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
+      },
+      "other_documents": [
+        "official transcripts",
+        "academic references",
+        "English test",
+        "statement of interest",
+        "program-specific documents"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "eligibility: minimum average not found",
+          "costs.application_fee: not found",
+          "costs.tuition_per_year: not found",
+          "recommendations.count: not stated",
+          "program.duration_months: not stated",
+          "tests.gmat_gre: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcmaster-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "McMaster University",
+        "country": "Canada",
+        "city": "Hamilton",
+        "control": "public",
+        "website": "https://www.mcmaster.ca",
+        "international_page_url": "https://future.mcmaster.ca/info-hub/international/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mph.healthsci.mcmaster.ca",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/requirements/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "2027 deadline not published on pages checked. Requirements page says references are due Feb 14, two weeks after the application deadline (implying about Jan 31) but year not given. First offers typically early April.",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/application-process"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year degree in any subject with B+ (77%) in final ten 300/400-level courses; stats or math course at B+ or higher. International applicants: same requirements; notarized translation for non-English transcripts; WES encouraged.",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/requirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 92,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if degree taught in English and transcript or letter confirms it",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No test mentioned",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/requirements/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Interest, max 750 words: public health motivation, use of training, what you bring, why McMaster MPH, teamwork and leadership",
+        "note": "",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/requirements/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic (one may be a work supervisor if 3+ years out of school)",
+        "note": "",
+        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/requirements/"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (notarized translation if not English)",
+        "English test if required",
+        "statistics course syllabus (recommended)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: 2027 deadline not published",
+          "costs.application_fee: not found",
+          "costs.tuition_per_year: not found",
+          "program.duration_months: not stated",
+          "interview: not stated"
+        ]
+      }
+    }
+  ]
+}

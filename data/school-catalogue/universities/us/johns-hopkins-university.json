@@ -1,0 +1,805 @@
+{
+  "school": "Johns Hopkins University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-johns-hopkins-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Johns Hopkins University",
+        "country": "United States",
+        "city": "Baltimore",
+        "control": "private",
+        "website": "https://www.jhu.edu",
+        "international_page_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://apply.jhu.edu/",
+        "source_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Coalition"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision I",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-11",
+            "applies_to_international": true,
+            "note": "Financial aid deadline 2026-11-15; reply by 2027-01-15. ED Agreement signed by student, parent and counselor."
+          },
+          {
+            "name": "Early Decision II",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2027-01-02",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-12",
+            "applies_to_international": true,
+            "note": "Financial aid deadline 2027-01-15 (JHU notes changes after a CSS Profile/IDOC outage; check link); reply by 2027-02-26."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-02",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-24",
+            "applies_to_international": true,
+            "note": "Financial aid deadline 2027-02-15; reply by 2027-05-01."
+          }
+        ],
+        "rolling": false,
+        "notes": "Page labels these as the 2026-27 cycle (dates Nov 2026-Mar 2027, i.e. fall 2027 entry). Coalition = Coalition on Scoir.",
+        "source_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "National curriculum transcripts",
+          "IB Diploma",
+          "A-levels",
+          "O-levels",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Official record for the equivalent of US grades 9-11 plus completion certificates/exam results; verified English translation for non-English documents. GPA/rank can be left blank if school does not use them.",
+        "source_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "New TOEFL iBT scale: minimum 5 total, preferred sub-scores Reading 5.5, Listening 5.5, Writing 5, Speaking 5.",
+        "duolingo": 120,
+        "pte": null,
+        "other": "Cambridge C1 Advanced / C2 Proficiency 185+",
+        "waiver_note": "Recommended (not strictly required) for applicants whose primary language is not English or who have not attended an English-language school in the last three years.",
+        "source_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/standardized-testing/"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required for the 2026-27 cycle (considered holistically); self-reported scores accepted, official on enrolment. One meta description on the testing page still says test-optional through 2025-26.",
+        "source_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Community essay. Opens: community \"depends on bridge builders who can listen to differing perspectives.\" Asks you to draw on your own experiences and reflect on engaging across differences and how it has shaped your approach to building bridges, enhancing community and working with others. (Paraphrased; copy exact text from the application.)",
+            "word_limit": 350,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App / Coalition essay (650 words)",
+        "note": "Optional short essay if applying to a Direct Matriculation master's program (International Health, International Relations, MBA).",
+        "source_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "teachers of two different academic subjects + counselor (Secondary School Report)",
+        "note": "Extra recommendations optional via portal.",
+        "source_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements"
+      },
+      "other_documents": [
+        "Secondary School Report + school profile",
+        "Transcript (verified English translation)",
+        "Mid-year report (mid-February)",
+        "Certification of Finances (all international citizens)",
+        "CSS Profile or JHU International Student Financial Aid Application (if seeking aid)",
+        "Early Decision Agreement (ED only)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Interviews not mentioned on the deadlines or international pages.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver via Common App/Coalition or JHU fee waiver request form.",
+        "tuition_per_year": 68670,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time tuition; one-time $500 matriculation fee. Freshman on-campus total COA $94,858 (health insurance $3,624 extra, not waivable for F-1).",
+        "living_cost_per_year": 25688,
+        "living_currency": "USD",
+        "living_source_note": "University 2026-27 freshman on-campus estimate: housing $13,073 + food $8,894 + personal $1,606 + books $1,377 + travel $738.",
+        "source_url": "https://sfs.jhu.edu/cost-tuition/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Need-aware for internationals; meets 100% of demonstrated need for admitted internationals without loans, but only ~10% of international students receive aid. Must request aid at first-year application; no CSS fee waivers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Whiting School of Engineering (Biomedical Engineering)",
+          "note": "Indicate BME as first-choice major on the application; no separate application."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "essays: prompt paraphrased (verbatim text needed from application)",
+          "interview: not mentioned",
+          "tests: testing page meta text conflicts (says test-optional through 2025-26); deadlines page says required",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-johns-hopkins-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Johns Hopkins University",
+        "country": "United States",
+        "city": "Baltimore",
+        "control": "private",
+        "website": "https://www.jhu.edu",
+        "international_page_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "program": {
+        "name": "MS in Finance (full-time), Carey Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://carey.jhu.edu/programs/master-science/finance/full-time-12-month",
+        "source_url": "https://carey.jhu.edu/programs/master-science/finance/full-time-12-month"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-21",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-02",
+            "applies_to_international": true,
+            "note": "Initial deposit 2027-01-13."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-24",
+            "applies_to_international": true,
+            "note": "Washington DC campus spaces often fill after Round 2."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-10",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-17",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-10",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-21",
+            "applies_to_international": true,
+            "note": "Final deadline for internationals needing an initial F-1 visa."
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-14",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-05-12",
+            "applies_to_international": false,
+            "note": "Domestic applicants and internationals already able to study in the US."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 full-time MS deadlines. Choose Baltimore or Washington DC (not guaranteed). 9-, 12- and 15-month formats exist.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Non-US degrees need an official course-by-course evaluation from a NACES member (e.g., WES, ECE, IERF) confirming US bachelor's equivalence.",
+        "source_url": "https://carey.jhu.edu/admissions/international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Preferred minimums; MyBest accepted; TOEFL Essentials not accepted.",
+        "duolingo": 130,
+        "pte": 70,
+        "other": null,
+        "waiver_note": "Degree from a US-accredited or English-only-instruction institution, or 4+ years living and working in the US.",
+        "source_url": "https://carey.jhu.edu/admissions/international-applicants"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Test-optional; scores up to 5 years old accepted.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Essay 1 (mandatory prompt shown in application)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Essay 2 (choose from list in application)",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": null,
+        "note": "Each 300-500 words, double-spaced, question named at top. Prompts not shown on public page.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional preferred (work email)",
+        "note": "Up to two read.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Unofficial transcripts",
+        "Course-by-course credential evaluation (non-US degrees)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira video interview required for all full-time MS programs except MiM.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 94500,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time MS tuition (JHU catalogue 2026-27); program page also lists $94,500 total for 12-month track.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://e-catalogue.jhu.edu/university-wide-policies-information/admission-aid/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Carey merit scholarships",
+            "amount_text": "Varies",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://carey.jhu.edu/programs/master-science/finance/full-time-12-month"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Program page says all students are considered for scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class sizes 28-60.",
+          "source_url": "https://carey.jhu.edu/programs/master-science/finance/full-time-12-month"
+        },
+        "employment": {
+          "note": "80% accepted a job offer within 180 days (3-year rolling average, subgroup with permanent US work authorization).",
+          "source_url": "https://carey.jhu.edu/programs/master-science/finance/full-time-12-month"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays: prompts only in application",
+          "costs.living_cost: not captured",
+          "funding: international eligibility not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-johns-hopkins-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Johns Hopkins University",
+        "country": "United States",
+        "city": "Baltimore",
+        "control": "private",
+        "website": "https://www.jhu.edu",
+        "international_page_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "program": {
+        "name": "MSE in Computer Science, Whiting School of Engineering",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions",
+        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; WSE deadlines page says dates apply to 2027 start terms."
+          }
+        ],
+        "rolling": false,
+        "notes": "Spring entry also possible (Oct 1 deadline).",
+        "source_url": "https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/application-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Non-CS applicants need intermediate programming (C++/Java), data structures, systems fundamentals and math foundations.",
+        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Preferred: 100 (0-120 scale) or 5.0 (new 1-6 scale).",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waivers not described on CS page.",
+        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required.",
+        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose",
+        "note": "Optional work sample.",
+        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Transcripts",
+        "Optional work sample"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 68670,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "WSE full-time graduate tuition (JHU catalogue).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://e-catalogue.jhu.edu/university-wide-policies-information/admission-aid/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "interview: not mentioned",
+          "costs.living_cost: not captured",
+          "funding: not captured",
+          "stem_designated: inferred from field"
+        ]
+      }
+    },
+    {
+      "record_id": "us-johns-hopkins-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Johns Hopkins University",
+        "country": "United States",
+        "city": "Baltimore",
+        "control": "private",
+        "website": "https://www.jhu.edu",
+        "international_page_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "program": {
+        "name": "MSE in Civil Engineering, Whiting School of Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://engineering.jhu.edu/case/academics/masters-program/mse-civil-engineering",
+        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; for 2027 start terms."
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/application-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL or IELTS required unless waived; preferred minimums on a separate WSE English policy page (not read).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waiver requests by email to WSE graduate admissions; citizens of non-English-primary countries must submit scores or obtain waiver.",
+        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, 1-3 pages (background, reasons, fit, goals)",
+        "note": "",
+        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+      },
+      "other_documents": [
+        "CV/Resume",
+        "Unofficial transcripts"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 68670,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "WSE full-time graduate tuition (JHU catalogue).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://e-catalogue.jhu.edu/university-wide-policies-information/admission-aid/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "english: minimum scores not read",
+          "program.duration_months: not stated",
+          "costs.living_cost: not captured",
+          "funding: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "us-johns-hopkins-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Johns Hopkins University",
+        "country": "United States",
+        "city": "Baltimore",
+        "control": "private",
+        "website": "https://www.jhu.edu",
+        "international_page_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH, full-time), Bloomberg School of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 11,
+        "format": "full-time",
+        "start_terms": [
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://publichealth.jhu.edu/academics/mph",
+        "source_url": "https://publichealth.jhu.edu/academics/mph"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Full-time July 2027 start",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-03",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://publichealth.jhu.edu/academics/mph"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "2 years full-time paid post-bachelor's health-related work (or relevant doctorate/health professional training); one math and one health-related science course. Non-US records need course-by-course WES ICAP or ECE evaluation.",
+        "source_url": "https://publichealth.jhu.edu/academics/mph"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS, Duolingo or PTE accepted; minimum scores on International Applicants page (not read).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://publichealth.jhu.edu/offices-and-services/office-of-admissions-services/how-to-apply"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE/GMAT/LSAT/MCAT optional.",
+        "source_url": "https://publichealth.jhu.edu/academics/mph"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (no length limit stated)",
+        "note": "",
+        "source_url": "https://publichealth.jhu.edu/offices-and-services/office-of-admissions-services/how-to-apply"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic, professional or mix",
+        "note": "",
+        "source_url": "https://publichealth.jhu.edu/offices-and-services/office-of-admissions-services/how-to-apply"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Official transcripts (with SOPHAS CAS ID)",
+        "Course-by-course credential evaluation"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": null,
+        "fee_waiver_note": "Fee waiver criteria on separate page.",
+        "tuition_per_year": 87480,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time MPH (5 terms) tuition from JHU catalogue.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://e-catalogue.jhu.edu/university-wide-policies-information/admission-aid/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Bloomberg MPH scholarships",
+            "amount_text": "Varies",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://publichealth.jhu.edu/academics/mph"
+          },
+          {
+            "name": "Bloomberg Fellows",
+            "amount_text": "Varies",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://publichealth.jhu.edu/academics/mph"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All admitted MPH applicants auto-considered."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Duration: page gives 11 months-4 years across formats; full-time is the 11-month option.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: SOPHAS fee not stated",
+          "english: minimums not read",
+          "costs.living_cost: not captured",
+          "funding: international eligibility not stated"
+        ]
+      }
+    }
+  ]
+}

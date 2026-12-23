@@ -1,0 +1,895 @@
+{
+  "school": "James Cook University",
+  "country": "Australia",
+  "records": [
+    {
+      "record_id": "au-james-cook-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "James Cook University",
+        "country": "Australia",
+        "city": "Townsville",
+        "control": "public",
+        "website": "https://www.jcu.edu.au",
+        "international_page_url": "https://www.jcu.edu.au/applying-to-jcu/international"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027 (Study Period 1)",
+          "July 2027 (Study Period 2)",
+          "Brisbane: trimester intakes Jan/May/Sep 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.jcu.edu.au/applying-to-jcu/international-applications/academic-and-english-language-entry-requirements",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international-applications/academic-and-english-language-entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Study Period 1, 2027 (semester, Feb start)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for 'all other regions' (incl. Indonesia); South Asia/Africa 2026-12-18"
+          },
+          {
+            "name": "Study Period 2, 2027 (semester, mid-year)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-05-17"
+          },
+          {
+            "name": "Trimester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-21",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; already passed on 2026-12-22. South Asia/Africa 2026-12-07"
+          },
+          {
+            "name": "Trimester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-04-05",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-03-22"
+          },
+          {
+            "name": "Trimester 3, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-07-19",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-07-05"
+          }
+        ],
+        "rolling": false,
+        "notes": "Townsville/Cairns use semesters (Study Periods); JCU Brisbane uses trimesters. Apply via JCU portal (student-jcu.studylink.com) or an authorised agent if your country requires one. Decision usually within 3 weeks of a complete application.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework/international-application-due-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "depends",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "JCU's international guide has an Indonesian SMA column in its course entry-score table (minimum score varies by course). From 2020 the school exam average on the final transcript is used. Exact score per course not extractable; check JCU's country-specific academic levels tool.",
+        "source_url": "https://www.jcu.edu.au/__data/assets/pdf_file/0008/2338532/2026-JCU-International-Guide.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 74,
+        "toefl_note": "Band 1: no section below 18; PTE no section below 52",
+        "duolingo": null,
+        "pte": 52,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 169 (no component below 169)",
+        "waiver_note": "Prior study or work in English may be accepted as evidence (no country list published). Online TOEFL Home Edition, IELTS Online and IELTS Indicator not accepted. Duolingo not listed in JCU's schedule.",
+        "source_url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/admissions-policy-schedule-ii",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT; admission based on secondary results and English.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international-applications/academic-and-english-language-entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay required for general undergraduate entry (except Medicine, Dentistry, Vet Science which have written application/interview).",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international-applications/academic-and-english-language-entry-requirements",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Not required for general entry.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts (official, digital)",
+        "SMA certificate/Ijazah (original + English)",
+        "English test score",
+        "passport (before accepting offer)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None for most courses; Medicine/Dentistry/Vet Science interview. Genuine Student checks may involve an interview.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee mentioned on JCU's how-to-apply page.",
+        "tuition_per_year": 36896,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Example: Bachelor of Business, international, future-year (likely 2027) figure on course page; 2026 = AUD 35,646. Brisbane 2027 = AUD 36,888. Varies by course.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "JCU gives Brisbane monthly estimate AUD 1,500-2,240 (approx. 18,000-26,880/yr); no Townsville annual figure.",
+        "source_url": "https://www.jcu.edu.au/courses/bachelor-of-business",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "JCU International Excellence Scholarship",
+            "amount_text": "25% tuition reduction for full course duration (strong GPA must be kept)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Eligibility: UG ATAR 65 or equivalent; PG 65%+ in prior qualification (where 50% is a pass). Assessed automatically at admission. Excludes Australia Awards and other full government scholarship holders."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business",
+          "note": "Bachelor of Business: English Band 1; Mathematical Methods recommended (not stated as prerequisite)."
+        },
+        {
+          "faculty": "Education",
+          "note": "Bachelor of Education: IELTS 6.5 overall with 7.0 Speaking/Listening, 6.0 Reading/Writing; January intake only."
+        },
+        {
+          "faculty": "Medicine/Dentistry/Vet Science",
+          "note": "Capped courses; 2027 international deadline was 2026-06-30; written application and/or interview."
+        }
+      ],
+      "notes": "Main campuses Townsville and Cairns; JCU Brisbane (trimesters) and JCU Singapore also take internationals.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "eligibility_indonesia: exact SMA minimum score per course not readable on official pages (dropdown tool)",
+          "application_fee: not published (appears to be none)",
+          "living_cost_per_year: no annual figure for Townsville/Cairns",
+          "costs.tuition: 2027 year label inferred from course page 'future' field",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-james-cook-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "James Cook University",
+        "country": "Australia",
+        "city": "Townsville",
+        "control": "public",
+        "website": "https://www.jcu.edu.au",
+        "international_page_url": "https://www.jcu.edu.au/applying-to-jcu/international"
+      },
+      "program": {
+        "name": "Master of Business Administration (36 credit points)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "May 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.jcu.edu.au/courses/master-of-business-administration",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-business-administration",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-21",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; already passed on 2026-12-22. South Asia/Africa 2026-12-07"
+          },
+          {
+            "name": "Trimester 2, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-04-05",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-03-22"
+          },
+          {
+            "name": "Trimester 3, 2027",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-07-19",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-07-05"
+          }
+        ],
+        "rolling": false,
+        "notes": "Offered at JCU Brisbane (trimester calendar) and JCU Singapore for internationals. A 2-year MBA (16 subjects) and Master of Professional Accounting are also listed for Brisbane. Apply via JCU portal (student-jcu.studylink.com) or an authorised agent if your country requires one. Decision usually within 3 weeks of a complete application.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework/international-application-due-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "One of: bachelor (AQF 7) + 2 years managerial business experience; JCU Graduate Certificate in Business Administration; 4 years managerial experience; or equivalent as judged by Dean/Course Coordinator.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-business-administration",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "Band 2: no section below 21; PTE no section below 54",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 176 (no component below 169)",
+        "waiver_note": "Prior study or work in English may be accepted as evidence (no country list published). Online TOEFL Home Edition, IELTS Online and IELTS Indicator not accepted. Duolingo not listed in JCU's schedule.",
+        "source_url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/admissions-policy-schedule-ii",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "None listed on course page; JCU may ask for CV/personal statement after applying.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed; employer statement may be requested to verify managerial experience.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate (original language + English)",
+        "English test score",
+        "passport",
+        "CV (if requested)",
+        "personal statement (if requested)",
+        "evidence of managerial work experience"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Genuine Student checks may include an interview.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No fee mentioned.",
+        "tuition_per_year": 40512,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "JCU Brisbane 2027 international fee (8 subjects/yr); estimated total AUD 60,768 for 12 subjects.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Brisbane monthly AUD 1,500-2,240 per JCU.",
+        "source_url": "https://www.jcu.edu.au/__data/assets/pdf_file/0003/2360541/Tuition-Fees-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "JCU International Excellence Scholarship",
+            "amount_text": "25% tuition reduction for full course duration (strong GPA must be kept)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Eligibility: UG ATAR 65 or equivalent; PG 65%+ in prior qualification (where 50% is a pass). Assessed automatically at admission. Excludes Australia Awards and other full government scholarship holders."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "MBA requires managerial experience; students without it may look at the 2-year MBA (16 subjects, AUD 40,512/yr 2027) or Master of Professional Accounting.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "essays/recommendations: not specified",
+          "outcomes: not published",
+          "2-year MBA entry requirements not verified on a current page"
+        ]
+      }
+    },
+    {
+      "record_id": "au-james-cook-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "James Cook University",
+        "country": "Australia",
+        "city": "Townsville",
+        "control": "public",
+        "website": "https://www.jcu.edu.au",
+        "international_page_url": "https://www.jcu.edu.au/applying-to-jcu/international"
+      },
+      "program": {
+        "name": "Master of Data Science (Professional)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.jcu.edu.au/courses/master-of-data-science-professional",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-data-science-professional",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Study Period 1, 2027 (semester, Feb start)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for 'all other regions' (incl. Indonesia); South Asia/Africa 2026-12-18"
+          },
+          {
+            "name": "Study Period 2, 2027 (semester, mid-year)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-05-17"
+          }
+        ],
+        "rolling": false,
+        "notes": "Cairns campus follows semesters; Brisbane intake follows JCU Brisbane trimester dates. Apply via JCU portal (student-jcu.studylink.com) or an authorised agent if your country requires one. Decision usually within 3 weeks of a complete application.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework/international-application-due-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree (AQF level 7) in any field, or 5 years relevant IT/data industry experience; no GPA stated.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-data-science-professional",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "Band 2: no section below 21; PTE no section below 54",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 176 (no component below 169)",
+        "waiver_note": "Prior study or work in English may be accepted as evidence (no country list published). Online TOEFL Home Edition, IELTS Online and IELTS Indicator not accepted. Duolingo not listed in JCU's schedule.",
+        "source_url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/admissions-policy-schedule-ii",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "None listed.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "None listed.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate (original language + English)",
+        "English test score",
+        "passport",
+        "CV (if requested)",
+        "personal statement (if requested)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No fee mentioned.",
+        "tuition_per_year": 39896,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "JCU Brisbane 2027 international fee; total est. AUD 79,792. Cairns course page shows AUD 38,365 current / 39,904 future year.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not published for Cairns.",
+        "source_url": "https://www.jcu.edu.au/__data/assets/pdf_file/0003/2360541/Tuition-Fees-2027.pdf",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "JCU International Excellence Scholarship",
+            "amount_text": "25% tuition reduction for full course duration (strong GPA must be kept)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Eligibility: UG ATAR 65 or equivalent; PG 65%+ in prior qualification (where 50% is a pass). Assessed automatically at admission. Excludes Australia Awards and other full government scholarship holders."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "living_cost: not published for Cairns",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-james-cook-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "James Cook University",
+        "country": "Australia",
+        "city": "Townsville",
+        "control": "public",
+        "website": "https://www.jcu.edu.au",
+        "international_page_url": "https://www.jcu.edu.au/applying-to-jcu/international"
+      },
+      "program": {
+        "name": "Master of Engineering (Professional) - Civil Engineering and Sustainable Infrastructure major",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.jcu.edu.au/courses/master-of-engineering-professional",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-engineering-professional",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Study Period 1, 2027 (semester, Feb start)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for 'all other regions' (incl. Indonesia); South Asia/Africa 2026-12-18"
+          },
+          {
+            "name": "Study Period 2, 2027 (semester, mid-year)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-05-17"
+          }
+        ],
+        "rolling": false,
+        "notes": "Townsville and Cairns (civil major at Townsville). Apply via JCU portal (student-jcu.studylink.com) or an authorised agent if your country requires one. Decision usually within 3 weeks of a complete application.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework/international-application-due-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor of Engineering (AQF level 7) or equivalent; civil major requires a cognate (civil-related) bachelor's degree.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-engineering-professional",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 74,
+        "toefl_note": "Band 1: no section below 18; PTE no section below 52",
+        "duolingo": null,
+        "pte": 52,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 169 (no component below 169)",
+        "waiver_note": "Prior study or work in English may be accepted as evidence (no country list published). Online TOEFL Home Edition, IELTS Online and IELTS Indicator not accepted. Duolingo not listed in JCU's schedule.",
+        "source_url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/admissions-policy-schedule-ii",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "None listed.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "None listed.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate (original language + English)",
+        "English test score",
+        "passport",
+        "CV (if requested)",
+        "personal statement (if requested)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No fee mentioned.",
+        "tuition_per_year": 44600,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International 'future year' figure on course page (current: AUD 42,477); year label not explicit.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not published for Townsville.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-engineering-professional",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "JCU International Excellence Scholarship",
+            "amount_text": "25% tuition reduction for full course duration (strong GPA must be kept)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Eligibility: UG ATAR 65 or equivalent; PG 65%+ in prior qualification (where 50% is a pass). Assessed automatically at admission. Excludes Australia Awards and other full government scholarship holders."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "tuition: 2027 label inferred",
+          "living_cost: not published for Townsville",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-james-cook-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "James Cook University",
+        "country": "Australia",
+        "city": "Townsville",
+        "control": "public",
+        "website": "https://www.jcu.edu.au",
+        "international_page_url": "https://www.jcu.edu.au/applying-to-jcu/international"
+      },
+      "program": {
+        "name": "Master of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.jcu.edu.au/courses/master-of-public-health",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-public-health",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Study Period 1, 2027 (semester, Feb start)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for 'all other regions' (incl. Indonesia); South Asia/Africa 2026-12-18"
+          },
+          {
+            "name": "Study Period 2, 2027 (semester, mid-year)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Australia/Brisbane",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All other regions; South Asia/Africa 2027-05-17"
+          }
+        ],
+        "rolling": false,
+        "notes": "Townsville campus (also online, not for student visa). Apply via JCU portal (student-jcu.studylink.com) or an authorised agent if your country requires one. Decision usually within 3 weeks of a complete application.",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework/international-application-due-dates",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor degree (AQF level 7) in a relevant health discipline, or equivalent.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-public-health",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "Band 2: no section below 21; PTE no section below 54",
+        "duolingo": null,
+        "pte": 58,
+        "other": "Cambridge C1 Advanced/C2 Proficiency 176 (no component below 169)",
+        "waiver_note": "Prior study or work in English may be accepted as evidence (no country list published). Online TOEFL Home Edition, IELTS Online and IELTS Indicator not accepted. Duolingo not listed in JCU's schedule.",
+        "source_url": "https://www.jcu.edu.au/policy/academic-governance/student-experience/admissions-policy-schedule-ii",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement or letter of motivation",
+        "note": "Required upload per course page.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-public-health",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "None listed.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-public-health",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree testamur",
+        "transcripts",
+        "CV",
+        "personal statement / letter of motivation",
+        "AHPRA registration (if applicable)",
+        "English test score",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No fee mentioned.",
+        "tuition_per_year": 44176,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International 'future year' figure on course page (current: AUD 42,477); year label not explicit.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": "Not published for Townsville.",
+        "source_url": "https://www.jcu.edu.au/courses/master-of-public-health",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "JCU International Excellence Scholarship",
+            "amount_text": "25% tuition reduction for full course duration (strong GPA must be kept)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Eligibility: UG ATAR 65 or equivalent; PG 65%+ in prior qualification (where 50% is a pass). Assessed automatically at admission. Excludes Australia Awards and other full government scholarship holders."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not published",
+          "tuition: 2027 label inferred",
+          "recommendations: not specified",
+          "outcomes: not published"
+        ]
+      }
+    }
+  ]
+}

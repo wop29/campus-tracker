@@ -1,0 +1,634 @@
+{
+  "school": "Brown University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-brown-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Brown University",
+        "country": "United States",
+        "city": "Providence",
+        "control": "private",
+        "website": "https://www.brown.edu",
+        "international_page_url": "https://admission.brown.edu/international/admission-criteria"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admission.brown.edu/first-year",
+        "source_url": "https://admission.brown.edu/first-year/application-checklist"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": "23:59",
+            "timezone": "applicant local time",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions mid-December. SlideRoom arts supplements by Nov 4."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "23:59",
+            "timezone": "applicant local time",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions late March; reply by May 1. SlideRoom by Jan 7."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-2027 cycle. Deadlines are 11:59 pm in the applicant's local time. Brown-specific questions are in the Common App Questions section; PLME and Brown|RISD Dual Degree have extra essays.",
+        "source_url": "https://admission.brown.edu/apply/how-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "with_conditions",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "French Baccalaureate",
+          "German Abitur",
+          "national curricula"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No preference for any system; typically 12-13 years of schooling. Applicants should sit national/international exams and send predicted or actual results; if your national curriculum has external exams you will not take, you and your school must submit a written request with the application.",
+        "source_url": "https://admission.brown.edu/international/admission-criteria"
+      },
+      "english": {
+        "ielts_overall": 8.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 105,
+        "toefl_note": "105 for tests before Jan 2026; page lists 5.5 for tests from Jan 2026 (new scale). MyBest not accepted. Scores must be valid through May 2027.",
+        "duolingo": 130,
+        "pte": 75,
+        "other": "Cambridge C1 Advanced / C2 Proficiency 191",
+        "waiver_note": "Highly recommended (not strictly required) if English is not your first language, home language, or secondary-school language of instruction; proficiency must still be shown. No ESL courses or provisional admission.",
+        "source_url": "https://admission.brown.edu/international/english-proficiency"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required; superscored; no minimum; testing reviewed in context.",
+        "source_url": "https://admission.brown.edu/first-year/application-checklist"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "Brown-specific essay prompts for 2026-27 are inside the Common App; texts not published on pages read.",
+        "source_url": "https://admission.brown.edu/apply/how-apply"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "Counselor recommendation (plus school report) and two teachers of major academic subjects; ScB/PLME applicants should include a math or science teacher.",
+        "source_url": "https://admission.brown.edu/first-year/application-checklist"
+      },
+      "other_documents": [
+        "school report",
+        "transcripts",
+        "predicted/actual national exam results",
+        "SlideRoom portfolio (music/visual art, optional)",
+        "optional video introduction"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on pages read.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 80,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver available; Brown is expanding automatic waivers.",
+        "tuition_per_year": 77652,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition 74,568 + fees 3,084. Total cost of attendance USD 99,994 (excl. travel and possibly books).",
+        "living_cost_per_year": 22342,
+        "living_currency": "USD",
+        "living_source_note": "Brown estimate: housing 10,710, food 8,754, personal 2,878; books allowance 1,300 if not covered",
+        "source_url": "https://finaid.brown.edu/estimate-cost-aid/cost"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Brown need-based scholarship",
+            "amount_text": "Full demonstrated need for admitted internationals who apply for aid with their admission application",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://admission.brown.edu/international/financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Need-blind for international applicants since the Class of 2029; Brown announced on 2026-12-21 it will sustain this. No merit awards. Must apply for aid when applying for admission."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "ScB degrees / PLME",
+          "note": "At least one recommendation from a math or science teacher; PLME has additional essays."
+        },
+        {
+          "faculty": "Brown|RISD Dual Degree",
+          "note": "Separate supplemental essays and RISD requirements."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: Brown-specific prompts not on official pages read",
+          "interview: policy not found",
+          "funding: aid form deadlines not captured",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "Brown University",
+        "country": "United States",
+        "city": "Providence",
+        "control": "private",
+        "website": "https://www.brown.edu",
+        "international_page_url": null
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Graduates of non-US institutions with the equivalent of a US bachelor's may apply. Final transcripts must be verified by WES, The Evaluation Company or ECE. Proof of funding due at enrollment deposit.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL or IELTS required for non-native speakers without a degree from an English-language institution; no minimum published on pages read.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-language institution.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Brown master's standard applicants submit three letters.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts (WES/TEC/ECE verification of final transcript)",
+        "proof of funding at deposit"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "record_id": "us-brown-university-grad-cs_data_ai",
+      "program": {
+        "name": "ScM in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm",
+        "source_url": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (international and final)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'January 15' without year."
+          },
+          {
+            "name": "Spring (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International deadline October 1 (Spring 2027 already passed)."
+          }
+        ],
+        "rolling": false,
+        "notes": "8 courses; up to 2 years, or a 3-semester (16-month) schedule. AI/ML track also available.",
+        "source_url": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required; if submitted, expected to be strong.",
+        "source_url": "https://cs.brown.edu/degrees/masters/applications/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement and/or short answer questions",
+        "note": "",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "USD 10,977 per course x 8 courses = about USD 87,816 total program tuition (2026-27 rate). Plus fees ~1,496/yr and health insurance 5,283.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://sfs.brown.edu/tuition-and-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Brown CS master's tuition scholarships",
+            "amount_text": "partial, subject to funds; some for applicants from disadvantaged backgrounds",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://cs.brown.edu/degrees/masters/applications/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Requested within the application."
+      },
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not found",
+          "english: no minimum scores published",
+          "costs.living_cost_per_year: not captured",
+          "application.rounds: deadline year not printed",
+          "program.stem_designated: not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "Brown University",
+        "country": "United States",
+        "city": "Providence",
+        "control": "private",
+        "website": "https://www.brown.edu",
+        "international_page_url": null
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Graduates of non-US institutions with the equivalent of a US bachelor's may apply. Final transcripts must be verified by WES, The Evaluation Company or ECE. Proof of funding due at enrollment deposit.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL or IELTS required for non-native speakers without a degree from an English-language institution; no minimum published on pages read.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-language institution.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Brown master's standard applicants submit three letters.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts (WES/TEC/ECE verification of final transcript)",
+        "proof of funding at deposit"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "record_id": "us-brown-university-grad-engineering",
+      "program": {
+        "name": "ScM in Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://graduateprograms.brown.edu/graduate-program/environmental-engineering-scm",
+        "source_url": "https://graduateprograms.brown.edu/graduate-program/environmental-engineering-scm"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'Feb 1' without year."
+          },
+          {
+            "name": "Fall international / final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'Apr 1' without year."
+          }
+        ],
+        "rolling": false,
+        "notes": "8 courses; one to two years. Spring entry also possible (international deadline Oct 1). Brown has no civil engineering master's; environmental engineering chosen.",
+        "source_url": "https://graduateprograms.brown.edu/graduate-program/environmental-engineering-scm"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE requirement varies by program; Engineering policy not confirmed.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement and/or short answer questions",
+        "note": "",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Engineering rate USD 10,223 per course x 8 courses = about USD 81,784 total program tuition. Plus required fees and health insurance.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://sfs.brown.edu/tuition-and-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "tests.gmat_gre: not confirmed",
+          "english: no minimum scores",
+          "costs.application_fee: not found",
+          "costs.living_cost_per_year: not captured",
+          "funding: not captured",
+          "application.rounds: deadline year not printed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "Brown University",
+        "country": "United States",
+        "city": "Providence",
+        "control": "private",
+        "website": "https://www.brown.edu",
+        "international_page_url": null
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Graduates of non-US institutions with the equivalent of a US bachelor's may apply. Final transcripts must be verified by WES, The Evaluation Company or ECE. Proof of funding due at enrollment deposit.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL 5.5 or higher (new 1-6 scale) per SPH requirements page.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Brown master's rule: exempt with degree from an English-language institution.",
+        "source_url": "https://sph.brown.edu/admission-aid/application-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "SPH page does not give number; Brown master's general rule is three.",
+        "source_url": "https://masters.brown.edu/admissions/application-process"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts (WES/TEC/ECE verification of final transcript)",
+        "proof of funding at deposit"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "record_id": "us-brown-university-grad-policy_education_health",
+      "program": {
+        "name": "Master of Public Health (MPH), Brown School of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://graduateprograms.brown.edu/graduate-program/public-health-mph",
+        "source_url": "https://graduateprograms.brown.edu/graduate-program/public-health-mph"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'December 1' without year; already passed."
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'January 15' without year."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applied via SOPHAS. Two years, 12 courses, practicum plus thesis/capstone.",
+        "source_url": "https://graduateprograms.brown.edu/graduate-program/public-health-mph"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://sph.brown.edu/admission-aid/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (length not stated)",
+        "note": "",
+        "source_url": "https://sph.brown.edu/admission-aid/application-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS fee applies; amount not captured.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "USD 8,259 per course x 12 courses = about USD 99,108 total program tuition (about 49,554 per year). Plus fees and health insurance.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://sfs.brown.edu/tuition-and-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Brown SPH merit scholarships",
+            "amount_text": "typically 15-100% of tuition",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://graduateprograms.brown.edu/graduate-program/public-health-mph"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All applicants automatically considered for merit scholarships."
+      },
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: SOPHAS fee not captured",
+          "recommendations.count: inferred from Brown master's general rule",
+          "application.rounds: deadline year not printed",
+          "costs.living_cost_per_year: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

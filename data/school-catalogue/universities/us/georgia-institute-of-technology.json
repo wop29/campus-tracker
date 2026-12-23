@@ -1,0 +1,751 @@
+{
+  "school": "Georgia Institute of Technology",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-georgia-institute-of-technology-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Georgia Institute of Technology",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "public",
+        "website": "https://www.gatech.edu",
+        "international_page_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admission.gatech.edu/first-year/",
+        "source_url": "https://admission.gatech.edu/first-year/deadlines"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action 1",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-04",
+            "applies_to_international": false,
+            "note": "Georgia residents / Georgia high schools only. Deadlines are 11:59 pm in applicant's own time zone."
+          },
+          {
+            "name": "Early Action 2",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-02",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Non-Georgia students incl. international; documents due Nov 16; decisions in February 2027. Deadline is 11:59 pm applicant's local time."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents and self-reported scores due Jan 22, 2027; decisions mid-March. Deadline is 11:59 pm applicant's local time."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open Aug 1. Early Action is non-binding. Applicants are considered for Summer and Fall start. Deposit deadline May 1. Merit scholarships (e.g. Stamps President's Scholars) require an Early Action application. Years inferred: page lists dates without year; the current cycle is entry 2027.",
+        "source_url": "https://admission.gatech.edu/first-year/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels (at least three full)",
+          "French Baccalaureate",
+          "Indian Class XII"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Records needed for each year of secondary school. Other curricula (e.g. Indonesian SMA) should email admission@gatech.edu; Schoolhouse.world calculus certification encouraged if no calculus or fewer than 12 years of schooling. Any post-secondary coursework after high school means applying as transfer.",
+        "source_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 69,
+        "toefl_note": "Georgia Tech applies the University System of Georgia (USG) minimum: TOEFL iBT 69 (tests before 2026) or 3.5 on the new 1-6 scale; IELTS Academic 6.0; PTE 53; SAT ERW 480 or ACT English 17 also accepted. USG notes institutions may set higher scores.",
+        "duolingo": null,
+        "pte": 53,
+        "other": "SAT ERW 480; ACT English 17; Cambridge scale 169",
+        "waiver_note": "Duolingo and interviews do NOT satisfy the requirement (considered only holistically).",
+        "source_url": "https://usg.edu/international_education/esl_programs/english_proficiency_requirements"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "All first-year applicants must submit at least one SAT and/or ACT. Writing sections not required. Scores may be self-reported.",
+        "source_url": "https://admission.gatech.edu/first-year/standardized-tests"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay (650 words), one of seven Common App prompts",
+        "note": "Georgia Tech's essay page lists only the Common App personal essay; check the Common App for any Georgia Tech-specific short answers when the application opens.",
+        "source_url": "https://admission.gatech.edu/first-year/personal-essays"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "counselor/teacher (optional)",
+        "note": "Recommendations are optional; submitted via Common App or Slate.",
+        "source_url": "https://admission.gatech.edu/apply/documents"
+      },
+      "other_documents": [
+        "high school transcripts (every year)",
+        "self-reported SAT/ACT",
+        "English proficiency proof",
+        "passport/visa documents after admission",
+        "proof of sufficient funding after admission (for I-20)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Optional third-party unscripted interview (InitialView or Vericant) for non-native English speakers, due by the plan's document deadline. No alumni or staff interviews.",
+        "source_url": "https://admission.gatech.edu/first-year/interview"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver criteria are US-based; international eligibility not stated. Application fee source: https://admission.gatech.edu/first-year/application-fees",
+        "tuition_per_year": 36268,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International first-year: tuition $34,572 + mandatory fees $1,696 (university estimate for 2027-28).",
+        "living_cost_per_year": 19926,
+        "living_currency": "USD",
+        "living_source_note": "University estimate 2027-28, on campus: housing $8,718 + food $6,610 + books $800 + personal $2,800 + transport $998. Total COA on campus $56,194.",
+        "source_url": "https://finaid.gatech.edu/costs/undergraduate-costs"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Georgia Tech states it typically does not offer scholarships or financial aid to international students; no federal/state aid for non-citizens. Source: https://admission.gatech.edu/international/visa-process"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "$250 non-refundable admission deposit before I-20 request.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia.ijazah_sma_accepted: Indonesian SMA not addressed; GT asks other curricula to email admission@gatech.edu",
+          "recommendations.count: optional, number not stated",
+          "undergrad_faculty_notes: no published major-specific subject requirements found",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "us-georgia-institute-of-technology-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Georgia Institute of Technology",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "public",
+        "website": "https://www.gatech.edu",
+        "international_page_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "program": {
+        "name": "Master of Science in Analytics (MSA)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.analytics.gatech.edu/admissions",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-28",
+            "applies_to_international": true,
+            "note": "Materials complete by Jan 31 for first-round review; decisions expected around end of February."
+          },
+          {
+            "name": "Late deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Interdisciplinary program (Scheller business, Computing, ISyE). About 100 students each Fall. Application opens by Aug 17.",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian Sarjana Strata 1 is listed on Georgia Tech's country-specific requirements; must be equivalent of a US 4-year bachelor's. Prerequisites: calculus, probability/statistics, linear algebra, a programming language.",
+        "source_url": "https://grad.gatech.edu/admissions/international/country-specific-requirements"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL minimum 5 on new 1-6 scale (sections min 4). IELTS 7.5 with Reading/Listening/Speaking 6.5, Writing 5.5. Duolingo and PTE not accepted by Georgia Tech graduate school.",
+        "duolingo": null,
+        "pte": null,
+        "other": "GT Language Institute level 3",
+        "waiver_note": "Exemptions per Georgia Tech grad policy (e.g. degree with English medium of instruction): https://grad.gatech.edu/english-proficiency",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE or GMAT required; no waivers; expired scores accepted.",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 500 words: career goals after graduate school, how academic/research background prepares you, how the program helps reach goals.",
+        "note": "",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts (officially issued)",
+        "degree certificate",
+        "English test",
+        "GRE/GMAT"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on admissions page.",
+        "source_url": "https://www.analytics.gatech.edu/admissions"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 61774,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program tuition for 1-year (3-semester) on-campus program for out-of-country residents, includes one-time $2,000 program fee.",
+        "living_cost_per_year": 25396,
+        "living_currency": "USD",
+        "living_source_note": "Georgia Tech graduate COA 2026-27 off campus (excl. tuition): https://finaid.gatech.edu/costs/graduate-costs",
+        "source_url": "https://www.analytics.gatech.edu/admissions/tuition-and-funding"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSA teaching assistantships",
+            "amount_text": "Over $17,750 per semester for non-Georgia/international students; 1-2 semesters",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.analytics.gatech.edu/admissions/tuition-and-funding"
+          },
+          {
+            "name": "MSA fellowships",
+            "amount_text": "Limited number",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.analytics.gatech.edu/admissions/tuition-and-funding"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "No US federal aid for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Program is 3 semesters (1 year). STEM designation not confirmed on fetched pages.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "program.stem_designated: not stated on fetched pages",
+          "interview: not stated",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "us-georgia-institute-of-technology-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Georgia Institute of Technology",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "public",
+        "website": "https://www.gatech.edu",
+        "international_page_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "program": {
+        "name": "Master of Science in Computer Science (on campus)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page states one intake per year with a Feb 1 deadline for the following fall; year inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Desirable minimum GPA 3.0/4.0 (most admits higher). Strong CS background incl. C programming highly recommended. Indonesian S1 listed on GT country requirements.",
+        "source_url": "https://grad.gatech.edu/admissions/international/country-specific-requirements"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL 100 on old 0-120 scale; from Jan 2026 new scale requirement is 5.0. IELTS sections: R/L/S 6.5, W 5.5. Duolingo/PTE not accepted by GT grad school.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exemptions per GT grad policy (e.g. English-medium degree): https://grad.gatech.edu/english-proficiency",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required; considered if submitted.",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (no length published on admissions page)",
+        "note": "",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "other_documents": [
+        "statement of purpose",
+        "transcripts (officially issued)",
+        "degree certificate",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.cc.gatech.edu/ms-computer-science-admission-requirements"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 33662,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Fall 2026 non-resident general graduate rate $16,073 tuition + $758 fees per semester, x2. No on-campus MSCS differential listed. Fee source: https://grad.gatech.edu/admissions/international/ready-to-apply",
+        "living_cost_per_year": 25396,
+        "living_currency": "USD",
+        "living_source_note": "GT graduate COA 2026-27 off campus excl. tuition: https://finaid.gatech.edu/costs/graduate-costs",
+        "source_url": "https://bursar.gatech.edu/Fall_2026"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "No program scholarships found; assistantships not described for MS."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "program.stem_designated: not confirmed on program page",
+          "essays: SOP length/prompt not published",
+          "tuition: computed from per-semester bursar rate; assumes no program differential",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "us-georgia-institute-of-technology-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Georgia Institute of Technology",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "public",
+        "website": "https://www.gatech.edu",
+        "international_page_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "program": {
+        "name": "Master of Science in Civil Engineering (MSCE)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ce.gatech.edu/academics/graduate/masters",
+        "source_url": "https://ce.gatech.edu/admissions-information"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall deadline not printed on CEE pages; check gradapp.gatech.edu program info. Decisions reported by March 30 for fall.",
+        "source_url": "https://ce.gatech.edu/academics/graduate/faqs"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "No set minimum GPA. 30 credit hours (non-thesis) or 24 + 6 thesis. Indonesian S1 listed on GT country requirements.",
+        "source_url": "https://grad.gatech.edu/admissions/international/country-specific-requirements"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL 90 with 19 per section (old scale); GT grad school new-scale minimum 4.5. IELTS R/L/S 6.5, W 5.5.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Per GT grad policy: https://grad.gatech.edu/english-proficiency",
+        "source_url": "https://ce.gatech.edu/admissions-information"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE no longer required.",
+        "source_url": "https://ce.gatech.edu/admissions-information"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose: why graduate school, why CEE at Georgia Tech, fit with long-term goals.",
+        "note": "",
+        "source_url": "https://ce.gatech.edu/admissions-information"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "2 academic + 1 professional",
+        "note": "",
+        "source_url": "https://ce.gatech.edu/admissions-information"
+      },
+      "other_documents": [
+        "statement of purpose",
+        "transcripts",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://ce.gatech.edu/admissions-information"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 33662,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Fall 2026 non-resident general graduate rate $16,073 + $758 fees per semester, x2; no CE differential listed. Fee non-waivable per CEE FAQ.",
+        "living_cost_per_year": 25396,
+        "living_currency": "USD",
+        "living_source_note": "GT graduate COA 2026-27 off campus excl. tuition: https://finaid.gatech.edu/costs/graduate-costs",
+        "source_url": "https://bursar.gatech.edu/Fall_2026"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "CEE graduate research/teaching assistantships",
+            "amount_text": "Avg $2,300/month, 20 hrs/week, generally waives most tuition; ~50% of CEE grad students funded",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://ce.gatech.edu/academics/graduate/faqs"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Typical full-time completion about 1.5 years.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: fall 2027 deadline not published on CEE pages",
+          "program.stem_designated: not confirmed",
+          "interview: not stated",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "us-georgia-institute-of-technology-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Georgia Institute of Technology",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "public",
+        "website": "https://www.gatech.edu",
+        "international_page_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "program": {
+        "name": "Master of Science in Public Policy (MSPP)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://spp.gatech.edu/graduate/masters/public-policy",
+        "source_url": "https://spp.gatech.edu/masters/mspp/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (funding)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International students strongly encouraged to apply by priority date; year inferred (page lists no year)."
+          },
+          {
+            "name": "Final fall deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Spring cohort deadline Oct 1.",
+        "source_url": "https://spp.gatech.edu/masters/mspp/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Indonesian S1 listed on GT country requirements.",
+        "source_url": "https://grad.gatech.edu/admissions/international/country-specific-requirements"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "GT graduate minimums: TOEFL 90 (19/section) pre-2026 or 4.5 new scale; IELTS 7.0 (R/L/S 6.5, W 5.5). Duolingo/PTE not accepted. Program-specific scores not published.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Degree from approved country, English-medium degree, or US degree.",
+        "source_url": "https://grad.gatech.edu/english-proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required for MSPP; may submit.",
+        "source_url": "https://spp.gatech.edu/masters/mspp/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Essay questions in application (prompts not published)",
+        "note": "",
+        "source_url": "https://spp.gatech.edu/masters/mspp/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://spp.gatech.edu/masters/mspp/admissions"
+      },
+      "other_documents": [
+        "essays",
+        "transcripts",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://spp.gatech.edu/masters/mspp/admissions"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 33662,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Fall 2026 non-resident general graduate rate x2; no MSPP differential listed.",
+        "living_cost_per_year": 25396,
+        "living_currency": "USD",
+        "living_source_note": "GT graduate COA 2026-27 off campus excl. tuition: https://finaid.gatech.edu/costs/graduate-costs",
+        "source_url": "https://bursar.gatech.edu/Fall_2026"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Graduate Research/Teaching Assistantships",
+            "amount_text": "Full tuition waiver plus stipend for qualified students",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": "2027-02-15",
+            "url": "https://spp.gatech.edu/masters/mspp/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "essays: prompts not published",
+          "english: program-specific minimum not published (GT minimum used)",
+          "interview: not stated",
+          "outcomes: not researched"
+        ]
+      }
+    }
+  ]
+}

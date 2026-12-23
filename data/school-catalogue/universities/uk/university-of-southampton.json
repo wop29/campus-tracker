@@ -1,0 +1,775 @@
+{
+  "school": "University of Southampton",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-southampton-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Southampton",
+        "country": "United Kingdom",
+        "city": "Southampton",
+        "control": "public",
+        "website": "https://www.southampton.ac.uk",
+        "international_page_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may apply after this date until 30 June 2027 if places remain, but consideration is not guaranteed."
+          },
+          {
+            "name": "UCAS late application deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After this, applications only via Clearing (opens 2 July 2027)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Most BSc/BA 3 years; MEng 4 years.",
+        "source_url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "A-levels (BBB to A*AA depending on course)",
+          "First year of a relevant Indonesian university degree with min average 2.6/4.0",
+          "Internationally recognised qualification (e.g. IB)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "STTB-SMA alone is not enough for direct degree entry; must be combined with A-levels, 1st year university (GPA 2.6/4.0) or a recognised qualification. Foundation year (engineering/maths/physics) needs SMA average 7/10 incl. 7 in maths and a science; OnCampus foundation needs 7/10 overall.",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band C: TOEFL iBT 92 (L21 R22 W21 S23) for tests before 21 Jan 2026; on/after 21 Jan 2026 new scale 4.5 overall, 4.0 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE Academic 67 (64 each); Duolingo 120 (L105 R110 W110 S110); Cambridge C1 Advanced 176 (169 each)",
+        "waiver_note": "Pre-sessional English programmes accepted as alternative. Undergraduate English band is course-specific (bands A-F); Band C shown as a typical level.",
+        "source_url": "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "Admission based on school qualifications.",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total incl. spaces, min 350 characters per answer",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher or tutor (academic)",
+        "note": "One UCAS reference.",
+        "source_url": "https://www.ucas.com/applying/applying-university/how-get-ucas-reference"
+      },
+      "other_documents": [
+        "transcripts",
+        "predicted grades",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Course-specific; Medicine and health courses interview.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee for 2027 cycle (up to 5 choices)",
+        "tuition_per_year": 28300,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas 2027/28 bands: £28,300 (most business, economics, social sciences), £29,800 (maths), £30,000 (foundation years), £33,000 (computer science, AI, business analytics), £33,500 (engineering), £33,900-£34,100 (sciences), Medicine £35,900 first years.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Sports scholarship (elite athletes)",
+            "amount_text": "Up to £800",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/merit-undergraduate"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "75th Anniversary Undergraduate Excellence Scholarship (£3,000/yr) is NOT open to Indonesian residents (eligible countries listed exclude Indonesia)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering / Physics / Maths",
+          "note": "Foundation year route for SMA holders needs 7/10 overall, 7 in Maths and a science. Engineering fee £33,500."
+        },
+        {
+          "faculty": "Computer Science / AI",
+          "note": "Overseas fee £33,000 (2027/28)."
+        }
+      ],
+      "notes": "Indonesian SMA students typically enter via a foundation year (University or OnCampus) or after A-levels / first-year university.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: no university estimate found",
+          "english: course-specific band; Band C used as typical",
+          "interview: policy for most courses not checked",
+          "international UG scholarship open to Indonesians: none found"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-southampton-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southampton",
+        "country": "United Kingdom",
+        "city": "Southampton",
+        "control": "public",
+        "website": "https://www.southampton.ac.uk",
+        "international_page_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.southampton.ac.uk/courses/management-masters-msc",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-18",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if places fill. UK deadline 1 Sept 2027 12:00."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications reviewed as received; apply early.",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 in any subject (not recommended for those with a Business/Management degree; pure vocational degrees not accepted). Indonesian Sarjana: GPA 3.0 to <3.2 = UK 2:1; GPA 3.2+ = UK First. No 2:2 GPA published (2:2-equivalent applicants can use pre-masters route).",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band C: TOEFL iBT 92 (L21 R22 W21 S23) for tests before 21 Jan 2026; on/after 21 Jan 2026 new scale 4.5 overall, 4.0 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE Academic 67 (64 each); Duolingo 120 (L105 R110 W110 S110); Cambridge C1 Advanced 176 (169 each)",
+        "waiver_note": "Pre-sessional English programmes accepted as alternative.",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement covering subject knowledge, why this course, and how you will use the qualification (no length stated)",
+        "note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "Two academic references.",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "other_documents": [
+        "proof of first degree (transcript/certificate)",
+        "personal statement",
+        "English test score",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for PG courses starting in 2027",
+        "tuition_per_year": 37000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for the 1-year programme (2027 entry). £2,000 advance deposit for international full-time students.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "75th Anniversary Postgraduate Business School Excellence Scholarship",
+            "amount_text": "Up to £12,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.southampton.ac.uk/courses/management-masters-msc"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "10% alumni discount for Southampton graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no university estimate found",
+          "essays: no word/character limit published",
+          "employment: no programme-level outcome data",
+          "Business School 75th Anniversary scholarship: country eligibility not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-southampton-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southampton",
+        "country": "United Kingdom",
+        "city": "Southampton",
+        "control": "public",
+        "website": "https://www.southampton.ac.uk",
+        "international_page_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-18",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if places fill. UK deadline 1 Sept 2027 12:00."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications reviewed as received; apply early.",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:1 in computer science, computer engineering, software engineering, AI, maths with computing or IT, incl. 2:1-level modules in linear algebra/advanced maths, advanced programming (C/C++/C#/Java) and AI/algorithms/ML. Indonesian Sarjana: GPA 3.0 to <3.2 = UK 2:1; GPA 3.2+ = UK First. No 2:2 GPA published (2:2-equivalent applicants can use pre-masters route).",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band C: TOEFL iBT 92 (L21 R22 W21 S23) for tests before 21 Jan 2026; on/after 21 Jan 2026 new scale 4.5 overall, 4.0 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE Academic 67 (64 each); Duolingo 120 (L105 R110 W110 S110); Cambridge C1 Advanced 176 (169 each)",
+        "waiver_note": "Pre-sessional English programmes accepted as alternative.",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement covering subject knowledge, why this course, and how you will use the qualification (no length stated)",
+        "note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "References not required.",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "other_documents": [
+        "proof of first degree (transcript/certificate)",
+        "personal statement",
+        "English test score",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for PG courses starting in 2027",
+        "tuition_per_year": 36800,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for the 1-year programme (2027 entry). £2,000 advance deposit for international full-time students.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Spärck AI Scholarship",
+            "amount_text": "Full tuition + £20,780/yr living allowance (11 awards)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+          },
+          {
+            "name": "Dean of FEPS Global Talent Award",
+            "amount_text": "£10,000 (up to 5 awards, 2 in Electronics and Computer Science)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "10% alumni discount for Southampton graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "95% graduate employment; 92% in skilled work or further study; average professional salary £50k (Graduate Outcomes, 15 months)",
+          "source_url": "https://www.southampton.ac.uk/courses/artificial-intelligence-masters-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no university estimate found",
+          "essays: no word/character limit published",
+          "scholarship deadlines not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-southampton-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southampton",
+        "country": "United Kingdom",
+        "city": "Southampton",
+        "control": "public",
+        "website": "https://www.southampton.ac.uk",
+        "international_page_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-18",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if places fill. UK deadline 1 Sept 2027 12:00."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications reviewed as received; apply early.",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UK 2:1 honours (or equivalent) in civil engineering or a related discipline. Indonesian Sarjana: GPA 3.0 to <3.2 = UK 2:1; GPA 3.2+ = UK First. No 2:2 GPA published (2:2-equivalent applicants can use pre-masters route).",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band C: TOEFL iBT 92 (L21 R22 W21 S23) for tests before 21 Jan 2026; on/after 21 Jan 2026 new scale 4.5 overall, 4.0 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE Academic 67 (64 each); Duolingo 120 (L105 R110 W110 S110); Cambridge C1 Advanced 176 (169 each)",
+        "waiver_note": "Pre-sessional English programmes accepted as alternative.",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement covering subject knowledge, why this course, and how you will use the qualification (no length stated)",
+        "note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "References not required.",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "other_documents": [
+        "proof of first degree (transcript/certificate)",
+        "personal statement",
+        "English test score",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for PG courses starting in 2027",
+        "tuition_per_year": 36200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for the 1-year programme (2027 entry). £2,000 advance deposit for international full-time students.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Dean of FEPS Global Talent Award",
+            "amount_text": "£10,000 (up to 5 awards, 1 for Engineering)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "10% alumni discount for Southampton graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "90% graduate employment; 90% in skilled work or further study; average professional salary £30k (Graduate Outcomes, 15 months)",
+          "source_url": "https://www.southampton.ac.uk/courses/civil-engineering-masters-msc"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no university estimate found",
+          "essays: no word/character limit published",
+          "scholarship deadlines not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-southampton-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Southampton",
+        "country": "United Kingdom",
+        "city": "Southampton",
+        "control": "public",
+        "website": "https://www.southampton.ac.uk",
+        "international_page_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-18",
+            "deadline_time": "12:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if places fill. UK deadline 1 Sept 2027 12:00."
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications reviewed as received; apply early.",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 degree; show how degree/interests relate to public health and numerical competence. Indonesian Sarjana: GPA 3.0 to <3.2 = UK 2:1; GPA 3.2+ = UK First. No 2:2 GPA published (2:2-equivalent applicants can use pre-masters route).",
+        "source_url": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 92,
+        "toefl_note": "Band E: TOEFL iBT 92 (L23 R22 W24 S24) before 21 Jan 2026; new scale 4.5 overall and 4.5 each.",
+        "duolingo": 120,
+        "pte": 67,
+        "other": "PTE 67 (67 each); Duolingo 120 (L115 R120 W130 S120); Cambridge C1 Advanced 176 (176 each)",
+        "waiver_note": "Pre-sessional English programmes accepted as alternative.",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement covering subject knowledge, why this course, and how you will use the qualification (no length stated)",
+        "note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "Two academic references.",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "other_documents": [
+        "proof of first degree (transcript/certificate)",
+        "personal statement",
+        "English test score",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee for PG courses starting in 2027",
+        "tuition_per_year": 34700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for the 1-year programme (2027 entry). £2,000 advance deposit for international full-time students.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.southampton.ac.uk/courses/fees/postgraduate.page"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "GREAT Scholarship 2027 - Indonesia",
+            "amount_text": "£10,000 off tuition (Indonesian passport + permanent residence; 1-year PGT in Arts and Humanities, Medicine, or Education School)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-04-30",
+            "url": "https://cdn.southampton.ac.uk/study/fees-funding/scholarships/great-scholarships-indonesia"
+          },
+          {
+            "name": "Dean of Faculty of Medicine Global Talent Award",
+            "amount_text": "£10,000 (up to 5 awards)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.southampton.ac.uk/courses/public-health-masters-msc"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "10% alumni discount for Southampton graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Page title is Master of Public Health (MPH); URL and fee table call it MSc Public Health. Requires IELTS 6.5 in every component. UK fee £18,000. Part-time available.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: no university estimate found",
+          "essays: no word/character limit published",
+          "employment: no programme-level outcome data",
+          "GREAT eligibility for MPH assumed via Faculty of Medicine; confirm with university"
+        ]
+      }
+    }
+  ]
+}

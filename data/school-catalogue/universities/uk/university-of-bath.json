@@ -1,0 +1,773 @@
+{
+  "school": "University of Bath",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-bath-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Bath",
+        "country": "United Kingdom",
+        "city": "Bath",
+        "control": "public",
+        "website": "https://www.bath.ac.uk",
+        "international_page_url": "https://www.bath.ac.uk/corporate-information/entry-requirements-for-international-students/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/",
+        "source_url": "https://www.bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants may apply after this date until 30 June 2027 if places remain, but consideration is not guaranteed."
+          },
+          {
+            "name": "UCAS late application deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After this, applications only via Clearing (opens 2 July 2027)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Submit to Bath from 1 Sept 2026. Offer holder events Jan-May 2027. Many Bath degrees offer a placement year (4 years total).",
+        "source_url": "https://www.bath.ac.uk/corporate-information/important-dates-for-undergraduate-applicants-starting-in-2027/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "depends",
+        "accepted_alternatives": [
+          "A-levels (e.g. AAA/A*AB for Management)",
+          "IB Diploma (e.g. 36, HL 666/765)",
+          "International Foundation Year at Bath International Study Centre (guaranteed progression with required grades)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Bath publishes no Indonesia-specific undergraduate requirement (Indonesia not on its international entry requirements page or course country lists). Indonesian SMA applicants should expect a foundation year route or contact admissions.",
+        "source_url": "https://www.bath.ac.uk/courses/undergraduate-2027/business-and-management/bsc-international-management-with-study-or-work-abroad/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT taken after 21 Jan 2026: 5 overall, min 4.5 each (new scale).",
+        "duolingo": null,
+        "pte": 69,
+        "other": "PTE Academic 69 (min 62 each); PTE Online not accepted",
+        "waiver_note": "Course-specific; shown for BSc International Management (School of Management). Other courses may need IELTS 6.5.",
+        "source_url": "https://www.bath.ac.uk/courses/undergraduate-2027/business-and-management/bsc-international-management-with-study-or-work-abroad/"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "Admission based on school qualifications.",
+        "source_url": "https://www.bath.ac.uk/courses/undergraduate-2027/business-and-management/bsc-international-management-with-study-or-work-abroad/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total incl. spaces, min 350 characters per answer",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher or tutor (academic)",
+        "note": "One UCAS reference.",
+        "source_url": "https://www.ucas.com/applying/applying-university/how-get-ucas-reference"
+      },
+      "other_documents": [
+        "transcripts",
+        "predicted grades",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not used for A-level/IB applicants on the Management course checked (interviews for BTEC/T Level/Access routes).",
+        "source_url": "https://www.bath.ac.uk/courses/undergraduate-2027/business-and-management/bsc-international-management-with-study-or-work-abroad/"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS 2027 cycle fee (up to 5 choices)",
+        "tuition_per_year": 29500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas 2027/28: Band 1 £26,150 (humanities/social sciences), Band 2 £29,500 (management, economics), Band 3 £32,950 (engineering, sciences). Budget for up to 8% increase per year. Placement year fees lower (e.g. £9,155 engineering, £14,750 management).",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "International UG scholarships not checked."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "School of Management",
+          "note": "AAA/A*AB or IB 36 (HL 666/765); GCSE Maths 6/B; IELTS 7.0 (6.5 each)."
+        },
+        {
+          "faculty": "Engineering and Sciences",
+          "note": "Overseas fee Band 3 £32,950 (2027/28)."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "ijazah_sma_accepted: no Indonesia-specific UG requirement published",
+          "living_cost_per_year: not captured",
+          "scholarships: international UG scholarships not checked",
+          "english: course-specific (Management shown)",
+          "computer science UG fee band not listed on fee page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bath-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bath",
+        "country": "United Kingdom",
+        "city": "Bath",
+        "control": "public",
+        "website": "https://www.bath.ac.uk",
+        "international_page_url": "https://www.bath.ac.uk/corporate-information/entry-requirements-for-international-students/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if full; late overseas applications may be considered but allow time for visa. Home deadline 31 Aug 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "University aims to decide within 6 weeks of complete application. Deposit £2,000 on acceptance (within 4 weeks of offer).",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:2 to 2:1 or above depending on institution, any discipline except business or management. Indonesia: Sarjana I with final result 2.6 to 3.0 out of 4.0 or higher, depending on institution",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT accepted; score not captured.",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE Academic, TOEFL iBT, CPE, CAE accepted (scores not captured)",
+        "waiver_note": "Test within 2 years of course start. Pre-sessional option.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (via application form; length not stated)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (professional if no academic referee in last 10 years)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts",
+        "personal statement",
+        "passport",
+        "English test results",
+        "certified translations"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "May be invited to interview depending on course.",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee from 2027/28 faculty fee table.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "School of Management MSc scholarships",
+            "amount_text": "Not captured",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.bath.ac.uk/corporate-information/school-of-management-msc-funding-and-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "2025-26 class: 19 nationalities.",
+          "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+        },
+        "employment": {
+          "note": "97% of 2024 graduates employed or with job offer 6 months after graduating.",
+          "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Overseas deadline 30 June 2027 (earlier than other Bath MSc). Bath Global Excellence Scholarship excludes School of Management. Business graduates directed to MSc International Management.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not mentioned (likely none, unconfirmed)",
+          "living_cost_per_year: no estimate captured",
+          "toefl/pte scores not captured",
+          "School of Management scholarship amounts not captured",
+          "fee table labelled '2025/26 entry onwards' on 2027/28 page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bath-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bath",
+        "country": "United Kingdom",
+        "city": "Bath",
+        "control": "public",
+        "website": "https://www.bath.ac.uk",
+        "international_page_url": "https://www.bath.ac.uk/corporate-information/entry-requirements-for-international-students/"
+      },
+      "program": {
+        "name": "MSc Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-31",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if full; late overseas applications may be considered but allow time for visa. Home deadline 31 Aug 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "University aims to decide within 6 weeks of complete application. Deposit £2,500 on acceptance (within 4 weeks of offer).",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Conversion course: honours degree typically 2:2 or above in any subject, with quantitative skills (algebra and calculus). Indonesian GPA equivalent not captured for this course.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 90 (component minima not captured).",
+        "duolingo": null,
+        "pte": 62,
+        "other": "PTE Academic 62. CPE and CAE also accepted.",
+        "waiver_note": "Test within 24 months of course start. Possible exemption if you completed a UK degree in the last 2 years. Duolingo not listed.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (via application form; length not stated)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (professional if no academic referee in last 10 years)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts",
+        "personal statement",
+        "passport",
+        "English test results",
+        "certified translations"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "May be invited to interview depending on course.",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee from 2027/28 faculty fee table.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bath.ac.uk/corporate-information/faculty-of-science-taught-postgraduate-tuition-fees-2027-28/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Bath Global Excellence Scholarship",
+            "amount_text": "Up to £10,000 tuition fee waiver (up to 250 awards); Engineering & Design, Humanities & Social Sciences, Science faculties",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-02-04",
+            "url": "https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "Past graduates at Amazon, JP Morgan, Tripadvisor; no rate published.",
+          "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Not aimed at CS graduates. Bath also offers MSc Artificial Intelligence (£35,250) and MSc Data Science (£31,500).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not mentioned (likely none, unconfirmed)",
+          "living_cost_per_year: no estimate captured",
+          "indonesian GPA equivalent not captured for this course",
+          "pte component minimum not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bath-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bath",
+        "country": "United Kingdom",
+        "city": "Bath",
+        "control": "public",
+        "website": "https://www.bath.ac.uk",
+        "international_page_url": "https://www.bath.ac.uk/corporate-information/entry-requirements-for-international-students/"
+      },
+      "program": {
+        "name": "MSc Advanced Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-31",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if full; late overseas applications may be considered but allow time for visa. Home deadline 31 Aug 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "University aims to decide within 6 weeks of complete application. Deposit £2,500 on acceptance (within 4 weeks of offer).",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Honours degree typically 2:2 or above in mechanical, electrical, civil or chemical engineering, maths or physics. Indonesia: Sarjana I with final overall result of at least 2.6 out of 4.0",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 90 overall, min 21 in each component (as listed on course page; scale not specified).",
+        "duolingo": null,
+        "pte": 62,
+        "other": "PTE Academic 62 (min 59 each). CPE and CAE also accepted.",
+        "waiver_note": "Test within 24 months of course start. Possible exemption if you completed a UK degree in the last 2 years. Duolingo not listed.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (via application form; length not stated)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-advanced-mechanical-engineering/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (professional if no academic referee in last 10 years)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts",
+        "personal statement",
+        "passport",
+        "English test results",
+        "certified translations"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "May be invited to interview depending on course.",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 35250,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee from 2027/28 faculty fee table.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bath.ac.uk/corporate-information/faculty-of-engineering-design-taught-postgraduate-tuition-fees-2027-28/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Bath Global Excellence Scholarship",
+            "amount_text": "Up to £10,000 tuition fee waiver (up to 250 awards); Engineering & Design, Humanities & Social Sciences, Science faculties",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-02-04",
+            "url": "https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Placement version available (+£9,790 overseas placement fee).",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not mentioned (likely none, unconfirmed)",
+          "living_cost_per_year: no estimate captured",
+          "employment: no outcome statistics",
+          "civil engineering MSc: fee table lists MSc Civil Engineering (£35,250) but no 2027 course page found, so mechanical chosen"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bath-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bath",
+        "country": "United Kingdom",
+        "city": "Bath",
+        "control": "public",
+        "website": "https://www.bath.ac.uk",
+        "international_page_url": "https://www.bath.ac.uk/corporate-information/entry-requirements-for-international-students/"
+      },
+      "program": {
+        "name": "MSc International Development",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas application deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-31",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "May close early if full; late overseas applications may be considered but allow time for visa. Home deadline 31 Aug 2027."
+          }
+        ],
+        "rolling": true,
+        "notes": "University aims to decide within 6 weeks of complete application. Deposit £2,500 on acceptance (within 4 weeks of offer).",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Honours degree typically high 2:2 or above in politics, economics, anthropology, IR or related; other subjects with development experience. Indonesia: Sarjana I or Diploma IV with at least 2.8 out of 4.0",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 90 overall, min 21 in each component (as listed on course page; scale not specified).",
+        "duolingo": null,
+        "pte": 62,
+        "other": "PTE Academic 62 (min 59 each). CPE and CAE also accepted.",
+        "waiver_note": "Test within 24 months of course start. Possible exemption if you completed a UK degree in the last 2 years. Duolingo not listed.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, max 500 words",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (professional if no academic referee in last 10 years)",
+        "note": "",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts",
+        "personal statement",
+        "passport",
+        "English test results",
+        "certified translations"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "May be invited to interview depending on course.",
+        "source_url": "https://www.bath.ac.uk/guides/applying-for-a-taught-postgraduate-course/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 28900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee from 2027/28 faculty fee table.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bath.ac.uk/corporate-information/faculty-of-humanities-social-sciences-taught-postgraduate-tuition-fees-2027-28/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Bath Global Excellence Scholarship",
+            "amount_text": "Up to £10,000 tuition fee waiver (up to 250 awards); Engineering & Design, Humanities & Social Sciences, Science faculties",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2027-02-04",
+            "url": "https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/"
+          },
+          {
+            "name": "BRID fund stipends (Centre for Development Studies)",
+            "amount_text": "Stipends; apply after joining",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "Example roles at Hashoo Foundation, Mercy Corps; no rate published.",
+          "source_url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-international-development-full-time/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not mentioned (likely none, unconfirmed)",
+          "living_cost_per_year: no estimate captured",
+          "fee table for this course labelled '2026/27 entry onwards'"
+        ]
+      }
+    }
+  ]
+}

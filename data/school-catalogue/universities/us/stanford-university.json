@@ -1,0 +1,856 @@
+{
+  "school": "Stanford University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-stanford-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admission.stanford.edu",
+        "source_url": "https://admission.stanford.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Restrictive Early Action",
+            "type": "restrictive_early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Oct 15 if submitting an arts portfolio (portfolio by Oct 20). Decision by mid-December; reply by May 1."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Dec 5 if submitting an arts portfolio (portfolio by Dec 10). Decision by early April; reply by May 1. Midyear transcript due Feb 15."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 entry; page last updated Dec 3, 2026. Clock time not published.",
+        "source_url": "https://admission.stanford.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "A-levels",
+          "IB Diploma",
+          "AP",
+          "National curricula"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No curriculum preference; complete the coursework needed to enter a bachelor's program in your home country (national curricula listed). Marks need not be converted; transcripts and recommendations must be translated into English by someone other than the applicant.",
+        "source_url": "https://admission.stanford.edu/apply/international/index.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "No English proficiency exam required; scores may be self-reported. Fluency in English is a prerequisite.",
+        "source_url": "https://admission.stanford.edu/apply/international/index.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required; no substitute for internationals; TOEFL/IELTS cannot substitute. Superscores accepted. Class of 2030 middle 50%: SAT 1480-1560, ACT 34-36. Last sitting: SAT end of Oct (REA) / end of Dec (RD).",
+        "source_url": "https://admission.stanford.edu/apply/first-year/testing.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What is the most significant challenge that society faces today?",
+            "word_limit": 50,
+            "required": true
+          },
+          {
+            "prompt": "How did you spend your last two summers?",
+            "word_limit": 50,
+            "required": true
+          },
+          {
+            "prompt": "What historical moment or event do you wish you could have witnessed?",
+            "word_limit": 50,
+            "required": true
+          },
+          {
+            "prompt": "Briefly elaborate on one of your extracurricular activities, a job you hold, or responsibilities you have for your family.",
+            "word_limit": 50,
+            "required": true
+          },
+          {
+            "prompt": "List five things that are important to you.",
+            "word_limit": 50,
+            "required": true
+          },
+          {
+            "prompt": "The Stanford community is deeply curious and driven to learn in and out of the classroom. [Reflect on an idea or experience that makes you genuinely excited about learning; remainder summarized]",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Virtually all of Stanford's undergraduates live on campus. Write a note to your future roommate that reveals something about you [and helps your roommate and Stanford get to know you; remainder summarized]",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Please describe what aspects of your life experiences, interests, and character would help you [make a distinctive contribution as an undergraduate at Stanford; remainder summarized]",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "Short questions: 3-50 words. Short essays: 100-250 words.",
+        "source_url": "https://admission.stanford.edu/apply/first-year/apply.html",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "Two academic teachers, plus counselor letter with School Report",
+        "note": "",
+        "source_url": "https://admission.stanford.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "Common App",
+        "School Report",
+        "transcripts (translated into English)",
+        "midyear transcript",
+        "predicted IB/A-level marks if applicable",
+        "arts portfolio (optional)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Stanford has an interview page; details not captured.",
+        "source_url": "https://admission.stanford.edu/apply/first-year/index.html",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver request available.",
+        "tuition_per_year": 67731,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition; fees allowance $2,610; new students also pay one-time $525 orientation + $250 document fee.",
+        "living_cost_per_year": 27204,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 budget: housing and food $22,944, books $855, personal $3,405 (travel varies). Total $97,545.",
+        "source_url": "https://financialaid.stanford.edu/undergrad/budget/index.html",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Stanford need-based aid",
+            "amount_text": "Full demonstrated need met for all admitted students",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://admission.stanford.edu/apply/international/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Need-AWARE for international applicants: requesting aid makes admission more selective. Full need met once admitted. Must request aid at application; cannot apply later. No merit scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Fall 2026 entering class: 1,940 new undergraduates; 13% international; 67 countries besides the US.",
+          "source_url": "https://admission.stanford.edu/apply/overview/class-profile.html",
+          "accessed": "2026-12-22"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "interview: details not captured",
+          "application.rounds.decision_date: only 'mid-December' / 'early April' published",
+          "essays: short essays 1-3 partly summarized",
+          "outcomes: admit rate not on class profile page"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "Stanford GSB MBA",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gsb.stanford.edu/programs/mba",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-09-09",
+            "deadline_time": "16:00",
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2026-12-09",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "16:00",
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-04-07",
+            "deadline_time": "16:00",
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-05-27",
+            "applies_to_international": true,
+            "note": "Late round; visa timing can be tight for internationals."
+          }
+        ],
+        "rolling": false,
+        "notes": "'2026-27 application year' (entry fall 2027). Materials after a round deadline may not be reviewed.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "US bachelor's degree or equivalent required (4-year Indonesian S1 qualifies). Unofficial transcripts for review.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "TOEFL, IELTS or PTE required if undergraduate study was wholly or partly in another language, unless you later completed a graduate program taught exclusively in English. Minimum not published.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "One GMAT or GRE score from a single sitting; no minimum, no preference, no superscoring. Executive Assessment not accepted.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What matters most to you, and why?",
+            "word_limit": 650,
+            "required": true
+          },
+          {
+            "prompt": "Why Stanford for you?",
+            "word_limit": 350,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two essays (650 + 350 words)",
+        "note": "Optional short-answer questions also exist (not detailed).",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "professional (people who can speak to how you lead, collaborate and grow)",
+        "note": "Number not stated on the page read.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (unofficial)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Stanford GSB has an Interviews page; details not captured.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 275,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Reduced $100 for defer-eligible students; need-based waiver for extreme hardship (form by Dec 18, 2026); military waiver.",
+        "tuition_per_year": 89187,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "First-year tuition ($29,729 x 3 quarters). Second year $28,585/quarter. Total first-year budget $140,940 incl. insurance $8,808.",
+        "living_cost_per_year": 42102,
+        "living_currency": "USD",
+        "living_source_note": "GSB first-year single budget: living $19,950 + housing $22,152",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/tuition-financial-aid/cost-attendance",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding for graduate study (tuition, stipend) for up to 3 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-10-06",
+            "url": "https://knight-hennessy.stanford.edu"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "GSB cost page does not state international eligibility for need-based fellowships. Knight-Hennessy deadline Oct 6, 2026, 1 pm Pacific (listed on Stanford CS deadlines page); separate application. Award details not verified on KH site."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "recommendations.count: not stated on page read",
+          "interview: details not captured",
+          "english: minimum scores not published",
+          "funding: GSB fellowship eligibility for internationals not confirmed",
+          "outcomes: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+        "source_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 application",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-08",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications opened Sept 15, 2026. Decisions in March 2027. Send TOEFL/IELTS at least 6 weeks before deadline."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline has passed for autumn 2027. Holders of a degree equivalent to an MS in CS (e.g. Computer Engineering, IT, Software Engineering master's) cannot apply to the MS.",
+        "source_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Admitted students typically have GPA of at least 3.7/4.0.",
+        "source_url": "https://www.cs.stanford.edu/admissions/masters-admissions-frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Tests before 2026-01-21: 90 minimum. New format: 4.5 minimum. Scores valid 2 years (on/after Sept 1, 2024 for autumn 2027).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years. Duolingo not listed.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/test-scores",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required and not considered for MS CS.",
+        "source_url": "https://www.cs.stanford.edu/admissions/masters-admissions-frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 2 pages single-spaced",
+        "note": "",
+        "source_url": "https://www.cs.stanford.edu/admissions/graduate-application-checklists",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "At least two academic",
+        "note": "Exactly three via online system.",
+        "source_url": "https://www.cs.stanford.edu/admissions/graduate-application-checklists",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts (unofficial)",
+        "statement of purpose"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.cs.stanford.edu/admissions/graduate-application-checklists",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Stanford waivers mostly for US applicants or listed programs; international eligibility unclear.",
+        "tuition_per_year": 69717,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate Engineering rate $23,239/quarter x 3 quarters. Many MS students take 4-5 quarters.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters): rent $20,055, food $7,710, personal $9,135, transport $1,980, books $585; plus health fee $843 and insurance $8,808",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding for graduate study (tuition, stipend) for up to 3 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-10-06",
+            "url": "https://knight-hennessy.stanford.edu"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "CS department offers no financial support to MS students; RA/CA positions very limited. Knight-Hennessy deadline Oct 6, 2026, 1 pm Pacific (listed on Stanford CS deadlines page); separate application. Award details not verified on KH site."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "program.duration_months: not stated by CS dept (engineering MS typically 3-5 quarters)",
+          "program.stem_designated: not stated",
+          "application.deadline_time: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Civil and Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions",
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/application-timeline-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 application",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Opened Sept 15, 2026. Decisions Feb-April 2027, MS typically by early April. No late applications."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline has passed for autumn 2027. MS can be done in 3 quarters but most take 4-5.",
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/application-timeline-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Stanford graduate minimum: 90 (tests before 2026-01-21) or 4.5 on new scale; programs may set higher. CEE page states rules for 2026 entry.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree taught in English, or 2+ consecutive years of full-time English work/study in last 10 years.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/test-scores",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required, not accepted or considered by CEE.",
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/frequently-asked-questions",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, 1-3 pages single-spaced (about 2 pages / 1,000 words recommended)",
+        "note": "",
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Interfolio not accepted.",
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "statement of purpose"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/how-apply",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers available (types vary).",
+        "tuition_per_year": 69717,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate Engineering rate $23,239/quarter x 3. Most MS students take 4-5 quarters, so total may be higher.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee $843 and insurance $8,808",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding for graduate study (tuition, stipend) for up to 3 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-10-06",
+            "url": "https://knight-hennessy.stanford.edu"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "MS funding not described by CEE. Knight-Hennessy deadline Oct 6, 2026, 1 pm Pacific (listed on Stanford CS deadlines page); separate application. Award details not verified on KH site."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: 3-5 quarters, varies",
+          "eligibility: Indonesian degree equivalence not stated",
+          "funding: MS funding not described",
+          "english: CEE page rules stated for 2026 entry"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MA in Global and Comparative Education / International Education Policy Analysis (GCE-IEPA), Graduate School of Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ed.stanford.edu/academics/masters",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027 application",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Program page mentions a January 8 deadline without a year; not confirmed for 2027 entry."
+          }
+        ],
+        "rolling": false,
+        "notes": "Four quarters (Autumn-Summer). Program requirements page appears partly outdated (lists 2020-21 tuition); verify all items with GSE admissions.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": null,
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "GSE page: TOEFL iBT 100 (only TOEFL listed, IELTS not accepted per that page). Stanford-wide graduate page accepts IELTS 7.0; conflict to verify.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a 4-year bachelor's or 2-year master's from a US or English-instruction institution.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE policy not stated on program page.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, 1-2 pages single-spaced: reasons, preparation, fit, career plans, background",
+        "note": "",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one university professor recommended",
+        "note": "",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "statement of purpose"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Three fee waiver types available.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "GSE master's rate not listed on Stanford 2026-27 tuition page. For reference, general graduate rate is $21,815/quarter; program runs 4 quarters.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding for graduate study (tuition, stipend) for up to 3 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-10-06",
+            "url": "https://knight-hennessy.stanford.edu"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Knight-Hennessy deadline Oct 6, 2026, 1 pm Pacific (listed on Stanford CS deadlines page); separate application. Award details not verified on KH site."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Requirements page looks outdated; treat as low confidence until verified.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "low",
+        "gaps": [
+          "application.deadline: Jan 8 mentioned without year; 2027 date not confirmed",
+          "tests.gmat_gre: not stated",
+          "english: TOEFL-only on GSE page vs IELTS accepted Stanford-wide",
+          "costs.tuition_per_year: GSE rate not confirmed",
+          "funding: master's aid not described",
+          "program page partly outdated"
+        ]
+      }
+    }
+  ]
+}

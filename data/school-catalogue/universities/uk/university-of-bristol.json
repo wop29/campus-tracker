@@ -1,0 +1,817 @@
+{
+  "school": "University of Bristol",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-university-of-bristol-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Bristol",
+        "country": "United Kingdom",
+        "city": "Bristol",
+        "control": "public",
+        "website": "https://www.bristol.ac.uk",
+        "international_page_url": "https://www.bristol.ac.uk/international/countries/indonesia.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bristol.ac.uk/study/undergraduate/",
+        "source_url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "Medicine, dentistry, veterinary",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Only 4 of 5 UCAS choices can be used for these"
+          },
+          {
+            "name": "UCAS equal consideration deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Some courses fill and close on this date"
+          },
+          {
+            "name": "Final international deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-06-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for international undergraduate applications, subject to places"
+          }
+        ],
+        "rolling": false,
+        "notes": "Most bachelor's are 3 years (some 4).",
+        "source_url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "A-levels (typically ABB-A*A*A)",
+          "IB Diploma (typically 32+)",
+          "Bristol International Foundation Programme (with Kaplan)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SMA is not listed for direct entry; SMA graduates go via the International Foundation Programme: SMA/SMU III average 7.0+, or SMA/SMU II 7.5+, plus subject grades where required.",
+        "source_url": "https://www.bristol.ac.uk/media-library/sites/international/documents/Indonesia Country Guide 2027-28.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Course-specific profile (A-G). Example Profile B (UG): IELTS 7.0 with 7.0 writing, 6.5 others; Profile E: IELTS 6.5 with 6.0 each.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Duolingo not listed on profile pages.",
+        "source_url": "https://www.bristol.ac.uk/study/language-requirements/profile-b",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "Medicine/dentistry admissions tests not verified",
+        "source_url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies prepared you for this course?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What experiences outside of education have helped you prepare, and why are they valuable?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total, at least 350 characters per question (2027 entry)",
+        "note": "",
+        "source_url": "https://www.imperial.ac.uk/study/apply/undergraduate/process/personal-statement/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "teacher/adviser (UCAS reference)",
+        "note": "Standard UCAS reference; not stated on Bristol page read",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "UCAS application",
+        "predicted/final grades",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Course-dependent (medicine, dentistry, vet); not verified",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS fee",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas UG fees set per course; see bristol.ac.uk/tuition-fees (not retrieved)",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Think Big Scholarships",
+            "amount_text": "Part-tuition awards; Bristol investing up to GBP 5 million in overseas scholarships for 2027 (individual amounts not stated)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bristol.ac.uk/internationalscholarships"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Indonesia page also lists Chevening, LPDP (PG) and past GREAT scholarships"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Medicine/Dentistry/Veterinary",
+          "note": "15 Oct 2026 18:00 UCAS deadline"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: not retrieved",
+          "english: course-specific profiles",
+          "living_cost: not retrieved",
+          "Think Big amounts/deadlines for 2027 not stated",
+          "recommendations count from UCAS standard"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bristol-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bristol",
+        "country": "United Kingdom",
+        "city": "Bristol",
+        "control": "public",
+        "website": "https://www.bristol.ac.uk",
+        "international_page_url": "https://www.bristol.ac.uk/international/countries/indonesia.html"
+      },
+      "program": {
+        "name": "MSc Business Analytics",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-12",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Continuous allocation; apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Bristol online application. Overseas deadline 12 Aug 2027 (home 9 Sep 2027); places allocated on a rolling basis from Sept 2026, so apply early.",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 or D4 from a BAN-PT accredited institution (B3 accreditation mentioned); minimum GPA 3.0-3.3 depending on programme (2027-28 country guide). Country page: GPA 3.1+ for Category A universities, 3.2+ for Category B, for a 2:1 equivalent. Programme: 2:1 in a quantitative subject (economics, CS, data science, maths); otherwise two maths units at 60%+, or A-level Maths grade A.",
+        "source_url": "https://www.bristol.ac.uk/international/countries/indonesia.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 95,
+        "toefl_note": "Profile B (PG): old scale 95 (R22 L21 S23 W22); new scale from 21 Jan 2026: 5 overall, 4.5 each",
+        "duolingo": null,
+        "pte": 71,
+        "other": "PTE min 67 each; Cambridge C1 Advanced grade C or B2 with 176 all skills",
+        "waiver_note": "Duolingo not listed. Single sitting; test within 2 years of start.",
+        "source_url": "https://www.bristol.ac.uk/study/language-requirements/profile-b",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on programme page; see 2027 admissions statement",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test",
+        "CV (if below grade requirement)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 34500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee; reviewed annually",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Think Big Scholarships",
+            "amount_text": "Part-tuition awards; Bristol investing up to GBP 5 million in overseas scholarships for 2027 (individual amounts not stated)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bristol.ac.uk/internationalscholarships"
+          },
+          {
+            "name": "Business School master's scholarships 2027",
+            "amount_text": "Details not specified for overseas students",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "25% alumni discount for Bristol graduates"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "personal statement / references: not stated",
+          "deposit: not stated",
+          "living_cost: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bristol-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bristol",
+        "country": "United Kingdom",
+        "city": "Bristol",
+        "control": "public",
+        "website": "https://www.bristol.ac.uk",
+        "international_page_url": "https://www.bristol.ac.uk/international/countries/indonesia.html"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-12",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling allocation from Sept 2026"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Bristol online application. Overseas deadline 12 Aug 2027 (home 9 Sep 2027); places allocated on a rolling basis from Sept 2026, so apply early.",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 or D4 from a BAN-PT accredited institution (B3 accreditation mentioned); minimum GPA 3.0-3.3 depending on programme (2027-28 country guide). Country page: GPA 3.1+ for Category A universities, 3.2+ for Category B, for a 2:1 equivalent. Programme: strong 2:1 (65%+) in numerate science, CS, engineering, economics, finance, psychology or similar.",
+        "source_url": "https://www.bristol.ac.uk/international/countries/indonesia.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 88,
+        "toefl_note": "Profile C: old scale 88 (R22 L21 S23 W22); new scale 4.5 overall, 4.5 each",
+        "duolingo": null,
+        "pte": 67,
+        "other": "PTE no skill below 67; Cambridge C1 grade C or B2 with 176 all skills; C2 grade C",
+        "waiver_note": "Duolingo not listed. Test within 2 years of start.",
+        "source_url": "https://bristol.ac.uk/study/language-requirements/profile-c",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on programme page",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test",
+        "CV (if below grade requirement)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Think Big Scholarships",
+            "amount_text": "Part-tuition awards; Bristol investing up to GBP 5 million in overseas scholarships for 2027 (individual amounts not stated)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bristol.ac.uk/internationalscholarships"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "25% alumni discount"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "personal statement / references: not stated",
+          "living_cost: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bristol-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bristol",
+        "country": "United Kingdom",
+        "city": "Bristol",
+        "control": "public",
+        "website": "https://www.bristol.ac.uk",
+        "international_page_url": "https://www.bristol.ac.uk/international/countries/indonesia.html"
+      },
+      "program": {
+        "name": "MSc Structural Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-structural-engineering",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-structural-engineering",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-12",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Bristol online application. Overseas deadline 12 Aug 2027 (home 9 Sep 2027); places allocated on a rolling basis from Sept 2026, so apply early. Admissions statement covers applications 17 Sep 2026 - 15 Sep 2027.",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-structural-engineering",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 or D4 from a BAN-PT accredited institution (B3 accreditation mentioned); minimum GPA 3.0-3.3 depending on programme (2027-28 country guide). Country page: GPA 3.1+ for Category A universities, 3.2+ for Category B, for a 2:1 equivalent. Programme: 2:1 in civil/structural engineering, maths or listed subject; other engineering case by case.",
+        "source_url": "https://www.bristol.ac.uk/international/countries/indonesia.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Profile E: old scale 88 (R20 L19 S22 W22); new scale 4.5 overall, 4.5 each",
+        "duolingo": null,
+        "pte": 67,
+        "other": "PTE no skill below 64; Cambridge C1 grade B or C with no skill below 168",
+        "waiver_note": "Duolingo not listed.",
+        "source_url": "https://www.bristol.ac.uk/study/language-requirements/profile-e/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-structural-engineering",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Optional",
+        "note": "Selection on degree performance and English only",
+        "source_url": "https://www.bristol.ac.uk/study/media/postgraduate/admissions-statements/2027/msc-structural-engineering.pdf",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "References not mentioned in admissions statement",
+        "source_url": "https://www.bristol.ac.uk/study/media/postgraduate/admissions-statements/2027/msc-structural-engineering.pdf",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificates",
+        "transcripts",
+        "English test",
+        "CV (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Interviews not part of selection",
+        "source_url": "https://www.bristol.ac.uk/study/media/postgraduate/admissions-statements/2027/msc-structural-engineering.pdf",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 36200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-structural-engineering",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Think Big Scholarships",
+            "amount_text": "Part-tuition awards; Bristol investing up to GBP 5 million in overseas scholarships for 2027 (individual amounts not stated)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bristol.ac.uk/internationalscholarships"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "accreditation: not stated",
+          "living_cost: not retrieved"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-bristol-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of Bristol",
+        "country": "United Kingdom",
+        "city": "Bristol",
+        "control": "public",
+        "website": "https://www.bristol.ac.uk",
+        "international_page_url": "https://www.bristol.ac.uk/international/countries/indonesia.html"
+      },
+      "program": {
+        "name": "MSc Public Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Overseas deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-12",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Bristol online application. Overseas deadline 12 Aug 2027 (home 9 Sep 2027); places allocated on a rolling basis from Sept 2026, so apply early. Applications accepted 17 Sep 2026 - 15 Sep 2027. Bristol also offers MSc Education (Policy and International Development), GBP 28,200, Profile C.",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 or D4 from a BAN-PT accredited institution (B3 accreditation mentioned); minimum GPA 3.0-3.3 depending on programme (2027-28 country guide). Country page: GPA 3.1+ for Category A universities, 3.2+ for Category B, for a 2:1 equivalent. Programme: strong second-class degree (55%+) in any subject.",
+        "source_url": "https://www.bristol.ac.uk/international/countries/indonesia.html",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 88,
+        "toefl_note": "Profile C: old scale 88 (R22 L21 S23 W22); new scale 4.5 overall, 4.5 each",
+        "duolingo": null,
+        "pte": 67,
+        "other": "PTE no skill below 67; Cambridge C1 grade C or B2 with 176 all skills; C2 grade C",
+        "waiver_note": "Duolingo not listed. Test within 2 years of start.",
+        "source_url": "https://bristol.ac.uk/study/language-requirements/profile-c",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Optional (used for context if slightly below entry requirement)",
+        "note": "",
+        "source_url": "https://www.bristol.ac.uk/study/media/postgraduate/admissions-statements/2027/msc-public-policy.pdf",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "References not mentioned in admissions statement",
+        "source_url": "https://www.bristol.ac.uk/study/media/postgraduate/admissions-statements/2027/msc-public-policy.pdf",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "degree certificates",
+        "transcripts",
+        "English test",
+        "CV (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not part of selection",
+        "source_url": "https://www.bristol.ac.uk/study/media/postgraduate/admissions-statements/2027/msc-public-policy.pdf",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32700,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Overseas full-time fee",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Think Big Scholarships",
+            "amount_text": "Part-tuition awards; Bristol investing up to GBP 5 million in overseas scholarships for 2027 (individual amounts not stated)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.bristol.ac.uk/internationalscholarships"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "25% alumni discount"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "living_cost: not retrieved"
+        ]
+      }
+    }
+  ]
+}

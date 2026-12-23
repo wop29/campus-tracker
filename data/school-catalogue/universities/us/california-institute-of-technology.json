@@ -1,0 +1,187 @@
+{
+  "school": "California Institute of Technology",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-california-institute-of-technology-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "California Institute of Technology",
+        "country": "United States",
+        "city": "Pasadena",
+        "control": "private",
+        "website": "https://www.caltech.edu",
+        "international_page_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.admissions.caltech.edu/",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "QuestBridge"
+        ],
+        "rounds": [
+          {
+            "name": "Restrictive Early Action",
+            "type": "restrictive_early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Supporting materials due Nov 6; testing completed by Nov 30; decision mid-December (admit/defer/deny); reply by 2027-05-01."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Supporting materials due Jan 10; testing completed by 2026-12-31; decision mid-March; reply by 2027-05-01."
+          }
+        ],
+        "rolling": false,
+        "notes": "International page confirms REA 2026-11-01 and RD 2027-01-04. Deadlines page table still labelled 'Fall 2026' but its dates point to fall 2027 entry.",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "National curriculum transcripts",
+          "IB Diploma (HL Math required)",
+          "A-levels (A-Level Maths required)",
+          "AP"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Official transcripts sent by school showing courses, grades and predicted grades; original plus English translation (untranslated applications not reviewed).",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "100 total with 25 per section if taken before 2026-01-21; 5 total and 5 per section on/after.",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if native language is English or school's main language of instruction is English (still strongly encouraged for non-native speakers). Duolingo: 130 in each subscore too.",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required, plus AP/IB scores if taken. Explain in application if a test was unavailable.",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "STEM Academic Interest: one or two academic areas that excite you and why (paraphrased)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Scholarly Character (choose one): Collaboration, or Process (paraphrased)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Scientific Drive (choose two of three): Learning / Pursuing / Making, 200 words each (paraphrased)",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Fun Question: something you'd be excited to do, share, teach, make, start, or contribute to the Caltech community (paraphrased)",
+            "word_limit": 150,
+            "required": true
+          },
+          {
+            "prompt": "Optional academic short answer on preparation, coursework or school context (paraphrased)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "Fall 2027 prompts. Limits: STEM interest 150-200 words; Fun question 100-150 words. Paraphrased; copy exact wording from the Caltech page.",
+        "source_url": "https://admissions.caltech.edu/apply/first-year-applicants/supplemental-application-essays"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "1 STEM teacher (calculus+, chemistry, physics or biology) + 1 humanities/social science teacher",
+        "note": "Counselor letter via school report.",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/application-requirements"
+      },
+      "other_documents": [
+        "School report",
+        "Official transcripts (grades 9-11, with predicted grades)",
+        "Mid-year report",
+        "Optional research paper or STEM/non-STEM portfolio",
+        "International Financial Aid Statement of Intent (if seeking aid)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No Caltech interview; international applicants encouraged to complete an InitialView conversation and writing sample (fee waivers available).",
+        "source_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waiver available.",
+        "tuition_per_year": 68574,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition; fees $2,655 + one-time $600 orientation fee for entrants; health insurance $5,388/yr extra. Fee from requirements page.",
+        "living_cost_per_year": 27393,
+        "living_currency": "USD",
+        "living_source_note": "Caltech 9-month on-campus estimate: housing $12,711 + food $9,285 + books $1,428 + personal $3,969; travel not included.",
+        "source_url": "https://www.finaid.caltech.edu/costs"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Need-aware for internationals with limited funds; meets 100% of demonstrated need for those admitted; must apply for aid at admission or cannot apply later (exceptions possible for Canada/Mexico)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "All majors (STEM institute)",
+          "note": "Calculus-level math and lab science expected; IB applicants need HL Math, A-level applicants need A-Level Maths; STEM-only A-level students need two English and two social studies classes earlier."
+        }
+      ],
+      "notes": "Requirements graphic on requirements page labelled 2025; testing requirement repeated on 2026 international page.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays: prompts paraphrased",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}
