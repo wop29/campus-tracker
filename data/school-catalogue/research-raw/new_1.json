@@ -5607,9 +5607,9 @@
     "tuition_currency": "USD",
     "tuition_academic_year": null,
     "tuition_note": "Out-of-state tuition and fees listed as $70,565 for 1-Year All Majors and 2-Year formats (page does not say if per year or total program); 1-Year Business Majors $47,377.",
-    "living_cost_per_year": null,
+    "living_cost_per_year": 26768,
     "living_currency": "USD",
-    "living_source_note": "",
+    "living_source_note": "UF SFA 2027-28 off-campus graduate estimate (living $20,336, books $1,360, transport $1,810, personal $3,262); https://www.sfa.ufl.edu/cost/",
     "source_url": "https://warrington.ufl.edu/mba/full-time/",
     "accessed": "2026-12-28"
    },
@@ -5648,7 +5648,6 @@
      "tuition basis (annual vs total) unclear; academic year not stated",
      "essay prompts not captured",
      "STEM designation not stated",
-     "living cost not captured",
      "deadline years not printed"
     ]
    }
@@ -5778,9 +5777,9 @@
     "tuition_currency": "USD",
     "tuition_academic_year": null,
     "tuition_note": "Out-of-state program tuition (page lists $57,971; no separate international rate). 36 credits/1.5 yrs with business background, 40 credits/2 yrs otherwise.",
-    "living_cost_per_year": null,
+    "living_cost_per_year": 26768,
     "living_currency": "USD",
-    "living_source_note": "",
+    "living_source_note": "UF SFA 2027-28 off-campus graduate estimate (living $20,336, books $1,360, transport $1,810, personal $3,262); https://www.sfa.ufl.edu/cost/",
     "source_url": "https://warrington.ufl.edu/master-of-science-in-information-systems-and-operations-management/admissions/",
     "accessed": "2026-12-28"
    },
@@ -5808,7 +5807,6 @@
     "confidence": "medium",
     "gaps": [
      "tuition academic year not stated",
-     "living cost not captured",
      "outcomes not collected"
     ]
    }
@@ -5927,9 +5925,9 @@
     "tuition_currency": "USD",
     "tuition_academic_year": null,
     "tuition_note": "Out-of-state program tuition; 32 credits, about 1 year full-time.",
-    "living_cost_per_year": null,
+    "living_cost_per_year": 26768,
     "living_currency": "USD",
-    "living_source_note": "",
+    "living_source_note": "UF SFA 2027-28 off-campus graduate estimate (living $20,336, books $1,360, transport $1,810, personal $3,262); https://www.sfa.ufl.edu/cost/",
     "source_url": "https://warrington.ufl.edu/master-of-science-in-management/program-options/on-campus-options/admissions/",
     "accessed": "2026-12-28"
    },
@@ -5957,15 +5955,510 @@
     "confidence": "medium",
     "gaps": [
      "tuition academic year not stated",
-     "living cost not captured",
      "outcomes not collected",
      "application fee amount not stated",
      "STEM designation not stated"
     ]
    }
+  },
+  {
+   "record_id": "us-university-of-florida-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "University of Florida",
+    "country": "United States",
+    "city": "Gainesville, FL",
+    "control": "public",
+    "website": "https://www.ufl.edu",
+    "international_page_url": "https://admissions.ufl.edu/apply/graduate/international"
+   },
+   "program": {
+    "name": "MS in Computer Science (CISE, Herbert Wertheim College of Engineering)",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027",
+     "Spring 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://cise.ufl.edu/academics/graduate/masters-program",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "M.S. priority",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2027-01-05",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Not labelled for international applicants."
+     },
+     {
+      "name": "Fall 2027 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-02-01",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Spring 2028 international deadline Aug 1. Year not printed on page."
+     }
+    ],
+    "rolling": false,
+    "notes": "",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "B average in upper-level courses; most admits have 3.3/4.0 and a CS/CE/EE degree. Prerequisites: Calculus I-II, statistics, intro CIS, discrete structures, computer organization, data structures and algorithms, operating systems. International students mail degree certificates.",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 90,
+    "toefl_note": "CISE: TOEFL iBT 90 with 19+ per section; IELTS 7.5 (R/L/S 6.5, W 5.5). Stricter than Graduate School minimums.",
+    "duolingo": null,
+    "pte": null,
+    "other": "Duolingo/PTE not listed",
+    "waiver_note": "Graduate School exemptions apply at department discretion.",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "required",
+    "note": "GRE required for MS (CISE expects ~153V / 155Q / 3.0 AW); CISE is the only engineering department not waiving GRE.",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of purpose",
+    "note": "",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic or professional",
+    "note": "",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "Resume/CV",
+    "Official transcripts (mailed)",
+    "Degree certificate (international)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.cise.ufl.edu/admissions/graduate",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "USD",
+    "fee_waiver_note": "International fee waiver form not available for CISE.",
+    "tuition_per_year": 34780,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "UF out-of-state graduate tuition/fees estimate for new graduate students (same projected for 2027-28); no separate international rate.",
+    "living_cost_per_year": 26768,
+    "living_currency": "USD",
+    "living_source_note": "UF SFA 2027-28 off-campus graduate estimate: living $20,336, books $1,360, transport $1,810, personal $3,262.",
+    "source_url": "https://www.sfa.ufl.edu/cost/",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "CISE Academic Achievement Award",
+      "amount_text": "$1,500 per semester for three semesters (tuition credit)",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.cise.ufl.edu/admissions/graduate"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Assistantships described for PhD only."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-28"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-28"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application fee amount not stated",
+     "duration/credits not captured",
+     "deadline years not printed",
+     "outcomes not collected"
+    ]
+   }
+  },
+  {
+   "record_id": "us-university-of-florida-grad-engineering",
+   "level": "graduate",
+   "school": {
+    "name": "University of Florida",
+    "country": "United States",
+    "city": "Gainesville, FL",
+    "control": "public",
+    "website": "https://www.ufl.edu",
+    "international_page_url": "https://admissions.ufl.edu/apply/graduate/international"
+   },
+   "program": {
+    "name": "Master's in Civil Engineering (ESSIE, Civil and Coastal Engineering)",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Priority consideration",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2027-01-05",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "International master's (Fall)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-01",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "May 1 for F-1 students in the US able to transfer SEVIS. Year not printed; dates subject to change."
+     }
+    ],
+    "rolling": false,
+    "notes": "Thesis/non-thesis and degree-title options not described on admissions page.",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Equivalent of a US bachelor's (UF Graduate Admissions check).",
+    "source_url": "https://admissions.ufl.edu/apply/graduate/international",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "ESSIE: TOEFL 4.5 overall with 4 per section (new scale), or IELTS 6.5. College of Engineering page lists TOEFL 80 / IELTS 6.",
+    "duolingo": null,
+    "pte": null,
+    "other": null,
+    "waiver_note": "See UF international exemptions.",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not required.",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [
+     {
+      "prompt": "(Paraphrased) Statement of purpose naming faculty you wish to work with and any outside funding; explain resume gaps and challenges not shown in your record.",
+      "word_limit": null,
+      "required": true
+     }
+    ],
+    "personal_statement": "Statement of purpose",
+    "note": "",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "at least two academic strongly suggested",
+    "note": "",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "Resume/CV",
+    "Transcripts from all institutions"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://essie.ufl.edu/admissions/graduate-admissions/",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "USD",
+    "fee_waiver_note": "International applicants may request an application fee waiver via online form (College of Engineering).",
+    "tuition_per_year": 34780,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "UF out-of-state graduate tuition/fees estimate for new graduate students (same projected for 2027-28); no separate international rate.",
+    "living_cost_per_year": 26768,
+    "living_currency": "USD",
+    "living_source_note": "UF SFA 2027-28 off-campus graduate estimate: living $20,336, books $1,360, transport $1,810, personal $3,262.",
+    "source_url": "https://www.sfa.ufl.edu/cost/",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-28"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-28"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "application fee amount not stated",
+     "duration not stated",
+     "English minimum conflict between ESSIE and College pages",
+     "deadline years not printed",
+     "outcomes not collected"
+    ]
+   }
+  },
+  {
+   "record_id": "us-university-of-florida-grad-policy_education_health",
+   "level": "graduate",
+   "school": {
+    "name": "University of Florida",
+    "country": "United States",
+    "city": "Gainesville, FL",
+    "control": "public",
+    "website": "https://www.ufl.edu",
+    "international_page_url": "https://admissions.ufl.edu/apply/graduate/international"
+   },
+   "program": {
+    "name": "Master of Public Health (MPH, on-campus), College of Public Health and Health Professions",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://phhp.ufl.edu/academics/masters-programs/mph/admissions",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "SOPHAS"
+    ],
+    "rounds": [
+     {
+      "name": "Priority",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2027-02-15",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "International final",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-01",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Year not printed on page; fall entry only."
+     }
+    ],
+    "rolling": false,
+    "notes": "SOPHAS verification takes 2-4 weeks; plus UF application ($30).",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/admissions/application-deadlines/",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "NACES course-by-course evaluation (WES ICAP common) with certified translations.",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "TOEFL iBT/Home 4.5 (new scale) or GRE Verbal 140.",
+    "duolingo": null,
+    "pte": null,
+    "other": "GRE Verbal 140 accepted as English proof",
+    "waiver_note": "Some exemptions exist.",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not required.",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [
+     {
+      "prompt": "(Paraphrased) Prompt I: your motivation for an MPH and why this concentration.",
+      "word_limit": 250,
+      "required": true
+     },
+     {
+      "prompt": "(Paraphrased) Prompt II: how the degree fits your career and personal goals.",
+      "word_limit": 250,
+      "required": true
+     }
+    ],
+    "personal_statement": "Two responses, ~250 words each (500 max total)",
+    "note": "",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "professional; at least one former professor if possible",
+    "note": "SOPHAS requires 3-5 requests; add a placeholder third.",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "Resume/CV",
+    "Transcripts",
+    "NACES credential evaluation"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "",
+    "source_url": "https://phhp.ufl.edu/academics/masters-programs/mph/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": 155,
+    "fee_currency": "USD",
+    "fee_waiver_note": "SOPHAS $155 first program ($65 each additional) plus UF fee $30 + $7 processing; no waivers.",
+    "tuition_per_year": 34780,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "UF out-of-state graduate tuition/fees estimate for new graduate students (same projected for 2027-28); no separate international rate.",
+    "living_cost_per_year": 26768,
+    "living_currency": "USD",
+    "living_source_note": "UF SFA 2027-28 off-campus graduate estimate: living $20,336, books $1,360, transport $1,810, personal $3,262.",
+    "source_url": "https://www.sfa.ufl.edu/cost/",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-28"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-28"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "duration/credits not captured",
+     "program-specific tuition not captured (UF graduate estimate used)",
+     "deadline years not printed",
+     "outcomes not collected"
+    ]
+   }
   }
  ],
  "skipped": [
+  {
+   "school": "Babson College (cs_data_ai, engineering, policy_education_health)",
+   "reason": "Business-only college; no master's in these fields."
+  },
   {
    "school": "Boston College (cs_data_ai, engineering)",
    "reason": "No on-campus taught CS/data master's open to F-1 students found (Lynch MS Data Science is online and does not sponsor F-1); no engineering master's."
@@ -5973,6 +6466,14 @@
   {
    "school": "University of California, Santa Barbara (MBA, business, engineering)",
    "reason": "No MBA. Master of Technology Management (MTM) pages could not be read (encoded content); METL engineering master's is online only; other engineering MS degrees are research-oriented."
+  },
+  {
+   "school": "Tufts University (MBA)",
+   "reason": "Tufts has no MBA; Fletcher MIB recorded as the business master's."
+  },
+  {
+   "school": "University of Notre Dame / Boston College / UF (extra per-field programs)",
+   "reason": "Time and fetch-rate limits: ND ESTEEM, UF MS Finance (UF-undergrad-only combined degree, so ineligible), BC MSBA and Tufts Gordon MSIM not researched."
   }
  ]
 }

@@ -1347,6 +1347,300 @@
           "application_fee: assumed UBC graduate fee (CAD 168.25) from existing UBC records"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Master of Data Science, Computational Linguistics (MDS-CL), Vancouver",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://masterdatascience.ubc.ca/programs/computational-linguistics",
+        "source_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-data-science-computational-linguistics"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early round (Computational Linguistics only)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "References due 7 days after deadline"
+          },
+          {
+            "name": "Final deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions about 8-12 weeks after deadline; references due 7 days after"
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened 2026-10-01. CAD 3,000 non-refundable deposit on acceptance. Program warns that materials that look substantially AI-written can weaken an application.",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UBC Grad Indonesia page: S1 Sarjana accepted, overall 3.5/4 UBC minimum. Applicants describe how they meet MDS prerequisites in the application.",
+        "source_url": "https://www.grad.ubc.ca/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL 100 and IELTS 7.0 (6.5 each) listed as recommended for MDS-CL",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if last degree was taught in a language other than English; scores within 24 months",
+        "source_url": "https://mds.science.ubc.ca/admissions/international-students"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE listed",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page letter of intent on data science experience and interest",
+        "note": "",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "not specified",
+        "note": "Referees submit online with institutional email preferred",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "other_documents": [
+        "transcripts (official academic history documents)",
+        "degree certificates",
+        "letter of intent",
+        "resume/CV",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Recorded virtual interview is for MDS Vancouver only",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "costs": {
+        "application_fee": 168.25,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "UBC graduate application fee (amount per existing UBC records); waived for applicants from the UN 50 least developed countries (Indonesia not among them)",
+        "tuition_per_year": 62158.64,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total international tuition for the 10-month program (page is for September 2027 admissions), three instalments; excludes student fees",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MDS International Scholarship",
+            "amount_text": "Up to CAD 25,000 (one per year per MDS program)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Bursaries are for domestic students"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "english: Duolingo/PTE not listed",
+          "application_fee amount not printed on MDS pages (UBC graduate fee CAD 168.25 from existing UBC records)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Kelowna",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "Master of Data Science (MDS), UBC Okanagan",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://masterdatascience.ubc.ca/programs/okanagan",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Final deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions about 8-12 weeks after deadline; reference due 7 days after"
+          }
+        ],
+        "rolling": false,
+        "notes": "CAD 3,000 non-refundable deposit on acceptance. Okanagan has its own application fee page.",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UBC Grad Indonesia page: S1 Sarjana accepted for master's. Applicants describe how they meet MDS prerequisites in the application.",
+        "source_url": "https://www.grad.ubc.ca/country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Okanagan minimums",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if last degree was taught in a language other than English; scores within 24 months",
+        "source_url": "https://mds.science.ubc.ca/admissions/international-students"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE listed",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page letter of intent on data science experience and interest",
+        "note": "",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "not specified",
+        "note": "",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "other_documents": [
+        "academic history documents with official translations",
+        "letter of intent",
+        "resume/CV",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Recorded virtual interview is for MDS Vancouver only",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Okanagan fee page linked; amount not printed",
+        "tuition_per_year": 62158.64,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "MDS tuition page gives one international figure for all three MDS programs (September 2027 admissions), three instalments",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MDS International Scholarship",
+            "amount_text": "Up to CAD 25,000 (one per year per MDS program)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: Okanagan amount not printed",
+          "english: Duolingo/PTE not listed"
+        ]
+      }
     }
   ]
 }

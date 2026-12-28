@@ -3331,7 +3331,761 @@
      "deadline: Fall 2027 deadline (Dec 1) appears to have passed"
     ]
    }
+  },
+  {
+   "record_id": "ca-dalhousie-university-grad-cs_data_ai-2",
+   "level": "graduate",
+   "school": {
+    "name": "Dalhousie University",
+    "country": "Canada",
+    "city": "Halifax",
+    "control": "public",
+    "website": "https://www.dal.ca",
+    "international_page_url": "https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/international-applicants/international-admissions-requirements-by-country.html"
+   },
+   "program": {
+    "name": "Master of Digital Innovation (MDI)",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 16,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "September 2027 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-01",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Year not printed; standing deadline."
+     }
+    ],
+    "rolling": false,
+    "notes": "Course-based, internship or thesis options; certificate options in Data Science, Digital Business and Health Informatics. 16 months or longer. Open to graduates of any discipline.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Four-year undergraduate degree in any discipline with minimum GPA 3.0. Introductory programming recommended, not required.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 92,
+    "toefl_note": "92 for tests before 2026-01-21; for tests on/after that date, 1-6 scale only, 4.5 overall.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE no score below 54; CAEL 70 (no band below 60); MET 64 (no skill below 53). Faculty of Graduate Studies minimums.",
+    "waiver_note": "Waiver can be requested for a degree from a recognized English-medium university in a country where English is an official language (Indonesia does not qualify). Scores valid 2 years.",
+    "source_url": "https://www.dal.ca/faculty/gradstudies/apply-graduate-studies/admission-requirements/english-requirements.html",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not mentioned on admissions page.",
+    "source_url": "https://www.dal.ca/study/program-sites/applied-computer-science/admissions.html",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not stated on MDI page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": null,
+    "from": null,
+    "note": "Not stated on MDI page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "transcripts",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "None mentioned.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": 115,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 43819,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Derived: MDI tuition 19,134/yr plus international differential 24,685/yr (2026-27 schedule). Program page says internationals pay for up to 2 years at the thesis-option rate; full-time program fee duration is 12 months.",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "Not found.",
+    "source_url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/admissions/MoneyMatters/Grad%202026-2027.pdf",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "outcomes: not published",
+     "living_cost_per_year: not found",
+     "tuition: international differential column labels unclear in fee PDF (thesis vs non-thesis); confirm with Student Accounts",
+     "essays/recommendations: not stated on program page (MACS-style requirements assumed from base record not verified)"
+    ]
+   }
+  },
+  {
+   "record_id": "ca-dalhousie-university-grad-engineering-2",
+   "level": "graduate",
+   "school": {
+    "name": "Dalhousie University",
+    "country": "Canada",
+    "city": "Halifax",
+    "control": "public",
+    "website": "https://www.dal.ca",
+    "international_page_url": "https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/international-applicants/international-admissions-requirements-by-country.html"
+   },
+   "program": {
+    "name": "Master of Engineering (MEng) in Electrical Engineering",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 16,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027",
+     "January 2028",
+     "May 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.dal.ca/study/programs/graduate-professional/electrical-engineering-meng.html",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/electrical-engineering-meng.html",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "September 2027 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-01",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Year not printed; standing deadline."
+     },
+     {
+      "name": "January 2028 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-08-31",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "May 2028 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-12-31",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     }
+    ],
+    "rolling": false,
+    "notes": "Project-based: 7 courses (21 credits), seminar ECED 6900 and final project with oral defence; 12-24 months. A professor must accept you as supervisor.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/electrical-engineering-meng.html",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Bachelor (or equivalent) from a recognized institution; department page lists no GPA minimum (Faculty of Graduate Studies minimum applies). Must be accepted by a professor.",
+    "source_url": "https://www.dal.ca/faculty/engineering/electrical/programs/JRD-GraduatePrograms.html",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 92,
+    "toefl_note": "FGS minimums: 92 before 2026-01-21; 4.5 on 1-6 scale after.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "CAEL 70; MET 64. Program may set higher.",
+    "waiver_note": "English-medium degree in English-official country.",
+    "source_url": "https://www.dal.ca/faculty/gradstudies/apply-graduate-studies/admission-requirements/english-requirements.html",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not mentioned.",
+    "source_url": "https://dal.ca/faculty/engineering/civil-resource/programs/graduate-studies.html",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of Purpose listing three ECE research areas of interest",
+    "note": "",
+    "source_url": "https://www.dal.ca/faculty/engineering/electrical/programs/JRD-GraduatePrograms.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": null,
+    "from": "academic or professional",
+    "note": "Not stated on department page.",
+    "source_url": "https://www.dal.ca/faculty/engineering/electrical/programs/JRD-GraduatePrograms.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "CV",
+    "transcripts",
+    "degree certificate",
+    "proof of financial support",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "None mentioned.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/electrical-engineering-meng.html",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": 115,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 35988,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Derived: Engineering base 11,303/yr plus international differential 24,685/yr (2026-27 schedule), same method as civil MEng record.",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "Not found.",
+    "source_url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/admissions/MoneyMatters/Grad%202026-2027.pdf",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "outcomes: not published",
+     "living_cost_per_year: not found",
+     "tuition: international differential column labels unclear in fee PDF (thesis vs non-thesis); confirm with Student Accounts",
+     "recommendations: count not stated on ECE page"
+    ]
+   }
+  },
+  {
+   "record_id": "ca-dalhousie-university-grad-engineering-3",
+   "level": "graduate",
+   "school": {
+    "name": "Dalhousie University",
+    "country": "Canada",
+    "city": "Halifax",
+    "control": "public",
+    "website": "https://www.dal.ca",
+    "international_page_url": "https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/international-applicants/international-admissions-requirements-by-country.html"
+   },
+   "program": {
+    "name": "Master of Engineering (MEng) in Mechanical Engineering",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 16,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027",
+     "January 2028",
+     "May 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.dal.ca/study/programs/graduate-professional/mechanical-engineering-meng.html",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/mechanical-engineering-meng.html",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "September 2027 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-01",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Deadline not on Mechanical pages; Faculty of Engineering standing international date (as in Civil/ECE) assumed. Confirm."
+     }
+    ],
+    "rolling": false,
+    "notes": "Seven courses (up to two senior undergraduate), seminar, and project with oral exam; 12-18 months. Professional, project and co-op options. A faculty supervisor must select you. No financial support for MEng students.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/mechanical-engineering-meng.html",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Bachelor in engineering or related field from a recognized institution, minimum GPA 3.0/4.3 (B).",
+    "source_url": "https://www.dal.ca/faculty/engineering/mechanical/programs/graduate/master-of-engineering.html",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 92,
+    "toefl_note": "FGS minimums: 92 before 2026-01-21; 4.5 on 1-6 scale after.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "CAEL 70; MET 64. Program may set higher.",
+    "waiver_note": "English-medium degree in English-official country.",
+    "source_url": "https://www.dal.ca/faculty/gradstudies/apply-graduate-studies/admission-requirements/english-requirements.html",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not mentioned.",
+    "source_url": "https://dal.ca/faculty/engineering/civil-resource/programs/graduate-studies.html",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of interest, up to 2 pages, naming potential supervisors already contacted",
+    "note": "",
+    "source_url": "https://www.dal.ca/faculty/engineering/mechanical/programs/graduate/master-of-engineering.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two confidential letters of reference.",
+    "source_url": "https://www.dal.ca/faculty/engineering/mechanical/programs/graduate/master-of-engineering.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "full CV",
+    "two official transcripts from each institution",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "None mentioned.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/mechanical-engineering-meng.html",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": 115,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 35988,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Derived: Engineering base 11,303/yr plus international differential 24,685/yr (2026-27 schedule), same method as civil MEng record.",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "Not found.",
+    "source_url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/admissions/MoneyMatters/Grad%202026-2027.pdf",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "outcomes: not published",
+     "living_cost_per_year: not found",
+     "tuition: international differential column labels unclear in fee PDF (thesis vs non-thesis); confirm with Student Accounts",
+     "application.rounds: international deadline not stated on Mechanical pages"
+    ]
+   }
+  },
+  {
+   "record_id": "ca-dalhousie-university-grad-policy_education_health-2",
+   "level": "graduate",
+   "school": {
+    "name": "Dalhousie University",
+    "country": "Canada",
+    "city": "Halifax",
+    "control": "public",
+    "website": "https://www.dal.ca",
+    "international_page_url": "https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/international-applicants/international-admissions-requirements-by-country.html"
+   },
+   "program": {
+    "name": "Master of Public Administration (MPA)",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": 20,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "September 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "International deadline not stated on program page."
+     }
+    ],
+    "rolling": false,
+    "notes": "Course-based, direct entry (no experience needed); 20 months or longer; optional 4-month internship. Fast-track 1-year option for public policy/administration graduates.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Any undergraduate degree with minimum GPA 3.0/4.3 (B) in the last 60 credit hours.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 92,
+    "toefl_note": "92 before 2026-01-21; 4.5 on 1-6 scale on/after.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "CAEL 70; MET 64.",
+    "waiver_note": "English-medium degree in English-official country.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned on program page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not stated on program page; see program guide.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": null,
+    "from": null,
+    "note": "Not stated on program page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "transcripts",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "None mentioned.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-mpa.html",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": 115,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "",
+    "tuition_per_year": null,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Charged per course: 996 per 3-credit course (2026-27, before international differential). Total depends on course count; international differential applies in addition.",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "Not found.",
+    "source_url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/admissions/MoneyMatters/Grad%202026-2027.pdf",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "outcomes: not published",
+     "living_cost_per_year: not found",
+     "tuition: international differential column labels unclear in fee PDF (thesis vs non-thesis); confirm with Student Accounts",
+     "deadline: international deadline not stated",
+     "tuition: annual international total not computed (per-course billing)",
+     "essays/recommendations: not stated on program page (program guide not read)"
+    ]
+   }
+  },
+  {
+   "record_id": "ca-dalhousie-university-grad-policy_education_health-3",
+   "level": "graduate",
+   "school": {
+    "name": "Dalhousie University",
+    "country": "Canada",
+    "city": "Halifax",
+    "control": "public",
+    "website": "https://www.dal.ca",
+    "international_page_url": "https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/international-applicants/international-admissions-requirements-by-country.html"
+   },
+   "program": {
+    "name": "Master of Development Economics (MDE), course-based",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Scholarship / department funding consideration",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-01-31",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "September 2027 (international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-01",
+      "deadline_time": null,
+      "timezone": "America/Halifax",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Year not printed; standing deadline."
+     }
+    ],
+    "rolling": false,
+    "notes": "Course-based (professional) option 12 months or longer; thesis option also offered. Full-time, in person.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Four-year BA, BSc or BComm with at least B+ average (Dalhousie standard); economics beyond intro incl. intermediate theory, plus statistics and university maths. Gaps may mean extra courses or a qualifying year.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 92,
+    "toefl_note": "FGS minimums: 92 before 2026-01-21; 4.5 on 1-6 scale after.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "CAEL 70; MET 64.",
+    "waiver_note": "English-medium degree in English-official country.",
+    "source_url": "https://www.dal.ca/faculty/gradstudies/apply-graduate-studies/admission-requirements/english-requirements.html",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned on program page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not stated on program page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": null,
+    "from": null,
+    "note": "Not stated on program page.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "transcripts",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "None mentioned.",
+    "source_url": "https://www.dal.ca/study/programs/graduate-professional/development-economics-mde.html",
+    "accessed": "2026-12-28"
+   },
+   "costs": {
+    "application_fee": 115,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "",
+    "tuition_per_year": null,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "MDE not listed in 2026-27 fee PDF; program fee charged each term over 12-month fee duration; internationals pay up to 2 years at thesis-option rate.",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "Not found.",
+    "source_url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/admissions/MoneyMatters/Grad%202026-2027.pdf",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Conditional admission possible if English score is below minimum (graduate ESL test or Dalhousie EAP Level 2).",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "outcomes: not published",
+     "living_cost_per_year: not found",
+     "tuition: international differential column labels unclear in fee PDF (thesis vs non-thesis); confirm with Student Accounts",
+     "tuition: MDE amount not in fee PDF",
+     "essays/recommendations: not stated on program page"
+    ]
+   }
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "school": "Dalhousie University (business)",
+   "reason": "No taught non-MBA business master's for full-time internationals found besides MBAs (MBA Financial Services is online/part-time; Master of Information is information management)."
+  }
+ ]
 }
