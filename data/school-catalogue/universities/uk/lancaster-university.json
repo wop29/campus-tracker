@@ -334,18 +334,18 @@
       "undergrad_faculty_notes": [],
       "notes": "Fee and requirements read from the 2027-entry course page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application.rounds.deadline: no published deadline on pages read",
-          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia GPA equivalence not visible (JS country selector)",
           "english.toefl/duolingo/pte: equivalents tables not visible on official page",
           "essays: personal statement requirements not itemised on central page",
-          "recommendations: count not stated on central page (LEC page says two references)",
-          "costs.application_fee: not stated",
           "costs.living_cost_per_year: no university estimate found",
           "tests.gmat_gre: not mentioned on course page; recorded as not_required",
-          "program.start_terms: start month not stated on course page"
+          "program.start_terms: start month not stated on course page",
+          "recommendations: count not readable; Lancaster how-to-apply, LUMS apply and PG FAQ pages show the section headings with no content to WebFetch (rechecked 2026-12-28). LEC page says two references",
+          "costs.application_fee: 'Application fees and tuition fee deposits' section exists on how-to-apply page but its content did not render (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page and PG qualifications page do not render the country-specific equivalence (rechecked 2026-12-28)"
         ]
       }
     },
@@ -509,18 +509,18 @@
       "undergrad_faculty_notes": [],
       "notes": "Fee and requirements read from the 2027-entry course page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application.rounds.deadline: no published deadline on pages read",
-          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia GPA equivalence not visible (JS country selector)",
           "english.toefl/duolingo/pte: equivalents tables not visible on official page",
           "essays: personal statement requirements not itemised on central page",
-          "recommendations: count not stated on central page (LEC page says two references)",
-          "costs.application_fee: not stated",
           "costs.living_cost_per_year: no university estimate found",
           "tests.gmat_gre: not mentioned on course page; recorded as not_required",
-          "program.start_terms: start month not stated on course page"
+          "program.start_terms: start month not stated on course page",
+          "recommendations: count not readable; Lancaster how-to-apply, LUMS apply and PG FAQ pages show the section headings with no content to WebFetch (rechecked 2026-12-28). LEC page says two references",
+          "costs.application_fee: 'Application fees and tuition fee deposits' section exists on how-to-apply page but its content did not render (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page and PG qualifications page do not render the country-specific equivalence (rechecked 2026-12-28)"
         ]
       }
     },
@@ -684,18 +684,18 @@
       "undergrad_faculty_notes": [],
       "notes": "Fee and requirements read from the 2027-entry course page. Not yet IET-accredited (accreditation being pursued, per course page). Electrical chosen; no taught civil engineering MSc found in search.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application.rounds.deadline: no published deadline on pages read",
-          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia GPA equivalence not visible (JS country selector)",
           "english.toefl/duolingo/pte: equivalents tables not visible on official page",
           "essays: personal statement requirements not itemised on central page",
-          "recommendations: count not stated on central page (LEC page says two references)",
-          "costs.application_fee: not stated",
           "costs.living_cost_per_year: no university estimate found",
           "tests.gmat_gre: not mentioned on course page; recorded as not_required",
-          "program.start_terms: start month not stated on course page"
+          "program.start_terms: start month not stated on course page",
+          "recommendations: count not readable; Lancaster how-to-apply, LUMS apply and PG FAQ pages show the section headings with no content to WebFetch (rechecked 2026-12-28). LEC page says two references",
+          "costs.application_fee: 'Application fees and tuition fee deposits' section exists on how-to-apply page but its content did not render (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page and PG qualifications page do not render the country-specific equivalence (rechecked 2026-12-28)"
         ]
       }
     },
@@ -859,18 +859,176 @@
       "undergrad_faculty_notes": [],
       "notes": "Fee and requirements read from the 2027-entry course page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application.rounds.deadline: no published deadline on pages read",
-          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia GPA equivalence not visible (JS country selector)",
           "english.toefl/duolingo/pte: equivalents tables not visible on official page",
           "essays: personal statement requirements not itemised on central page",
-          "recommendations: count not stated on central page (LEC page says two references)",
-          "costs.application_fee: not stated",
           "costs.living_cost_per_year: no university estimate found",
           "tests.gmat_gre: not mentioned on course page; recorded as not_required",
-          "program.start_terms: start month not stated on course page"
+          "program.start_terms: start month not stated on course page",
+          "recommendations: count not readable; Lancaster how-to-apply, LUMS apply and PG FAQ pages show the section headings with no content to WebFetch (rechecked 2026-12-28). LEC page says two references",
+          "costs.application_fee: 'Application fees and tuition fee deposits' section exists on how-to-apply page but its content did not render (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page and PG qualifications page do not render the country-specific equivalence (rechecked 2026-12-28)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-lancaster-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Lancaster University",
+        "country": "United Kingdom",
+        "city": "Lancaster",
+        "control": "public",
+        "website": "https://www.lancaster.ac.uk",
+        "international_page_url": "https://www.lancaster.ac.uk/study/international-students/indonesia/"
+      },
+      "program": {
+        "name": "Master of Business Administration (MBA), full-time, Lancaster University Management School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": null,
+        "notes": "No deadlines or rounds published. Minimum 3 years professional work since graduation; management responsibility preferred. Decision made after interview.",
+        "source_url": "https://www.lancaster.ac.uk/lums/mba/mba-apply-and-funding/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2:2 Honours degree (UK or equivalent) in any subject; Indonesia-specific equivalence not read.",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL accepted; score not listed on course page",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other qualifications considered; pre-sessional English available",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not mentioned among requirements or documents; assessment is via CV, statement and interview",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Detailed personal statement of about 500 words",
+        "note": "No set prompts published",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one from current employer; ideally one who can comment on academic ability",
+        "note": "",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+      },
+      "other_documents": [
+        "CV with dates and job titles",
+        "degree certificate or transcript",
+        "English score"
+      ],
+      "interview": {
+        "type": "required",
+        "note": "Online interview with admissions team on competencies in the personal statement",
+        "source_url": "https://www.lancaster.ac.uk/lums/mba/mba-apply-and-funding/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 34000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "1-year programme; same fee for home and international",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "LUMS MBA Excellence Scholarship",
+            "amount_text": "50% fee reduction, 10 awards",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/management-school-mba-scholarships/"
+          },
+          {
+            "name": "MBA Women in Business Scholarship",
+            "amount_text": "50% fee reduction, 5 awards",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/management-school-mba-scholarships/"
+          },
+          {
+            "name": "Executive Dean's Awards",
+            "amount_text": "Up to 40%, 15 awards",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/management-school-mba-scholarships/"
+          },
+          {
+            "name": "Early Acceptance Scholarship",
+            "amount_text": "GBP 2,000 for accepting place early",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-07",
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/management-school-mba-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Awards confirmed after interview; fully funded applicants ineligible. Postgraduate International Regional Scholarship (GBP 10,000) covers 12 countries; list not checked for Indonesia."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Named employers only (Amazon, Deloitte, KPMG, Microsoft, HSBC); no rates or salaries",
+          "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/master-of-business-administration-mba/2027/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadlines published",
+          "costs.application_fee: not stated",
+          "english: TOEFL/PTE scores not on course page",
+          "eligibility_indonesia: equivalence not checked",
+          "outcomes.class_profile: 2025-26 profile PDF not read",
+          "tests.gmat_gre: not mentioned on official pages"
         ]
       }
     }

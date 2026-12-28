@@ -1,0 +1,173 @@
+{
+  "school": "Boston College",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-boston-college-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Boston College",
+        "country": "United States",
+        "city": "Chestnut Hill, MA",
+        "control": "private",
+        "website": "https://www.bc.edu",
+        "international_page_url": "https://bc.edu/bc-web/admission/apply/international.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.bc.edu/bc-web/admission/apply.html",
+        "source_url": "https://www.bc.edu/bc-web/admission/apply.html",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision I",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Date not read (application page not reachable this session). InitialView results due Nov 15."
+          },
+          {
+            "name": "Early Decision II",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Date not read. InitialView results due Jan 15."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Date not read. InitialView results due Jan 15."
+          }
+        ],
+        "rolling": false,
+        "notes": "Round dates not captured; confirm on BC application requirements page.",
+        "source_url": "https://www.bc.edu/bc-web/admission/apply.html",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "International applicants submit the same credentials as other first-year applicants plus English scores.",
+        "source_url": "https://bc.edu/bc-web/admission/apply/international.html",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended minimums: TOEFL 100 (5.0 new scale; admits average 5.5), IELTS 7.5, DET 130. No superscores or MyBest. Page conflicts on whether Home Edition is accepted.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "PTE not listed",
+        "waiver_note": "Waived for native speakers, 3+ years in a US or majority-English-country school without ESOL, or SAT EBRW 650+ / ACT English 29+.",
+        "source_url": "https://bc.edu/bc-web/admission/apply/international.html",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "Standardized tests optional for first-years.",
+        "source_url": "https://bc.edu/bc-web/admission/apply/international.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App essay",
+        "note": "BC writing supplement prompt not captured.",
+        "source_url": "https://www.bc.edu/bc-web/admission/apply.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not captured.",
+        "source_url": "https://www.bc.edu/bc-web/admission/apply.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Secondary school transcripts",
+        "English test score",
+        "Certification of Finances (after admission)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No admissions interview; optional InitialView video interview encouraged (does not replace English test).",
+        "source_url": "https://bc.edu/bc-web/admission/apply/international.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 76429,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition $75,075 + mandatory fees $1,354; total with room and board $95,978. First-years also pay $670 orientation and $50 ID charge.",
+        "living_cost_per_year": 22084,
+        "living_currency": "USD",
+        "living_source_note": "BC: room and board $18,834 + books and incidentals $3,250.",
+        "source_url": "https://bc.edu/bc-web/admission/apply/international.html",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Need-based aid not available to non-citizens/non-permanent residents; plan to pay full cost."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "deadline dates not captured",
+          "writing supplement and recommendation count not captured",
+          "application fee not captured",
+          "merit scholarships not checked",
+          "outcomes not collected"
+        ]
+      }
+    }
+  ]
+}

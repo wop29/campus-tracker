@@ -468,9 +468,9 @@
         "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 75,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "$75 shown on MSU Graduate School international application payment screen; waivers arranged through the program.",
         "tuition_per_year": 34596,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
@@ -478,7 +478,8 @@
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "",
-        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring"
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -507,12 +508,11 @@
       "undergrad_faculty_notes": [],
       "notes": "Thesis and non-thesis options; up to 9 transfer credits.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated",
           "program.stem_designated: not stated on page",
-          "costs.application_fee: amount not stated on CS page (CEE page lists $75 international)",
           "costs.tuition_per_year: computed from per-credit rate",
           "costs.living_cost_per_year: not found"
         ]
@@ -793,17 +793,18 @@
         "source_url": "https://polisci.msu.edu/mpp/application/admissions.html"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 75,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "fee_waiver_note": "$75 shown on MSU Graduate School international application payment screen; waivers arranged through the program.",
+        "tuition_per_year": 38110,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Core graduate international rate $1,814.75 per credit (42-credit program, about $76,220 total computed)",
+        "tuition_note": "Computed: core graduate international rate $1,814.75 per credit (Fall 2026/Spring 2027) x 21 credits per year (42-credit program over 2 years). About $76,220 total. Not a published annual figure.",
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "",
-        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring"
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -832,14 +833,179 @@
       "undergrad_faculty_notes": [],
       "notes": "42 credits incl. internship; evening classes.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: amount not on program page",
-          "costs.tuition_per_year: only per-credit rate published",
           "costs.living_cost_per_year: not found",
-          "application.rounds: year not printed, assumed 2027"
+          "application.rounds: year not printed, assumed 2027",
+          "costs.tuition_per_year: computed from per-credit rate, assumes 21 credits/year"
         ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "Full-Time MBA (incl. STEM MBA option), Eli Broad College of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://broad.msu.edu/masters/mba/",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall 2027 applications open; batch rounds whose dates appear only in a graphic (not readable). Decisions typically 30-60 days after a complete application and interview. Apply early: seats shrink each round. English scores must be in the file by the round deadline.",
+        "source_url": "https://broad.msu.edu/masters/mba/faq/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year bachelor's (or three-year bachelor's plus master's). Upload scans of original transcripts and English translations; official sealed documents from the registrar or Ministry after admission; third-party evaluations not accepted.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/international",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 for tests before 2026-01-21; 4.5 on the new scale after. Institutional TOEFL not accepted.",
+        "duolingo": 110,
+        "pte": 70,
+        "other": "Scores below minimums might not be accepted",
+        "waiver_note": "Must be requested (Essay B). Applicants schooled in English can request a waiver, which requires an evaluative interview if shortlisted; other routes cover US degrees and 3+ years US work.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/international",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional, no minimum; recommended if under two years of work experience (with GPA 3.4+). At-home GRE not accepted.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Paraphrase] Essay A: your short-term career goals and how the program will help you reach them.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Essay B: how your personal and professional experiences connect to your candidacy (also used to request an English waiver).",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "[Paraphrase] Video essay: one practice question, then one recorded question with two minutes to respond.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Essay A (500 words) plus video essay",
+        "note": "Prompts paraphrased.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "One required, two recommended; supervisors preferred.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume (1 page)",
+        "Scanned transcripts with translations",
+        "Video essay",
+        "English test score",
+        "Statement of financial proof (within 14 days of admission)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Evaluative, about 30 minutes, Microsoft Teams or on campus, September-June.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived only for US citizens and PRs.",
+        "tuition_per_year": 58276,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Same for out-of-state and international; $58,813 with fees and $150 international fee. Total one-year cost for internationals $90,427; multiply by two for program.",
+        "living_cost_per_year": 27616,
+        "living_currency": "USD",
+        "living_source_note": "School 2026-27 international budget: room and board $19,688, personal $3,930, books $1,998, travel $2,000. Health insurance $3,998 extra (budget total $31,614).",
+        "source_url": "https://broad.msu.edu/masters/mba/tuition/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merit fellowships",
+            "amount_text": "$4,000-$32,000 per year for two years; about 90% of students receive one",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://broad.msu.edu/masters/mba/tuition/"
+          },
+          {
+            "name": "Graduate assistantships (quarter-time)",
+            "amount_text": "About $38,000/year value for international students (partial tuition waiver, stipend, health coverage)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://broad.msu.edu/masters/mba/tuition/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "All applicants automatically considered. No nationality restriction stated for merit fellowships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2027 GMAT avg 604 (median 615), GRE avg 316; average work experience about 4 years; selectivity 12% (Fall 2025). Class size and % international not on pages read.",
+          "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": "Class of 2024: average salary $120,000, average signing bonus $20,500. Class of 2026 mean starting compensation $135K as published.",
+          "source_url": "https://broad.msu.edu/masters/mba/",
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM MBA is a track within the Full-Time MBA (quantitative electives), giving 3 years OPT.",
+      "status": {
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: round dates only shown in an image, not readable",
+          "essays.items: prompts paraphrased",
+          "outcomes.class_profile: class size and % international not read"
+        ],
+        "last_verified": "2026-12-28"
       }
     }
   ]

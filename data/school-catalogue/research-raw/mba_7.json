@@ -73,10 +73,36 @@
     "source_url": "https://www.uwa.edu.au/study/courses/master-of-business-administration-full-time"
    },
    "essays": {
-    "items": [],
-    "personal_statement": "Personal statement, 1,000 words",
-    "note": "No specific prompt published on the course page.",
-    "source_url": "https://www.uwa.edu.au/study/courses/master-of-business-administration-full-time"
+    "items": [
+     {
+      "prompt": "What are your short-term and long-term career goals?",
+      "word_limit": null,
+      "required": true
+     },
+     {
+      "prompt": "Are there any particular sectors that you would like to work in?",
+      "word_limit": null,
+      "required": true
+     },
+     {
+      "prompt": "How will an MBA help you to achieve these goals?",
+      "word_limit": null,
+      "required": true
+     },
+     {
+      "prompt": "What steps have you already taken to help you achieve these career goals?",
+      "word_limit": null,
+      "required": true
+     },
+     {
+      "prompt": "What can you contribute to the MBA cohort and UWA Business School?",
+      "word_limit": null,
+      "required": true
+     }
+    ],
+    "personal_statement": "Personal statement, max 1,000 words in total, answering the questions on UWA's MBA (full-time) personal statement form",
+    "note": "Prompts from UWA's MBA FT personal statement form, last updated 2023-03-31; not re-issued for 2027 entry that we could find. 1,000 words is a combined limit.",
+    "source_url": "https://uwa.edu.au/study/-/media/uwafs/docs/personal-statement-uwa-business-school-mba-ft.pdf"
    },
    "recommendations": {
     "count": 2,
@@ -143,7 +169,1391 @@
      "English alternatives (TOEFL/PTE/Duolingo) for MBA level not listed on course page",
      "living_cost_per_year: no UWA estimate",
      "class_profile/employment: not published",
-     "personal statement prompt not published"
+     "essay prompts: form dated 2023-03-31, 2027 version not confirmed"
+    ]
+   }
+  },
+  {
+   "record_id": "au-university-of-technology-sydney-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "University of Technology Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.uts.edu.au",
+    "international_page_url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants/academic-entry-requirements"
+   },
+   "program": {
+    "name": "Master of Business Administration (C04018)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "July 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.uts.edu.au/courses/master-of-business-administration",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Autumn session 2027 (February/March start)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-11-30",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "For applicants based outside Australia (15 January if based in Australia). UTS table gives day/month only; year inferred from session. Already passed for offshore applicants as of 2026-12-22; some courses differ."
+     },
+     {
+      "name": "Spring session 2027 (July start)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-30",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "For applicants based outside Australia (31 May if based in Australia). Day/month from UTS table; year inferred."
+     }
+    ],
+    "rolling": false,
+    "notes": "Apply via UTS Application Portal, paper form, or a UTS recruitment agent. Complete applications processed in about 1-2 weeks.",
+    "source_url": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "One of: graduate certificate or higher with >75% of subjects passed; bachelor's with GPA 5.25/7 and >90% of subjects passed; or bachelor's with >75% passed plus 4 years relevant full-time work experience or GMAT 550+.",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": 79,
+    "toefl_note": "writing 21",
+    "duolingo": null,
+    "pte": 58,
+    "other": "IELTS writing 6.0; PTE writing 50; Cambridge C1A/C2P 176 (writing 169); UTS College AE5 Pass",
+    "waiver_note": "Only writing sub-score has a minimum.",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "optional",
+    "note": "GMAT 550+ is one alternative entry route (instead of GPA 5.25 or 4 years' experience); not required otherwise.",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No statement of purpose or essay listed on the course page.",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "No referees listed on the course page; work experience is evidenced by CV plus statement of service.",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "other_documents": [
+    "CV",
+    "statement of service from employer (if using work experience)",
+    "transcripts",
+    "degree certificate",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "No interview mentioned on the course page.",
+    "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Fee charged but amount not published on pages read; waived for current UTS and UTS College students",
+    "tuition_per_year": 54590,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 international fee A$27,295 per session x 2 sessions/yr (24 credit points per session); 4 sessions total = about A$109,180 at 2027 rates; fees rise annually.",
+    "living_cost_per_year": 29710,
+    "living_currency": "AUD",
+    "living_source_note": "UTS FAQ: Home Affairs minimum A$29,710/yr; UTS recommends A$29,710-37,037/yr",
+    "source_url": "https://uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-postgraduate-course-summary-table.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "UTS Southeast Asia International Scholarship",
+      "amount_text": "20% of tuition (UG up to 10 sessions, PG up to 4 sessions); Indonesia eligible",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/uts-southeast-asia-international-scholarship"
+     },
+     {
+      "name": "UTS Academic Excellence International Scholarship",
+      "amount_text": "30% of tuition for standard course length; merit-based",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "Both automatic on course application. SE Asia scholarship excludes government-sponsored students and cannot be combined with other UTS scholarships. Business School PG applicants may use GMAT/GRE for merit assessment."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "97.4% of UTS Business and Management postgraduates in medium-term full-time employment vs 95.2% national average (2026 GOS-L), as cited on course page; not MBA-specific.",
+     "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "2-year full-time MBA (4 years part-time); summer intensives can shorten it. Autumn 2027 offshore deadline (2026-11-30) has passed; Spring (July) 2027 still open.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: amount not published",
+     "decision_date: not published",
+     "class_profile: not published",
+     "Duolingo not listed"
+    ]
+   }
+  },
+  {
+   "record_id": "au-adelaide-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Adelaide University",
+    "country": "Australia",
+    "city": "Adelaide",
+    "control": "public",
+    "website": "https://adelaide.edu.au",
+    "international_page_url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/"
+   },
+   "program": {
+    "name": "Master of Business Administration (MABUA)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 18,
+    "format": "full-time",
+    "start_terms": [
+     "January 2027",
+     "April 2027",
+     "June 2027",
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "January 2027 intake",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No fixed international closing date for most programs; official FAQ advises applying at least 3 months before start."
+     },
+     {
+      "name": "April 2027 intake",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No fixed international closing date for most programs; official FAQ advises applying at least 3 months before start."
+     },
+     {
+      "name": "June 2027 intake",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No fixed international closing date for most programs; official FAQ advises applying at least 3 months before start."
+     },
+     {
+      "name": "September 2027 intake",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No fixed international closing date for most programs; official FAQ advises applying at least 3 months before start."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment). Official FAQ: most programs have no international closing date; apply at least three months before the program starts.",
+    "source_url": "https://adelaideuni.edu.au/about/faqs/answer/4179"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Completed bachelor's (or equivalent) plus at least 3 years' full-time managerial experience; no minimum GPA stated. Without a bachelor's, 7 years' managerial experience may allow entry via the Graduate Certificate.",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": "",
+    "duolingo": null,
+    "pte": null,
+    "other": "Equivalent tests accepted via linked list; TOEFL/PTE scores not shown on the course page",
+    "waiver_note": "",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE requirement listed.",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No statement of purpose or essay listed on the course page.",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "No referees listed on the course page.",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "other_documents": [
+    "detailed CV showing managerial responsibility",
+    "transcripts",
+    "degree certificate",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "by_invitation",
+    "note": "Program Director may request an interview or more evidence to clarify managerial experience.",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Non-refundable",
+    "tuition_per_year": 57100,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "Indicative 2027 annual international fee; 1.5-year program, so about A$85,650 total at 2027 rates (our calculation; fees change annually).",
+    "living_cost_per_year": null,
+    "living_currency": "AUD",
+    "living_source_note": "2027 guide gives weekly ranges only: student accommodation AUD 300-600, groceries 90-135, utilities 35-50, transport ~14.45 per week",
+    "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-administration/int/"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Adelaide Academic Excellence Scholarship",
+      "amount_text": "50% tuition reduction for standard duration; UG ATAR 99 equivalent, PG GPA 6.7/7",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+     },
+     {
+      "name": "Adelaide Emerging Leaders Award",
+      "amount_text": "25% tuition reduction; automatic for a distinction average",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+     },
+     {
+      "name": "Adelaide Merit Scholarship",
+      "amount_text": "15% tuition reduction; automatic for a credit average",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.adelaide.edu.au/study/scholarships/int/adelaide-merit-scholarship-15/"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "Academic Excellence (50%) opened 24 Aug 2026, rolling until places run out; excludes Australia Awards recipients and sponsored students whose fee waiver is at least the scholarship value. Tier summary from the 2027 International Student Guide."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Adelaide University (merged University of Adelaide + UniSA), Adelaide City Campus. Part-time not available to international students.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "TOEFL/PTE equivalents not shown on MBA page",
+     "application deadlines: none fixed",
+     "class_profile/employment: not published",
+     "MBA eligibility for the general international scholarships not confirmed"
+    ]
+   }
+  },
+  {
+   "record_id": "au-rmit-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "RMIT University",
+    "country": "Australia",
+    "city": "Melbourne",
+    "control": "public",
+    "website": "https://www.rmit.edu.au",
+    "international_page_url": "https://www.rmit.edu.au/study-with-us/international-students/study/indonesia"
+   },
+   "program": {
+    "name": "Master of Business Administration (MC199)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "July 2027",
+     "October 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027 (February/March intake)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-03",
+      "deadline_time": null,
+      "timezone": "Australia/Melbourne",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Change of program, selection tasks and credit assessment must be submitted by 2027-02-24. Applications with missing documents are not assessed."
+     }
+    ],
+    "rolling": false,
+    "notes": "Apply via RMIT Application Portal directly or through an authorised agent. A July 2027 intake also exists. MBA intakes: February, July, October. Only the Semester 1 2027 date was verified.",
+    "source_url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "2-year: bachelor's or higher in any discipline with GPA 1.0/4.0 (RMIT scale) or GMAT 550. 1.5-year: business degree with GPA 1.0 or GMAT 550, or any degree with GPA 1.0 plus 2 years relevant work experience, or RMIT Grad Cert in Business Administration.",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 79,
+    "toefl_note": "Reading 13, Listening 12, Speaking 18, Writing 21",
+    "duolingo": null,
+    "pte": 58,
+    "other": "PTE no band below 50; Cambridge CAE 176 (no component below 169)",
+    "waiver_note": "At-home/online test results not accepted.",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "optional",
+    "note": "GMAT 550 is an alternative to the GPA route; not required otherwise.",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No selection task or statement listed (page says no selection task required).",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "None listed on the program page.",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "other_documents": [
+    "passport",
+    "transcripts",
+    "degree certificate",
+    "English test results",
+    "CV (if using work experience for 1.5-year entry)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "No selection task or interview required per program page.",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "costs": {
+    "application_fee": 0,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "AU$100 fee applies only to applicants from listed countries; Indonesia is not on the list (fee is credited to tuition deposit where paid).",
+    "tuition_per_year": 52800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 international annual fee AU$52,800 (page metadata/international panel); 2-year program so roughly A$105,600 total at 2027 rates (our calculation). RMIT may raise fees each year.",
+    "living_cost_per_year": 30000,
+    "living_currency": "AUD",
+    "living_source_note": "RMIT Indonesia page: most international students budget AU$30,000 to AU$45,000 a year in Melbourne (lower bound shown).",
+    "source_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-business-administration-mc199"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Academic Merit Scholarship (Southeast Asia)",
+      "amount_text": "20% off total course tuition; Indonesia eligible; needs Australian-equivalent GPA 2.5 / 70% average / ATAR 75; limited places, first-come first-served",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.rmit.edu.au/scholarships/international-scholarships/academic-merit-scholarship-southeast-asia"
+     },
+     {
+      "name": "LPDP-RMIT Scholarship",
+      "amount_text": "Co-funded by LPDP and RMIT for Indonesian students; up to 2 years for Masters. Must meet LPDP eligibility.",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/fees-and-scholarships/scholarships/lpdp-rmit-scholarship"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "LPDP selection runs in four periods (March, June, September, December)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "City campus, Melbourne. International visa holders must study full-time (2 years, or 1.5 years accelerated with advanced standing). RMIT also offers an Executive MBA (MC162) and an Online MBA.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "July/October 2027 international closing dates not verified",
+     "decision_date: not published",
+     "Duolingo not listed",
+     "class_profile/employment: not published"
+    ]
+   }
+  },
+  {
+   "record_id": "au-griffith-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Griffith University",
+    "country": "Australia",
+    "city": "Brisbane / Gold Coast",
+    "control": "public",
+    "website": "https://www.griffith.edu.au",
+    "international_page_url": "https://www.griffith.edu.au/apply/international"
+   },
+   "program": {
+    "name": "Master of Business Administration (5158)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "March 2027",
+     "July 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://griffith.edu.au/mba",
+    "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Trimester 1 2027 (March, Brisbane City/South Bank only)",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Brisbane",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Applications accepted year-round; recommended by mid-November 2026 for Trimester 1 (classes start 2027-03-01). Some programs have their own deadlines."
+     },
+     {
+      "name": "Trimester 2 2027 (July, Gold Coast only)",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Brisbane",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Recommended by mid-April 2027."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply online via Griffith International Application System or a registered agent. ",
+    "source_url": "https://www.griffith.edu.au/apply?location=intl"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "2027 guide refers to the Degree Finder for detail (not readable). Older (2024) Griffith international page: any bachelor degree or higher with GPA 4.5/7 plus relevant work experience (years not stated). A Graduate Certificate pathway exists for those without a degree.",
+    "source_url": "https://www148.griffith.edu.au/programs-courses/Program/5158/Overview/International"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "",
+    "duolingo": null,
+    "pte": null,
+    "other": "Sub-band minimum not shown in the 2027 guide; see existing Griffith general PG English list",
+    "waiver_note": "",
+    "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE mentioned in Griffith's MBA materials.",
+    "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No essay or statement listed in materials read.",
+    "source_url": "https://www.griffith.edu.au/apply?location=intl"
+   },
+   "recommendations": {
+    "count": null,
+    "from": null,
+    "note": "Not stated in materials read.",
+    "source_url": null
+   },
+   "other_documents": [
+    "transcripts",
+    "degree certificates",
+    "English test results",
+    "passport",
+    "certified translations",
+    "sponsor letter (if sponsored)",
+    "CV (if work experience used for entry)"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned in materials read.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Fees page mentions an application fee 'if applicable' but gives no amount.",
+    "tuition_per_year": null,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 MBA fee not listed in the 2027 International Guide (points to the dynamic Degree Finder). Last readable figure: about A$46,500/yr labelled 2024 indicative fee (outdated, not used).",
+    "living_cost_per_year": 29710,
+    "living_currency": "AUD",
+    "living_source_note": "Australian Government minimum living funds (as at Feb 2026), quoted in Griffith 2027 International Guide; Griffith weekly estimates: share-house rent A$250-600/week",
+    "source_url": "https://www.griffith.edu.au/__data/assets/pdf_file/0023/2009363/griffith-international-guide-2027.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Vice Chancellor's International Scholarship",
+      "amount_text": "50% of tuition for the full degree; min GPA 6.0/7 (or equivalent); separate application with personal statement after receiving offer",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": "2026-11-28",
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/vice-chancellors-international-scholarship"
+     },
+     {
+      "name": "International Academic Merit Scholarship",
+      "amount_text": "20% of tuition for the full degree; min GPA 4.5/7 or equivalent",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/scholarships/international-academic-merit-scholarship"
+     },
+     {
+      "name": "Tuition Support Award (Trimester 1 2027)",
+      "amount_text": "10% off first-trimester tuition; page says all T1 2027 funding already allocated",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.griffith.edu.au/international/scholarships-finance/tuition-support-award"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "VC scholarship: T1 2027 round closed 2026-11-28; T2 2027 round closes 2027-04-10. Merit scholarships only; no need-based aid published for internationals."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": "Griffith says around a third of MBA students have no previous university qualification.",
+     "source_url": "https://griffith.edu.au/mba"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "CRICOS 011433F; 120 credit points, 1-1.5 years. Campuses for internationals: Brisbane City (South Bank, March intake) and Gold Coast (July intake). Griffith markets it as the #1 sustainable MBA (Corporate Knights). EQUIS and AACSB accredited.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "2027 entry GPA/work experience: only in Degree Finder (not readable)",
+     "tuition_per_year: 2027 fee not readable",
+     "recommendations, interview: not stated",
+     "application_fee: not published",
+     "employment outcomes: not published"
+    ]
+   }
+  },
+  {
+   "record_id": "au-curtin-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Curtin University",
+    "country": "Australia",
+    "city": "Perth",
+    "control": "public",
+    "website": "https://www.curtin.edu.au",
+    "international_page_url": "https://www.curtin.edu.au/study/applying/international/"
+   },
+   "program": {
+    "name": "Master of Business Administration (MC-BUSADM)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 15,
+    "format": "full-time",
+    "start_terms": [
+     "January 2027",
+     "May 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.curtin.edu.au/study/offering/course-pg-master-of-business-administration--mc-busadm/?region=int",
+    "source_url": "https://www.curtin.edu.au/study/offering/course-pg-master-of-business-administration--mc-busadm/?region=int"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Trimester 1 2027 (January)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-31",
+      "deadline_time": null,
+      "timezone": "Australia/Perth",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Perth City closing date; international view not shown separately."
+     },
+     {
+      "name": "Trimester 2 2027 (May)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-15",
+      "deadline_time": null,
+      "timezone": "Australia/Perth",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "Trimester 3 2027 (August)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-08-12",
+      "deadline_time": null,
+      "timezone": "Australia/Perth",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     }
+    ],
+    "rolling": false,
+    "notes": "Entry is competitive; interview is the final stage. Closing dates listed for Perth City; course page did not show a separate international table.",
+    "source_url": "https://www.curtin.edu.au/study/offering/course-pg-master-of-business-administration--mc-busadm/?region=int"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Relevant undergraduate degree from a recognised institution plus at least 3 years relevant work experience; or relevant Graduate Certificate/Diploma with CWA 65% plus 3 years experience. No GPA stated.",
+    "source_url": "https://www.curtin.edu.au/study/offering/course-pg-master-of-business-administration--mc-busadm/?region=int"
+   },
+   "english": {
+    "ielts_overall": null,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "",
+    "duolingo": null,
+    "pte": null,
+    "other": "No MBA-specific test scores listed; Curtin uses the personal statement and documents to assess English, or accepted English qualifications/tests from its general list.",
+    "waiver_note": "English assessed partly via personal statement.",
+    "source_url": "https://www.curtin.edu.au/study/application-requirements/master-business-administration"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE requirement stated.",
+    "source_url": "https://www.curtin.edu.au/study/offering/course-pg-master-of-business-administration--mc-busadm/?region=int"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement on Curtin's MBA form (PDF)",
+    "note": "Prompts and word limits are in a linked PDF that could not be read.",
+    "source_url": "https://www.curtin.edu.au/study/application-requirements/master-business-administration"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "employer (employer recommendation form and/or referee report)",
+    "note": "At least one required; two strongly recommended.",
+    "source_url": "https://www.curtin.edu.au/study/application-requirements/master-business-administration"
+   },
+   "other_documents": [
+    "CV/resume showing work experience and roles held",
+    "academic transcript and award certificate",
+    "passport",
+    "English test results (if used)"
+   ],
+   "interview": {
+    "type": "required",
+    "note": "Interview is the final stage of assessment; format not described.",
+    "source_url": "https://www.curtin.edu.au/study/application-requirements/master-business-administration"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 54810,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 international indicative fee: A$54,810 for year 1 (225 credits); total course A$73,080. Excludes other fees/textbooks; fees may rise.",
+    "living_cost_per_year": null,
+    "living_currency": "AUD",
+    "living_source_note": null,
+    "source_url": "https://www.curtin.edu.au/study/offering/course-pg-master-of-business-administration--mc-busadm/?region=int"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Curtin Global Merit Scholarship",
+      "amount_text": "20% off tuition for up to 4 years (UG) or 2 years (Master's coursework); needs Distinction-level average; international, non-sponsored, any nationality; start 2027 or 2028 at a WA campus",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": "2027-10-01",
+      "url": "https://scholarships.curtin.edu.au/scholarship/?id=7986"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Global Merit Scholarship cannot be combined with other Curtin or Australian government scholarships; sponsored students (e.g. LPDP) are not eligible."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Taught at Curtin Graduate School of Business, Perth CBD (Perth City). Specialisations: Business Administration, Digital Finance, Energy Transition. Student-visa holders cannot study fully online. Trimester 1 2027 closes 2026-12-31.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "personal statement prompts: in a PDF that could not be read",
+     "English test minimums for MBA not listed",
+     "application_fee: not published",
+     "decision_date: not published",
+     "class_profile/employment: not published"
+    ]
+   }
+  },
+  {
+   "record_id": "au-la-trobe-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "La Trobe University",
+    "country": "Australia",
+    "city": "Melbourne (Bundoora)",
+    "control": "public",
+    "website": "https://www.latrobe.edu.au",
+    "international_page_url": "https://www.latrobe.edu.au/international"
+   },
+   "program": {
+    "name": "Global Master of Business Administration",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "Semester 1 2027 (February/March)",
+     "Semester 2 2027 (July)",
+     "Summer 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.latrobe.edu.au/courses/global-master-of-business-administration",
+    "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Melbourne",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Rolling assessment; apply as early as possible. International closing dates not published on pages read (domestic S1 2027 closes 2027-02-14)."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Melbourne",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Domestic S2 2027 closes 2027-06-27; international date not published."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply directly via La Trobe's international application portal (preferred) or an authorised agent (required for some regions). ",
+    "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "2027 guide gives only the general rule: Australian bachelor's or international equivalent with required grades; work experience or professional accreditation may count for some degrees. MBA-specific WAM/experience not published in readable pages.",
+    "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": "",
+    "duolingo": null,
+    "pte": null,
+    "other": "Other tests: see La Trobe general English list (not MBA-specific)",
+    "waiver_note": "",
+    "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE mentioned in the 2027 guide.",
+    "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No essay or statement listed in the materials read (a Genuine Student statement is part of the general international application).",
+    "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
+   },
+   "recommendations": {
+    "count": null,
+    "from": null,
+    "note": "Not stated in materials read.",
+    "source_url": null
+   },
+   "other_documents": [
+    "passport",
+    "transcripts and completion certificates (certified, translated)",
+    "English test results",
+    "Genuine Student (GS) statement/form",
+    "visa and study history form (if previously in Australia)"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": 0,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
+    "tuition_per_year": 49800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "Annual international fee from La Trobe's 2027 international course guide (dated Dec 2026); 2-year course, about A$99,600 total (our calculation); fees may rise each year.",
+    "living_cost_per_year": null,
+    "living_currency": "AUD",
+    "living_source_note": "Not captured (cost-of-living page not reachable during research)",
+    "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Vice Chancellor Scholarship",
+      "amount_text": "50% or 100% tuition; min WAM 80; application required",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+     },
+     {
+      "name": "High Achiever Scholarship",
+      "amount_text": "20% (WAM 60-74.9) or 25% (WAM 75+) tuition; selected courses",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+     },
+     {
+      "name": "Early Acceptance Grant",
+      "amount_text": "A$2,000 off first-semester fees if offer accepted by early deadline",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+     },
+     {
+      "name": "Analytics and Insights Scholarship",
+      "amount_text": "30% (WAM 75+) auto; 50%/100% (WAM 80+) by application; data analytics courses",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.latrobe.edu.au/international/applying/scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Percent scholarships exclude the Sydney campus; most cannot be combined (Early Acceptance Grant can stack with 20-30% awards). No deadlines published on scholarships page."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "CRICOS 112624C. Melbourne and Sydney campuses (scholarship percentages exclude the Sydney campus). Specialisations: data analytics, financial management, HRM, international business, marketing, project management. La Trobe also markets a domestic 'AI-First MBA' in accelerated blocks; the Global MBA is the version listed in the international guide.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "MBA-specific entry (WAM, work experience): course page not readable",
+     "international closing dates: not published",
+     "recommendations/interview: not stated",
+     "decision_date: not published",
+     "class_profile/employment: not published"
+    ]
+   }
+  },
+  {
+   "record_id": "au-swinburne-university-of-technology-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Swinburne University of Technology",
+    "country": "Australia",
+    "city": "Melbourne",
+    "control": "public",
+    "website": "https://www.swinburne.edu.au",
+    "international_page_url": "https://www.swinburne.edu.au/international-students/countries/indonesia"
+   },
+   "program": {
+    "name": "Global Master of Business Administration (MA-BUSADM7)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "March 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-02-24",
+      "deadline_time": null,
+      "timezone": "Australia/Melbourne",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2027-03-01; page lists only this intake."
+     }
+    ],
+    "rolling": false,
+    "notes": "Apply online via Swinburne's portal or an agent. Replaces the Master of Business Administration (MA-BUSADM5) from Semester 1 2027.",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's (or higher) in any discipline from a recognised institution, or at least 5 years' relevant work experience; no GPA stated. Advanced standing possible with prior qualifications.",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": "",
+    "duolingo": null,
+    "pte": null,
+    "other": "Swinburne EAP 5 Advanced 70% overall (65% all skills); other equivalents on Swinburne's English requirements page",
+    "waiver_note": "",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE requirement.",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No essay or statement listed.",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "None listed on course page.",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "other_documents": [
+    "transcripts",
+    "degree certificate",
+    "English test results",
+    "passport",
+    "CV (if entering on work experience)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned on course page.",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 51700,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative international fee A$51,700/yr on course page (2027 fee PDF lists A$52,000 for the older MBA, CRICOS 102648M). 2 years, about A$103,400 total (our calculation).",
+    "living_cost_per_year": 29710,
+    "living_currency": "AUD",
+    "living_source_note": "Department of Home Affairs minimum for student visa, quoted on Swinburne's living costs page (not Melbourne-specific)",
+    "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Swinburne International Scholarship",
+      "amount_text": "Up to 20% off course fees; automatic consideration",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+     },
+     {
+      "name": "George Swinburne International Excellence Scholarship",
+      "amount_text": "30% off tuition for standard course duration (Hawthorn, first-time 2027 starters; quota-based)",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": "2027-12-31",
+      "url": "https://www.swinburne.edu.au/courses/scholarships/george-swinburne-international-excellence-scholarship"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Course page says international applicants are automatically considered for up to 20% off."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "91.1% of graduates employed within 4 months; median PG income one year out A$79.5K (QILT figures cited on page, not MBA-specific).",
+     "source_url": "https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration/"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "CRICOS 121176C, Hawthorn campus; student-visa holders must study full-time on campus. New course from 2027 (replaces MA-BUSADM5).",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "July 2027 intake not listed",
+     "PTE/TOEFL scores not shown on course page",
+     "application_fee: not published",
+     "class_profile: not published"
+    ]
+   }
+  },
+  {
+   "record_id": "au-flinders-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Flinders University",
+    "country": "Australia",
+    "city": "Adelaide",
+    "control": "public",
+    "website": "https://www.flinders.edu.au",
+    "international_page_url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements"
+   },
+   "program": {
+    "name": "Master of Business Administration (Industry Focused / specialisations, 2-year)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "July 2027",
+     "October 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration?studentType=international",
+    "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)",
+     "SATAC (only for international Year 12 students in Australia)"
+    ],
+    "rounds": [
+     {
+      "name": "February 2027",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No closing date published; apply early to allow time for visa."
+     },
+     {
+      "name": "July 2027",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No closing date published; apply early to allow time for visa."
+     },
+     {
+      "name": "October 2027",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Australia/Adelaide",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No closing date published; apply early to allow time for visa."
+     }
+    ],
+    "rolling": true,
+    "notes": "Applications accepted at any time for available intakes, directly online or through a registered agent; some courses list specific deadlines on their course pages. No 2027 international closing date published for the courses below.",
+    "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's degree from an approved tertiary institution, or Flinders Graduate Certificate in Business Administration (accessible with work experience). 2027 guide: no exams and no prior work experience needed. No GPA stated.",
+    "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration?studentType=international"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 79,
+    "toefl_note": "Speaking 18, Writing 21, Reading 13, Listening 12",
+    "duolingo": 120,
+    "pte": 58,
+    "other": "PTE 50 each skill; Duolingo subs 110/110/110/105; Cambridge C1; LanguageCert 67; OET 300 each",
+    "waiver_note": "MBA rows in 2027 guide: IELTS 6.5 no band below 6. Other test scores from Flinders' general PG English page. Tests must be taken at a registered test centre; TOEFL must be 'Taking TOEFL for Australia'; results no more than 5 years old at commencement; IELTS One Skill Retake accepted.",
+    "source_url": "https://www.flinders.edu.au/international/apply/entry-requirements/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "2027 guide: 'No exams, and no prior work experience necessary.'",
+    "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/international-course-guide-2027.pdf"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No essay or statement listed.",
+    "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration?studentType=international"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "None listed.",
+    "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration?studentType=international"
+   },
+   "other_documents": [
+    "Certified academic transcripts and degree certificate",
+    "English test results",
+    "Passport / ID",
+    "CV (resume)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration?studentType=international"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 46400,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 international commencing fee A$46,400 (2-year MBA Industry Focused or specialisations, CRICOS 107689F / 107691A). 1-year MBA Future Business (CRICOS 107690B): A$69,600. Totals not published.",
+    "living_cost_per_year": 30000,
+    "living_currency": "AUD",
+    "living_source_note": "Flinders 2027 international course guide recommends budgeting about A$30,000 per year",
+    "source_url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Flinders Kickstart Scholarship",
+      "amount_text": "20% tuition reduction for new commencing international students",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.flinders.edu.au/international/apply/scholarships"
+     },
+     {
+      "name": "Flinders Global Scholarship",
+      "amount_text": "25% tuition reduction (UG: ATAR-equivalent 70-79.95 and 5 points above course minimum; PG threshold shown as GPA 5.5/7)",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.flinders.edu.au/international/apply/scholarships"
+     },
+     {
+      "name": "Flinders Global Excellence Scholarship",
+      "amount_text": "30% tuition reduction (UG: ATAR-equivalent 80+; PG threshold shown as GPA 6.0/7)",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.flinders.edu.au/international/apply/scholarships"
+     },
+     {
+      "name": "Vice-Chancellor's Excellence Scholarship",
+      "amount_text": "50% tuition reduction (UG: ATAR-equivalent 95+; PG threshold shown as GPA 6.5/7); VC Scholarship Form required",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.flinders.edu.au/international/apply/scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "2027 guide mentions up to 50% full-duration scholarships for the MBA. Assessed automatically with the admission application (VC Excellence needs a form). PG GPA thresholds come from a course-guide table whose headings were out of order; verify on the scholarships page."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "Flinders says 4 in 5 MBA students were employed full-time while studying (no graduate employment rate published).",
+     "source_url": "https://www.flinders.edu.au/study/courses/postgraduate-business-administration?studentType=international"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Taught at Flinders City Campus (Adelaide CBD). Streams: Industry Focused (up to 36 weeks industry experience), specialisations (AI, Business Analytics, Finance, Healthcare Mgmt, HRM, International Business, Marketing, Social Impact), and a 1-year accelerated MBA Future Business. International students cannot study online or part-time.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application closing dates: none published",
+     "application_fee: not published",
+     "decision_date: not published",
+     "fee schedule does not say if fee is annual (guide implies annual)"
     ]
    }
   }
@@ -156,6 +1566,14 @@
   {
    "school": "Queensland University of Technology",
    "reason": "QUT's MBA hub (https://www.qut.edu.au/mba) lists only the Executive MBA (2-yr part-time, 10+ yrs experience), Executive Grad Cert and Online MBA for 2027; no full-time on-campus MBA for student-visa holders. The international-courses MBA page has no international entry/fee info. An older full-time MBA page (GS75, CRICOS 045502F) shows only 2021 data, so it was not used. Existing Master of Business record remains QUT's business record."
+  },
+  {
+   "school": "Deakin University",
+   "reason": "Deakin MBA (M701) is listed as Online only on the international course page, which says student visas cannot be issued for Deakin online courses, and no course CRICOS code is shown. Not a full-time on-campus MBA for student-visa holders. Source: https://www.deakin.edu.au/course/master-business-administration-international (est. A$51,800 per 8 credit points; IELTS 6.5/6.0; 3 yrs experience, CV, 2 referees, one-page brief, if the app ever lists it as online)."
+  },
+  {
+   "school": "University of Tasmania",
+   "reason": "NOT RESEARCHED (not a true skip): hourly web-fetch limit hit before any UTAS page was read. Search shows candidates: Master of Business Administration (International) 37J (https://www.utas.edu.au/courses/37J), MBA (Global) 37Q, MBA (Advanced) Maritime and Logistics Management 27C; Open Universities says one MBA (International) listing is no longer offered. Needs a rerun."
   }
  ]
 }

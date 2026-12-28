@@ -245,8 +245,8 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Completed bachelor's (or overseas equivalent) with more than 75% of subjects passed (conceded passes excluded). Otherwise Graduate Certificate in Business Analytics (C11280) pathway.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Completed bachelor's (or overseas equivalent) with more than 75% of subjects passed (conceded passes excluded). Otherwise Graduate Certificate in Business Analytics (C11280) pathway. UTS assesses overseas bachelor degrees from recognised institutions on academic performance at bachelor level; no Indonesia-specific postgraduate GPA conversion published.",
         "source_url": "https://www.uts.edu.au/study/find-a-course/master-business-analytics"
       },
       "english": {
@@ -291,9 +291,9 @@
         "source_url": "https://uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 100,
         "fee_currency": "AUD",
-        "fee_waiver_note": "Fee charged but amount not published on pages read; waived for current UTS and UTS College students",
+        "fee_waiver_note": "\"Application Fee for International Students: $100\" on UTS other fees and charges page (2026 schedule; may change annually). Waived for current UTS and UTS College students.",
         "tuition_per_year": 54590,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -338,13 +338,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Course code C04380, CRICOS 0100398. 3 sessions (1.5 years). 2027 total about AUD 81,885. Alternatives: Master of Finance AUD 27,825/session; Master of Management and Professional Accounting AUD 27,295/session.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published on pages read",
           "eligibility_indonesia: no Indonesia-specific PG GPA conversion published",
           "application deadline years inferred from session",
-          "outcomes: no course employment data"
+          "outcomes: no course employment data",
+          "application_fee: A$100 from 2026 fee schedule; 2027 amount not yet published"
         ]
       }
     },
@@ -409,8 +409,8 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's in any field with GPA at least 4.0/7, or 2+ years relevant experience, or a bachelor's in a relevant field.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in any field with GPA at least 4.0/7, or 2+ years relevant experience, or a bachelor's in a relevant field. UTS assesses overseas bachelor degrees from recognised institutions on academic performance at bachelor level; no Indonesia-specific postgraduate GPA conversion published.",
         "source_url": "https://uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-postgraduate-course-summary-table.pdf"
       },
       "english": {
@@ -455,9 +455,9 @@
         "source_url": "https://uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 100,
         "fee_currency": "AUD",
-        "fee_waiver_note": "Fee charged but amount not published on pages read; waived for current UTS and UTS College students",
+        "fee_waiver_note": "\"Application Fee for International Students: $100\" on UTS other fees and charges page (2026 schedule; may change annually). Waived for current UTS and UTS College students.",
         "tuition_per_year": 52740,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -502,13 +502,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Course code C04372, CRICOS 084268K. 4 sessions. Alternatives: Master of Information Technology (C04295) and Master of Artificial Intelligence (C04443), AUD 28,935/session, need >=75% subjects passed or relevant background.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published on pages read",
           "eligibility_indonesia: no Indonesia-specific PG GPA conversion published",
           "application deadline years inferred from session",
-          "outcomes: no course employment data"
+          "outcomes: no course employment data",
+          "application_fee: A$100 from 2026 fee schedule; 2027 amount not yet published"
         ]
       }
     },
@@ -573,8 +573,8 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's (or graduate qualification) in Engineering or Computer Science with at least 75% of subjects passed, or a master's/doctorate in those fields.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's (or graduate qualification) in Engineering or Computer Science with at least 75% of subjects passed, or a master's/doctorate in those fields. UTS assesses overseas bachelor degrees from recognised institutions on academic performance at bachelor level; no Indonesia-specific postgraduate GPA conversion published.",
         "source_url": "https://uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-postgraduate-course-summary-table.pdf"
       },
       "english": {
@@ -619,9 +619,9 @@
         "source_url": "https://uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 100,
         "fee_currency": "AUD",
-        "fee_waiver_note": "Fee charged but amount not published on pages read; waived for current UTS and UTS College students",
+        "fee_waiver_note": "\"Application Fee for International Students: $100\" on UTS other fees and charges page (2026 schedule; may change annually). Waived for current UTS and UTS College students.",
         "tuition_per_year": 52740,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -666,13 +666,178 @@
       "undergrad_faculty_notes": [],
       "notes": "Course code C04271 (3 sessions), CRICOS 081087F; 4-session version C04273. For non-accredited engineering backgrounds, Master of Professional Engineering C04309 (4 sessions, AUD 26,370/session).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published on pages read",
           "eligibility_indonesia: no Indonesia-specific PG GPA conversion published",
           "application deadline years inferred from session",
-          "outcomes: no course employment data"
+          "outcomes: no course employment data",
+          "application_fee: A$100 from 2026 fee schedule; 2027 amount not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "au-university-of-technology-sydney-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Technology Sydney",
+        "country": "Australia",
+        "city": "Sydney",
+        "control": "public",
+        "website": "https://www.uts.edu.au",
+        "international_page_url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants/academic-entry-requirements"
+      },
+      "program": {
+        "name": "Master of Business Administration (C04018)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "February 2027",
+          "July 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uts.edu.au/courses/master-of-business-administration",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn session 2027 (February/March start)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-30",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For applicants based outside Australia (15 January if based in Australia). UTS table gives day/month only; year inferred from session. Already passed for offshore applicants as of 2026-12-22; some courses differ."
+          },
+          {
+            "name": "Spring session 2027 (July start)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-30",
+            "deadline_time": null,
+            "timezone": "Australia/Sydney",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For applicants based outside Australia (31 May if based in Australia). Day/month from UTS table; year inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UTS Application Portal, paper form, or a UTS recruitment agent. Complete applications processed in about 1-2 weeks.",
+        "source_url": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "One of: graduate certificate or higher with >75% of subjects passed; bachelor's with GPA 5.25/7 and >90% of subjects passed; or bachelor's with >75% passed plus 4 years relevant full-time work experience or GMAT 550+.",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "writing 21",
+        "duolingo": null,
+        "pte": 58,
+        "other": "IELTS writing 6.0; PTE writing 50; Cambridge C1A/C2P 176 (writing 169); UTS College AE5 Pass",
+        "waiver_note": "Only writing sub-score has a minimum.",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT 550+ is one alternative entry route (instead of GPA 5.25 or 4 years' experience); not required otherwise.",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose or essay listed on the course page.",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed on the course page; work experience is evidenced by CV plus statement of service.",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "other_documents": [
+        "CV",
+        "statement of service from employer (if using work experience)",
+        "transcripts",
+        "degree certificate",
+        "English test results",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on the course page.",
+        "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "Fee charged but amount not published on pages read; waived for current UTS and UTS College students",
+        "tuition_per_year": 54590,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "2027 international fee A$27,295 per session x 2 sessions/yr (24 credit points per session); 4 sessions total = about A$109,180 at 2027 rates; fees rise annually.",
+        "living_cost_per_year": 29710,
+        "living_currency": "AUD",
+        "living_source_note": "UTS FAQ: Home Affairs minimum A$29,710/yr; UTS recommends A$29,710-37,037/yr",
+        "source_url": "https://uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-postgraduate-course-summary-table.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UTS Southeast Asia International Scholarship",
+            "amount_text": "20% of tuition (UG up to 10 sessions, PG up to 4 sessions); Indonesia eligible",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/uts-southeast-asia-international-scholarship"
+          },
+          {
+            "name": "UTS Academic Excellence International Scholarship",
+            "amount_text": "30% of tuition for standard course length; merit-based",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Both automatic on course application. SE Asia scholarship excludes government-sponsored students and cannot be combined with other UTS scholarships. Business School PG applicants may use GMAT/GRE for merit assessment."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "97.4% of UTS Business and Management postgraduates in medium-term full-time employment vs 95.2% national average (2026 GOS-L), as cited on course page; not MBA-specific.",
+          "source_url": "https://www.uts.edu.au/courses/master-of-business-administration"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "2-year full-time MBA (4 years part-time); summer intensives can shorten it. Autumn 2027 offshore deadline (2026-11-30) has passed; Spring (July) 2027 still open.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: amount not published",
+          "decision_date: not published",
+          "class_profile: not published",
+          "Duolingo not listed"
         ]
       }
     }

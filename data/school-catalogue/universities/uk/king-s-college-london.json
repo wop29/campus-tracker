@@ -476,7 +476,7 @@
         ],
         "rounds": [],
         "rolling": true,
-        "notes": "No fixed closing date published; gathered-field programmes may not decide until after February, decisions by May where possible. Apply via King's Apply portal; GBP 2,000 non-refundable deposit on offer. KCL has no civil engineering taught MSc; Robotics chosen.",
+        "notes": "No closing date published (guidance section empty). Decisions may come after February, where possible by May.",
         "source_url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/robotics-msc/entry-requirements",
         "accessed": "2026-12-22"
       },
@@ -490,16 +490,16 @@
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 92,
+        "toefl_note": "Band D. Tests before 21 Jan 2026: 92 with min 23 writing, 20 other skills; tests from 21 Jan 2026: 4.5 overall, min 4 each skill",
         "duolingo": null,
-        "pte": null,
-        "other": null,
-        "waiver_note": "English band section empty on programme page; check before applying",
+        "pte": 62,
+        "other": "KCL English Band D. PTE min 59 each skill; Cambridge C1 Advanced/C2 Proficiency 176 (min 169 each skill)",
+        "waiver_note": "Duolingo not listed by KCL.",
         "source_url": "https://www.kcl.ac.uk/study/postgraduate-taught/how-to-apply/entry-requirements/english-language-requirements",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -583,13 +583,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: band not shown on programme page",
           "application deadlines: none published",
           "duration_months not stated",
-          "essay prompts paraphrased"
+          "essay prompts paraphrased",
+          "english.duolingo: not accepted/listed by KCL"
         ]
       }
     },

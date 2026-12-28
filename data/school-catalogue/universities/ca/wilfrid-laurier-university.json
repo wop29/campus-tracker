@@ -225,7 +225,7 @@
             "timezone": "America/Toronto",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page lists Dec 1 without year."
+            "note": "Page lists Dec. 1 without year; for Fall 2027 this is Dec 1, 2026 (already passed)."
           },
           {
             "name": "International deadline",
@@ -236,20 +236,22 @@
             "timezone": "America/Toronto",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page lists Mar 30 without year."
+            "note": "Page lists March 30 without year. Domestic deadline July 15."
           }
         ],
         "rolling": false,
         "notes": "Portal opens each October. Full-time or part-time, in person; includes 8-month field project.",
-        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html"
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Laurier graduate pages read give no Indonesia-specific equivalency; requirements are program-specific.",
-        "source_url": "https://wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/admissions/step-1-applying/index.html"
+        "academic_requirement_note": "Program page application checklist and admission requirement sections are loaded dynamically and could not be read; Laurier general pages give no Indonesia-specific equivalency.",
+        "source_url": "https://wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/admissions/step-1-applying/index.html",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -271,14 +273,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Application checklist did not load.",
-        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html"
+        "note": "Checklist content not readable on program page (loaded dynamically). Laurier lists Statement of Intent among common supplemental documents, but program-specific requirement not confirmed.",
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "",
-        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html"
+        "note": "Referees are contacted by auto email through OUAC; program count not readable on program page.",
+        "source_url": "https://www.wlu.ca/admissions-toolkits/graduate-admissions-toolkit/step-1-applying/index.html",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts",
@@ -291,17 +295,18 @@
         "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 135,
         "fee_currency": "CAD",
-        "fee_waiver_note": "Graduate application fee not found on pages read (paid via OUAC).",
+        "fee_waiver_note": "Non-refundable; fees are not waived.",
         "tuition_per_year": 56394,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Full-time international total CAD 56,394 (CAD 18,798 per term x 3).",
+        "tuition_note": "Full-time international 2026-27: CAD 56,394 (CAD 18,798 per term x 3). 2027-28 not yet published.",
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "Not published on pages read.",
-        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/management-analytics-msc/index.html"
+        "source_url": "https://www.wlu.ca/admissions-toolkits/graduate-admissions-toolkit/index.html",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -338,14 +343,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "eligibility: admission requirements section did not load",
           "tests.gmat_gre: not found",
-          "essays/recommendations: checklist not loaded",
           "program.duration_months: not stated",
-          "costs.application_fee: not found"
+          "essays: program application checklist not readable (dynamic page); statement requirement unconfirmed",
+          "recommendations: count not readable on program page",
+          "indonesian_bachelor_accepted: not stated on readable official pages"
         ]
       }
     },
@@ -381,16 +387,18 @@
         ],
         "rounds": [],
         "rolling": false,
-        "notes": "Coursework option 4-9 terms (16-36 months); co-op option 5 terms (20 months, Waterloo campus, September start). Deadlines section did not load.",
-        "source_url": "https://wlu.ca/programs/science/graduate/applied-computing-mac/index.html"
+        "notes": "Coursework option starts September, January or May; 4-9 terms (16-36 months). Thesis and co-op options start September only (5 terms, Waterloo). Deadline section on program page is loaded dynamically and could not be read.",
+        "source_url": "https://wlu.ca/programs/science/graduate/applied-computing-mac/index.html",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Laurier graduate pages read give no Indonesia-specific equivalency; requirements are program-specific.",
-        "source_url": "https://wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/admissions/step-1-applying/index.html"
+        "academic_requirement_note": "Program page application checklist and admission requirement sections are loaded dynamically and could not be read; Laurier general pages give no Indonesia-specific equivalency.",
+        "source_url": "https://wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/admissions/step-1-applying/index.html",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -412,14 +420,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "",
-        "source_url": "https://wlu.ca/programs/science/graduate/applied-computing-mac/index.html"
+        "note": "Checklist content not readable on program page (loaded dynamically).",
+        "source_url": "https://wlu.ca/programs/science/graduate/applied-computing-mac/index.html",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "",
-        "source_url": "https://wlu.ca/programs/science/graduate/applied-computing-mac/index.html"
+        "note": "Referees are contacted through OUAC; count not readable on program page.",
+        "source_url": "https://www.wlu.ca/admissions-toolkits/graduate-admissions-toolkit/step-1-applying/index.html",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts",
@@ -432,9 +442,9 @@
         "source_url": "https://wlu.ca/programs/science/graduate/applied-computing-mac/index.html"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 155,
         "fee_currency": "CAD",
-        "fee_waiver_note": "Graduate application fee not found on pages read (paid via OUAC).",
+        "fee_waiver_note": "Non-refundable; fees are not waived.",
         "tuition_per_year": 29076,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
@@ -442,7 +452,8 @@
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "Not published on pages read.",
-        "source_url": "https://www.wlu.ca/about/public-accountability/assets/documents/student-fee-reports/2026-27-tuition-report.pdf"
+        "source_url": "https://www.wlu.ca/admissions-toolkits/graduate-admissions-toolkit/index.html",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -462,13 +473,16 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "application.rounds: deadlines not loaded",
           "eligibility: admission requirements not loaded",
-          "essays/recommendations/tests: not loaded",
-          "costs.application_fee: not found"
+          "application.rounds: deadlines section not readable on program page (dynamic); not published elsewhere",
+          "essays: checklist not readable; statement requirement unconfirmed",
+          "recommendations: count not readable",
+          "tests: not readable",
+          "indonesian_bachelor_accepted: not stated on readable official pages"
         ]
       }
     },
@@ -545,14 +559,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Documents checklist did not load.",
-        "source_url": "https://wlu.ca/programs/international-policy-and-governance/graduate/international-public-policy-mipp/index.html"
+        "note": "Balsillie FAQ and program page refer to an applicant checklist on the FGPS site that could not be read (dynamic content).",
+        "source_url": "https://balsillieschool.ca/degree-programs/master-of-international-public-policy/faq-mipp/",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "",
-        "source_url": "https://wlu.ca/programs/international-policy-and-governance/graduate/international-public-policy-mipp/index.html"
+        "note": "Referees are contacted through OUAC; count not readable on program page.",
+        "source_url": "https://www.wlu.ca/admissions-toolkits/graduate-admissions-toolkit/step-1-applying/index.html",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts",
@@ -566,17 +582,18 @@
         "source_url": "https://wlu.ca/programs/international-policy-and-governance/graduate/international-public-policy-mipp/index.html"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 130,
         "fee_currency": "CAD",
-        "fee_waiver_note": "Graduate application fee not found on pages read (paid via OUAC).",
-        "tuition_per_year": null,
-        "tuition_currency": null,
-        "tuition_academic_year": null,
-        "tuition_note": "International tuition not found.",
+        "fee_waiver_note": "Laurier fee list: \"all other Master and PhD programs\" CAD 130 (MIPP not named separately). Non-refundable; not waived.",
+        "tuition_per_year": 30723,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International 2026-27: CAD 30,723 per year (CAD 10,241 per term x 3); one-year program. International applicants must also show confirmed third-party funding.",
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "Not published on pages read.",
-        "source_url": "https://wlu.ca/programs/international-policy-and-governance/graduate/international-public-policy-mipp/index.html"
+        "source_url": "https://www.wlu.ca/about/public-accountability/assets/documents/student-fee-reports/2026-27-tuition-report.pdf",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -596,12 +613,146 @@
       "undergrad_faculty_notes": [],
       "notes": "Relevant for LPDP or other government-sponsored Indonesian applicants because external funding is mandatory for internationals.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "costs.tuition_per_year: not found",
-          "essays/recommendations: not loaded",
-          "costs.application_fee: not found"
+          "essays: checklist not readable; statement requirement unconfirmed",
+          "recommendations: count not readable",
+          "indonesian_bachelor_accepted: not stated; four-year honours bachelor equivalent required",
+          "application_fee: inferred from \"all other Master programs\" category"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-wilfrid-laurier-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Wilfrid Laurier University",
+        "country": "Canada",
+        "city": "Waterloo",
+        "control": "public",
+        "website": "https://www.wlu.ca",
+        "international_page_url": "https://wlu.ca/future-students/undergraduate/admissions/assets/resources/requirements-by-country/asia/indonesia.html"
+      },
+      "program": {
+        "name": "Lazaridis Full-Time MBA (Waterloo campus; also offered with Co-op)",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html",
+        "source_url": "https://wlu.ca/programs/business-and-economics/graduate/business-administration-mba/program-formats/index.html",
+        "degree_type": "mba",
+        "field_group": "business"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "Laurier graduate programs generally accept applications until full; MBA dates section did not render on the official page. Contact LazaridisRecruiters@wlu.ca. Other full-time format: Full-Time MBA in Sports Management (Toronto, 12 months).",
+        "source_url": "https://www.wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/admissions/index.html"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "MBA admission requirements section did not render on the official page; not confirmed.",
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": []
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 83,
+        "toefl_note": "Laurier graduate-wide minimum; MBA may set higher (not confirmed)",
+        "duolingo": null,
+        "pte": 59,
+        "other": "CAEL 70 (graduate-wide). Duolingo not accepted for graduate admission.",
+        "waiver_note": "Waived if degree completed with English as language of instruction (official letter needed)",
+        "source_url": "https://wlu.ca/academics/faculties/graduate-and-postdoctoral-studies/admissions/step-1-applying/international-applicants.html"
+      },
+      "tests": {
+        "gmat_gre": null,
+        "note": "GMAT/GRE policy not readable on official MBA page",
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html",
+        "sat_act": "not_applicable"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not published on readable pages",
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not published on readable pages",
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html"
+      },
+      "other_documents": [
+        "transcripts",
+        "resume",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://www.wlu.ca/programs/business-and-economics/graduate/business-administration-mba/index.html"
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; not waived",
+        "tuition_per_year": 58710,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time international CAD 19,570 per term, CAD 58,710 total (3 terms). Co-op fees extra. Reviewed each spring.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not published on MBA page",
+        "source_url": "https://wlu.ca/programs/business-and-economics/graduate/business-administration-mba/program-formats/index.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Lazaridis MBA entrance scholarships",
+            "amount_text": "CAD 1,000 to 5,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://wlu.ca/programs/business-and-economics/graduate/business-administration-mba/program-formats/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "International eligibility of entrance scholarships not stated explicitly"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "97% co-op employment rate over the last two years (as published)",
+          "source_url": "https://wlu.ca/programs/business-and-economics/graduate/business-administration-mba/program-formats/index.html"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Official MBA page renders requirements and dates in sections that could not be read; verify directly before use. Graduate-wide English minimums used.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "program.duration_months: not stated on readable pages",
+          "program.start_terms: not stated",
+          "application.rounds: no MBA deadlines readable",
+          "tests.gmat_gre: not found",
+          "essays: not found",
+          "recommendations: not found",
+          "interview: not found",
+          "eligibility: MBA admission requirements not readable",
+          "outcomes.class_profile: not published"
         ]
       }
     }

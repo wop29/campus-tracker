@@ -289,9 +289,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "3- or 4-year bachelor's with B+ average or recognized equivalent; lower averages considered with significant experience and/or high GMAT/GRE",
-        "source_url": "https://www.sauder.ubc.ca/master-business-analytics/application-process/mban-admission-requirements"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UBC Grad country page (Indonesia): S1 Sarjana accepted for master's, overall 3.5 on a 4-point scale UBC minimum; program may set more.",
+        "source_url": "https://www.grad.ubc.ca/country/indonesia"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -313,8 +313,8 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Essay questions and a video essay in the application portal; prompts not published on site",
-        "source_url": "http://www.sauder.ubc.ca/Programs/Master_of_Business_Analytics/Admissions_and_Finance/How_to_Apply"
+        "note": "Essay questions are answered in the application portal (requirements page confirms essays, resume, references and interview are assessed); prompts and word limits are not published on the website.",
+        "source_url": "https://www.sauder.ubc.ca/master-business-analytics/application-process/mban-admission-requirements"
       },
       "recommendations": {
         "count": 2,
@@ -376,9 +376,8 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "essays: prompts only in application portal",
           "costs.tuition_academic_year: not stated",
-          "eligibility.indonesian_bachelor_accepted: not stated explicitly"
+          "essays.items: prompts shown only in application portal, not published"
         ]
       }
     },
@@ -431,9 +430,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year bachelor's equivalent with B+ (76% at UBC) in 3rd/4th-year courses and in prerequisites: 3 credits each of programming, probability/statistics, and calculus or linear algebra.",
-        "source_url": "https://masterdatascience.ubc.ca/admissions"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UBC Grad country page (Indonesia): S1 Sarjana accepted for master's, overall 3.5 on a 4-point scale UBC minimum.",
+        "source_url": "https://www.grad.ubc.ca/country/indonesia"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -454,47 +453,55 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "Statement requirements not found on pages checked",
-        "source_url": null
+        "personal_statement": "One-page letter of intent about your data science experience and interest, in your own voice",
+        "note": "",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "Not stated on pages checked",
-        "source_url": null
+        "count": 3,
+        "from": "academic and/or professional",
+        "note": "Submitted online by referees with institutional email addresses (no Gmail/Hotmail); due 7 days after the application deadline.",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
       },
       "other_documents": [
         "transcripts",
         "English test if required"
       ],
       "interview": {
-        "type": "video_assessment",
-        "note": "Recorded virtual interview after applying (Vancouver)",
-        "source_url": "https://masterdatascience.ubc.ca/admissions"
+        "type": "required",
+        "note": "Virtual interview for MDS Vancouver; instructions emailed in early February.",
+        "source_url": "https://masterdatascience.ubc.ca/how-apply"
       },
       "costs": {
         "application_fee": 168.25,
         "fee_currency": "CAD",
         "fee_waiver_note": "UBC graduate application fee for international applicants",
-        "tuition_per_year": null,
+        "tuition_per_year": 62158.64,
         "tuition_currency": "CAD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not found on pages checked",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total international tuition for the 10-month program, charged in 3 equal instalments (Sept, Jan, May); excludes student fees and iMED. Page does not name the year; taken as the fee for September 2027 admission. Subject to change.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://www.grad.ubc.ca/prospective-students/application-admission/online-application-fee"
+        "source_url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
       },
       "funding": {
         "scholarships": [
           {
-            "name": "MDS entrance scholarships",
-            "amount_text": "Up to CAD 25,000",
+            "name": "MDS International Scholarship",
+            "amount_text": "Up to CAD 25,000 (one per program)",
             "international_eligible": true,
             "auto_considered": null,
             "deadline": null,
-            "url": "https://masterdatascience.ubc.ca/admissions"
+            "url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
+          },
+          {
+            "name": "MDS Scholarship for Persons of Colour from the world's 50 least developed countries",
+            "amount_text": "Up to full tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
           }
         ],
         "need_based_aid_for_international": "unknown",
@@ -513,14 +520,10 @@
       "undergrad_faculty_notes": [],
       "notes": "Program described as 'year-long'; 10 months is the usual length but duration_months inferred from 'year-long' description only.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "costs.tuition_per_year: not found",
-          "recommendations: not stated",
-          "essays: not stated",
-          "eligibility.indonesian_bachelor_accepted: not stated",
-          "program.duration_months: page says 'year-long' only"
+          "costs.tuition_academic_year: fee page does not name the year (assumed applies to Sept 2027 intake)"
         ]
       }
     },
@@ -573,9 +576,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "GPA minimum not stated on page read",
-        "source_url": null
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UBC Grad country page (Indonesia): S1 Sarjana accepted for master's, overall 3.5 on a 4-point scale UBC minimum.",
+        "source_url": "https://www.grad.ubc.ca/country/indonesia"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -597,7 +600,7 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "MEng applicants should NOT submit a statement of intent",
+        "note": "Not required: Civil Engineering says MEng applicants should NOT submit a statement of intent.",
         "source_url": "https://civil.ubc.ca/graduate/admissions/how-to-apply/"
       },
       "recommendations": {
@@ -650,10 +653,10 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "eligibility: GPA minimum not found",
           "costs.tuition_academic_year: not stated",
           "tests.gmat_gre: not stated",
-          "english: program-specific minimums not confirmed (UBC grad default used)"
+          "english: program-specific minimums not confirmed (UBC grad default used)",
+          "essays: not required for MEng (official department page)"
         ]
       }
     },
@@ -706,9 +709,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year bachelor's (UBC equivalent) with B+ (76%) in 3rd/4th-year courses, or 12+ upper-level credits at 80%+. Intro statistics in last 5 years required; micro/macro economics strongly encouraged. Ideally 2+ years relevant work experience.",
-        "source_url": "https://sppga.ubc.ca/admissions/"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UBC Grad country page (Indonesia): S1 Sarjana required for master's, overall 3.5 on a 4-point scale (UBC minimum; programs may set more). Program: B+ (76%) in 3rd/4th-year courses, intro statistics, ideally 2+ years work experience.",
+        "source_url": "https://www.grad.ubc.ca/country/indonesia"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -823,6 +826,194 @@
           "tests.gmat_gre: not mentioned",
           "costs.tuition_academic_year: not stated",
           "english: Duolingo/PTE not on SPPGA page (Duolingo 130 from UBC Grad page)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-british-columbia-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of British Columbia",
+        "country": "Canada",
+        "city": "Vancouver",
+        "control": "public",
+        "website": "https://www.ubc.ca",
+        "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+      },
+      "program": {
+        "name": "UBC MBA (full-time), Sauder School of Business, Vancouver",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://org-www.sauder.ubc.ca/fr/node/6831",
+        "source_url": "https://org-www.sauder.ubc.ca/fr/node/4140"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Bird",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-08-04",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions week of Sept 21-25, 2026; also early-bird scholarship deadline"
+          },
+          {
+            "name": "First Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-06",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": "2026-12-04",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Second Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-08",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": "2027-03-05",
+            "applies_to_international": true,
+            "note": "Ideal deadline for international applicants (visa timelines)"
+          },
+          {
+            "name": "Third Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-02",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": "2027-04-23",
+            "applies_to_international": true,
+            "note": "Final deadline for international applicants; supporting documents due 2027-03-16"
+          },
+          {
+            "name": "Final Round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-04",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": "2027-06-11",
+            "applies_to_international": false,
+            "note": "Canadian citizens/PR only"
+          }
+        ],
+        "rolling": false,
+        "notes": "Official documents due 2027-06-30; official test scores verifiable by 2027-07-31. Scholarship deadlines may differ.",
+        "source_url": "https://org-www.sauder.ubc.ca/fr/node/4140"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Degree equal to a 4-year bachelor's with minimum B+ (76%) overall; lower average may be offset by strong work or test scores. At least 2 years full-time work after the bachelor's.",
+        "source_url": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-commerce-and-business-administration/professional-masters-degrees/master-business-administration"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Tests within last 24 months",
+        "duolingo": null,
+        "pte": 70,
+        "other": "MELAB 84; CAEL 70",
+        "waiver_note": "Waived if transcript/degree certificate (or official letter) states English was the language of instruction for the whole degree",
+        "source_url": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-commerce-and-business-administration/professional-masters-degrees/master-business-administration"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "Minimum GMAT 550 with 50th percentile in Quant and Verbal, or GRE 155 Verbal and 155 Quant (UBC calendar). Waivers case by case with a Statement of Qualification.",
+        "source_url": "https://org-www.sauder.ubc.ca/fr/node/6831"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Written essays plus a video essay inside the application",
+        "note": "Essay prompts not published on public pages.",
+        "source_url": "https://org-www.sauder.ubc.ca/ubc-mba/application-process"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "At least two references",
+        "source_url": "https://org-www.sauder.ubc.ca/fr/node/4140"
+      },
+      "other_documents": [
+        "CV",
+        "unofficial transcripts",
+        "degree certificates (with translations)",
+        "GMAT/GRE score or waiver",
+        "English test score",
+        "video essay"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Virtual interview for applicants who pass first evaluation; all candidates under consideration are interviewed",
+        "source_url": "https://org-www.sauder.ubc.ca/fr/node/6831"
+      },
+      "costs": {
+        "application_fee": 166.5,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International tuition CAD 112,758 for the 2027 intake (total program, four equal instalments). Extra: student fees 1,800, building fee 2,027, MBA society 528, Global Immersion 6,000 + 600, books 3,300, iMED 205. CAD 5,000 deposit after offer.",
+        "living_cost_per_year": 44350,
+        "living_currency": "CAD",
+        "living_source_note": "Sum of Sauder estimates: rent 28,000, utilities 1,600, phone 350, food/discretionary 14,400 (MSP CAD 75/month extra)",
+        "source_url": "https://org-www.sauder.ubc.ca/fr/node/4481"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "UBC MBA merit scholarships",
+            "amount_text": "Not stated",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-08-04",
+            "url": "https://org-www.sauder.ubc.ca/fr/node/6831"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Complete applications automatically considered; early-bird scholarship deadline Aug 4, 2026 has passed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2024: 88 candidates; 80% speak two or more languages.",
+          "source_url": "https://org-www.sauder.ubc.ca/mba-graduates"
+        },
+        "employment": {
+          "note": "Class of 2023 median salary CAD 101,000.",
+          "source_url": "https://org-www.sauder.ubc.ca/mba-graduates"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Graduates may be eligible for a 3-year Post-Graduation Work Permit. Separate UBC IMBA is a different program.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts not published",
+          "outcomes: class profile and employment data are older (2023-24)",
+          "tests: GMAT/GRE minimums from UBC calendar may not reflect latest cycle"
         ]
       }
     }

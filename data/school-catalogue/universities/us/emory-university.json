@@ -739,6 +739,232 @@
           "outcomes: not captured"
         ]
       }
+    },
+    {
+      "record_id": "us-emory-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Emory University",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "private",
+        "website": "https://www.emory.edu",
+        "international_page_url": "https://isss.emory.edu"
+      },
+      "program": {
+        "name": "Two-Year Full-Time MBA, Goizueta Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-02",
+            "applies_to_international": true,
+            "note": "Passed. Deposit due 2027-02-10."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-22",
+            "applies_to_international": true,
+            "note": "Recommended for scholarship consideration. Deposit due 2027-04-21. Test-waiver request deadline was 2026-12-01."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-17",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-05-05",
+            "applies_to_international": true,
+            "note": "Deposit due 2027-05-19. Test-waiver request deadline 2027-03-03."
+          },
+          {
+            "name": "Rolling",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": null,
+            "note": "Until 2 weeks before start if seats remain; decision within 10 business days of a complete application."
+          }
+        ],
+        "rolling": false,
+        "notes": "Duration_months is approximate for a two-year program.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; scanned transcripts from all undergraduate and graduate institutions for review, official transcripts at deposit stage.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Recommended TOEFL iBT 5.0 (new scale); not an automatic threshold.",
+        "duolingo": 120,
+        "pte": 68,
+        "other": "All figures are recommended minimums; school may request more evidence",
+        "waiver_note": "Not required with a bachelor's or graduate degree from an English-primary institution, or 2+ years of full-time work in the past 5 years where English was the main business language.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT/GMAT Focus, GRE, EA (MCAT/LSAT also accepted); valid 5 years. Waiver requires a conferred bachelor's and 2+ years full-time work after undergrad; waiver deadlines R2 2026-12-01, R3 2027-03-03.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Paraphrase] Short answer: your short-term post-MBA goal.",
+            "word_limit": 40,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Short answer: how your experience and the Goizueta MBA will help you reach it.",
+            "word_limit": 40,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Short answer: a fun fact about you.",
+            "word_limit": 40,
+            "required": true
+          },
+          {
+            "prompt": "Tell us about something meaningful you've been wanting to pursue but haven't yet. What's holding you back?",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "Tell us about something you've come to understand differently over time. [Then: what experiences, information or perspectives drove that change.]",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Optional essay for anything not covered elsewhere (employment gaps, academic challenges).",
+            "word_limit": 500,
+            "required": false
+          }
+        ],
+        "personal_statement": "Three 40-word short answers, two 300-word essays, video essay (small-talk question)",
+        "note": "Essay 1 is introduced by a Roberto Goizueta quote not captured. Short answers summarized.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "At least one from someone who knows you in your current role; GMAC Common Recommendation accepted.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume (1-2 pages)",
+        "Scanned transcripts (all institutions)",
+        "Video essay",
+        "Test score (or waiver)",
+        "English test score (unless waived)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "About 30 minutes, on campus or virtual, after full application review; business attire.",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/application",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 175,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Automatic for US military/veterans; on request for Forte MBA Launch, Peace Corps, Teach for America; Getting It Done 101 participants.",
+        "tuition_per_year": 79200,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Computed: page lists $158,400 tuition for the program (two years) plus $4,904 mandatory fees and $245 application/transcript fees, total $163,549. Year not labeled; updated each spring.",
+        "living_cost_per_year": 32148,
+        "living_currency": "USD",
+        "living_source_note": "School annual estimate: living ~$30,148 + books ~$2,000. Health insurance ~$5,588 and parking ~$708 extra (other costs total $38,444).",
+        "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/tuition",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Woodruff Scholars",
+            "amount_text": "Full tuition and fees plus $15,000 annual stipend; four awards",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-03-17",
+            "url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/tuition"
+          },
+          {
+            "name": "Goizueta merit scholarships",
+            "amount_text": "Partial to full tuition plus stipend",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-03-17",
+            "url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions/tuition"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarships open to domestic and international admits; complete applications by Round 3 auto-considered, Round 2 recommended. Woodruff requires admission by Round 3 deadline."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2028: 98 students, 40% international, 21 countries, 38% women, avg GPA 3.43, avg work experience 6 years. Test averages not shown on current page.",
+          "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/admissions",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": "Median base salary by industry: consulting $175,000 (41% of class), financial services $175,000 (21%), healthcare $155,000, technology $121,980 (class year not stated).",
+          "source_url": "https://goizueta.emory.edu/full-time-mba/two-year-mba/career/employment",
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Goizueta also runs a One-Year MBA (for business-background candidates); this record covers the Two-Year MBA.",
+      "status": {
+        "confidence": "high",
+        "gaps": [
+          "costs.tuition_per_year: derived from two-year total; academic year not labeled",
+          "essays.items: short answers paraphrased; Essay 1 lead-in quote not captured",
+          "outcomes.employment: overall median salary and placement rate not on page read"
+        ],
+        "last_verified": "2026-12-28"
+      }
     }
   ]
 }

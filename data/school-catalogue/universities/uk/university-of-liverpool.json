@@ -188,8 +188,8 @@
           "January 2027"
         ],
         "stem_designated": null,
-        "program_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-01",
-        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-01",
+        "program_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-09",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-09",
         "accessed": "2026-12-22"
       },
       "application": {
@@ -206,24 +206,24 @@
             "timezone": "Europe/London",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page says international deadline for January 2027 has passed (UK deadline 15 Jan 2027)"
+            "note": "Official page says the international deadline for January 2027 has passed"
           },
           {
-            "name": "September 2027 intake",
+            "name": "September 2027 intake (international)",
             "type": "regular",
             "binding": false,
-            "deadline": null,
+            "deadline": "2027-08-23",
             "deadline_time": null,
             "timezone": "Europe/London",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "September deadline not captured from the January-intake page"
+            "note": "Starts 27 Sept 2027"
           }
         ],
         "rolling": false,
         "notes": "No application fee. International applicants pay a deposit after accepting (amount not stated).",
-        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-01",
-        "accessed": "2026-12-22"
+        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-09",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -261,11 +261,11 @@
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "References not mentioned on course page",
-        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-01",
-        "accessed": "2026-12-22"
+        "note": "Not required: Liverpool's required supporting documents are transcripts, degree certificates, personal statement, and (international) school transcripts and English evidence. Course page lists no references",
+        "source_url": "https://www.liverpool.ac.uk/postgraduate-taught/applying/before/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "school transcripts/certificates",
@@ -284,14 +284,14 @@
         "application_fee": 0,
         "fee_currency": "GBP",
         "fee_waiver_note": "Page states there is no fee to apply",
-        "tuition_per_year": 32000,
+        "tuition_per_year": 31000,
         "tuition_currency": "GBP",
-        "tuition_academic_year": "2026-27",
-        "tuition_note": "International fee shown is 2026/27 (2027/28 not yet published on the page read)",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, September 2027 entry",
         "living_cost_per_year": null,
         "living_currency": "GBP",
         "living_source_note": "Not collected",
-        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-01",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-in-management-mim/2027-09",
         "accessed": "2026-12-22"
       },
       "funding": {
@@ -321,15 +321,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Read from the January 2027 intake page; September 2027 intake also listed.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "application.rounds: September 2027 international deadline not captured",
-          "costs.tuition_per_year: 2027-28 fee not yet published (2026-27 shown)",
-          "recommendations: not mentioned",
           "costs.deposit amount not stated",
           "costs.living_cost_per_year: not collected",
-          "funding: international scholarships not collected"
+          "funding: international scholarships not collected",
+          "recommendations: not required (official 'Before you apply' page and course page)"
         ]
       }
     },
@@ -417,11 +415,11 @@
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "References not mentioned on course page",
-        "source_url": "https://www.liverpool.ac.uk/courses/data-science-and-artificial-intelligence-msc",
-        "accessed": "2026-12-22"
+        "note": "Not required: Liverpool's required supporting documents are transcripts, degree certificates, personal statement, and (international) school transcripts and English evidence. Course page lists no references",
+        "source_url": "https://www.liverpool.ac.uk/postgraduate-taught/applying/before/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "school transcripts/certificates",
@@ -477,13 +475,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Conversion master's for non-computing graduates; CS graduates should look at Liverpool's MSc Computer Science instead.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: 2027-28 fee not yet published (2026-27 shown)",
-          "recommendations: not mentioned",
           "costs.living_cost_per_year: not collected",
-          "funding: international scholarships not collected"
+          "funding: international scholarships not collected",
+          "recommendations: not required (official 'Before you apply' page and course page)",
+          "costs.tuition_per_year: official page still shows 2026-27 fee (£32,000), says it will be updated shortly"
         ]
       }
     },
@@ -571,11 +569,11 @@
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "References not mentioned on course page",
-        "source_url": "https://www.liverpool.ac.uk/courses/sustainable-civil-and-structural-engineering-msc-eng",
-        "accessed": "2026-12-22"
+        "note": "Not required: Liverpool's required supporting documents are transcripts, degree certificates, personal statement, and (international) school transcripts and English evidence. Course page lists no references",
+        "source_url": "https://www.liverpool.ac.uk/postgraduate-taught/applying/before/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "school transcripts/certificates",
@@ -631,13 +629,13 @@
       "undergrad_faculty_notes": [],
       "notes": "JBM-accredited (Further Learning for CEng).",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "recommendations: not mentioned on course page",
           "costs.living_cost_per_year: not collected",
           "funding: international scholarships not collected",
-          "outcomes: no statistics"
+          "outcomes: no statistics",
+          "recommendations: not required (official 'Before you apply' page and course page)"
         ]
       }
     },
@@ -724,11 +722,11 @@
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "References not mentioned on course page",
-        "source_url": "https://www.liverpool.ac.uk/courses/master-of-public-health-mph",
-        "accessed": "2026-12-22"
+        "note": "Not required: Liverpool's required supporting documents are transcripts, degree certificates, personal statement, and (international) school transcripts and English evidence. Course page lists no references",
+        "source_url": "https://www.liverpool.ac.uk/postgraduate-taught/applying/before/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "school transcripts/certificates",
@@ -784,13 +782,196 @@
       "undergrad_faculty_notes": [],
       "notes": "Higher English requirement (IELTS 7.0/6.5) than most Liverpool master's.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "recommendations: not mentioned on course page",
           "costs.living_cost_per_year: not collected",
           "funding: international scholarships not collected",
-          "outcomes: no statistics"
+          "outcomes: no statistics",
+          "recommendations: not required (official 'Before you apply' page and course page)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-liverpool-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Liverpool",
+        "country": "United Kingdom",
+        "city": "Liverpool",
+        "control": "public",
+        "website": "https://www.liverpool.ac.uk",
+        "international_page_url": "https://www.liverpool.ac.uk/international/countries/indonesia.php"
+      },
+      "program": {
+        "name": "Master of Business Administration (MBA), full-time",
+        "duration_months": 12,
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "program_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027",
+        "accessed": "2026-12-28",
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "stem_designated": null
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications opened early Oct 2026. January 2027 intake international deadline has passed."
+          }
+        ],
+        "rolling": true,
+        "notes": "",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Good undergraduate degree (any discipline) or equivalent professional qualification, normally with 3+ years' substantive managerial experience. Non-standard entry (no degree or below 2:1) considered case by case with 5+ years' management experience. Liverpool Indonesia page: Sarjana or D-IV from recognised State or Disamakan university with 2.5/4.0; some courses higher.",
+        "source_url": "https://www.liverpool.ac.uk/international/countries/indonesia.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Before 21 Jan 2026: 88 (L19 W19 R19 S20); from 21 Jan 2026: 4.5 overall, 4+ each; Home Edition not accepted",
+        "duolingo": 125,
+        "pte": 61,
+        "other": "Duolingo: writing 125, speaking/reading 115, listening 110. PTE min 59 each. LanguageCert Academic 70 (min 65). PSI Skills for English B2 Merit",
+        "waiver_note": "Not required for nationals of majority English-speaking countries; pre-sessional available",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027-01",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GMAT not mandatory but encouraged; valid within 5 years of entry, balanced score. GRE not mentioned",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027-01",
+        "accessed": "2026-12-28",
+        "sat_act": "not_applicable"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Your interest and experience in the subject area",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Your reasons for choosing this programme",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "Your future aim or career plan",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "How the programme helps you achieve it",
+            "word_limit": 200,
+            "required": true
+          }
+        ],
+        "personal_statement": "Personal statement, 100-200 words on each of four topics",
+        "note": "Topics as listed on course page",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027-01",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional (current employer)",
+        "note": "One current employment reference",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027-01",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "CV",
+        "school transcripts/certificates",
+        "university transcripts (certified translations)",
+        "degree certificates",
+        "English test",
+        "personal statement",
+        "employment reference"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Informal online interview with the MBA team for non-standard entry applicants only",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "'There is no fee to apply for our courses'",
+        "tuition_per_year": 36500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee; 12-month programme; includes one international study trip",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "Not collected",
+        "source_url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Liverpool MBA Excellence Scholarship",
+            "amount_text": "Up to 50% off tuition; Sept 2027 and Jan 2028 starts; 4+ years' experience required",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.liverpool.ac.uk/study/fees-and-funding/scholarships-and-bursaries/masters/ulms-mba-excellence-scholarship/"
+          },
+          {
+            "name": "AMBA & BGA Diamond Scholarship",
+            "amount_text": "50% tuition discount for full course duration (2027/28 entry)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.liverpool.ac.uk/courses/master-of-business-administration-mba/2027"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Other listed awards are UK-only or Merseyside-linked."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "University of Liverpool Management School. Also a Football Industries MBA (separate programme).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no class profile or employment figures",
+          "funding: scholarship application method/deadline not captured"
         ]
       }
     }

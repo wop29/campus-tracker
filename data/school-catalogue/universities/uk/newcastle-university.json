@@ -301,7 +301,7 @@
           }
         ],
         "need_based_aid_for_international": "no",
-        "note": "Considered automatically after applying; offer must be accepted and deposit paid in full by 31 July 2027 (per Indonesia page)."
+        "note": "Indonesia page: Postgraduate Vice-Chancellor's International Scholarship (2027 entry) gives £8,000 off tuition, considered automatically; accept offer and pay deposit by 31 July 2027."
       },
       "outcomes": {
         "class_profile": {
@@ -316,16 +316,16 @@
       "undergrad_faculty_notes": [],
       "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. 180 credits. Chosen as business flagship; Newcastle also offers Business Analytics MSc.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "program.duration_months: not shown",
-          "eligibility_indonesia: entry requirement not readable",
           "english: course-specific requirement not readable",
           "tests.gmat_gre: not readable",
-          "costs.tuition_per_year: not readable",
-          "costs.application_fee: not mentioned",
-          "costs.living_cost_per_year: no annual total"
+          "costs.living_cost_per_year: no annual total",
+          "costs.tuition_per_year: 2027-entry fee loads dynamically on the course page and is not on the central fees page (rechecked 2026-12-28)",
+          "costs.application_fee: not mentioned on course page, PG apply page or Indonesia page (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page refers to course pages; course-page country selector not readable (rechecked 2026-12-28)"
         ]
       }
     },
@@ -473,16 +473,16 @@
       "undergrad_faculty_notes": [],
       "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. About 9 months taught modules plus 3-month dissertation (180 credits).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "program.duration_months: not shown",
-          "eligibility_indonesia: entry requirement not readable",
           "english: course-specific requirement not readable",
           "tests.gmat_gre: not readable",
-          "costs.tuition_per_year: not readable",
-          "costs.application_fee: not mentioned",
-          "costs.living_cost_per_year: no annual total"
+          "costs.living_cost_per_year: no annual total",
+          "costs.tuition_per_year: 2027-entry fee loads dynamically on the course page and is not on the central fees page (rechecked 2026-12-28)",
+          "costs.application_fee: not mentioned on course page, PG apply page or Indonesia page (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page refers to course pages; course-page country selector not readable (rechecked 2026-12-28)"
         ]
       }
     },
@@ -630,16 +630,16 @@
       "undergrad_faculty_notes": [],
       "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. Accreditation body not named on page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "program.duration_months: not shown",
-          "eligibility_indonesia: entry requirement not readable",
           "english: course-specific requirement not readable",
           "tests.gmat_gre: not readable",
-          "costs.tuition_per_year: not readable",
-          "costs.application_fee: not mentioned",
-          "costs.living_cost_per_year: no annual total"
+          "costs.living_cost_per_year: no annual total",
+          "costs.tuition_per_year: 2027-entry fee loads dynamically on the course page and is not on the central fees page (rechecked 2026-12-28)",
+          "costs.application_fee: not mentioned on course page, PG apply page or Indonesia page (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page refers to course pages; course-page country selector not readable (rechecked 2026-12-28)"
         ]
       }
     },
@@ -787,15 +787,167 @@
       "undergrad_faculty_notes": [],
       "notes": "Newcastle loads entry requirements, English scores and fees dynamically; these must be checked manually on the course page. MPH 1 year full-time (2-3 years part-time) per course page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "eligibility_indonesia: entry requirement not readable",
           "english: course-specific requirement not readable",
           "tests.gmat_gre: not readable",
+          "costs.living_cost_per_year: no annual total",
+          "costs.tuition_per_year: 2027-entry fee loads dynamically on the course page and is not on the central fees page (rechecked 2026-12-28)",
+          "costs.application_fee: not mentioned on course page, PG apply page or Indonesia page (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Indonesia country page refers to course pages; course-page country selector not readable (rechecked 2026-12-28)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-newcastle-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Newcastle University",
+        "country": "United Kingdom",
+        "city": "Newcastle upon Tyne",
+        "control": "public",
+        "website": "https://www.ncl.ac.uk",
+        "international_page_url": "https://www.ncl.ac.uk/international/country/indonesia/"
+      },
+      "program": {
+        "name": "Master of Business Administration (MBA), full-time",
+        "duration_months": 12,
+        "start_terms": [
+          "September 2027"
+        ],
+        "program_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28",
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "stem_designated": null
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No MBA deadline shown; Newcastle PG courses generally have no fixed closing date (per existing Newcastle record). International deposit rules: see existing Newcastle catalogue record."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via applyto.newcastle.ac.uk. Applicants selected on career success to date and diversity of experience.",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2026-27 UCAS listing: 2:1 honours or international equivalent plus at least 3 years' continuous work experience with some managerial responsibility. 2027 entry requirements and Indonesia equivalents load dynamically on the course page and could not be read.",
+        "source_url": "https://www.ucas.com/explore/courses/edefecad-2d39-b3ff-ac85-ffe21abc90ed/master-of-business-administration?studyYear=2026",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "From 2026-27 UCAS listing (Band 6); 2027 page English selector not readable",
+        "source_url": "https://www.ucas.com/explore/courses/edefecad-2d39-b3ff-ac85-ffe21abc90ed/master-of-business-administration?studyYear=2026",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28",
+        "sat_act": "not_applicable"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [],
+      "interview": {
+        "type": "unknown",
+        "note": "Not visible on course page",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "2027-28 fee heading present but amounts load dynamically and could not be read",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University gives monthly items only (see existing Newcastle record)",
+        "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vice-Chancellor's International Scholarship (Postgraduate)",
+            "amount_text": "Automatic and merit-based awards for international students; amount for MBA not shown (existing record lists GBP 8,000 PG award for Indonesians)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Cohorts usually under 40 learners",
+          "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/"
+        },
+        "employment": {
+          "note": "91% in work or further study 15 months after graduation (Graduate Outcomes 2018/19-2023/24, as shown on course page)",
+          "source_url": "https://www.ncl.ac.uk/postgraduate/2027/degrees/5823f/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Newcastle loads entry requirements and fees dynamically. Research stopped early because the web fetch hourly limit was reached; recheck fee, GMAT, documents and interview manually.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "eligibility_indonesia: 2027 requirements not readable (2026 UCAS used)",
+          "english: 2026 UCAS value",
+          "tests.gmat_gre: not readable",
+          "essays: not readable",
+          "recommendations: not readable",
+          "interview: not readable",
           "costs.tuition_per_year: not readable",
-          "costs.application_fee: not mentioned",
-          "costs.living_cost_per_year: no annual total"
+          "costs.application_fee: not stated",
+          "application.rounds: no deadline shown"
         ]
       }
     }

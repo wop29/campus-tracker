@@ -746,6 +746,228 @@
           "outcomes: not researched"
         ]
       }
+    },
+    {
+      "record_id": "us-georgia-institute-of-technology-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Georgia Institute of Technology",
+        "country": "United States",
+        "city": "Atlanta",
+        "control": "public",
+        "website": "https://www.gatech.edu",
+        "international_page_url": "https://admission.gatech.edu/international/first-year"
+      },
+      "program": {
+        "name": "Full-time MBA, Scheller College of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-11-20",
+            "applies_to_international": true,
+            "note": "Passed. Interviews Nov 9-13; deposit 2027-01-15."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-08",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-05",
+            "applies_to_international": true,
+            "note": "International applicants encouraged to apply by this round. Interviews Feb 22-27; deposit 2027-04-12."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-16",
+            "applies_to_international": true,
+            "note": "Interviews Apr 7-9; deposit 2027-05-16."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-05-28",
+            "applies_to_international": true,
+            "note": "Interviews May 20-21; deposit 2027-06-18. Tight for visas."
+          }
+        ],
+        "rolling": false,
+        "notes": "Most merit funding goes to Round 1 and 2 applicants.",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "US bachelor's or equivalent per Graduate Studies country guidelines; official native-language transcripts and degree documents plus official English translations; no private evaluations. 2-3 years work experience recommended.",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/international-applicants.html",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 95,
+        "toefl_note": "95 on 0-120 scale or 5 on new 1-6 scale; valid 2 years.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Only TOEFL or IELTS mentioned",
+        "waiver_note": "Exceptions follow Georgia Tech Graduate Studies English proficiency rules (not detailed on page).",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/international-applicants.html",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT, GMAT Focus or GRE within 5 years; highest overall score reviewed. A test-optional path exists (see Test-Optional Information page). EA not mentioned.",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Paraphrase] Career goals: your short-term post-MBA goals, including role, function and target companies.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Community building: a time you built or strengthened a community.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "List 10 facts about yourself that will help your future classmates get to know you.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Optional essay for anything not covered elsewhere, including weaknesses.",
+            "word_limit": 500,
+            "required": false
+          },
+          {
+            "prompt": "[Paraphrase] Re-applicants: improvements since your last application.",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "Three required short essays, each 2,000 characters including spaces",
+        "note": "Required essays limited to 2,000 characters (not words). Career and community prompts paraphrased.",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "One must be a current or former manager; GMAC Common LOR accepted.",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts (scanned for review; official before admission)",
+        "Degree documents and translations",
+        "Test score (or test-optional path)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "With admissions, career services staff and a current student; virtual or in person, in set interview windows per round.",
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Institute waivers for US veterans, US first-generation students and financial hardship.",
+        "tuition_per_year": 46260,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Out-of-country rate per year; plus $1,516 mandatory fees and $100 international fee. Academic year not labeled.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/tuition-and-financing/index.html",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Graduate assistantships",
+            "amount_text": "Monthly salary plus tuition reduction, value up to $93,000 depending on award and residency",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/tuition-and-financing/index.html"
+          },
+          {
+            "name": "Fellowships",
+            "amount_text": "Not published; nominated by admissions committee",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/tuition-and-financing/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit funding reviewed for all applicants. Federal loans for US citizens/PRs only; private loans may be possible for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2028: 58 students, 31% international, 29% women, avg age 30, avg work experience 5.91 years, GPA 3.33, GMAT avg 640, GRE V/Q 158/156.",
+          "source_url": "https://www.scheller.gatech.edu/explore-programs/mba-programs/full-time-mba/admissions/class-profile.html",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Small class; low tuition relative to peers.",
+      "status": {
+        "confidence": "high",
+        "gaps": [
+          "essays.items: two prompts paraphrased",
+          "costs.living_cost_per_year: not on school page",
+          "costs.tuition_academic_year: not labeled",
+          "english.waiver: Graduate Studies rules not read",
+          "outcomes.employment: salary not on pages read"
+        ],
+        "last_verified": "2026-12-28"
+      }
     }
   ]
 }

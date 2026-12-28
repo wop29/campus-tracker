@@ -207,7 +207,7 @@
         ],
         "rounds": [],
         "rolling": false,
-        "notes": "Rotman says apply early: earlier applicants are considered for more entry awards. 2027 round dates not found on official pages (Rotman page checked still showed older cycle).",
+        "notes": "Rotman says apply early: earlier applicants are considered for more entry awards. SGS program page links to Rotman's site for deadlines; Rotman site blocks automated reading (checked 2026-12-28), so 2027 round dates are not recorded.",
         "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MMA/GettingIn/HowtoApply"
       },
       "eligibility_indonesia": {
@@ -260,9 +260,9 @@
         "source_url": "https://www.sgs.utoronto.ca/?p=21177"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 135,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "SGS fee for programs starting Sept 2027; cannot be waived (SGS FAQ). Rotman may charge its own program fee; not confirmed (Rotman site not readable).",
         "tuition_per_year": 56667,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
@@ -299,14 +299,14 @@
       "undergrad_faculty_notes": [],
       "notes": "Program changed to 15 months (Sept start, ends second November). Quick facts on SGS page mention an August start, which conflicts.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application.rounds: 2027 deadlines not found on official Rotman page",
-          "costs.application_fee: not stated",
           "essays.items: prompts not published",
           "costs.living_cost_per_year: not found",
-          "program.start_terms: SGS page conflicts (September vs August)"
+          "program.start_terms: SGS page conflicts (September vs August)",
+          "application.rounds: 2027 deadlines only on Rotman site, which could not be read (2026-12-28); SGS page gives none",
+          "costs.application_fee: SGS CAD 135 used; any Rotman-specific fee not confirmed"
         ]
       }
     },
@@ -404,13 +404,13 @@
         "source_url": "https://www.sgs.utoronto.ca/programs/applied-computing/"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 135,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "fee_waiver_note": "SGS application fee for programs starting Sept 2027; cannot be waived (SGS FAQ; MScAC FAQ says MScAC cannot waive it).",
+        "tuition_per_year": 90050,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Total program fee for Sept 2026 start: about CAD 90,050 international (incl. $2,200 pre-program fee); 2026-27 annual rate $50,070 per tuition report. Fall 2027 fees posted mid-July.",
+        "tuition_note": "Total estimated international fee for the whole 16-month program starting September 2026 (incl. CAD 2,200 pre-program fee); not an annual figure. Fall 2027 fees not yet posted.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
@@ -434,13 +434,13 @@
       "undergrad_faculty_notes": [],
       "notes": "7 concentrations: Applied Math, AI, AI in Healthcare, CS, Data Science, Data Science for Biology, Quantum Computing. Fall 2027 deadline already passed (Dec 1, 2026).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: SGS fee amount not stated on MScAC pages (Civil Eng page lists $135)",
           "costs.living_cost_per_year: not found",
           "essays.items: question text not published",
-          "funding.scholarships: none listed"
+          "funding.scholarships: none listed",
+          "costs.tuition_per_year: total program fee for Sept 2026 start; Fall 2027 fees not yet posted"
         ]
       }
     },
@@ -590,12 +590,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Also MEng in Cities Engineering and Management (needs 1 year work experience).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "costs.living_cost_per_year: not found",
           "funding.scholarships: none found",
-          "costs.tuition_per_year: 2027-28 rate not yet published"
+          "costs.tuition_per_year: 2027-28 rate not yet published",
+          "essays: not required for MEng (official department page; research statement is MASc/PhD only)"
         ]
       }
     },
@@ -735,6 +736,151 @@
           "costs.application_fee: page inconsistent (130 vs 135)",
           "costs.living_cost_per_year: not found",
           "funding.scholarships: not checked on fees & aid page"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-toronto-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Toronto",
+        "country": "Canada",
+        "city": "Toronto",
+        "control": "public",
+        "website": "https://www.utoronto.ca",
+        "international_page_url": "https://future.utoronto.ca/international-high-school-requirements-country?page=3"
+      },
+      "program": {
+        "name": "Full-Time MBA, Rotman School of Management",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 20,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sgs.utoronto.ca/programs/master-of-business-administration-full-time-mba",
+        "source_url": "https://sgs.utoronto.ca/programs/master-of-business-administration-full-time-mba"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Rotman runs several rounds, each with a published decision date; files submitted between deadlines are usually decided within 8 weeks. First response is an interview invite, waitlist or denial. 2027-entry round dates could not be read: the Rotman site blocks automated reading and the cached admissions page still referred to an older class. Check rotman.utoronto.ca before applying. Rotman also has a One-Year Full-Time MBA (advanced standing for business-degree holders).",
+        "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Recognised bachelor's with minimum 3.0 GPA or mid-B in final year; at least 2 years full-time work experience. SGS treats an Indonesian S1 as bachelor's equivalent.",
+        "source_url": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/international-credentials-equivalencies/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 100,
+        "toefl_note": "Speaking and Writing at least 22 each; institution code 8696",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not needed with a degree from a recognised English-language university",
+        "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required (no minimum; valid 5 years; GRE code 0853). Waived for CFA Level II pass, CPA CFE/UFE, P.Eng, ACIA/FCIA, or U of T graduates with CGPA 3.5+.",
+        "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Explain your spike factor (something unique about yourself) that you believe will contribute to the Rotman community and is aligned with Rotman values.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Optional: upload 1-3 of your 'spikiest' pictures as a single PDF.",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One 500-word essay plus a required video interview (two questions) and a 10-minute timed written response",
+        "note": "Essay read from a cached Rotman page that may predate the 2027 cycle; confirm wording when the application opens.",
+        "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Referees complete online forms",
+        "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+      },
+      "other_documents": [
+        "CV (MBA format)",
+        "transcripts (scanned; official after admission)",
+        "GMAT/GRE score or waiver",
+        "English test score",
+        "video interview"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "All admitted candidates are interviewed; interview is by invitation after file review, in addition to the required video interview.",
+        "source_url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+      },
+      "costs": {
+        "application_fee": 195,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 71670,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International rate per year for the two-year MBA, students entering 2026 (U of T tuition fee report). 2027-28 rate not yet published. One-Year MBA: CAD 108,570 (2026-27). Non-refundable CAD 5,000 deposit on admission, credited to tuition.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://planningandbudget.utoronto.ca/wp-content/uploads/2026/04/2026-27-Tuition-Fee-Report_FINAL.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Rotman entrance scholarships",
+            "amount_text": "Not stated on readable pages",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://cd-www.rotman.utoronto.ca/Degrees/MastersPrograms/MBAPrograms/FullTimeMBA/GettingIn/How_to_apply"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarship details on the Rotman site could not be read (blocked)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Source pages: SGS program page (readable) and a cached Rotman how-to-apply page. Rotman's own site blocks automated reading, so deadlines, class profile and employment report are missing.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: 2027 round dates not readable (Rotman site blocks automated access)",
+          "essays.items: from a cached page, may not be the 2027 prompt",
+          "costs.tuition: 2027-28 rate not published; 2026-27 used",
+          "costs.living_cost_per_year: not found",
+          "funding: scholarship amounts not readable",
+          "outcomes: class profile and employment report not readable"
         ]
       }
     }

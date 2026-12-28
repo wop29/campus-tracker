@@ -267,10 +267,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Official transcripts for bachelor's; ASU in-house credential evaluation. Country-specific degree rules not visible on page read.",
-        "source_url": "https://admission.asu.edu/apply/international/graduate",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Official transcripts for bachelor's; ASU in-house credential evaluation. ASU Graduate Admission: equivalent of a US bachelor's from an institution officially recognized by its country; competitive applicants typically have a B (3.00/4.00) GPA in the last 60 semester hours. No Indonesia-specific rule published.",
+        "source_url": "https://admission.asu.edu/apply/graduate/admission",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -359,14 +359,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "essay prompts only visible inside application",
           "tuition year not stated",
           "living cost not collected",
           "interview not mentioned",
-          "ED binding status not stated"
+          "ED binding status not stated",
+          "eligibility_indonesia: no Indonesia-specific statement; general rule for recognised foreign bachelor's applied (official ASU graduate admission page)"
         ]
       }
     },
@@ -578,10 +579,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "GPA 3.0 cumulative and 3.0 in junior/senior years.",
-        "source_url": "https://ssebe.engineering.asu.edu/graduate-applications",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "GPA 3.0 cumulative and 3.0 in junior/senior years. ASU Graduate Admission: equivalent of a US bachelor's from an institution officially recognized by its country; competitive applicants typically have a B (3.00/4.00) GPA in the last 60 semester hours. No Indonesia-specific rule published.",
+        "source_url": "https://admission.asu.edu/apply/graduate/admission",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -661,14 +662,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "deadline year not printed",
           "credits/thesis options not stated",
           "program fees not found",
           "living cost not collected",
-          "outcomes not collected"
+          "outcomes not collected",
+          "eligibility_indonesia: no Indonesia-specific statement; general rule for recognised foreign bachelor's applied (official ASU graduate admission page)"
         ]
       }
     },
@@ -838,6 +840,205 @@
           "funding: scholarships not captured",
           "outcomes: not captured"
         ]
+      }
+    },
+    {
+      "record_id": "us-arizona-state-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Arizona State University",
+        "country": "United States",
+        "city": "Tempe",
+        "control": "public",
+        "website": "https://www.asu.edu",
+        "international_page_url": "https://admission.asu.edu/apply/international/graduate"
+      },
+      "program": {
+        "name": "Full-time MBA, W. P. Carey School of Business (Tempe)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://wpcarey.asu.edu/mba/full-time",
+        "source_url": "https://wpcarey.asu.edu/mba/full-time",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round I",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-11",
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Round II",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-02-05",
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Round III (Priority International)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-09",
+            "applies_to_international": true,
+            "note": "Priority deadline for international applicants."
+          },
+          {
+            "name": "Round IV (Final)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-06-04",
+            "applies_to_international": true,
+            "note": "Late for visa processing; Round III recommended for internationals."
+          },
+          {
+            "name": "Rolling",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": null,
+            "note": "Rolling admission until 2027-07-15; international suitability not stated."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through ASU graduate application. $1,000 enrollment deposit and $500 matriculation fee after admission (non-refundable).",
+        "source_url": "https://wpcarey.asu.edu/mba/full-time",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's or master's degree; minimum GPA 3.00/4.00 in the last 60 hours of the bachelor's (or in an applicable master's). Official transcripts required.",
+        "source_url": "https://degrees.asu.edu/masters-phd/major/ASU00/BAFULLMBA/w-p-carey-mba---full-time-programfull-time",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "ASU graduate minimum: 80 for tests before 2026-01-21, or 4 on the new scale. W. P. Carey says its minimums may be higher than ASU's; program-specific minimums not published on pages read. TOEFL Home Edition, Paper Edition and Essentials not accepted.",
+        "duolingo": 105,
+        "pte": 60,
+        "other": "ASU-wide minimums shown",
+        "waiver_note": "Waiver form for a bachelor's from an institution where English was the sole medium of instruction (letter or verifiable link needed), among other routes. Tests valid 2 years before start.",
+        "source_url": "https://admission.asu.edu/international/graduate/english-proficiency",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required; waiver can be requested through the optional essay with justification. GRE at-home not accepted.",
+        "source_url": "https://wpcarey.asu.edu/mba/full-time",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Short-answer questions in the graduate application; optional essay (also used for test-waiver requests)",
+        "note": "Prompts are published only in a Word document linked from wpcarey.asu.edu/essays, which could not be read.",
+        "source_url": "https://wpcarey.asu.edu/essays",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "Program page asks for one recommender (name, affiliation, work email). ASU degree listing says two letters; confirm in the application.",
+        "source_url": "https://wpcarey.asu.edu/mba/full-time",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume",
+        "Official transcripts",
+        "English test score",
+        "GMAT/GRE score (or waiver request)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Personal interview by invitation before an admission offer.",
+        "source_url": "https://degrees.asu.edu/masters-phd/major/ASU00/BAFULLMBA/w-p-carey-mba---full-time-programfull-time",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 115,
+        "fee_currency": "USD",
+        "fee_waiver_note": "International fee $115 (domestic $70); non-refundable.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Minimum estimated total program cost for international students: $130,000 (21 months). Per-year figure not published.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://wpcarey.asu.edu/mba/full-time",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "W. P. Carey MBA scholarships",
+            "amount_text": "Over 95% of candidates receive scholarship funding; many cover 100% of tuition",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://wpcarey.asu.edu/mba/full-time"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "International eligibility not stated separately."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Fall 2025 entering class: 45 students, 33% international, 328 applications, 24% admitted, GMAT Focus avg 645, GRE avg 314, GPA avg 3.6, avg work experience 6.2 years, avg age 30.",
+          "source_url": "https://wpcarey.asu.edu/mba-programs/full-time/class-profile",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Small class (45). Total program cost published instead of annual tuition.",
+      "status": {
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts only in a linked Word document that could not be read",
+          "english: W. P. Carey program-specific minimums not published (ASU-wide minimums recorded)",
+          "recommendations.count: program page says 1, degree listing says 2",
+          "costs.tuition_per_year: only total program estimate published",
+          "costs.living_cost_per_year: not read",
+          "outcomes.employment: not found on pages read"
+        ],
+        "last_verified": "2026-12-28"
       }
     }
   ]

@@ -196,30 +196,30 @@
         "rounds": [
           {
             "name": "Semester 1 2027",
-            "type": "other",
+            "type": "rolling",
             "binding": false,
             "deadline": null,
             "deadline_time": null,
             "timezone": "Australia/Hobart",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date for most courses; apply at least 5 months before semester start if offshore."
+            "note": "No closing date for most courses; overseas applicants should apply at least 5 months before semester start. For Semester 1 2027, offer acceptance, payment and CoE must be completed by 2027-01-18."
           },
           {
             "name": "Semester 2 2027",
-            "type": "other",
+            "type": "rolling",
             "binding": false,
             "deadline": null,
             "deadline_time": null,
             "timezone": "Australia/Hobart",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date for most courses; apply at least 5 months before semester start if offshore."
+            "note": "No closing date for most courses; overseas applicants should apply at least 5 months before semester start."
           }
         ],
-        "rolling": false,
+        "rolling": true,
         "notes": "Apply through the University of Tasmania application portal or an authorised agent. Most courses have no closing date; overseas applicants are advised to apply at least 5 months before semester start (onshore: 1 month). Outcome usually within 1-2 weeks of a complete application. For Semester 1 2027, offer acceptance, payment and CoE are due by a region-specific date (18 January 2027 shown; region not clear).",
-        "source_url": "https://www.utas.edu.au/study/apply/international-students"
+        "source_url": "https://www.utas.edu.au/international/applying/how-to-apply/degrees-by-coursework/steps-to-apply"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -249,14 +249,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
-        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+        "note": "No essay or statement required by default; UTAS says applicants may be asked for supporting documents such as a Personal Competency Statement.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "Not listed.",
-        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+        "note": "Not required: referees not listed on UTAS admission or international steps-to-apply pages.",
+        "source_url": "https://www.utas.edu.au/international/applying/how-to-apply/degrees-by-coursework/steps-to-apply",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Academic transcripts and degree certificate",
@@ -271,7 +273,7 @@
       "costs": {
         "application_fee": 0,
         "fee_currency": "AUD",
-        "fee_waiver_note": "University does not charge an application fee (international apply page).",
+        "fee_waiver_note": "No application fee: \"The University of Tasmania does not charge an application fee\" (international steps-to-apply page); Indonesia page: \"Applying to study with us is free.\"",
         "tuition_per_year": 39950,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -306,19 +308,21 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "Launceston campus (also online, not available on a student visa as online-only). CRICOS 107498B. Listed on the UTAS Indonesia page as an LPDP-eligible course.",
+      "notes": "Launceston campus (also online, not available on a student visa as online-only). CRICOS 107498B. Listed on the UTAS Indonesia page as an LPDP-eligible course. LPDP lists this course (P7E) for Indonesian scholars (UTAS Indonesia page).",
       "status": {
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "academic entry requirement: not readable",
           "living_cost_per_year: not collected",
-          "recommendations: not listed",
           "interview: not mentioned",
           "outcomes: not collected",
-          "application deadlines: no fixed closing date for most courses (apply 5+ months ahead offshore); confirm for this course",
           "english: 2027 test-score table not rendered on English requirements page (only headings); IELTS still from 2025 guide",
-          "english: TOEFL/PTE equivalents not found"
+          "english: TOEFL/PTE equivalents not found",
+          "deadlines: none fixed; rolling admission (official steps-to-apply page)",
+          "essays/statement: not required by default (official admission page; Personal Competency Statement only if requested)",
+          "recommendations: not required (official pages)",
+          "eligibility_indonesia: UTAS Indonesia page and entry-by-country table cover only SMA (undergraduate); no Indonesian S1 equivalence published"
         ]
       }
     },
@@ -354,30 +358,30 @@
         "rounds": [
           {
             "name": "Semester 1 2027",
-            "type": "other",
+            "type": "rolling",
             "binding": false,
             "deadline": null,
             "deadline_time": null,
             "timezone": "Australia/Hobart",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date for most courses; apply at least 5 months before semester start if offshore."
+            "note": "No closing date for most courses; overseas applicants should apply at least 5 months before semester start. For Semester 1 2027, offer acceptance, payment and CoE must be completed by 2027-01-18."
           },
           {
             "name": "Semester 2 2027",
-            "type": "other",
+            "type": "rolling",
             "binding": false,
             "deadline": null,
             "deadline_time": null,
             "timezone": "Australia/Hobart",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date for most courses; apply at least 5 months before semester start if offshore."
+            "note": "No closing date for most courses; overseas applicants should apply at least 5 months before semester start."
           }
         ],
-        "rolling": false,
+        "rolling": true,
         "notes": "Apply through the University of Tasmania application portal or an authorised agent. Most courses have no closing date; overseas applicants are advised to apply at least 5 months before semester start (onshore: 1 month). Outcome usually within 1-2 weeks of a complete application. For Semester 1 2027, offer acceptance, payment and CoE are due by a region-specific date (18 January 2027 shown; region not clear).",
-        "source_url": "https://www.utas.edu.au/study/apply/international-students"
+        "source_url": "https://www.utas.edu.au/international/applying/how-to-apply/degrees-by-coursework/steps-to-apply"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -407,14 +411,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
-        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+        "note": "No essay or statement required by default; UTAS says applicants may be asked for supporting documents such as a Personal Competency Statement.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "Not listed.",
-        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+        "note": "Not required: referees not listed on UTAS admission or international steps-to-apply pages.",
+        "source_url": "https://www.utas.edu.au/international/applying/how-to-apply/degrees-by-coursework/steps-to-apply",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Academic transcripts and degree certificate",
@@ -429,7 +435,7 @@
       "costs": {
         "application_fee": 0,
         "fee_currency": "AUD",
-        "fee_waiver_note": "University does not charge an application fee (international apply page).",
+        "fee_waiver_note": "No application fee: \"The University of Tasmania does not charge an application fee\" (international steps-to-apply page); Indonesia page: \"Applying to study with us is free.\"",
         "tuition_per_year": 41950,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -471,12 +477,14 @@
         "gaps": [
           "academic entry requirement: not readable",
           "living_cost_per_year: not collected",
-          "recommendations: not listed",
           "interview: not mentioned",
           "outcomes: not collected",
-          "application deadlines: no fixed closing date for most courses (apply 5+ months ahead offshore); confirm for this course",
           "english: 2027 test-score table not rendered on English requirements page (only headings); IELTS still from 2025 guide",
-          "english: TOEFL/PTE equivalents not found"
+          "english: TOEFL/PTE equivalents not found",
+          "deadlines: none fixed; rolling admission (official steps-to-apply page)",
+          "essays/statement: not required by default (official admission page; Personal Competency Statement only if requested)",
+          "recommendations: not required (official pages)",
+          "eligibility_indonesia: UTAS Indonesia page and entry-by-country table cover only SMA (undergraduate); no Indonesian S1 equivalence published"
         ]
       }
     },
@@ -511,19 +519,19 @@
         "rounds": [
           {
             "name": "Semester 1 2027",
-            "type": "other",
+            "type": "rolling",
             "binding": false,
             "deadline": null,
             "deadline_time": null,
             "timezone": "Australia/Hobart",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date for most courses; apply at least 5 months before semester start if offshore."
+            "note": "No closing date for most courses; overseas applicants should apply at least 5 months before semester start. For Semester 1 2027, offer acceptance, payment and CoE must be completed by 2027-01-18."
           }
         ],
-        "rolling": false,
+        "rolling": true,
         "notes": "Apply through the University of Tasmania application portal or an authorised agent. Most courses have no closing date; overseas applicants are advised to apply at least 5 months before semester start (onshore: 1 month). Outcome usually within 1-2 weeks of a complete application. For Semester 1 2027, offer acceptance, payment and CoE are due by a region-specific date (18 January 2027 shown; region not clear).",
-        "source_url": "https://www.utas.edu.au/study/apply/international-students"
+        "source_url": "https://www.utas.edu.au/international/applying/how-to-apply/degrees-by-coursework/steps-to-apply"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -553,14 +561,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Admissions page says applicants may be asked for supporting documents such as a Personal Competency Statement; no essay prompts published.",
-        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+        "note": "No essay or statement required by default; UTAS says applicants may be asked for supporting documents such as a Personal Competency Statement.",
+        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "Not listed.",
-        "source_url": "https://www.utas.edu.au/study/apply/admission-requirements"
+        "note": "Not required: referees not listed on UTAS admission or international steps-to-apply pages.",
+        "source_url": "https://www.utas.edu.au/international/applying/how-to-apply/degrees-by-coursework/steps-to-apply",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Academic transcripts and degree certificate",
@@ -575,7 +585,7 @@
       "costs": {
         "application_fee": 0,
         "fee_currency": "AUD",
-        "fee_waiver_note": "University does not charge an application fee (international apply page).",
+        "fee_waiver_note": "No application fee: \"The University of Tasmania does not charge an application fee\" (international steps-to-apply page); Indonesia page: \"Applying to study with us is free.\"",
         "tuition_per_year": 38250,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -610,7 +620,7 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "Hobart campus, Semester 1 intake only. CRICOS 070429B. Listed on the UTAS Indonesia page as an LPDP-eligible course. IELTS One Skill Retake and combined scores (MyBest) not accepted for this course.",
+      "notes": "Hobart campus, Semester 1 intake only. CRICOS 070429B. Listed on the UTAS Indonesia page as an LPDP-eligible course. IELTS One Skill Retake and combined scores (MyBest) not accepted for this course. All students must attempt the LANTITE literacy and numeracy test in their first year (course page). LPDP lists this course (E7G) for Indonesian scholars.",
       "status": {
         "last_verified": "2026-12-28",
         "confidence": "medium",
@@ -618,12 +628,14 @@
           "academic entry requirement: not readable",
           "teaching-specific requirements beyond English not read",
           "living_cost_per_year: not collected",
-          "recommendations: not listed",
           "interview: not mentioned",
           "outcomes: not collected",
-          "application deadlines: no fixed closing date for most courses (apply 5+ months ahead offshore); confirm for this course",
           "english: 2027 test-score table not rendered on English requirements page (only headings); IELTS still from 2025 guide",
-          "english: TOEFL/PTE equivalents not found"
+          "english: TOEFL/PTE equivalents not found",
+          "deadlines: none fixed; rolling admission (official steps-to-apply page)",
+          "essays/statement: not required by default (official admission page; Personal Competency Statement only if requested)",
+          "recommendations: not required (official pages)",
+          "eligibility_indonesia: UTAS Indonesia page and entry-by-country table cover only SMA (undergraduate); no Indonesian S1 equivalence published"
         ]
       }
     }

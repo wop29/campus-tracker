@@ -756,6 +756,198 @@
           "eligibility_indonesia: no Indonesia-specific equivalency published; general 'comparable foreign degree' rule only"
         ]
       }
+    },
+    {
+      "record_id": "us-university-of-texas-at-austin-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "The University of Texas at Austin",
+        "country": "United States",
+        "city": "Austin, Texas",
+        "control": "public",
+        "website": "https://www.utexas.edu",
+        "international_page_url": "https://admissions.utexas.edu/info-for/international-students/"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, McCombs School of Business",
+        "duration_months": null,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mccombs.utexas.edu/graduate/mba/full-time-mba",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/full-time-mba"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2026-12-17",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-03-25",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-05-06",
+            "applies_to_international": true,
+            "note": "Last Full-Time MBA deadline."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-27 application cycle (Fall 2027 entry). Official test scores must reach UT by the round deadline (processing up to 4 weeks). Transcripts are uploaded twice: in the McCombs application and again for the Graduate Admissions office after paying the fee.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's from a regionally accredited US institution or comparable foreign degree; official English translations of non-English documents. Two years full-time post-bachelor's work recommended.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "McCombs lists no minimums; UT Graduate School minimums shown (TOEFL 79 / 4 new scale, IELTS 6.5, DET 115). Score needed before submitting.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Waiver if: two of the past four years lived and worked full-time in the US or an English-only country; a master's from the US or English-only country; or a prior degree taught solely in English.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GMAT Focus, GRE or Executive Assessment required; no minimum, no preference; superscores considered. Waivers: expired score (5+ years, proof) or merit-based waiver approved before applying.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Essay 1 (paraphrased; opens with \"Imagine yourself at the completion of your MBA journey.\"): why pursuing your MBA at Texas McCombs was the right decision for your personal and professional growth, how you made the most of your time academically, through hands-on learning and in the McCombs community, and how you contributed to the community and applied what you learned.",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Essay 2 (paraphrased; opens with \"Reflect on a core value that defines you.\"): give a specific example of how it has guided your decisions and actions, how it has influenced your leadership style and life path, and how it will shape your contributions and growth as a McCombs MBA student.",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "Please explain any gaps in work experience, choice of recommender, and/or academic performance issues",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "Two 250-word essays plus optional statement",
+        "note": "Full Essay 1 and 2 wording could not be extracted verbatim; copy from the official page before showing as verbatim.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional strongly preferred (someone who supervised or assessed your work)",
+        "note": "Form: 50-word interaction description; ~500 words each for strengths and constructive feedback.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "other_documents": [
+        "resume",
+        "official transcripts from every institution",
+        "English translations",
+        "test score",
+        "English test or waiver"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Required video assessment (6 prompts, 90 seconds each, first unscored; within 7 days of access). Optional but highly encouraged 20-30 min virtual chat with a student ambassador.",
+        "source_url": "https://www.mccombs.utexas.edu/graduate/mba/applying-to-mccombs/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee invoice appears 1-2 business days after submission; amount not stated.",
+        "tuition_per_year": 61214,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-resident tuition and fees for Class of 2028 (entering 2026): $61,214 per year, $122,428 total. $2,000 deposit + $1,500 student fee. Class of 2029 rates not yet seen.",
+        "living_cost_per_year": 24675,
+        "living_currency": "USD",
+        "living_source_note": "McCombs first-year COA: housing/food $17,355 + transport $1,785 + books $775 + personal $4,760 (total COA $85,889).",
+        "source_url": "https://mccombs.utexas.edu/graduate/mba/full-time-mba/tuition--financial-aid"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "McCombs merit recruiting scholarships (cash and out-of-state tuition waivers)",
+            "amount_text": "$2,000 to full tuition",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://mccombs.utexas.edu/graduate/mba/full-time-mba/tuition--financial-aid"
+          },
+          {
+            "name": "Hildebrand Scholars",
+            "amount_text": "Significant scholarship support",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.mccombs.utexas.edu/graduate/mba/full-time-mba"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "International applicants considered regardless of country of origin. Second-year continuing scholarship (merit and need)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2028 (entered Fall 2025): 220 students; middle-80% age 26-33; 3-9 years work experience. Test averages and % international not on summary page.",
+          "source_url": "https://www.mccombs.utexas.edu/graduate/mba/class-profile/"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Two-year program in Austin; 14 of 20+ concentrations STEM certified.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: Essay 1/2 full verbatim wording not extracted",
+          "costs.application_fee: amount not stated",
+          "english: McCombs-specific minimums not published (Graduate School minimums used)",
+          "program.stem_designated: only some concentrations STEM certified",
+          "outcomes.employment: only in blog post, not captured",
+          "costs.tuition: Class of 2029 (2027 entry) rate not seen"
+        ]
+      }
     }
   ]
 }

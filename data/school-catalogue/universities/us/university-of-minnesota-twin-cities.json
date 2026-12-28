@@ -916,6 +916,219 @@
           "living cost not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-university-of-minnesota-twin-cities-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Minnesota Twin Cities",
+        "country": "United States",
+        "city": "Minneapolis",
+        "control": "public",
+        "website": "https://twin-cities.umn.edu",
+        "international_page_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/international-applicants"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, Carlson School of Management",
+        "duration_months": null,
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": false,
+        "program_url": "https://carlsonschool.umn.edu/degrees/master-business-administration/full-time-mba",
+        "source_url": "https://carlsonschool.umn.edu/degrees/master-business-administration/full-time-mba"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "October",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2026-11-13",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "December",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-02-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "February (final for applicants outside the US)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-03-15",
+            "applies_to_international": true,
+            "note": "Final deadline for international applicants living outside the US."
+          },
+          {
+            "name": "April (final for international applicants inside the US)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-05-14",
+            "applies_to_international": false,
+            "note": ""
+          },
+          {
+            "name": "June",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-06-15",
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Dates published without a year; dated for Fall 2027 entry. Decision dates differ by a day or two between the requirements page and international page (international page used). Two years, 64 credits, classes start the day after Labor Day; orientation mid-August.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/international-applicants"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Unofficial transcripts from every institution, original language plus English translation; third-party evaluations not accepted.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/requirements-deadlines"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 87,
+        "toefl_note": "Before 2026-01-21: 87 total (W22, S23, L20, R22). From 2026-01-21: overall 5, each section 4.5. Scores under 2 years old.",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "Duolingo literacy 120",
+        "waiver_note": "Last 2 years of bachelor's or 1 year graduate study in listed English-speaking countries, or documented English-only education in a non-English-official country. Living in an English-speaking country alone does not count.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/international-applicants"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT/GRE required (under 5 years old), no minimum. Discretionary waiver before submitting: four-year degree with 3.2 GPA (3.0 STEM) plus progressively responsible work experience, a graduate degree, CPA/CFA, or four years US military service.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/requirements-deadlines"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why are you choosing to pursue an MBA at this time in your career? What are you hoping to accomplish by doing so? Briefly describe your short-term (upon graduation from the program) and long-term (5-10 years after the program) career goals. Please be as specific as possible with roles, companies and/or industries.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What excites you about being part of the Carlson MBA program? Do you have an enterprise program that you are currently interested in and why?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Carlson MBA programs are looking for diverse voices and experiences to add to classroom discussions. Can you tell us about how you have participated in and/or advocated for building more inclusive communities in your career?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay",
+            "word_limit": null,
+            "required": false
+          },
+          {
+            "prompt": "Impromptu video essay: one question, 2 minutes to prepare, 2 minutes to record, one attempt",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Personal statement answering three prompts, about 3 pages maximum",
+        "note": "Optional essay max 1 page. Extra one-page essays for affinity fellowships and the Kidwell Funds Enterprise scholarship.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/requirements-deadlines"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "GMAC Common Letter form",
+        "note": "Both must be in before the deadline.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/requirements-deadlines"
+      },
+      "other_documents": [
+        "resume (up to 3 pages)",
+        "unofficial transcripts with translations",
+        "GMAT/GRE or waiver",
+        "English test or waiver",
+        "financial support documents for full study period (after admission, for I-20)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "After initial review; on campus or Zoom.",
+        "source_url": "https://carlsonschool.umn.edu/graduate/mba/full-time/admissions/requirements-deadlines"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived only for recent US active-duty military.",
+        "tuition_per_year": 72062,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition $64,460 + international fees $7,602.40 per year (Fall 2026 entry). $1,500 deposit.",
+        "living_cost_per_year": 27198,
+        "living_currency": "USD",
+        "living_source_note": "Carlson estimate: room & board $19,108 + transport $2,350 + personal $4,000 + loan fees $740 + books $1,000.",
+        "source_url": "https://carlsonschool.umn.edu/degrees/master-business-administration/full-time-mba/admissions/loans"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Carlson merit scholarships and named fellowships",
+            "amount_text": "Not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://carlsonschool.umn.edu/degrees/master-business-administration/full-time-mba/admissions/loans"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students not eligible for federal loans; private lenders suggested."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average about four years full-time work experience; other figures on separate class profile page (not read).",
+          "source_url": "https://carlsonschool.umn.edu/degrees/master-business-administration/full-time-mba"
+        },
+        "employment": {
+          "note": "86% received job offers within 3 months (3-year average); average starting base $135,912 (3-year average).",
+          "source_url": "https://carlsonschool.umn.edu/degrees/master-business-administration/full-time-mba"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Standard MBA is not STEM; the Management Science MBA track (same core, same tuition) is STEM-designated and qualifies for the 24-month STEM OPT extension.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "essays: no word limits (page-based limits)",
+          "outcomes.class_profile: detail figures not read",
+          "funding: international eligibility not stated"
+        ]
+      }
     }
   ]
 }

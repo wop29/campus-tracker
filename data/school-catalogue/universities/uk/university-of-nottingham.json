@@ -286,7 +286,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Nottingham says that if an application fee is required, the application cannot be submitted until it is paid; no amount published and course page names none. International full-time students pay a £4,500 tuition deposit for the CAS",
         "tuition_per_year": 34800,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -323,13 +323,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Offer holders who confirm and pay CAS deposit by 30 April 2027 get the MSc Early Access Package. Home fee £17,400.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published (page says fee payable only where required)",
           "living_cost_per_year: only a monthly range (£800-£1,200) published",
           "essays: no personal statement prompt or length published",
-          "ASEAN award amount not stated on award page; £3,000 figure from course page"
+          "ASEAN award amount not stated on award page; £3,000 figure from course page",
+          "application_fee: amount not published; official How to apply page says a fee applies only where required and course page names none (fee page on pgapps portal could not be read)"
         ]
       }
     },
@@ -431,7 +431,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Nottingham says that if an application fee is required, the application cannot be submitted until it is paid; no amount published and course page names none. International full-time students pay a £4,500 tuition deposit for the CAS",
         "tuition_per_year": 34800,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -468,13 +468,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Two pathways (computer science or mathematical sciences). Home fee £14,600.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published (page says fee payable only where required)",
           "living_cost_per_year: only a monthly range (£800-£1,200) published",
           "essays: no personal statement prompt or length published",
-          "ASEAN award amount not stated on award page; £3,000 figure from course page"
+          "ASEAN award amount not stated on award page; £3,000 figure from course page",
+          "application_fee: amount not published; official How to apply page says a fee applies only where required and course page names none (fee page on pgapps portal could not be read)"
         ]
       }
     },
@@ -576,7 +576,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Nottingham says that if an application fee is required, the application cannot be submitted until it is paid; no amount published and course page names none. International full-time students pay a £4,500 tuition deposit for the CAS",
         "tuition_per_year": 34000,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -613,14 +613,14 @@
       "undergrad_faculty_notes": [],
       "notes": "Home fee £14,600. Advanced Civil Engineering MSc and Civil Engineering - Digital Construction MSc also £34,000 international.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published (page says fee payable only where required)",
           "living_cost_per_year: only a monthly range (£800-£1,200) published",
           "essays: no personal statement prompt or length published",
           "ASEAN award amount not stated on award page; £3,000 figure from course page",
-          "toefl/pte: equivalents derived from generic IELTS 6.0 (5.5) table; course needs 6.0 in R/W"
+          "toefl/pte: equivalents derived from generic IELTS 6.0 (5.5) table; course needs 6.0 in R/W",
+          "application_fee: amount not published; official How to apply page says a fee applies only where required and course page names none (fee page on pgapps portal could not be read)"
         ]
       }
     },
@@ -722,7 +722,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Nottingham says that if an application fee is required, the application cannot be submitted until it is paid; no amount published and course page names none. International full-time students pay a £4,500 tuition deposit for the CAS",
         "tuition_per_year": 28700,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -759,14 +759,147 @@
       "undergrad_faculty_notes": [],
       "notes": "Full-time up to 12 months; part-time up to 24 months. Home fee £13,000.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not published (page says fee payable only where required)",
           "living_cost_per_year: only a monthly range (£800-£1,200) published",
           "essays: no personal statement prompt or length published",
           "ASEAN award amount not stated on award page; £3,000 figure from course page",
-          "employment: no course-level outcomes published"
+          "employment: no course-level outcomes published",
+          "application_fee: amount not published; official How to apply page says a fee applies only where required and course page names none (fee page on pgapps portal could not be read)"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-nottingham-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Nottingham",
+        "country": "United Kingdom",
+        "city": "Nottingham",
+        "control": "public",
+        "website": "https://www.nottingham.ac.uk",
+        "international_page_url": "https://nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/indonesia.aspx"
+      },
+      "program": {
+        "name": "Business Administration MBA (full-time), Nottingham University Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba",
+        "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "No application deadline published (apply early; conditional offers not normally made). Early Access Package requires confirming place and paying CAS deposit by 2027-04-30. 3-5 years full-time post-graduation work incl. some management experience.",
+        "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:1 or international equivalent in any discipline (approved honours plus significant experience may be considered). Nottingham Indonesia page: 2:1 = S1 GPA 3.0/4.0.",
+        "source_url": "https://nottingham.ac.uk/studywithus/international-applicants/country-info/countryinformation/indonesia.aspx"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT accepted; MBA score not stated",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE, GCSE, IB, O level English also accepted (scores not stated)",
+        "waiver_note": "Presessional English available",
+        "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GMAT/GRE not mentioned on course or application pages",
+        "source_url": "https://www.nottingham.ac.uk/business/programmes/mba/apply.aspx"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement questions published",
+        "source_url": "https://www.nottingham.ac.uk/business/programmes/mba/apply.aspx"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "referees who have seen your management abilities or career performance (employer, business contact, training/personnel officer)",
+        "note": "",
+        "source_url": "https://www.nottingham.ac.uk/business/study-with-us/mba/applying-for-an-mba.aspx"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts"
+      ],
+      "interview": {
+        "type": "required",
+        "note": "Interview is part of the process; format not stated",
+        "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 34800,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Single MBA fee for full-time study; no separate international figure",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MBA scholarship for 2027 starters",
+            "amount_text": "GBP 3,000; no separate application once you secure a place",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Links to general international masters scholarships (not read)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Small, diverse classes (no figures)",
+          "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba"
+        },
+        "employment": {
+          "note": "73% of 2024 full-time MBA graduates employed or self-employed six months after graduation; 97.7% in graduate-level work or study within 15 months, average starting salary GBP 53,010 (HESA 2019/20-2023/24)",
+          "source_url": "https://www.nottingham.ac.uk/pgstudy/course/taught/master-of-business-administration-mba"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Work experience stated as 3 years in one place and 3-5 years in another.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: no deadline published",
+          "essays: not published",
+          "costs.application_fee: not stated",
+          "english: TOEFL/PTE scores not stated",
+          "interview: format not stated",
+          "tests.gmat_gre: not mentioned on official pages"
         ]
       }
     }

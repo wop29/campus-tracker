@@ -337,7 +337,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Fee waiver offered to citizens of African countries (selected in application). Fee amount sits in collapsed sections of Haas pages that could not be read.",
         "tuition_per_year": 101079,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
@@ -368,10 +368,10 @@
       "undergrad_faculty_notes": [],
       "notes": "Haas admissions pages hide most details in accordions; several fields need manual check.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "costs.application_fee: not captured",
+          "costs.application_fee: amount not readable on Haas apply/FAQ pages (collapsed content); check applynow.haas.berkeley.edu",
           "essays.items: prompts not captured",
           "tests: waiver/EA policy not captured",
           "costs.living_cost_per_year: not captured",
@@ -580,7 +580,7 @@
           }
         ],
         "rolling": false,
-        "notes": "Fall start only; Fung Institute MEng (two semesters).",
+        "notes": "CEE MEng deadline Jan 6, 2027 confirmed on CEE application page; no late applications. Admits usually notified by mid-April.",
         "source_url": "https://ce.berkeley.edu/grad/admissions",
         "accessed": "2026-12-22"
       },
@@ -615,16 +615,16 @@
       "essays": {
         "items": [],
         "personal_statement": "Statement of Purpose + Personal History Statement (Graduate Division)",
-        "note": "Program essays not captured.",
+        "note": "CEE: Statement of Purpose and Personal History Statement, each max 2 pages single-spaced, 12-pt font. Fung Institute also lists 'Two Essays' for MEng (prompts not shown).",
         "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "Letters required by Graduate Division; number not captured for CEE MEng.",
-        "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
-        "accessed": "2026-12-22"
+        "count": 3,
+        "from": "not specified",
+        "note": "CEE requires a minimum of 3 letters for admission (all CEE graduate programs; MEng not excluded). Recommenders may submit through January.",
+        "source_url": "https://ce.berkeley.edu/grad/admissions/application",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Transcripts and degree certificate",
@@ -672,11 +672,11 @@
       "undergrad_faculty_notes": [],
       "notes": "Department programs: Construction Systems; Energy, Civil Infrastructure and Climate; Environmental; GeoSystems; Structural Engineering, Mechanics and Materials; Systems; Transportation.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "recommendations.count: not captured",
-          "essays: not captured",
+          "recommendations.from: recommender type not specified",
+          "essays: Fung 'Two Essays' prompts not published on page",
           "costs.living_cost_per_year: not captured",
           "program.duration_months: two semesters per Fung Institute; exact months not stated",
           "application.rounds: MEng deadline time not stated"
@@ -768,9 +768,9 @@
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Letters required; number not captured.",
+        "note": "Graduate Division says letters are required and the program sets the number; GSPP admissions pages could not be fetched (site blocks automated reads).",
         "source_url": "https://grad.berkeley.edu/admissions/application-process/requirements/",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Transcripts and degree certificate",
@@ -819,14 +819,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "application.rounds: Dec 1 deadline already passed; year inferred",
-          "essays and recommendations: not captured",
+          "recommendations: count not readable (gspp.berkeley.edu blocks fetch; Graduate Division defers to program)",
+          "essays: program essays not captured",
           "costs.living_cost_per_year: not captured",
-          "funding and outcomes not captured",
-          "gspp.berkeley.edu could not be fetched"
+          "funding and outcomes not captured"
         ]
       }
     }

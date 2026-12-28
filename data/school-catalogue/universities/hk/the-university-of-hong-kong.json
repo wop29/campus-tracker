@@ -800,6 +800,160 @@
           "outcomes: not researched"
         ]
       }
+    },
+    {
+      "record_id": "hk-university-of-hong-kong-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "The University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong",
+        "control": "public",
+        "website": "https://www.hku.hk",
+        "international_page_url": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements"
+      },
+      "program": {
+        "name": "HKU Full-time MBA",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mba.hkubs.hku.hk/full-time-mba/",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "2027 intake: upcoming deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2026-12-30",
+            "deadline_time": null,
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling admissions; early application strongly encouraged. Decisions usually 2-4 weeks after interview. Later deadlines not published."
+          }
+        ],
+        "rolling": true,
+        "notes": "Start month inferred from the work-experience cut-off 'as of August 2027'. One-year programme.",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Recognised bachelor's degree and at least 2 years of full-time post-graduation work experience as of August 2027 (class average about 7 years).",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before 21 Jan 2026; 4.5 on new 1-6 scale from that date",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required for graduates of non-English-medium universities; test must be taken on or after 1 Sep 2025.",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "Satisfactory GMAT/GRE score; scores older than five years not accepted; highest valid score considered. No waiver mentioned.",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Essays required in the online form (questions not published on admissions pages); HKU says the interview weighs more than essays.",
+        "note": "",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional (not specified)",
+        "note": "Statement of reference from two referees.",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "official transcripts",
+        "certified copy of degree certificate",
+        "official GMAT/GRE report",
+        "official TOEFL/IELTS report",
+        "passport photo page",
+        "professional resume"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Shortlisted candidates invited by email; international candidates interviewed by phone or video. A second interview may be required.",
+        "source_url": "https://mba.hkubs.hku.hk/?p=15631",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 780,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "Non-refundable.",
+        "tuition_per_year": 648000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "HK$648,000 total for 2027 intake, paid in 3 instalments over one year; HK$75,000 deposit on admission.",
+        "living_cost_per_year": null,
+        "living_currency": "HKD",
+        "living_source_note": "FAQ monthly estimate for Hong Kong: accommodation HK$8,000-16,000, food HK$4,500, transport HK$1,000, misc HK$2,000 (about HK$15,500-23,500 per month).",
+        "source_url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "HKU MBA merit scholarships (Merit, Entrepreneurial Leadership, Global Asia Leaders, Technology & Innovation, Young Achievers, Aspiring Women Leaders, Financial Leadership)",
+            "amount_text": "HK$150,000 to HK$350,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://mba.hkubs.hku.hk/full-time-mba/admissions/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No separate application; results sent with admission offers."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Full-time students average about seven years of work experience; no other figures published on the pages read.",
+          "source_url": "https://mba.hkubs.hku.hk/?p=15631"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essay prompts not published",
+          "deadlines after 30 Dec 2026 not published",
+          "start month inferred",
+          "employment statistics not found"
+        ]
+      }
     }
   ]
 }

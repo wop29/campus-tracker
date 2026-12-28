@@ -358,14 +358,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application rounds: only next deadline (2027-01-19) confirmed",
           "essays: prompts not published",
-          "indonesian_bachelor_accepted: no Indonesia-specific statement",
           "scholarships: not reviewed",
-          "ielts_min_band: not stated"
+          "ielts_min_band: not stated",
+          "eligibility_indonesia.indonesian_bachelor_accepted: Ivey MSc and Western SGPS pages publish no Indonesia equivalency (checked 2026-12-28)"
         ]
       }
     },
@@ -420,22 +420,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year degree from an accredited university with at least 75% in last two years; prerequisites at 75%+: calculus (2 half courses), linear algebra, calculus-based probability and statistics, upper-year math course, 2 programming courses. AI specialty needs extra CS courses.",
-        "source_url": "https://uwo.ca/mda/admission/admission_requirements.html",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year degree from an accredited university with at least 75% in last two years; prerequisites at 75%+: calculus (2 half courses), linear algebra, calculus-based probability and statistics, upper-year math course, 2 programming courses. AI specialty needs extra CS courses. SGPS requires a degree comparable to a four-year Canadian bachelor's and assesses international credentials; Indonesia not named, so a four-year Indonesian S1 should meet the length rule subject to that assessment.",
+        "source_url": "https://grad.uwo.ca/admissions/international/index.html",
+        "accessed": "2026-12-28"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
-        "duolingo": null,
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.5,
+        "toefl_ibt": 94,
+        "toefl_note": "Sections: Reading 22, Listening 22, Speaking 26, Writing 24. Paper-delivered TOEFL 68.",
+        "duolingo": 120,
         "pte": null,
-        "other": null,
-        "waiver_note": "Mandatory if English is not first language.",
-        "source_url": "https://www.uwo.ca/mda/admission/application_timeline.html",
-        "accessed": "2026-12-22"
+        "other": "PTE and CAEL not listed. Western English Language Centre / Fanshawe ESL may be considered at program discretion.",
+        "waiver_note": "Scores within 2 years. Exempt only with 2+ years high school plus a 4-year degree in Canada or USA; no exemption requests accepted.",
+        "source_url": "https://www.uwo.ca/mda/admission/english_language_proficiency.html",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -447,9 +447,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement of purpose listed; MDA Prerequisites Requirements Summary (PDF) required.",
-        "source_url": "https://www.uwo.ca/mda/admission/application_timeline.html",
-        "accessed": "2026-12-22"
+        "note": "No statement of purpose or essay listed in the program admission requirements or application materials; MDA Prerequisites Requirements Summary (PDF) is required instead.",
+        "source_url": "https://uwo.ca/mda/admission/admission_requirements.html",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 2,
@@ -502,13 +502,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: test minimums on separate page not retrieved (fetch budget)",
           "tuition: Fall 2026 draft per-term rate; annual figure calculated",
           "living_cost: not collected",
-          "indonesian_bachelor_accepted: not stated"
+          "essays: no statement of purpose required (official program pages list none)",
+          "indonesian_bachelor_accepted: Indonesia not named; general four-year-degree equivalency rule applied"
         ]
       }
     },
@@ -527,10 +527,12 @@
         "name": "Master of Engineering (MEng), Civil and Environmental Engineering",
         "degree_type": "master",
         "field_group": "engineering",
-        "duration_months": null,
+        "duration_months": 12,
         "format": "full-time",
         "start_terms": [
-          "September 2027"
+          "September 2027",
+          "January 2027",
+          "May 2027"
         ],
         "stem_designated": null,
         "program_url": "https://www.eng.uwo.ca/civil/graduate/degrees/meng.html",
@@ -618,22 +620,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year BEng or equivalent, min 70% (North American scale) in last two years; foreign grades converted with university scales.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year BEng or equivalent, min 70% (North American scale) in last two years; foreign grades converted with university scales. SGPS requires a degree comparable to a four-year Canadian bachelor's and assesses international credentials; Indonesia not named, so a four-year Indonesian S1 should meet the length rule subject to that assessment.",
         "source_url": "https://www.eng.uwo.ca/civil/graduate/professional-programs/future-students/admission-criteria.html",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
-        "duolingo": null,
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "Tests before Jan 21, 2026: 86 overall, no section below 20. On/after Jan 21, 2026 (new scale): 4.5 overall, no section below 4.5.",
+        "duolingo": 115,
         "pte": null,
-        "other": null,
-        "waiver_note": "Exempt with 2+ years full-time post-secondary study in an English-primary country.",
-        "source_url": "https://eng.uwo.ca/civil/graduate/professional-programs/future-students/application-process-required-documents.html",
-        "accessed": "2026-12-22"
+        "other": "CAEL 60; Fanshawe EAP Level 10 (80%+). PTE not listed.",
+        "waiver_note": "Scores within 2 years. Exempt with 2+ years full-time degree study at an English-speaking institution in an English-primary country.",
+        "source_url": "https://www.eng.uwo.ca/civil/graduate/professional-programs/future-students/english_language_proficiency.html",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -672,15 +674,15 @@
         "application_fee": 185,
         "fee_currency": "CAD",
         "fee_waiver_note": "No fee waivers.",
-        "tuition_per_year": null,
+        "tuition_per_year": 47152,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Fall 2026 international draft rate CAD 15,717.33 tuition per term (17,171.75 incl. fees). Number of terms not confirmed, so annual total not computed.",
+        "tuition_note": "Fall 2026 international draft rate CAD 15,717.33 tuition per term (17,171.75 incl. fees) x 3 terms (program is 3 terms full-time) = ~CAD 47,152 tuition (calculated). 2027-28 rates not yet published.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
         "source_url": "https://www.registrar.uwo.ca/Student_finances/fees_refunds/Fall-2026-Graduate-Fee-Schedules---FT-International.pdf",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -700,14 +702,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "duration_months: not stated on pages read",
-          "english: test minimums on separate page not retrieved",
-          "tuition_per_year: only per-term rate",
           "gmat_gre: not mentioned",
-          "living_cost: not collected"
+          "living_cost: not collected",
+          "tuition: calculated from Fall 2026 draft per-term rate x 3 terms; 2027-28 rates not yet published",
+          "indonesian_bachelor_accepted: Indonesia not named; general four-year-degree equivalency rule applied"
         ]
       }
     },
@@ -726,7 +727,7 @@
         "name": "Master of Public Health (MPH)",
         "degree_type": "master",
         "field_group": "policy_education_health",
-        "duration_months": null,
+        "duration_months": 12,
         "format": "full-time",
         "start_terms": [
           "September 2027"
@@ -762,10 +763,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year undergraduate degree, min 70% (Canadian equivalent) over last 2 years; statistics course (70%+, last 5 years) recommended.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year undergraduate degree, min 70% (Canadian equivalent) over last 2 years; statistics course (70%+, last 5 years) recommended. SGPS requires a degree comparable to a four-year Canadian bachelor's and assesses international credentials; Indonesia not named, so a four-year Indonesian S1 should meet the length rule subject to that assessment.",
         "source_url": "https://schulich.uwo.ca/publichealth/future_students/admission_requirements.html",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -831,15 +832,15 @@
         "application_fee": 170,
         "fee_currency": "CAD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 64800,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Fall 2026 international draft rate CAD 20,290.33 tuition per term (21,744.75 incl. fees). Program length not confirmed, so total not computed.",
+        "tuition_note": "Program tuition page: about CAD 64,800 total for international students incl. ancillary fees (one-year program); plus about CAD 2,000 supplemental fees for materials/practicum. Registrar Fall 2026 draft: CAD 20,290.33 tuition per term.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://www.registrar.uwo.ca/Student_finances/fees_refunds/Fall-2026-Graduate-Fee-Schedules---FT-International.pdf",
-        "accessed": "2026-12-22"
+        "source_url": "https://www.schulich.uwo.ca/publichealth/future_students/tuition.html",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -859,14 +860,202 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "duration_months: not stated on pages read",
-          "tuition_per_year: only per-term rate",
           "gmat_gre: not mentioned",
           "scholarships: not reviewed",
-          "living_cost: not collected"
+          "living_cost: not collected",
+          "tuition: total program estimate from program page (2026-27 basis); 2027-28 not yet published",
+          "indonesian_bachelor_accepted: Indonesia not named; general four-year-degree equivalency rule applied"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-western-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Western University",
+        "country": "Canada",
+        "city": "London, Ontario",
+        "control": "public",
+        "website": "https://www.uwo.ca",
+        "international_page_url": "https://welcome.uwo.ca/next-steps/requirements/international-high-school/indonesia.html"
+      },
+      "program": {
+        "name": "Ivey MBA (one-year full-time), Ivey Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ivey.uwo.ca/mba/",
+        "source_url": "https://www.ivey.uwo.ca/mba/admissions/application-process/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-25",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision about 4-6 weeks after a complete file"
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-19",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision about 4-6 weeks after a complete file"
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-12",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision about 4-6 weeks after a complete file"
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-09-13",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision about 4-6 weeks after a complete file"
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision about 4-6 weeks after a complete file"
+          }
+        ],
+        "rolling": false,
+        "notes": "Ivey MBA starts in January. These 2027 deadlines are for the January 2028 intake (the January 2027 intake has closed). Ivey advises Canadian study permit applicants to apply by the July round; applicants from countries with study permit processing under 8 months may apply until September. Interview decision comes 2-5 business days after a complete file; committee meets about every 2 weeks.",
+        "source_url": "https://www.ivey.uwo.ca/mba/admissions/application-process/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Any recognised university degree (3-year degrees accepted); no minimum GPA, last two years of grades are averaged. At least 2 consecutive years of full-time professional work (up to 10 years).",
+        "source_url": "https://www.ivey.uwo.ca/mba/admission/admission-criteria/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "New TOEFL scale from Jan 2026: 4.5 overall",
+        "duolingo": 125,
+        "pte": 70,
+        "other": "MELAB 85; CAEL 60 overall, no part below 60",
+        "waiver_note": "Waiver can be requested if English was the language of education or professional work for at least 2 years",
+        "source_url": "https://www.ivey.uwo.ca/mba/admission/admission-criteria/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GMAT Focus, Executive Assessment or GRE accepted (scores within 5 years). Admitted range starts around GMAT 555 / GRE 315. Exemption via pre-assessment for strong quantitative GPA plus quantitative work, CFA, CPA, P.Eng or ACIA/FCIA.",
+        "source_url": "https://www.ivey.uwo.ca/mba/admission/admission-criteria/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Two written essays and two video essay questions inside the online application",
+        "note": "Essay wording is not published on Ivey's public pages or in the application handbook.",
+        "source_url": "https://www.ivey.uwo.ca/mba/admission/apply-online"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Apply page says 2-3 professional (non-academic) references; handbook says two reference forms, due within two weeks of submission",
+        "source_url": "https://www.ivey.uwo.ca/media/xdvh5hha/mba-application-handbook.pdf"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "GMAT/GRE score or exemption",
+        "English test score",
+        "video essays"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "About 75% of applicants invited; one-hour virtual interview with Career Management; all admitted candidates interviewed",
+        "source_url": "https://www.ivey.uwo.ca/mba/admissions/application-process/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 136310,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International tuition for the one-year program (CAD, estimated, 2027 column; 2028 column shows CAD 139,720, likely the January 2028 intake). Plus about CAD 2,300 student fees, CAD 2,700 case books, CAD 820 UHIP. CAD 5,000 non-refundable deposit credited to tuition.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Ivey lists monthly costs only: room in student house CAD 700+, 1-bedroom CAD 1,450+, food CAD 500, phone CAD 80, misc CAD 425",
+        "source_url": "https://www.ivey.uwo.ca/mba/admissions/tuition-living-expenses/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Ivey MBA entrance scholarships",
+            "amount_text": "About 80% of incoming students receive CAD 10,000-70,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ivey.uwo.ca/mba/admissions/application-process/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Considered through the scholarships section of the application; no separate form."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2027: 154 students, 40% international, 28 passports, average 5 years work experience, average age 28.5; Southeast Asia 5% of citizenship. Average GMAT not published in profile.",
+          "source_url": "https://www.ivey.uwo.ca/media/wlscsrju/mba-class-profile.pdf"
+        },
+        "employment": {
+          "note": "Class of 2025: 82% of job seekers had an offer at 3 months, 89% at 6 months; median base salary CAD 100,000 (average CAD 114,984); top sectors financial services 30%, consulting 14%, tech 11%.",
+          "source_url": "https://www.ivey.uwo.ca/media/ocrpumzd/ivey-mba-permanent-employment-report.pdf"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "One-year, case-method MBA starting in January. Students wanting a 2027 start in the usual sense will apply in 2027 rounds for January 2028.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts not published publicly",
+          "costs.application_fee: not stated on readable pages",
+          "costs.living_cost_per_year: only monthly figures published",
+          "application.rounds: no fixed decision dates (rolling 4-6 weeks)"
         ]
       }
     }

@@ -248,9 +248,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Degree length requirement (3- vs 4-year) not addressed on page.",
-        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/index.html"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree required. MSIS FAQ says even three-year UK bachelor's degrees are accepted, so a four-year Indonesian S1 meets the length rule; no country-specific rule published.",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/frequent-questions.html",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -260,7 +261,7 @@
         "duolingo": 130,
         "pte": null,
         "other": null,
-        "waiver_note": "May be waived with a degree taught in English (no formal process described)",
+        "waiver_note": "Automatically waived if your undergraduate or postgraduate degree is from an institution where English was the language of instruction (MSIS FAQ).",
         "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/index.html"
       },
       "tests": {
@@ -276,10 +277,11 @@
         "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
       },
       "recommendations": {
-        "count": null,
+        "count": 1,
         "from": null,
-        "note": "'Recommendation(s)'; count not stated",
-        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/how-to-apply/index.html"
+        "note": "International applicants page lists 'One recommendation form' in Phase 2 of the application.",
+        "source_url": "https://kelley.iu.edu/programs/ms-information-systems/admissions/international-applicants/index.html",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "resume",
@@ -333,16 +335,16 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.start_terms: not stated",
           "program.stem_designated: not stated",
           "essays: prompts not published",
-          "recommendations.count: not stated",
           "english.pte: not listed",
           "costs.tuition_academic_year: not labeled",
-          "application.rounds: no years; inconsistent round count on pages"
+          "application.rounds: no years; inconsistent round count on pages",
+          "recommendations.from: recommender type not stated"
         ]
       }
     },
@@ -743,8 +745,9 @@
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Not specified on application page.",
-        "source_url": "https://oneill.indiana.edu/masters/apply/index.html"
+        "academic_requirement_note": "Transcripts from all post-secondary institutions in original language plus certified literal English translation; WES evaluations not accepted. No degree-length or country rule published.",
+        "source_url": "https://oneill.indiana.edu/masters/apply/index.html",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -794,7 +797,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Fee not stated on O'Neill apply or cost pages; IU Graduate School waivers mainly for US citizens/PRs.",
         "tuition_per_year": 38107,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
@@ -831,14 +834,211 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: not stated on O'Neill page (University Graduate School fee likely applies)",
           "program.duration_months: not stated",
           "funding: international eligibility not stated",
-          "english.duolingo/pte: not listed"
+          "english.duolingo/pte: not listed",
+          "costs.application_fee: not published on O'Neill apply or cost-aid pages or IU graduate fee page (checked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: no degree-equivalency rule published"
         ]
+      }
+    },
+    {
+      "record_id": "us-indiana-university-bloomington-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Indiana University Bloomington",
+        "country": "United States",
+        "city": "Bloomington",
+        "control": "public",
+        "website": "https://bloomington.iu.edu",
+        "international_page_url": "https://bloomington.iu.edu/admissions/apply/international/freshman/"
+      },
+      "program": {
+        "name": "Full-Time +Flex MBA, Kelley School of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/index.html",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-22",
+            "applies_to_international": true,
+            "note": "Passed. Two-phase process: Phase 1 by 10-01 (notified 10-08), Phase 2 by 10-15. Deposit Feb 1."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-15",
+            "applies_to_international": true,
+            "note": "Phase 1 by 12-15 (notified 12-22), Phase 2 by 01-05. Deposit Apr 15. International candidates should apply no later than this round."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-15",
+            "applies_to_international": false,
+            "note": "Phase 1 by 02-15. School advises internationals to apply by Round 2."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-05-15",
+            "applies_to_international": false,
+            "note": "Phase 1 by 04-01. School advises internationals to apply by Round 2."
+          }
+        ],
+        "rolling": false,
+        "notes": "Timeline page shows month/day without year; years assigned assuming the 2026-27 cycle. Deadlines listed are Phase 2 (full application, by invitation after Phase 1).",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/process-timeline.html",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "US bachelor's or recognized equivalent per IU country equivalency list; transcripts with cumulative GPA from every institution. Most applicants have about two years of work experience.",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/international-applicants.html",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100, or 5 on the new 6-point scale; max 2 years old.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "PTE not mentioned",
+        "waiver_note": "Waived if undergraduate or postgraduate degree was taught in English; note this in the application or optional essay.",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/international-applicants.html",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE typically required (max 5 years old); you can apply with a waiver by indicating it in Phase 1, with other evidence of academic potential (e.g. CPA, CFA).",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Essays on communication skills, background, career goals and what you would bring (prompts in application)",
+        "note": "Prompts and word limits not published on pages read.",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "Ideally a current or recent supervisor.",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/index.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts from all institutions",
+        "Proof of degree equivalency (international)",
+        "Proof of funds for 12 months (after offer, for I-20)",
+        "Test score (or waiver)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Not required; by invitation, conducted by admissions committee members.",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/faq.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Phase 1 application is free. University application fee applies when moving forward; waivers for event attendees, campus visitors, Kelley alumni, veterans. Fee amount not stated.",
+        "tuition_per_year": 55695,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident/international rate; plus $2,423 mandatory fees.",
+        "living_cost_per_year": 26011,
+        "living_currency": "USD",
+        "living_source_note": "School 2026-27 budget: housing & food $17,025, books $1,950, transport $2,958, personal $4,078. Total budget $84,129.",
+        "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/tuition-aid-scholarships.html",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Kelley Merit Fellowships",
+            "amount_text": "Most $15,000-$35,000 per year",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://kelley.iu.edu/programs/full-time-mba/admissions/tuition-aid-scholarships.html"
+          },
+          {
+            "name": "Dean's Fellowships",
+            "amount_text": "Two years full tuition",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://kelley.iu.edu/programs/full-time-mba/admissions/tuition-aid-scholarships.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit fellowships auto-considered for all admits. Consortium is US-only. Forte and ROMBA open to all admits."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2028: 57 students, 39% international, 14 countries, 35% women, avg age 30, GPA 3.38, GMAT avg 618, GRE Q/V 161/160, avg work experience 6 years.",
+          "source_url": "https://kelley.iu.edu/programs/full-time-mba/admissions/class-profile.html",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM designation applies to second-year majors Business Analytics, Finance, Marketing, and Supply Chain and Operations.",
+      "status": {
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts not published on pages read",
+          "costs.application_fee: amount not stated (Phase 1 free)",
+          "application.rounds: page omits year; years inferred",
+          "outcomes.employment: not on pages read"
+        ],
+        "last_verified": "2026-12-28"
       }
     }
   ]

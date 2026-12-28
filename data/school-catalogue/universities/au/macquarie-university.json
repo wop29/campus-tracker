@@ -220,7 +220,7 @@
             "timezone": "Australia/Sydney",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Closing date not retrieved"
+            "note": "Course page could not be read (site blocks automated access). Macquarie MPH and MEng pages show 2027 closing dates of 8 Feb (Session 1) and 12 Jul (Session 2), but this course was not confirmed; Macquarie advises applying 2-3 months before session starts."
           },
           {
             "name": "Session 2 2027",
@@ -231,20 +231,20 @@
             "timezone": "Australia/Sydney",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Closing date not retrieved"
+            "note": "Course page could not be read (site blocks automated access). Macquarie MPH and MEng pages show 2027 closing dates of 8 Feb (Session 1) and 12 Jul (Session 2), but this course was not confirmed; Macquarie advises applying 2-3 months before session starts."
           }
         ],
         "rolling": false,
-        "notes": "Apply directly or via an authorised Macquarie agent.",
+        "notes": "Apply directly or via an authorised Macquarie agent. Apply at least two to three months before the session begins (official postgraduate coursework page).",
         "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-business-analytics"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's equivalent to AQF level 7; length (1.5 or 2 years) depends on prior study. Course-specific WAM not retrieved.",
-        "source_url": "https://mq.edu.au/academic-requirements"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's equivalent to AQF level 7; length (1.5 or 2 years) depends on prior study. Course-specific WAM not retrieved. Macquarie indicative WAM equivalencies (updated 2026-07-01) map Indonesian 4-point GPA: WAM 50 = 2.0, WAM 55 = 2.2, WAM 60 = 2.5, WAM 65 = 2.7. Course-specific WAM not confirmed.",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0011/1381268/Academic-Entry-for-International-Students-Postgraduate-July-2026.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -266,8 +266,8 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement listed on pages read",
-        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+        "note": "Not required: Macquarie international documentation page lists transcripts, qualifications, English results and faculty supplementary forms only; no personal statement",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international/documentation"
       },
       "recommendations": {
         "count": 0,
@@ -337,12 +337,13 @@
         "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
           "costs.living_cost_per_year: no own estimate",
-          "essays/recommendations: not listed on pages read",
           "outcomes: not retrieved",
           "program page could not be fetched; details from 2027 guide",
-          "application deadlines not retrieved"
+          "application.rounds.deadline: course page unreadable; closing date for this course not confirmed (other MQ masters close 2027-02-08 / 2027-07-12)",
+          "essays: not required (official documentation page)",
+          "recommendations: not required (not listed on official documentation page)",
+          "eligibility_indonesia: course-specific WAM not confirmed; Indonesian GPA table from official WAM equivalency PDF"
         ]
       }
     },
@@ -385,7 +386,7 @@
             "timezone": "Australia/Sydney",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Closing date not retrieved"
+            "note": "Course page could not be read (site blocks automated access). Macquarie MPH and MEng pages show 2027 closing dates of 8 Feb (Session 1) and 12 Jul (Session 2), but this course was not confirmed; Macquarie advises applying 2-3 months before session starts."
           },
           {
             "name": "Session 2 2027",
@@ -396,20 +397,20 @@
             "timezone": "Australia/Sydney",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Closing date not retrieved"
+            "note": "Course page could not be read (site blocks automated access). Macquarie MPH and MEng pages show 2027 closing dates of 8 Feb (Session 1) and 12 Jul (Session 2), but this course was not confirmed; Macquarie advises applying 2-3 months before session starts."
           }
         ],
         "rolling": false,
-        "notes": "Apply directly or via an authorised Macquarie agent.",
+        "notes": "Apply directly or via an authorised Macquarie agent. Apply at least two to three months before the session begins (official postgraduate coursework page).",
         "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-data-science"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's equivalent to AQF level 7; 1 or 2 years depending on prior study. Course-specific prerequisites not retrieved.",
-        "source_url": "https://mq.edu.au/academic-requirements"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's equivalent to AQF level 7; 1 or 2 years depending on prior study. Course-specific prerequisites not retrieved. Macquarie indicative WAM equivalencies (updated 2026-07-01) map Indonesian 4-point GPA: WAM 50 = 2.0, WAM 55 = 2.2, WAM 60 = 2.5, WAM 65 = 2.7. Course-specific WAM not confirmed.",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0011/1381268/Academic-Entry-for-International-Students-Postgraduate-July-2026.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -431,8 +432,8 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement listed on pages read",
-        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+        "note": "Not required: Macquarie international documentation page lists transcripts, qualifications, English results and faculty supplementary forms only; no personal statement",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international/documentation"
       },
       "recommendations": {
         "count": 0,
@@ -502,12 +503,13 @@
         "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
           "costs.living_cost_per_year: no own estimate",
-          "essays/recommendations: not listed on pages read",
           "outcomes: not retrieved",
           "program page could not be fetched; details from 2027 guide",
-          "application deadlines not retrieved"
+          "application.rounds.deadline: course page unreadable; closing date for this course not confirmed (other MQ masters close 2027-02-08 / 2027-07-12)",
+          "essays: not required (official documentation page)",
+          "recommendations: not required (not listed on official documentation page)",
+          "eligibility_indonesia: course-specific WAM not confirmed; Indonesian GPA table from official WAM equivalency PDF"
         ]
       }
     },
@@ -572,9 +574,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's (AQF 7 or recognised equivalent); no WAM stated. 1-year Core-only entry for relevant degrees (civil, environmental, construction engineering); 2-year entry otherwise.",
-        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-engineering-professional"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's (AQF 7 or recognised equivalent); no WAM stated. 1-year Core-only entry for relevant degrees (civil, environmental, construction engineering); 2-year entry otherwise. Macquarie indicative WAM equivalencies (updated 2026-07-01) map Indonesian 4-point GPA: WAM 50 = 2.0, WAM 55 = 2.2, WAM 60 = 2.5, WAM 65 = 2.7. Course-specific WAM not confirmed.",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0011/1381268/Academic-Entry-for-International-Students-Postgraduate-July-2026.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -596,8 +598,8 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement listed on pages read",
-        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+        "note": "Not required: Macquarie international documentation page lists transcripts, qualifications, English results and faculty supplementary forms only; no personal statement",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international/documentation"
       },
       "recommendations": {
         "count": 0,
@@ -617,9 +619,9 @@
         "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 0,
         "fee_currency": "AUD",
-        "fee_waiver_note": "Not stated on pages read",
+        "fee_waiver_note": "2027 International Student Guide: applying directly online is free (agent route not covered)",
         "tuition_per_year": 49200,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -664,14 +666,14 @@
       "undergrad_faculty_notes": [],
       "notes": "1 or 2 years. Discipline courses provisionally accredited by Engineers Australia. CRICOS not shown on page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated",
-          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
           "costs.living_cost_per_year: no own estimate",
-          "essays/recommendations: not listed on pages read",
-          "outcomes: not retrieved"
+          "outcomes: not retrieved",
+          "essays: not required (official documentation page)",
+          "recommendations: not required (not listed on official documentation page)",
+          "eligibility_indonesia: course-specific WAM not confirmed; Indonesian GPA table from official WAM equivalency PDF"
         ]
       }
     },
@@ -736,9 +738,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's (AQF 7 or equivalent); 1-year or 1.5-year entry for relevant fields (e.g. health, social sciences, commerce, economics), otherwise 2 years. Full criteria partly truncated on page; no WAM stated.",
-        "source_url": "https://mq.edu.au/study/find-a-course/courses/master-of-public-health"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's (AQF 7 or equivalent); 1-year or 1.5-year entry for relevant fields (e.g. health, social sciences, commerce, economics), otherwise 2 years. Full criteria partly truncated on page; no WAM stated. Macquarie indicative WAM equivalencies (updated 2026-07-01) map Indonesian 4-point GPA: WAM 50 = 2.0, WAM 55 = 2.2, WAM 60 = 2.5, WAM 65 = 2.7. Course-specific WAM not confirmed.",
+        "source_url": "https://www.mq.edu.au/__data/assets/pdf_file/0011/1381268/Academic-Entry-for-International-Students-Postgraduate-July-2026.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -760,8 +762,8 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement listed on pages read",
-        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+        "note": "Not required: Macquarie international documentation page lists transcripts, qualifications, English results and faculty supplementary forms only; no personal statement",
+        "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international/documentation"
       },
       "recommendations": {
         "count": 0,
@@ -781,9 +783,9 @@
         "source_url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 0,
         "fee_currency": "AUD",
-        "fee_waiver_note": "Not stated on pages read",
+        "fee_waiver_note": "2027 International Student Guide: applying directly online is free (agent route not covered)",
         "tuition_per_year": 44100,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
@@ -828,14 +830,14 @@
       "undergrad_faculty_notes": [],
       "notes": "1, 1.5 or 2 years depending on background. North Ryde campus.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated",
-          "eligibility_indonesia: Indonesian WAM/GPA equivalence not retrieved (Macquarie publishes a WAM equivalency document, not read)",
           "costs.living_cost_per_year: no own estimate",
-          "essays/recommendations: not listed on pages read",
-          "outcomes: not retrieved"
+          "outcomes: not retrieved",
+          "essays: not required (official documentation page)",
+          "recommendations: not required (not listed on official documentation page)",
+          "eligibility_indonesia: course-specific WAM not confirmed; Indonesian GPA table from official WAM equivalency PDF"
         ]
       }
     }

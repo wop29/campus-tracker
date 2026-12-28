@@ -757,6 +757,169 @@
           "tuition: fee table page not readable"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-ottawa-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Ottawa",
+        "country": "Canada",
+        "city": "Ottawa",
+        "control": "public",
+        "website": "https://www.uottawa.ca",
+        "international_page_url": "https://www.uottawa.ca/study/undergraduate-studies/international-applicants/indonesia"
+      },
+      "program": {
+        "name": "Telfer Professional MBA (English or French)",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://telfer.uottawa.ca/en/mba/",
+        "source_url": "https://telfer.uottawa.ca/en/mba/faq/program-and-structure/",
+        "degree_type": "mba",
+        "field_group": "business"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling review from late fall; decisions usually 6-8 weeks after assessment begins; may close early once quota reached"
+          },
+          {
+            "name": "Canadian/PR/US deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via OUAC, then upload documents in uoZone/uoDoc. Published dates are annual (no year stated); applied to the 2027 cycle.",
+        "source_url": "https://telfer.uottawa.ca/en/mba/faq/important-dates/"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's (Canadian or equivalent) with minimum B (70%) average over last 20 courses; at least 3 years full-time managerial/professional experience. Non-Canadian transcripts must show grading scale; certified translation if not English/French.",
+        "source_url": "https://telfer.uottawa.ca/en/mba/admission/",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": []
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Page lists '100 (5)'; writing sub-score requirement unclear",
+        "duolingo": null,
+        "pte": 68,
+        "other": "IELTS Academic: 7 in at least three bands and 6 in the fourth (General Training not accepted)",
+        "waiver_note": "Exempt with a degree from an English-language university within last 5 years, or about 4 of last 6 years living and working in an English-speaking country. Scores under 2 years old.",
+        "source_url": "https://telfer.uottawa.ca/en/mba/admission/"
+      },
+      "tests": {
+        "gmat_gre": "required",
+        "note": "GMAT 550 (Focus 525) with 45th percentile verbal and quant, or GRE 310 (45th pct verbal, 40th quant). Waiver only for Canadian-university degrees (BCom/PhD/CPA/JD/MD at 75%+, other degrees 80%+), so effectively required for Indonesian applicants. TAGE MAGE also listed.",
+        "source_url": "https://telfer.uottawa.ca/en/mba/admission/",
+        "sat_act": "not_applicable"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Letter of intent (minimum 500 words) explaining why you are pursuing the degree and what you would contribute",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Letter of intent, at least 500 words (summarised, no verbatim prompt published)",
+        "note": "Minimum length, not a limit",
+        "source_url": "https://telfer.uottawa.ca/en/mba/admission/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Entered in uoZone; referees get a virtual form",
+        "source_url": "https://telfer.uottawa.ca/en/mba/admission/"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts with grading scale",
+        "certified translations if needed",
+        "GMAT/GRE scores",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "At admissions team's discretion; covers teamwork, MBA goals, communication",
+        "source_url": "https://telfer.uottawa.ca/en/mba/admission/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable and not waivable; amount not stated on MBA page",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Approx. CAD 68,000 total program cost for international students (24 months)",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not published on MBA pages",
+        "source_url": "https://telfer.uottawa.ca/en/mba/fees-and-financing/tuition-fees/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Telfer MBA admission scholarships",
+            "amount_text": "Up to CAD 5,000 (English program) or CAD 6,000 (French program)",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://telfer.uottawa.ca/en/mba/fees-and-financing/mba-admission-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "21% of students are international",
+          "source_url": "https://telfer.uottawa.ca/en/mba/faq/program-and-structure/"
+        },
+        "employment": {
+          "note": "100% employed within 9 months; average salary CAD 97.5K three months after graduation; 27% average salary increase (no year stated)",
+          "source_url": "https://telfer.uottawa.ca/en/mba/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Classes evenings (1-2 per week) and every other weekend, but the school states the Professional MBA is considered a full-time program. No separate daytime full-time MBA. Requires 3+ years' work experience.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: amount not stated",
+          "costs.tuition_per_year: only approximate total",
+          "english.ielts_overall: only band rule published",
+          "tests: GMAT waiver applies to Canadian degrees only",
+          "scholarships: international eligibility not stated",
+          "application.decision_date: not published"
+        ]
+      }
     }
   ]
 }

@@ -750,6 +750,159 @@
           "application_fee: none listed on official How to apply or course page"
         ]
       }
+    },
+    {
+      "record_id": "uk-university-of-leeds-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Leeds",
+        "country": "United Kingdom",
+        "city": "Leeds",
+        "control": "public",
+        "website": "https://www.leeds.ac.uk",
+        "international_page_url": "https://www.leeds.ac.uk/dir-record/profiles/21865/indonesia"
+      },
+      "program": {
+        "name": "Full Time MBA, Leeds University Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://courses.leeds.ac.uk/a992/full-time-mba",
+        "source_url": "https://courses.leeds.ac.uk/a992/full-time-mba",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-07-30",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Course page says 30 July 2027; How to apply page says 31 July 2027. Conditions deadline 2027-08-06, deposit deadline 2027-08-20."
+          }
+        ],
+        "rolling": true,
+        "notes": "No rounds; apply early. More than 3 years postgraduate work experience (5 desirable), with 3+ years management responsibility. Conditional offers after passed interview.",
+        "source_url": "https://business.leeds.ac.uk/full-time-mba-apply/doc/apply-3",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's equivalent to UK 2:1 or acceptable professional qualification. Leeds Indonesia page: S1 or D4 accepted; 2:1 = GPA 3.01/4.",
+        "source_url": "https://www.leeds.ac.uk/dir-record/profiles/21865/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": null,
+        "duolingo": null,
+        "pte": null,
+        "other": "Other tests per linked English requirements page (not read)",
+        "waiver_note": "May apply before taking the test; pre-sessional courses available",
+        "source_url": "https://courses.leeds.ac.uk/a992/full-time-mba"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mandatory in most cases; GMAT Focus 555+ may be required if degree is below 2:1 or no professional qualification. Score encouraged.",
+        "source_url": "https://courses.leeds.ac.uk/a992/full-time-mba"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Tell us a fun fact about yourself.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "(Paraphrased) If you were to lecture MBA students, what topic would you choose, based on your prior experience and knowledge?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Tell us about the greatest achievement in your career.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Personal statement answering three questions, max 200 words",
+        "note": "200-word maximum is stated for the statement; unclear if per question or total",
+        "source_url": "https://business.leeds.ac.uk/full-time-mba-apply/doc/apply-3"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic and one employer (professional referees allowed if out of education 5+ years)",
+        "note": "",
+        "source_url": "https://business.leeds.ac.uk/full-time-mba-apply/doc/apply-3"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts and certificates (certified translations)",
+        "passport copy",
+        "previous UK visa evidence if any"
+      ],
+      "interview": {
+        "type": "required",
+        "note": "Mandatory; one attempt only",
+        "source_url": "https://business.leeds.ac.uk/full-time-mba-apply/doc/apply-3"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 41200,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total 12-month programme fee; same for UK and international",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://courses.leeds.ac.uk/a992/full-time-mba"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Page points to the university scholarships directory; MBA-specific awards not listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated",
+          "english: other test scores not read",
+          "funding: MBA scholarships not listed",
+          "application.deadline: 30 vs 31 July conflict between pages",
+          "outcomes: not published"
+        ]
+      }
     }
   ]
 }

@@ -718,6 +718,149 @@
           "program.duration_months: not stated"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-alberta-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "Full-Time MBA, Alberta School of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/business/programs/mba/full-time/index.html",
+        "source_url": "https://www.ualberta.ca/en/business/programs/mba/full-time/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Opens 2026-09-01; reviewed on a rolling basis, apply early. Domestic deadline 2027-05-01."
+          }
+        ],
+        "rolling": true,
+        "notes": "One intake per year (August).",
+        "source_url": "https://www.ualberta.ca/en/business/programs/mba/admissions/deadlines.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year degree from a recognised institution with minimum GPA 3.0/4.0 over the last two years (60 credits); any discipline. At least 2 years full-time work after the degree (average about 5).",
+        "source_url": "https://www.ualberta.ca/business/programs/mba/admissions/entrance-requirements.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "100 for tests before Jan 21, 2026; new scale 5.0 overall, no band below 4.5",
+        "duolingo": 140,
+        "pte": 68,
+        "other": "Duolingo subscores min 120; CAEL 70 overall, 60 each subtest",
+        "waiver_note": "May be exempt with an English-medium degree from a recognised institution; scores valid 2 years",
+        "source_url": "https://www.ualberta.ca/business/programs/mba/admissions/entrance-requirements.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required for the MBA.",
+        "source_url": "https://www.ualberta.ca/business/programs/mba/admissions/entrance-requirements.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent, about 1-2 pages: why this program, career goals, fit, and what you will contribute",
+        "note": "No fixed prompt wording published.",
+        "source_url": "https://www.ualberta.ca/business/programs/mba/admissions/entrance-requirements.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "At least one from a current or past supervisor",
+        "source_url": "https://www.ualberta.ca/business/programs/mba/admissions/entrance-requirements.html"
+      },
+      "other_documents": [
+        "CV (dates, hours, duties per job)",
+        "transcripts",
+        "statement of intent",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "With an Admissions Committee member, in person in Edmonton or virtual",
+        "source_url": "https://www.ualberta.ca/business/programs/mba/admissions/entrance-requirements.html"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 82400,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total instructional fee for the 2026 intake (12-month program); listed after domestic figures and appears to be the international rate, but not labelled. Plus about CAD 2,900/yr non-instructional fees and CAD 2,000 books. CAD 5,000 deposit. 2027 rate not published.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Linked cost-of-living PDF (2025-26) not read",
+        "source_url": "https://www.ualberta.ca/en/business/programs/mba/full-time/financial-investment.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Alberta MBA entrance awards",
+            "amount_text": "Up to CAD 15,000",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ualberta.ca/en/business/programs/mba/full-time/financial-investment.html"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All admitted students considered automatically."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "57 students; 60.7% with 'international experience'; average age 29.9; average 5.8 years work experience; average GPA 3.49.",
+          "source_url": "https://www.ualberta.ca/en/business/programs/mba/full-time/class-profile.html"
+        },
+        "employment": {
+          "note": "2024 report: 86% employed within 3 months; mean total salary CAD 95k.",
+          "source_url": "https://www.ualberta.ca/en/business/programs/mba/full-time/class-profile.html"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: not stated on MBA pages",
+          "costs.tuition: international label not explicit; 2026 intake figure",
+          "costs.living_cost_per_year: in linked PDF not read",
+          "essays.items: no fixed prompts"
+        ]
+      }
     }
   ]
 }

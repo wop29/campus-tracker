@@ -423,19 +423,20 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Non-CS applicants need intermediate programming (C++/Java), data structures, systems fundamentals and math foundations.",
-        "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree or equivalent required before starting; WSE does not distinguish between 3- and 4-year degrees. WES ICAP course-by-course evaluation recommended, not required. Non-CS applicants need intermediate programming (C++/Java), data structures, systems fundamentals and math foundations.",
+        "source_url": "https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/general-application-requirements/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
         "ielts_min_band": null,
         "toefl_ibt": 100,
-        "toefl_note": "Preferred: 100 (0-120 scale) or 5.0 (new 1-6 scale).",
+        "toefl_note": "Preferred (recommended, not required): 100 on 0-120 scale or 5.0 on new 1-6 scale.",
         "duolingo": 135,
         "pte": null,
         "other": null,
-        "waiver_note": "Waivers not described on CS page.",
+        "waiver_note": "Scores recommended, not required at the preferred minimums. Waiver possible by citizenship of an English-official country, a degree from such a country, or a degree where English was the sole/primary language of instruction (with school documentation); request in the application. PTE not accepted.",
         "source_url": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/admissions"
       },
       "tests": {
@@ -497,14 +498,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated",
           "interview: not mentioned",
           "costs.living_cost: not captured",
           "funding: not captured",
-          "stem_designated: inferred from field"
+          "stem_designated: inferred from field",
+          "english.pte: PTE not accepted by WSE"
         ]
       }
     },
@@ -568,20 +570,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree or equivalent required before starting; WSE and the CaSE department state they do not distinguish between 3- and 4-year degrees. WES ICAP evaluation recommended, not required; certified translations for non-English documents.",
+        "source_url": "https://engineering.jhu.edu/case/admissions/graduate-programs/graduate-admissions-faqs",
+        "accessed": "2026-12-28"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "TOEFL or IELTS required unless waived; preferred minimums on a separate WSE English policy page (not read).",
-        "duolingo": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Preferred (recommended, not required): 100 on 0-120 scale or 5.0 on new 1-6 scale.",
+        "duolingo": 135,
         "pte": null,
-        "other": null,
-        "waiver_note": "Waiver requests by email to WSE graduate admissions; citizens of non-English-primary countries must submit scores or obtain waiver.",
-        "source_url": "https://engineering.jhu.edu/case/graduate-admission-requirements"
+        "other": "Cambridge English accepted; TOEFL Essentials and PTE not accepted",
+        "waiver_note": "Waiver possible by citizenship of an English-official country, a degree from such a country, or a degree where English was the sole/primary language of instruction (with school documentation); request in the application.",
+        "source_url": "https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/international-students/english-proficiency-policy-test-waiver-eligibility",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -641,13 +645,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: minimum scores not read",
           "program.duration_months: not stated",
           "costs.living_cost: not captured",
-          "funding: not captured"
+          "funding: not captured",
+          "english.pte: PTE not accepted by WSE; scores are preferred minimums, not hard cut-offs"
         ]
       }
     },
@@ -701,19 +705,20 @@
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "with_conditions",
-        "academic_requirement_note": "2 years full-time paid post-bachelor's health-related work (or relevant doctorate/health professional training); one math and one health-related science course. Non-US records need course-by-course WES ICAP or ECE evaluation.",
+        "academic_requirement_note": "2 years full-time paid post-bachelor's health-related work (or relevant doctorate/health professional training); one math and one health-related science course. Non-US records need course-by-course WES ICAP or ECE evaluation showing equivalence to a four-year US bachelor's (a four-year S1 fits).",
         "source_url": "https://publichealth.jhu.edu/academics/mph"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "TOEFL, IELTS, Duolingo or PTE accepted; minimum scores on International Applicants page (not read).",
-        "duolingo": null,
-        "pte": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 100 for tests before Jan 21, 2026; 5.0 on the new 1-6 scale after. Scores must be under 2 years old.",
+        "duolingo": 130,
+        "pte": 68,
         "other": null,
-        "waiver_note": "",
-        "source_url": "https://publichealth.jhu.edu/offices-and-services/office-of-admissions-services/how-to-apply"
+        "waiver_note": "Exempt if citizen of a listed English-speaking country, or four-year bachelor's from a listed English-speaking country or accredited US school. Otherwise a WES/ECE evaluation confirming English as sole language of instruction for a four-year degree; medium-of-instruction letters not accepted.",
+        "source_url": "https://publichealth.jhu.edu/offices-and-services/office-of-admissions-services/international-applicants",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -744,9 +749,9 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
-        "fee_currency": null,
-        "fee_waiver_note": "Fee waiver criteria on separate page.",
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Paid to SOPHAS: $155 first program, $65 each additional (SOPHAS help center). Limited SOPHAS fee waivers; covers primary SOPHAS fee only, not secondary fees.",
         "tuition_per_year": 87480,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
@@ -791,14 +796,238 @@
       "undergrad_faculty_notes": [],
       "notes": "Duration: page gives 11 months-4 years across formats; full-time is the 11-month option.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: SOPHAS fee not stated",
-          "english: minimums not read",
           "costs.living_cost: not captured",
-          "funding: international eligibility not stated"
+          "funding: international eligibility not stated",
+          "costs.application_fee: SOPHAS fee from SOPHAS help center (cycle not labeled); any BSPH secondary fee not stated"
         ]
+      }
+    },
+    {
+      "record_id": "us-johns-hopkins-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Johns Hopkins University",
+        "country": "United States",
+        "city": "Baltimore",
+        "control": "private",
+        "website": "https://www.jhu.edu",
+        "international_page_url": "https://apply.jhu.edu/international-applicants"
+      },
+      "program": {
+        "name": "Full-time MBA, Carey Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://carey.jhu.edu/programs/mba-programs/mba-full-time",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/mba-full-time",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-09-09",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-10-21",
+            "applies_to_international": true,
+            "note": "Passed. Deposit 2026-12-02. Binding status not stated."
+          },
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-21",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-09",
+            "applies_to_international": true,
+            "note": "Passed. Deposit 2027-02-17."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-10",
+            "applies_to_international": true,
+            "note": "F-1 applicants strongly encouraged to apply by this round. Deposit 2027-04-21."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-17",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-28",
+            "applies_to_international": true,
+            "note": "Deposit 2027-05-26. Tight for visas."
+          },
+          {
+            "name": "Round 4",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-26",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": null,
+            "note": "Rolling decisions."
+          }
+        ],
+        "rolling": false,
+        "notes": "No deadline extensions as general policy.",
+        "source_url": "https://carey.jhu.edu/admissions/deadlines",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Non-US degrees need an official course-by-course evaluation from a NACES member agency confirming US bachelor's equivalence. Two or more years of full-time work makes candidates most competitive (not required).",
+        "source_url": "https://carey.jhu.edu/admissions/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Preferred minimum; MyBest accepted; TOEFL Essentials not accepted.",
+        "duolingo": 130,
+        "pte": 70,
+        "other": "All are preferred minimums",
+        "waiver_note": "Waived for a degree from a non-US institution where English was the only language of instruction, a US degree, or 4+ years living and working in the US immediately before applying.",
+        "source_url": "https://carey.jhu.edu/admissions/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE (max 5 years old) unless waived. Waiver needs work experience; non-US degree holders need a verified 3.0 GPA via CBC credential evaluation. Not guaranteed. GMAT 650+ brings additional benefits (per program page).",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/mba-full-time",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Paraphrase] Essay 1: your post-MBA career goals, why now is the right time for a full-time MBA, and what appeals to you about the Johns Hopkins MBA.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Essay 2: which of Carey's four values resonates most with you, how you already show it, and how you will show it in your future career.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Optional essay: academic record, personal history or extenuating circumstances.",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Two essays, 300-500 words each (12-pt font, double-spaced)",
+        "note": "Prompts paraphrased; exact wording not captured.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/mba-full-time",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "One required, up to two reviewed; recommender's work email.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/mba-full-time",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume (1 page)",
+        "Unofficial transcripts",
+        "NACES course-by-course evaluation (non-US degrees)",
+        "Test score (or waiver)",
+        "English test score",
+        "Proof of funding (for I-20, after admission)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "45-60 minutes, in person, Zoom or occasionally other cities; after application review.",
+        "source_url": "https://carey.jhu.edu/admissions/how-to-apply/mba-full-time",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Non-refundable; waivers not mentioned.",
+        "tuition_per_year": 77375,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed from locked rate $38,687.50 per semester for the Fall 2026 cohort (four semesters, $154,750 total), plus $1,000 matriculation fee. Rate for Fall 2027 entrants may change.",
+        "living_cost_per_year": 31392,
+        "living_currency": "USD",
+        "living_source_note": "School estimate per academic year: housing $17,474, food $5,220, transport $2,350, personal $3,640, books $2,708. Health insurance extra.",
+        "source_url": "https://carey.jhu.edu/admissions/tuition-fees",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Dean's Scholarship",
+            "amount_text": "Merit; amount not stated",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://carey.jhu.edu/programs/mba-programs/mba-full-time"
+          },
+          {
+            "name": "Carey Business Fellowship",
+            "amount_text": "Full tuition plus $20,000 annual stipend",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://carey.jhu.edu/programs/mba-programs/mba-full-time"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "GradAid (need-based) limited to US citizens/PRs; international eligibility for merit awards not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Applicants typically have 3-5 years of experience. Class size, % international and score figures not on pages read.",
+          "source_url": "https://carey.jhu.edu/programs/mba-programs/mba-full-time",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": "Class of 2025: 91% accepted a full-time offer within 90 days; 100% of internship seekers placed.",
+          "source_url": "https://carey.jhu.edu/programs/mba-programs/mba-full-time",
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts paraphrased",
+          "costs.tuition_per_year: Fall 2026 cohort rate; Fall 2027 rate may differ",
+          "outcomes.class_profile: not published on pages read",
+          "outcomes.employment: salary not given",
+          "funding: international eligibility of merit awards not stated"
+        ],
+        "last_verified": "2026-12-28"
       }
     }
   ]

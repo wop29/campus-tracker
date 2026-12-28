@@ -557,7 +557,7 @@
         ],
         "rounds": [],
         "rolling": false,
-        "notes": "Fall 2027 deadlines not yet published. For Fall 2026 the page showed: priority (scholarship) deadline Dec 15, 2025; final deadline May 15, 2026; decisions by Jul 1, 2026. Expect a similar pattern.",
+        "notes": "Fall 2027 deadlines not yet published (rechecked 2026-12-28; apply page still shows the Fall 2026 cycle). For Fall 2026: applications opened Oct 1, 2025; priority (scholarship) deadline Dec 15, 2025; final deadline May 15, 2026; decisions by Jul 1, 2026. Applications are reviewed on a rolling basis; after the final deadline only if space remains (contact gradengr@uci.edu). International applicants should apply early to allow 4-6 weeks for visa paperwork.",
         "source_url": "https://meng.eng.uci.edu/apply"
       },
       "eligibility_indonesia": {
@@ -649,10 +649,10 @@
       "undergrad_faculty_notes": [],
       "notes": "9-month (3-quarter) program, extendable to 15 months. CEE concentration has Sustainable Infrastructure and Data Science tracks. Apply page content is from the Fall 2026 cycle.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application.rounds: Fall 2027 deadlines not published",
+          "application.rounds: Fall 2027 deadlines not published as of 2026-12-28 (Fall 2026 pattern in notes)",
           "tests: Fall 2027 GRE policy not published",
           "program.stem_designated: not stated",
           "essays: video questions not published",
@@ -792,6 +792,211 @@
           "funding: international scholarships not described",
           "program.stem_designated: not stated",
           "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-irvine-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Irvine",
+        "country": "United States",
+        "city": "Irvine",
+        "control": "public",
+        "website": "https://uci.edu",
+        "international_page_url": "https://admissions.uci.edu/apply/international-students.php"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, Paul Merage School of Business",
+        "duration_months": null,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://merage.uci.edu/programs/mba/full-time-mba/index.html",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2026-12-11",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-02-26",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-05-21",
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Dates published without a year; dated here for Fall 2027 entry. Incomplete applications roll to the next round. Two-year program; two years professional experience required. Later rounds may be tight for visa processing.",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's equivalent; unofficial transcripts from all institutions with English translation. Two formal letters required if GPA below 3.0.",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Merage requires official TOEFL or IELTS but lists no minimum; UCI Graduate Division minimums shown (TOEFL 80, or 4 on new scale; IELTS 7). Duolingo/PTE not mentioned.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Waived if degree from an institution where English is the sole language of instruction (WHED); most Indonesian universities will not qualify.",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional (highest total used, valid 5 years). Without a score, submit an essay showing MBA readiness. Score needed to be considered for the Full Ride Scholarship.",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Written essay (prompt not published on public page)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Video essay (prompt not published on public page)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay",
+            "word_limit": null,
+            "required": false
+          },
+          {
+            "prompt": "MBA readiness essay (only if no GMAT/GRE submitted)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One written and one video essay",
+        "note": "Prompts and limits not on public pages.",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Two professional references; two formal letters required if GPA below 3.0.",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts (translated)",
+        "English test"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "",
+        "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/admissions.html"
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Military/veteran waivers only.",
+        "tuition_per_year": 70481,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar MBA nonresident total $70,481.44 per year incl. Professional Degree Supplemental Tuition $34,539, Nonresident Supplemental Tuition $12,245 and health insurance $7,771.86. Estimate.",
+        "living_cost_per_year": 38640,
+        "living_currency": "USD",
+        "living_source_note": "Merage 9-month off-campus budget: room & board $29,479 + books $2,009 + personal $3,489 + transport $3,663 (on-campus room & board $17,222).",
+        "source_url": "https://reg.uci.edu/fees/2026-2027/business.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merage MBA scholarships",
+            "amount_text": "80-90% of students receive scholarships",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://merage.uci.edu/programs/mba/full-time-mba/financial-aid.html"
+          },
+          {
+            "name": "Full Ride Scholarship",
+            "amount_text": "Full program tuition; GMAT/GRE score required",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://merage.uci.edu/programs/mba/full-time-mba/financial-aid.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International students pointed to private loans and external scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "About one-third international; average work experience 5 years; small class. Class size not stated on page (profile PDF linked).",
+          "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/index.html"
+        },
+        "employment": {
+          "note": "91% landed jobs within six months; average salary $122K.",
+          "source_url": "https://merage.uci.edu/programs/mba/full-time-mba/index.html"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-designated two-year MBA in Irvine.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts and word limits not public",
+          "application.rounds: year not printed on page",
+          "english: Merage minimums not published (Graduate Division used)",
+          "funding: international eligibility for merit awards not stated",
+          "outcomes.class_profile: detailed figures only in PDF not read"
         ]
       }
     }

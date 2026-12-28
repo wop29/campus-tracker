@@ -303,9 +303,9 @@
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Not mentioned",
-        "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/12805/msc-international-business-and-management/",
-        "accessed": "2026-12-22"
+        "note": "Course application section lists no references (statement of purpose, transcripts, English test only). Manchester general guidance: some courses need two references, submitted via the referee portal",
+        "source_url": "https://www.manchester.ac.uk/study/masters/admissions/how-to-apply/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts (1st and 2nd year)",
@@ -350,12 +350,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "recommendations: not mentioned",
           "interview: not mentioned",
-          "living_cost: not retrieved"
+          "living_cost: not retrieved",
+          "recommendations: not listed in course application section; Manchester says some courses need two (official how-to-apply page)"
         ]
       }
     },
@@ -853,16 +853,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Personal statement not mentioned on course page",
+        "note": "Course application section asks only for degree certificates/transcripts, English certificate and CV; no personal statement listed",
         "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/01211/msc-international-development-public-policy-and-management/",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Not mentioned",
-        "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/01211/msc-international-development-public-policy-and-management/",
-        "accessed": "2026-12-22"
+        "note": "Not listed in course application section. Manchester general guidance: some courses need two references via the referee portal",
+        "source_url": "https://www.manchester.ac.uk/study/masters/admissions/how-to-apply/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "degree certificates",
@@ -879,7 +879,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Course application section mentions no application fee (other Manchester courses such as MSc IBM charge £60)",
         "tuition_per_year": 30500,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -908,13 +908,267 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "english: unclear if standard or advanced SEED level applies",
-          "application_fee: not stated",
-          "personal statement / references: not stated",
-          "living_cost: not retrieved"
+          "living_cost: not retrieved",
+          "essays: no personal statement listed in course application section (official course page)",
+          "recommendations: not listed in course application section",
+          "application_fee: none stated in course application section"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-university-of-manchester-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Manchester",
+        "country": "United Kingdom",
+        "city": "Manchester",
+        "control": "public",
+        "website": "https://www.manchester.ac.uk",
+        "international_page_url": "https://www.manchester.ac.uk/study/international/country-specific-information/indonesia/entry-requirements/"
+      },
+      "program": {
+        "name": "The Manchester Full-Time MBA, Alliance Manchester Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/",
+        "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/01039/mba-manchester-full-time-mba/all-content/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 5",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 6",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 7",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 8",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-09",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last round for applicants needing a UK student visa"
+          },
+          {
+            "name": "Round 9",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": "17:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "UK candidates and those not needing a student visa only"
+          }
+        ],
+        "rolling": false,
+        "notes": "18-month or 15-month options. Minimum 3 years full-time post-graduation work experience. Scholarship applications (3-4 slide PDF) go in with the MBA application.",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/how-to-apply/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Strong undergraduate result, normally UK 1:1 or 2:1 equivalent and top 25% of class; experiential route possible without a degree.",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/entry-requirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Before Jan 2026: 90 with 22 per section; from Jan 2026: 4.5 overall, 4.5 Speaking/Writing, 4.0 Listening/Reading",
+        "duolingo": null,
+        "pte": 70,
+        "other": "PTE 70-75 with 64-69 per section; Cambridge C1 Advanced 176-184 (169 per section). At-home/online tests not accepted.",
+        "waiver_note": "Nationals of majority English-speaking countries, or bachelor's (3+ years) from such a country",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/entry-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "One admissions test required: GMAT, GRE, Executive Assessment or the online Manchester Admissions Test (all weighted equally). No published minimum; GMAT superscore considered.",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/how-to-apply/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What makes you a strong candidate for the Manchester MBA programme?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "(Post-MBA aspirations) Describe your career aspirations and what you hope to achieve after completing the MBA.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two essays",
+        "note": "Limits are minimums: essay 1 at least 400 words, essay 2 at least 300 words. Essay 2 wording partly paraphrased.",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "optional: 1-2 from current or previous employers",
+        "note": "Referees email references directly to admissions",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/how-to-apply/"
+      },
+      "other_documents": [
+        "CV (max 2 pages)",
+        "degree certificates and transcripts (with official translations)",
+        "admissions test score",
+        "optional scholarship presentation"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "After application review",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee",
+        "tuition_per_year": 51500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total programme fee for 15- or 18-month format; one fee for all applicants",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "",
+        "source_url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/fees-funding/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Manchester Bee scholarships (Brilliant, Global, Empowered, Inclusive, Impactful, Innovative, Remarkable, Fearless)",
+            "amount_text": "GBP 5,150-25,750; one award per applicant",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/fees-funding/"
+          },
+          {
+            "name": "Forte Foundation Fellowship",
+            "amount_text": "Five awards of GBP 30,000 for women; Rounds 1-5",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.alliancembs.manchester.ac.uk/study/mba/full-time-mba/fees-funding/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Apply via a 3-4 slide PDF with the application. Course page says self-funders are automatically considered; the fees page asks for the presentation. Joseph Wright and Masood awards are UK-only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Typically about 100 students from 30 nationalities",
+          "source_url": "https://www.manchester.ac.uk/study/masters/courses/list/01039/mba-manchester-full-time-mba/all-content/"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application: decision dates not published",
+          "english.duolingo: not listed",
+          "costs.living_cost_per_year: not published",
+          "outcomes.employment: not read",
+          "funding: conflicting info on automatic scholarship consideration"
         ]
       }
     }

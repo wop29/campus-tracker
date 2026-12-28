@@ -348,15 +348,15 @@
         "application_fee": 150,
         "fee_currency": "USD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 78550,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Tuition billed quarterly; total program tuition not shown on readable pages (FAS cost table did not load).",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Whole 11-month program: $1,571 per unit x 50 units (Summer 2026 cohort; self-supporting, same for all residencies). Campus fees about $9,413 for the year including mandatory health insurance $6,660, plus a one-time $200 international visa administration fee. Summer 2027 cohort rate not yet published.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": "Not captured",
-        "source_url": "https://rady.ucsd.edu/programs/ms-business-analytics/tuition-aid.html",
-        "accessed": "2026-12-22"
+        "source_url": "https://students.ucsd.edu/finances/fees/registration/2026-27/rady.html",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -395,11 +395,11 @@
       "undergrad_faculty_notes": [],
       "notes": "50 units, 11 months.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not captured (fee table not readable)",
-          "costs.living_cost_per_year: not captured",
+          "costs.tuition: Summer 2027 cohort rate not yet published (2026 cohort used)",
+          "costs.living_cost_per_year: not captured (FAS cost table does not load)",
           "outcomes: cohort profile not captured",
           "admissions page copy had unknown retrieval date; deadlines look current (Oct 2026-May 2027)"
         ]
@@ -482,17 +482,17 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": "See CSE Graduate Application Checklist (not captured)",
-        "note": "",
-        "source_url": "https://cse.ucsd.edu/graduate/admissions",
-        "accessed": "2026-12-22"
+        "personal_statement": "Statement of purpose, no word limit (be concise): past accomplishments in computer science and engineering, why you are qualified, goals in graduate school",
+        "note": "Cannot be edited after submission.",
+        "source_url": "https://cse.ucsd.edu/node/87",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "Number not captured; varies by program.",
-        "source_url": "https://catalog.ucsd.edu/graduate/admission/index.html",
-        "accessed": "2026-12-22"
+        "count": 3,
+        "from": "generally academic; research/project advisors or professional/industry referees also acceptable",
+        "note": "Three required; more allowed.",
+        "source_url": "https://cse.ucsd.edu/node/87",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Transcripts",
@@ -539,14 +539,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "essays and recommendations: not captured",
           "program.duration_months: not stated",
           "costs: possible PDST not confirmed",
           "costs.application_fee: CSE page silent; $155 from other UCSD departments",
-          "application.rounds: deadline passed"
+          "costs.living_cost_per_year: not captured",
+          "application.rounds: deadline passed (Dec 16, 2026)"
         ]
       }
     },
@@ -877,6 +877,198 @@
           "costs.living_cost_per_year: not captured",
           "funding amounts not captured",
           "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-san-diego-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, San Diego",
+        "country": "United States",
+        "city": "La Jolla (San Diego)",
+        "control": "public",
+        "website": "https://ucsd.edu",
+        "international_page_url": "https://admissions.ucsd.edu/international/"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, Rady School of Management",
+        "duration_months": null,
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://rady.ucsd.edu/programs/mba/",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3 (Fellowship & International Deadline)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last deadline for international applicants and fellowship consideration."
+          },
+          {
+            "name": "Round 4 (Domestic Deadline)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Program starts late August 2027. Decisions on a rolling basis after Round 1; no fixed decision dates. Designed for 3-5 years of work experience.",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's equivalent; test recommended unless you have a four-year US-accredited degree, 3.0+ GPA, 36+ months full-time work by start, and B or higher in a quantitative course.",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "University minimum 85; competitive Rady scores above 100. Scores valid two years.",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "",
+        "waiver_note": "Degree from a regionally accredited US school taught solely in English or a foreign school teaching solely in English (checked in WHED only).",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Test optional; score recommended if you do not meet all four criteria (four-year US degree, 3.0+ GPA, 36+ months work, B+ in quantitative course). GMAT only from a single sitting.",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Written essay (paraphrased; opens \"We don't expect that you have your whole career figured out\"): your specific career goals, including MBA internship and short- and long-term post-MBA plans, the gaps you need to address and how you would use Rady's resources to close them.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Please introduce yourself to your classmates. Tell us something we would not otherwise know from your application.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What would be your dream vacation and who would you go with?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "500-word written essay plus 90-second video (30s intro + 60s answer)",
+        "note": "Written prompt wording only partly verbatim.",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "ideally one from a current supervisor or manager",
+        "note": "Application incomplete until both submitted.",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test or waiver"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Required for admission, by invitation, via Zoom.",
+        "source_url": "https://rady.ucsd.edu/programs/mba/admissions/"
+      },
+      "costs": {
+        "application_fee": 200,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Non-refundable; same for domestic and international.",
+        "tuition_per_year": 75853,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "TritonLink MBA (state-supported) nonresident annual total $75,853.17 incl. MBA PDST $40,473, Nonresident Supplemental Tuition $12,245 and health insurance $6,660. May not be final.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Financial aid COA table did not load.",
+        "source_url": "https://students.ucsd.edu/finances/fees/registration/2026-27/rady.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Rady merit scholarships and donor fellowships",
+            "amount_text": "Not published; 100% of the previous two cohorts received a fellowship or scholarship",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-01",
+            "url": "https://rady.ucsd.edu/programs/mba/tuition-aid.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Domestic and international admits automatically considered. Graduate Opportunity Grants need FAFSA (not for internationals)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Rady states the program is designed for 3-5 years of work experience.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months / stem_designated: not stated on pages read",
+          "application.rounds.decision_date: rolling, none published",
+          "essays: written prompt only partly verbatim",
+          "costs.living_cost_per_year: COA table not readable",
+          "outcomes: class profile and employment not found on pages read"
         ]
       }
     }

@@ -634,6 +634,156 @@
           "english: program section empty; university minimums used"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-victoria-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Victoria",
+        "country": "Canada",
+        "city": "Victoria",
+        "control": "public",
+        "website": "https://www.uvic.ca",
+        "international_page_url": "https://www.uvic.ca/undergraduate/info-for/international-students/index.php"
+      },
+      "program": {
+        "name": "Gustavson MBA in Sustainable Innovation",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.uvic.ca/gustavson/gill/mba/admissions/index.php",
+        "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/business-cred/business-administration-mba.php",
+        "degree_type": "mba",
+        "field_group": "business"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-30",
+            "deadline_time": null,
+            "timezone": "America/Vancouver",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'apply by April 30' with no year; applied to 2027 cycle. Separate international deadline not stated."
+          }
+        ],
+        "rolling": false,
+        "notes": "Email mba@uvic.ca for an informal pre-assessment.",
+        "source_url": "https://www.uvic.ca/gustavson/gill/mba/admissions/index.php"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Minimum 5 years full-time work experience. UVic graduate studies lists Indonesian S1 with 3.0/4.0 as general minimum guide; no MBA-specific GPA published.",
+        "source_url": "https://www.uvic.ca/graduate/admissions/admission-requirements/additional-international-applicant-information/index.php",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": []
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "UVic graduate-wide minimum (20 per section before 2026-01-21; new scale 4.5 overall, 4.0 per section). MBA-specific minimum not shown.",
+        "duolingo": null,
+        "pte": 65,
+        "other": "CAEL 70; Cambridge C1/C2 180 (graduate-wide)",
+        "waiver_note": "Waived with degree from a designated English-speaking country or English-medium institution; departments may set higher minimums",
+        "source_url": "https://www.uvic.ca/graduate/admissions/language-proficiency/index.php"
+      },
+      "tests": {
+        "gmat_gre": "waivable",
+        "note": "Applicants 'may be required' to take GMAT, GRE or Executive Assessment depending on experience and credentials; criteria not published",
+        "source_url": "https://www.uvic.ca/gustavson/gill/mba/admissions/index.php",
+        "sat_act": "not_applicable"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Tell us about your career goals and how the UVic MBA will help you achieve them.",
+            "word_limit": 700,
+            "required": true
+          },
+          {
+            "prompt": "Tell us why the UVic MBA in Sustainable Innovation is a good fit for you and why you are a good fit for our program.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Career road map (500-700 words) plus 3-minute sustainable innovation video",
+        "note": "Second item is a 3-minute video uploaded as an unlisted link",
+        "source_url": "https://www.uvic.ca/gustavson/gill/mba/admissions/index.php"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Online assessment reports; optional letter upload",
+        "source_url": "https://www.uvic.ca/gustavson/gill/mba/admissions/index.php"
+      },
+      "other_documents": [
+        "resume/CV with dated roles",
+        "transcripts",
+        "career road map",
+        "3-minute video",
+        "GMAT/GRE/EA if required",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not stated",
+        "source_url": "https://www.uvic.ca/gustavson/gill/mba/admissions/index.php"
+      },
+      "costs": {
+        "application_fee": 187,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "UVic graduate international rate (any documents from outside Canada)",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program cost only via UVic tuition estimator; no figure on MBA page",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not published on MBA pages",
+        "source_url": "https://www.uvic.ca/graduate/admissions/how-to-apply/index.php"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Funding section on MBA tuition page empty"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Designated full-time but delivered in person one weekend per month over 24 months for working professionals; optional co-op. Indonesians should confirm study-permit fit with the school before applying.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition: only via estimator",
+          "english: MBA-specific minimum not shown (graduate-wide used)",
+          "tests: waiver criteria not published",
+          "interview: not stated",
+          "funding: none listed",
+          "outcomes: not published",
+          "international eligibility/study permit for weekend format: not stated"
+        ]
+      }
     }
   ]
 }
