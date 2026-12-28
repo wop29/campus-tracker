@@ -240,9 +240,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year honours degree, min 75% (B+) over last 20 courses.",
-        "source_url": "https://telfer.uottawa.ca/en/mscmgt/admission/",
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "uOttawa graduate admission equivalencies (Indonesia, master's): Sarjana / Insinyur / Sarjana Baccalaureat (S1), minimum Baik (good) or B.",
+        "source_url": "https://www.uottawa.ca/graduate-studies/international/study-uottawa/admission-equivalencies",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -331,13 +331,13 @@
       "undergrad_faculty_notes": [],
       "notes": "MSc includes a research project (1 year) or thesis (2 years); co-op option available.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: amount not stated",
-          "tuition_per_year: only approx per-term figure",
           "duration: 1-year research project option, 2-year thesis option",
-          "program has research component; check if fits 'taught' scope"
+          "program has research component; check if fits 'taught' scope",
+          "costs.application_fee: graduate applications go through OUAC; amount shown only as 'total amount owing' in OUAC, not published on uOttawa pages",
+          "costs.tuition_per_year: uOttawa international fee tables (dnn.uottawa.ca) not readable; Telfer gives approx CAD 11,300 per term only"
         ]
       }
     },
@@ -380,9 +380,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Honours BSc in computer science or equivalent, min B (70%). Catalogue also lists an identified supervisor (relevant to thesis options).",
-        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/",
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "uOttawa graduate admission equivalencies (Indonesia, master's): Sarjana / Insinyur / Sarjana Baccalaureat (S1), minimum Baik (good) or B.",
+        "source_url": "https://www.uottawa.ca/graduate-studies/international/study-uottawa/admission-equivalencies",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -464,9 +464,10 @@
         "confidence": "low",
         "gaps": [
           "deadlines: not found (requirements tool not readable)",
-          "tuition: fee table page not readable",
           "references/statement: not listed in catalogue",
-          "supervisor requirement may apply only to thesis option (unclear)"
+          "supervisor requirement may apply only to thesis option (unclear)",
+          "costs.tuition_per_year: uOttawa international fee tables (dnn.uottawa.ca) not readable (rechecked 2026-12-28)",
+          "recommendations: general uOttawa page says letters only if the program requires them; program requirements tool not readable"
         ]
       }
     },
@@ -509,9 +510,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's in civil engineering (or closely related), min B (70%); other engineering/science may need qualifying courses.",
-        "source_url": "https://catalogue.uottawa.ca/en/graduate/master-engineering-civil-engineering/",
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "uOttawa graduate admission equivalencies (Indonesia, master's): Sarjana / Insinyur / Sarjana Baccalaureat (S1), minimum Baik (good) or B. Program: bachelor's in civil engineering, minimum B (70%).",
+        "source_url": "https://www.uottawa.ca/graduate-studies/international/study-uottawa/admission-equivalencies",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -602,8 +603,9 @@
         "confidence": "low",
         "gaps": [
           "deadlines: not found (requirements tool not readable)",
-          "tuition: fee table page not readable",
-          "references/statement: not listed"
+          "references/statement: not listed",
+          "costs.tuition_per_year: uOttawa international fee tables (dnn.uottawa.ca) not readable (rechecked 2026-12-28)",
+          "deadlines/essays/references: catalogue defers to the program requirements tool, which is not readable (rechecked 2026-12-28)"
         ]
       }
     },
@@ -669,22 +671,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Honours degree in social sciences, arts, management or law, min 75% (B+); basic micro and macro economics required (or remedial course in first term).",
-        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "uOttawa graduate admission equivalencies (Indonesia, master's): Sarjana / Insinyur / Sarjana Baccalaureat (S1), minimum Baik (good) or B.",
+        "source_url": "https://www.uottawa.ca/graduate-studies/international/study-uottawa/admission-equivalencies",
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
         "toefl_ibt": null,
         "toefl_note": "TOEFL 'or equivalent' required if degree not from an English or French university; minimum not stated on page.",
         "duolingo": null,
-        "pte": null,
-        "other": null,
-        "waiver_note": "",
-        "source_url": "https://uottawa.ca/faculty-social-sciences/public-international-affairs/graduate/programs/essential-info",
-        "accessed": "2026-12-22"
+        "pte": 60,
+        "other": "IELTS writing 6.5; PTE no part below 59; CAEL 70 (no part below 60). uOttawa graduate examples; some programs require higher.",
+        "waiver_note": "uOttawa general graduate minimums; MPIA pages give no program-specific scores.",
+        "source_url": "https://www.uottawa.ca/study/graduate-studies/how-to-apply",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -752,9 +754,9 @@
         "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "english minimum: not stated on program pages",
           "references/CV: not listed on program pages",
-          "tuition: fee table page not readable"
+          "english: uOttawa general graduate example minimums; TOEFL minimum not shown",
+          "costs.tuition_per_year: uOttawa international fee tables (dnn.uottawa.ca) not readable (rechecked 2026-12-28)"
         ]
       }
     },

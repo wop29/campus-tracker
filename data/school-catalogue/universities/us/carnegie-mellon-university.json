@@ -468,13 +468,13 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "No minimum. Typical admitted range across SCS programs: TOEFL iBT 105-114, IELTS 7-8, Duolingo 130-155. TOEFL preferred.",
+        "toefl_note": "No minimum. Typical admitted range across SCS programs: TOEFL iBT 105-114, IELTS 7-8, Duolingo 130-155. TOEFL preferred. Medium of Instruction certificates not accepted; scores no older than two years.",
         "duolingo": null,
         "pte": null,
         "other": "Scores must be dated 2024-09-01 or later",
         "waiver_note": "Required for F-1/J-1 applicants whose native language is not English; no waivers.",
         "source_url": "https://www.cs.cmu.edu/education/graduate-admissions",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "gmat_gre": "optional",
@@ -544,15 +544,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Duration: most students finish in 3 semesters (an extra semester possible for career changers); 96-108 units.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application.rounds: Fall 2027 cycle already closed (2026-12-09)",
-          "english: no minimum scores published (only typical admitted ranges)",
           "program.stem_designated: not stated on program page",
           "funding: none published",
           "outcomes: class profile and employment not published",
-          "eligibility_indonesia.indonesian_bachelor_accepted: not addressed"
+          "english: no minimum score published, only typical admitted ranges (official SCS admissions page, rechecked)",
+          "eligibility_indonesia: SCS and CSD pages do not address foreign degree equivalency"
         ]
       }
     },
@@ -644,7 +644,7 @@
         "other": "",
         "waiver_note": "Waived for applicants with a previous US degree, CMU students/alumni, and UK or Canadian citizens.",
         "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "gmat_gre": "not_required",
@@ -681,7 +681,7 @@
       "costs": {
         "application_fee": 75,
         "fee_currency": "USD",
-        "fee_waiver_note": "Waivers for financial hardship, CMU alumni, GEM, McNair.",
+        "fee_waiver_note": "Fee $75, non-refundable; waivers for CMU students/alumni, GEM, McNair Scholars and financial hardship (contact admitcee@andrew.cmu.edu).",
         "tuition_per_year": 61510,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
@@ -712,14 +712,15 @@
       "undergrad_faculty_notes": [],
       "notes": "96 units; focus areas include intelligent engineered systems, climate-resilient environmental systems, sustainable energy and transportation, mechanics/materials. Applied Study track adds internship (102 units).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: no minimum scores published",
           "essays: prompts only inside application",
           "costs.tuition_per_year: college-wide engineering rate; CEE-specific rate not confirmed",
           "program.stem_designated: not stated",
-          "funding and outcomes not published"
+          "funding and outcomes not published",
+          "english: test required, no minimum or recommended score published (official CEE apply page, rechecked)",
+          "eligibility_indonesia: CEE apply page does not address foreign degree equivalency"
         ]
       }
     },
@@ -811,7 +812,7 @@
         "other": "",
         "waiver_note": "Exempt with 5+ years of work/study in listed English-speaking countries, or 4 undergraduate years at a US institution.",
         "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "gmat_gre": "waivable",
@@ -911,13 +912,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "high",
         "gaps": [
-          "english: no minimum scores published",
           "essays: prompts paraphrased",
           "funding.scholarships: amounts not published",
-          "outcomes.employment: on separate page, not collected"
+          "outcomes.employment: on separate page, not collected",
+          "english: TOEFL/IELTS/Duolingo accepted, no minimum score published (official Heinz how-to-apply page, rechecked)"
         ]
       }
     },

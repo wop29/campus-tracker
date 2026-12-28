@@ -6272,6 +6272,531 @@
      "costs.application_fee: SOPHAS fee (Liaison help page); Brown supplemental fee not confirmed"
     ]
    }
+  },
+  {
+   "record_id": "us-carnegie-mellon-university-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "Carnegie Mellon University",
+    "country": "United States",
+    "city": "Pittsburgh",
+    "control": "private",
+    "website": "https://www.cmu.edu",
+    "international_page_url": "https://www.cmu.edu/admission/admission/international-applicants"
+   },
+   "program": {
+    "name": "Master of Science in Computer Science (MSCS)",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 16,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.csd.cmu.edu/academics/masters/ms-in-computer-science",
+    "source_url": "https://www.csd.cmu.edu/academics/masters/ms-in-computer-science",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Early deadline (reduced fee)",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2026-11-18",
+      "deadline_time": "15:00",
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Fee $80 instead of $100."
+     },
+     {
+      "name": "Final deadline",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-09",
+      "deadline_time": "15:00",
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Application for Fall 2027 has closed; next opens fall 2027 for Fall 2028 entry."
+     }
+    ],
+    "rolling": false,
+    "notes": "Fall 2027 cycle closed on 2026-12-09. Use for planning Fall 2028 (dates will change).",
+    "source_url": "https://www.cs.cmu.edu/education/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Strong aptitude in math, programming and logical reasoning; technical undergraduate background helpful, CS degree not required. 15-213 (Intro to Computer Systems) expected. No country-specific degree rules published.",
+    "source_url": "https://www.csd.cmu.edu/academics/masters/ms-in-computer-science",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": null,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "No minimum. Typical admitted range across SCS programs: TOEFL iBT 105-114, IELTS 7-8, Duolingo 130-155. TOEFL preferred. Medium of Instruction certificates not accepted; scores no older than two years.",
+    "duolingo": null,
+    "pte": null,
+    "other": "Scores must be dated 2024-09-01 or later",
+    "waiver_note": "Required for F-1/J-1 applicants whose native language is not English; no waivers.",
+    "source_url": "https://www.cs.cmu.edu/education/graduate-admissions",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "gmat_gre": "optional",
+    "note": "GRE strongly recommended, especially without clear evidence of strong math skills; scores older than 5 years not accepted.",
+    "source_url": "https://www.csd.cs.cmu.edu/academics/masters/admissions",
+    "sat_act": "not_applicable",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "1-2 page statement of purpose (research interests, related experience, objectives)",
+    "note": "Some SCS programs also ask for a 1-3 minute video essay.",
+    "source_url": "https://www.csd.cs.cmu.edu/academics/masters/admissions",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic or professional",
+    "note": "Three required (up to five); at least two from faculty or recent employers.",
+    "source_url": "https://www.cs.cmu.edu/education/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV/resume",
+    "Unofficial transcripts",
+    "Statement of purpose",
+    "English test score",
+    "GRE (recommended)"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned on admissions pages.",
+    "source_url": "https://www.cs.cmu.edu/education/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 100,
+    "fee_currency": "USD",
+    "fee_waiver_note": "$80 if submitted by early deadline. Hardship fee waivers available in application.",
+    "tuition_per_year": 62200,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "SCS master's rate $31,100 per semester ($864/unit); program is typically 3 semesters, so total tuition is about 1.5x the annual figure. Fees ~ $1,040/yr plus health insurance $3,352.",
+    "living_cost_per_year": 31482,
+    "living_currency": "USD",
+    "living_source_note": "University estimate: housing $14,752 + food $8,664 + books $2,212 + personal $4,098 + travel $1,756",
+    "source_url": "https://www.cmu.edu/sfs/tuition/graduate/scs.html",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "No master's funding information published on MSCS pages."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Duration: most students finish in 3 semesters (an extra semester possible for career changers); 96-108 units.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application.rounds: Fall 2027 cycle already closed (2026-12-09)",
+     "program.stem_designated: not stated on program page",
+     "funding: none published",
+     "outcomes: class profile and employment not published",
+     "english: no minimum score published, only typical admitted ranges (official SCS admissions page, rechecked)",
+     "eligibility_indonesia: SCS and CSD pages do not address foreign degree equivalency"
+    ]
+   }
+  },
+  {
+   "record_id": "us-carnegie-mellon-university-grad-engineering",
+   "level": "graduate",
+   "school": {
+    "name": "Carnegie Mellon University",
+    "country": "United States",
+    "city": "Pittsburgh",
+    "control": "private",
+    "website": "https://www.cmu.edu",
+    "international_page_url": "https://www.cmu.edu/admission/admission/international-applicants"
+   },
+   "program": {
+    "name": "MS in Civil and Environmental Engineering (coursework)",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 16,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://cee.engineering.cmu.edu/education/graduate/ms-programs/ms-cee.html",
+    "source_url": "https://cee.engineering.cmu.edu/education/graduate/ms-programs/ms-cee.html",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "First round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-15",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "Second round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-01-31",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Deadline list shows 2027-01-31 for M.S. programs."
+     },
+     {
+      "name": "Final round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-30",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": false,
+      "note": "Only for domestic students and current US visa holders."
+     }
+    ],
+    "rolling": false,
+    "notes": "Application opens October 1.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "unknown",
+    "academic_requirement_note": "Not published on the apply page beyond transcript upload.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": null,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "TOEFL, IELTS or Duolingo required; no minimum scores published.",
+    "duolingo": null,
+    "pte": null,
+    "other": "",
+    "waiver_note": "Waived for applicants with a previous US degree, CMU students/alumni, and UK or Canadian citizens.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "gmat_gre": "not_required",
+    "note": "Official GRE scores are not accepted for review.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "sat_act": "not_applicable",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Program-specific essay questions answered in the application system",
+    "note": "Prompts not published outside the application.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic or professional",
+    "note": "Three letters uploaded before submission.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV/resume",
+    "Unofficial transcript",
+    "English test score"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned.",
+    "source_url": "https://cee.engineering.cmu.edu/education/apply.html",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 75,
+    "fee_currency": "USD",
+    "fee_waiver_note": "Fee $75, non-refundable; waivers for CMU students/alumni, GEM, McNair Scholars and financial hardship (contact admitcee@andrew.cmu.edu).",
+    "tuition_per_year": 61510,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "College of Engineering master's rate ($30,755/semester, $855/unit); SFS notes CEE may differ. Standard MS is 3 semesters (2-semester accelerated option).",
+    "living_cost_per_year": 31482,
+    "living_currency": "USD",
+    "living_source_note": "University estimate: housing $14,752 + food $8,664 + books $2,212 + personal $4,098 + travel $1,756",
+    "source_url": "https://www.cmu.edu/sfs/tuition/graduate/cit.html",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": null
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "96 units; focus areas include intelligent engineered systems, climate-resilient environmental systems, sustainable energy and transportation, mechanics/materials. Applied Study track adds internship (102 units).",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "essays: prompts only inside application",
+     "costs.tuition_per_year: college-wide engineering rate; CEE-specific rate not confirmed",
+     "program.stem_designated: not stated",
+     "funding and outcomes not published",
+     "english: test required, no minimum or recommended score published (official CEE apply page, rechecked)",
+     "eligibility_indonesia: CEE apply page does not address foreign degree equivalency"
+    ]
+   }
+  },
+  {
+   "record_id": "us-carnegie-mellon-university-grad-policy_education_health",
+   "level": "graduate",
+   "school": {
+    "name": "Carnegie Mellon University",
+    "country": "United States",
+    "city": "Pittsburgh",
+    "control": "private",
+    "website": "https://www.cmu.edu",
+    "international_page_url": "https://www.cmu.edu/admission/admission/international-applicants"
+   },
+   "program": {
+    "name": "Master of Science in Public Policy and Management (MSPPM), Heinz College",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "August 2027"
+    ],
+    "stem_designated": true,
+    "program_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Round 1",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Decisions by end of January. Recommended for international applicants."
+     },
+     {
+      "name": "Round 2",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-01-10",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Decisions by mid-March. Recommended for international applicants."
+     },
+     {
+      "name": "Rolling (space available)",
+      "type": "rolling",
+      "binding": false,
+      "deadline": "2027-06-15",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Decisions ~4 weeks after file complete. After Feb 1 may miss competitive scholarship review."
+     }
+    ],
+    "rolling": false,
+    "notes": "Tracks: Flagship 2-year, Data Analytics, Washington DC, Fast Track (1-year with work experience).",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Non-US degrees need a course-by-course credential evaluation from an approved service. Quant prep required before start (college algebra and intro statistics; Data Analytics track also precalculus and Python).",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": null,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "TOEFL, IELTS or Duolingo; no minimum scores published.",
+    "duolingo": null,
+    "pte": null,
+    "other": "",
+    "waiver_note": "Exempt with 5+ years of work/study in listed English-speaking countries, or 4 undergraduate years at a US institution.",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "accessed": "2026-12-28"
+   },
+   "tests": {
+    "gmat_gre": "waivable",
+    "note": "GRE/GMAT required unless waived: B or higher in college algebra or higher math (precalculus for Data Analytics track). 3-year avg class GRE Quant range 156-167.",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "sat_act": "not_applicable",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [
+     {
+      "prompt": "[Paraphrase] Main essay part 1: career goals",
+      "word_limit": 300,
+      "required": true
+     },
+     {
+      "prompt": "[Paraphrase] Main essay part 2: prior experience",
+      "word_limit": 500,
+      "required": true
+     },
+     {
+      "prompt": "[Paraphrase] Main essay part 3: why Heinz",
+      "word_limit": 300,
+      "required": true
+     },
+     {
+      "prompt": "[Paraphrase] Optional essay to explain gaps or weaknesses",
+      "word_limit": 250,
+      "required": false
+     }
+    ],
+    "personal_statement": "Three-part essay, 700-1,100 words total",
+    "note": "Part lengths: goals 150-300, experience 400-500, why Heinz 150-300. DC track has an extra essay.",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two required, up to three; at least one professional.",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "Resume (1-2 pages)",
+    "Official transcripts",
+    "Course-by-course credential evaluation (non-US degrees)",
+    "English test score",
+    "GRE/GMAT or waiver"
+   ],
+   "interview": {
+    "type": "video_assessment",
+    "note": "Optional but strongly recommended video interview; invitation sent after application and transcript received.",
+    "source_url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 0,
+    "fee_currency": "USD",
+    "fee_waiver_note": "No application fee.",
+    "tuition_per_year": 59140,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "$29,570 per semester; Flagship track is 4 semesters (about $118k total tuition). University fees $518/yr.",
+    "living_cost_per_year": 30520,
+    "living_currency": "USD",
+    "living_source_note": "University estimate: room/board/misc $26,050 + books $1,250 + travel $3,220. Health insurance $3,352 extra.",
+    "source_url": "https://www.cmu.edu/sfs/tuition/graduate/heinz/msppm.html",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Heinz merit-based scholarships and fellowships",
+      "amount_text": "Not published",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": "2027-02-01",
+      "url": "https://www.heinz.cmu.edu/programs/public-policy-management-master/admissions-how-to-apply"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "All rounds considered for merit awards; applying after Feb 1 may miss competitive scholarship review."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": "3-year average: 95 students, avg GPA 3.62, 32 countries, GRE Quant 156-167, avg age 25.",
+     "source_url": "https://heinz.cmu.edu/admissions/public-policy-management",
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "high",
+    "gaps": [
+     "essays: prompts paraphrased",
+     "funding.scholarships: amounts not published",
+     "outcomes.employment: on separate page, not collected",
+     "english: TOEFL/IELTS/Duolingo accepted, no minimum score published (official Heinz how-to-apply page, rechecked)"
+    ]
+   }
   }
  ],
  "skipped": [

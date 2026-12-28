@@ -834,6 +834,211 @@
           "outcomes: not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Full-Time MBA, Rutgers Business School (Newark and New Brunswick)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.business.rutgers.edu/full-time-mba",
+        "source_url": "https://www.business.rutgers.edu/full-time-mba",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-15",
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-02-15",
+            "applies_to_international": true,
+            "note": "Program page confirms January 15, 2027 for Fall 2027."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-15",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-06-15",
+            "applies_to_international": true,
+            "note": "Last round listed for internationals; after Round 4 only domestic applicants may still apply."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines page gives month/day only; Round 2 date confirmed as 2027-01-15 on the program page, other years inferred. Scholarship decisions within a week of the admission decision. Deposit due dates shorten in later rounds (30/21/14 days).",
+        "source_url": "https://www.business.rutgers.edu/full-time-mba/application-deadlines",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Upload unofficial transcript and degree certificate; no NACES evaluation required up front, though RBS may request one (WES, ECE, Spantran), mainly for three-year degrees. No minimum GPA published.",
+        "source_url": "https://business.rutgers.edu/full-time-mba/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Average score 100+ expected. TOEFL school code B355.",
+        "duolingo": 125,
+        "pte": 68,
+        "other": null,
+        "waiver_note": "Exempt with a degree from the US or another English-speaking country, English-medium instruction at your school(s), or 3+ years of full-time US work experience.",
+        "source_url": "https://business.rutgers.edu/full-time-mba/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GRE or Executive Assessment; waivers granted selectively case by case. Scores also factor into scholarship offers. Codes: GMAT/EA QK5-XT-40, GRE 5529.",
+        "source_url": "https://www.business.rutgers.edu/full-time-mba/application-checklist",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "(Summary, not verbatim) Describe the steps you have taken to prepare for the full-time MBA, given you will leave your current job, and how you expect the degree to advance your career goals.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "(Summary, not verbatim) Describe the distinctive qualities that make you stand out, and how you would become part of and contribute to the Rutgers community and MBA cohort.",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "(Summary, not verbatim) Optional: anything else the committee should know, e.g. gap years, grades or test scores.",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Two required essays (500 and 300 words) plus an optional essay, each uploaded separately",
+        "note": "Exact prompt wording could not be extracted verbatim; check the checklist page before writing.",
+        "source_url": "https://www.business.rutgers.edu/full-time-mba/application-checklist",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "not specified",
+        "note": "Registered through the online portal.",
+        "source_url": "https://www.business.rutgers.edu/full-time-mba/application-checklist",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Unofficial transcripts showing degree conferral (official on enrollment)",
+        "Degree certificate",
+        "GMAT/GRE/EA score or waiver",
+        "English test score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Interview not mentioned on the application checklist.",
+        "source_url": "https://www.business.rutgers.edu/full-time-mba/application-checklist",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Application fee waived for all applicants.",
+        "tuition_per_year": 57336,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Out-of-state/international: $28,668 tuition per semester (12+ credits); total with fees $31,582.50 per semester. Annual figure is two semesters (our calculation). 45 credits over 12 to 21 months.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.business.rutgers.edu/full-time-mba/tuition",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "RBS full-time MBA scholarships (endowed funds)",
+            "amount_text": "Amounts not published; Pharmaceutical Industry Scholars Program covers full tuition plus internship for a select few",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.business.rutgers.edu/full-time-mba/scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No separate scholarship application; decisions within a week of admission. International eligibility not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Classes 2020-2024 five-year average: 77.8% employed at graduation, 91.4% at three months, average salary $103,278.",
+          "source_url": "https://www.business.rutgers.edu/full-time-mba",
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Rutgers Business School runs the full-time MBA across its Newark and New Brunswick (Piscataway) campuses.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts summarized, verbatim text not extracted",
+          "interview: not mentioned",
+          "costs.living_cost_per_year: not published on program pages",
+          "outcomes.class_profile: not published on pages read",
+          "funding: international eligibility for scholarships not stated",
+          "application.rounds: years inferred except Round 2"
+        ]
+      }
     }
   ]
 }

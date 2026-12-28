@@ -460,12 +460,13 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "No minimum scores published by CSE or Rackham pages retrieved; programs may set their own. Scores valid 2 years.",
+        "toefl_note": "No current minimum published. CSE FAQ: test can be waived under Rackham exemptions; scores valid 2 years. An older CSE admissions page (2019-20 cycle) said MS admits 'should have a TOEFL score of at least 100' (expectation, not a cutoff; may be outdated). Rackham accepts TOEFL, IELTS, MET, ECPE and lets programs set their own minimums.",
         "duolingo": null,
         "pte": null,
         "other": "",
-        "waiver_note": "Exempt if all degrees earned where English is the only language of instruction, native speakers, current U-M students.",
-        "source_url": "https://rackham.umich.edu/admissions/applying/tests/"
+        "waiver_note": "Exempt if native English speaker, current U-M student, or your undergraduate/graduate degree is from an institution where English is the only language of instruction (not a one-year or research-only master's).",
+        "source_url": "https://rackham.umich.edu/admissions/tests",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -534,10 +535,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: minimum TOEFL/IELTS not published on retrieved pages",
+          "english: no current CSE minimum published (older page suggests TOEFL 100)",
           "costs.tuition: program-specific Engineering graduate rate not confirmed",
           "program.duration_months: not stated",
           "program.stem_designated: not stated"
@@ -598,15 +599,16 @@
         "source_url": "https://rackham.umich.edu/admissions/applying/minimum-requirements/"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 6.5,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "Department follows Rackham guidelines; no minimum score published on retrieved pages.",
+        "toefl_ibt": 84,
+        "toefl_note": "CEE minimums: TOEFL iBT 84, paper 560, MELAB 80, IELTS 6.5. New-scale (2026) TOEFL equivalent not stated. Duolingo not listed.",
         "duolingo": null,
         "pte": null,
-        "other": "",
-        "waiver_note": "Rackham exemptions (all degrees in English-only instruction, etc.).",
-        "source_url": "https://rackham.umich.edu/admissions/applying/tests/"
+        "other": "MELAB 80",
+        "waiver_note": "Exempt if native English speaker, current U-M student, or you earned a degree where English is the only language of instruction (research-only master's does not qualify).",
+        "source_url": "https://cee.engin.umich.edu/graduate-studies/admissions-information/international-applicants",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -684,10 +686,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: minimum scores not published on retrieved pages",
+          "english: new-scale TOEFL minimum not stated",
           "costs.tuition: Engineering-specific rate not confirmed",
           "program.duration_months: not stated",
           "program.stem_designated: not stated"
@@ -762,12 +764,13 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "Accepts TOEFL, IELTS, MET/ECPE (under 2 years old); minimums deferred to Rackham, which publishes none on retrieved pages.",
+        "toefl_note": "Accepts TOEFL (code 1839), IELTS, MET/ECPE; results under 2 years old. Ford page defers minimums to Rackham, and Rackham's tests page publishes no minimum (says programs set their own). No minimum found on official pages. Duolingo not mentioned.",
         "duolingo": null,
         "pte": null,
         "other": "",
         "waiver_note": "Exempt if a degree was completed with English as primary language of instruction.",
-        "source_url": "https://fordschool.umich.edu/admissions/mpp-mpa/international-applicants"
+        "source_url": "https://fordschool.umich.edu/admissions/mpp-mpa/international-applicants",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -863,10 +866,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: minimum scores not published",
+          "english: minimum scores not published (Ford defers to Rackham; Rackham publishes none)",
           "costs.tuition: program-specific rate not confirmed (general U-M graduate estimate used)",
           "outcomes.employment: no placement statistics published"
         ]

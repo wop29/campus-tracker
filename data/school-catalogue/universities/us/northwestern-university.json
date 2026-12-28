@@ -272,8 +272,9 @@
         "duolingo": null,
         "pte": null,
         "other": null,
-        "waiver_note": "Not needed with a US degree or a degree from an English-only institution; committee may still request a score.",
-        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+        "waiver_note": "Not needed with a completed degree from a US college/university, or from an institution where English was the only language of instruction (give the URL or documentation). Otherwise English is judged in the application and interview with a valid TOEFL, IELTS or Duolingo score; the committee may ask anyone for a score. No minimum scores published (rechecked 2026-12-28).",
+        "source_url": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -355,13 +356,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: no minimum scores published",
           "costs.tuition_academic_year: not stated on page",
           "stem_designated: not stated",
-          "funding: international eligibility not stated"
+          "funding: international eligibility not stated",
+          "english: no minimum scores published by Kellogg (none set)"
         ]
       }
     },
@@ -425,9 +426,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "BA/BS in Computer Science or related field; 2+ years related work experience strongly preferred; GitHub/open-source evidence reviewed.",
-        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "BA/BS in Computer Science or a related field; page refers to an undergraduate degree from an accredited four-year institution or equivalent, which a four-year S1 meets. 2+ years related work experience strongly preferred; GitHub/open-source evidence reviewed.",
+        "source_url": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -510,14 +512,14 @@
       "undergrad_faculty_notes": [],
       "notes": "Duration: four tuition quarters across ~15 months (fall, winter, spring, summer internship, fall). MSAI+X track starts in summer.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: not on page",
           "application.rounds: years not printed",
           "interview: not mentioned",
           "program.duration_months: derived from 4 quarters + summer",
-          "stem_designated: inferred from field; confirm on I-20"
+          "stem_designated: inferred from field; confirm on I-20",
+          "costs.application_fee: not stated on MSAI admissions page; application goes through the McCormick portal, not The Graduate School (checked 2026-12-28)"
         ]
       }
     },
@@ -582,19 +584,21 @@
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+        "academic_requirement_note": "Transcripts listing all post-secondary courses year by year with grades; official English translations for non-English documents. TGS degree-equivalency rules exist but their text could not be read.",
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
         "ielts_min_band": null,
         "toefl_ibt": 85,
-        "toefl_note": "TOEFL iBT 85 (CBT 213, PBT 550). Page's score-age note still refers to Fall 2026.",
+        "toefl_note": "MS minimums: iBT 85 (CBT 213, PBT 550) or IELTS 7.",
         "duolingo": null,
         "pte": null,
         "other": null,
         "waiver_note": "Not required with a degree from an English-language institution.",
-        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -624,17 +628,18 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
-        "fee_currency": null,
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
-        "tuition_currency": null,
-        "tuition_academic_year": null,
-        "tuition_note": "Not listed on department page; not in McCormick SFS table (likely Graduate School rate).",
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "The Graduate School (TGS) fee $95, non-refundable; MS applicants apply through TGS ApplyWeb and fees must be paid by June 30, 2027. TGS waivers are for US citizen/PR PhD/MFA applicants only.",
+        "tuition_per_year": 70986,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "The Graduate School full-time master's rate $23,662 per quarter x 3 quarters (computed). Plus student health fee $298/quarter, U-Pass $125/quarter, NU-SHIP $5,996/year.",
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": null,
-        "source_url": "https://www.mccormick.northwestern.edu/civil-environmental/academics/masters/admissions"
+        "source_url": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -654,14 +659,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Specializations: Environmental Engineering & Science; Underground Science & Engineering; Structural Engineering & Design; Transportation Systems Analysis & Planning; Architectural Engineering & Sustainable Design.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "costs: fee and tuition not found",
           "program.duration_months: not stated",
           "interview: not stated",
           "funding: not captured",
-          "stem_designated: inferred from field"
+          "stem_designated: inferred from field",
+          "costs.tuition_per_year: TGS master's rate assumed since MS applies via TGS ApplyWeb; McCormick SFS table does not list this MS",
+          "eligibility_indonesia: TGS degree-equivalency page content not readable"
         ]
       }
     },
@@ -725,9 +731,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Records from outside the US and English-speaking Canada need a WES ICAP course-by-course evaluation. English: TOEFL iBT 100 or IELTS 7.0 unless an accredited degree was taught in English.",
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -768,9 +775,9 @@
         "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
       },
       "costs": {
-        "application_fee": null,
-        "fee_currency": null,
-        "fee_waiver_note": "",
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Applied through SOPHAS: $155 first program, $65 each additional (SOPHAS help center; cycle not labeled). Any Feinberg supplemental fee not stated.",
         "tuition_per_year": null,
         "tuition_currency": null,
         "tuition_academic_year": null,
@@ -778,7 +785,8 @@
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": null,
-        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html"
+        "source_url": "https://www.feinberg.northwestern.edu/sites/mph/degree-options/mph/admissions.html",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -807,13 +815,14 @@
       "undergrad_faculty_notes": [],
       "notes": "Northwestern has no MPP; MPH chosen for this field group.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "application.rounds: years not printed",
-          "costs: fee, tuition and living not found",
           "program.duration_months: 'one-year' full-time option, months not stated",
-          "funding: international eligibility not stated"
+          "funding: international eligibility not stated",
+          "costs.tuition_per_year: MPH rate not on Feinberg MPH page or Northwestern SFS 2026-27 Feinberg/TGS tables (checked 2026-12-28)",
+          "costs.living_cost_per_year: not found"
         ]
       }
     }

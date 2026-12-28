@@ -94,9 +94,9 @@
         "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": 0,
+        "count": null,
         "from": null,
-        "note": "UC does not ask for letters at application (not stated on pages read; general UC practice).",
+        "note": "Not stated on pages read.",
         "source_url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/",
         "accessed": "2026-12-28"
       },
@@ -150,7 +150,343 @@
         "gaps": [
           "application fee for international applicants not captured",
           "2026-27 / 2027-28 costs not captured (2025-26 used)",
-          "recommendation policy inferred",
+          "recommendation policy not stated",
+          "outcomes not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-santa-barbara-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Santa Barbara",
+        "country": "United States",
+        "city": "Santa Barbara, CA",
+        "control": "public",
+        "website": "https://www.ucsb.edu",
+        "international_page_url": "https://www.graddiv.ucsb.edu/how-apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Environmental Data Science (MEDS), Bren School",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 11,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (financial)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-16",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Fee sponsorship form (domestic only) due Dec 1, 2026."
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions in March."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-27 cycle for Summer 2027 start; full-time, 4 quarters (summer to spring).",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree equivalent to a UC bachelor's (usually four years of university work, above-average scholarship). Indonesia not named.",
+        "source_url": "https://www.graddiv.ucsb.edu/how-apply/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before Jan 21, 2026; 4.0 on new scale from Jan 21, 2026. Scores within two years.",
+        "duolingo": 120,
+        "pte": null,
+        "other": "PTE not accepted (not listed)",
+        "waiver_note": "Required for non-native English speakers.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not accepted for 2026-27.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "(Paraphrased) Statement of Purpose: your interest in applying data science to environmental issues and how your experience prepares you.",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Personal History Statement (narrative)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of Purpose + Personal History Statement (250+ words)",
+        "note": "Prerequisites must be done before enrolling; missing ones need a memo.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Maximum four.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Transcripts",
+        "Prerequisite verification form"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-data-science/admissions/how-apply-meds-program",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee sponsorship only for domestic applicants.",
+        "tuition_per_year": 63860,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated total for nonresident/international students over 4 quarters (includes $4,082/quarter nonresident tuition for fall, winter, spring).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://bren.ucsb.edu/incoming-meds-student-financial-and-residency-resources",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Federal aid only for US citizens/eligible non-citizens."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application fee amount not captured",
+          "living cost not captured",
+          "STEM designation not stated",
+          "outcomes not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-california-santa-barbara-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "University of California, Santa Barbara",
+        "country": "United States",
+        "city": "Santa Barbara, CA",
+        "control": "public",
+        "website": "https://www.ucsb.edu",
+        "international_page_url": "https://www.graddiv.ucsb.edu/how-apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Environmental Science and Management (MESM), Bren School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-16",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions in March 2027. Fall entry only."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-27 cycle; six quarters full-time. Environmental policy and management professional degree.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree equivalent to a UC bachelor's (usually four years of university work, above-average scholarship). Indonesia not named.",
+        "source_url": "https://www.graddiv.ucsb.edu/how-apply/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before Jan 21, 2026; 4.0 on new scale from Jan 21, 2026. Scores within two years.",
+        "duolingo": 120,
+        "pte": null,
+        "other": "PTE not accepted (not listed)",
+        "waiver_note": "Required for non-native English speakers.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE waived for 2026-27 cycle.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of Purpose (brief; about two pages recommended)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Personal History Statement (narrative, 250+ words, not duplicating SOP)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of Purpose + Personal History Statement",
+        "note": "",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Maximum four.",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume/CV",
+        "Transcripts"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/admissions-mesm/how-apply-mesm-program",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers only for US citizens/permanent residents.",
+        "tuition_per_year": 49716,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Estimated full-program total for international students $99,432 over 6 quarters (per-year figure = half). PDST expected to rise ~3%/yr.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/tuition-and-finance",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Bren General Recruitment Fellowships",
+            "amount_text": "Not stated; offered to ~25-40% of incoming MESM students",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2026-12-16",
+            "url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/tuition-and-finance"
+          },
+          {
+            "name": "Bren Diversity Fellowships",
+            "amount_text": "Not stated; includes citizens of underdeveloped countries",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://bren.ucsb.edu/masters-programs/master-environmental-science-and-management/tuition-and-finance"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "TA positions possible but competitive; do not cover nonresident tuition or PDST."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null,
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application fee amount not captured",
+          "living cost not captured",
           "outcomes not collected"
         ]
       }
