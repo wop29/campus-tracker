@@ -272,7 +272,7 @@
         "duolingo": null,
         "pte": null,
         "other": null,
-        "waiver_note": "Not needed if native English speaker or holding an undergraduate/graduate degree taught in English.",
+        "waiver_note": "Not needed if native English speaker or holding an undergraduate/graduate degree taught in English. Stern publishes no minimum scores (rechecked 2026-12-28).",
         "source_url": "https://www.stern.nyu.edu/programs-admissions/mba-programs/admissions/standardized-tests.md"
       },
       "tests": {
@@ -304,10 +304,11 @@
         "source_url": "https://www.stern.nyu.edu/programs-admissions/mba-programs/admissions/essays.md"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "Recommendation requirements not on pages reviewed.",
-        "source_url": null
+        "count": 1,
+        "from": "current supervisor (EQ Endorsement)",
+        "note": "One EQ Endorsement required, from your current supervisor (explain in the application if not possible); a second endorsement from someone who knows you professionally or personally is optional. Not from immediate family.",
+        "source_url": "https://www.stern.nyu.edu/programs-admissions/mba-programs/admissions/eq-endorsements.md",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "Resume",
@@ -321,17 +322,18 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 250,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "fee_waiver_note": "Non-refundable. Waivers for military/veterans, Teach for America/India alumni, Forte MBALaunch alumni, NYU undergrad alumni (form before submitting); economic-hardship waivers case by case. Reapplicants from a prior cycle pay no fee.",
+        "tuition_per_year": 92658,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not retrieved.",
-        "source_url": "https://bulletins.nyu.edu/graduate/engineering/cost-attendance/",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time MBA tuition, 9-month year; plus $2,040 LAUNCH orientation fee.",
+        "source_url": "https://www.stern.nyu.edu/programs-admissions/full-time-mba/financial-aid/tuition-cost-attendance.md",
         "living_cost_per_year": 42274,
         "living_currency": "USD",
-        "living_source_note": "NYU 2026-27 graduate indirect cost estimate (on-campus programs, 2 semesters): housing $24,414, food $6,910, books $1,564, transport $2,438, personal $3,146, health insurance $5,100."
+        "living_source_note": "NYU 2026-27 graduate indirect cost estimate (on-campus programs, 2 semesters): housing $24,414, food $6,910, books $1,564, transport $2,438, personal $3,146, health insurance $5,100.",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -351,16 +353,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Chosen as Stern's main full-time business master's for internationals; the MS Business Analytics & AI is a part-time modular program for working professionals (avg ~8 yrs experience) with no OPT eligibility, so it is not used here.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "costs.application_fee: not found",
-          "costs.tuition_per_year: not retrieved",
-          "recommendations: not found",
           "interview: not confirmed",
           "program.duration_months: two-year program, months estimated",
           "program.stem_designated: not checked",
-          "outcomes: class profile/employment not collected"
+          "outcomes: class profile/employment not collected",
+          "english: no minimum scores published (none set)",
+          "costs: fee from Full-time MBA policies page, tuition from cost-of-attendance page (separate sources)"
         ]
       }
     },
@@ -414,9 +415,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Expected: working knowledge of C, OOP (Java/C++), data structures, math, Windows and Unix.",
-        "source_url": "https://cs.nyu.edu/dynamic/masters/prospective-overview/masters-program-admissions-faqs/"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "GSAS requires a bachelor's degree or equivalent foreign credentials; no 3- vs 4-year rule stated, so a four-year S1 qualifies. Expected: working knowledge of C, OOP (Java/C++), data structures, math, Windows and Unix.",
+        "source_url": "https://bulletins.nyu.edu/graduate/arts-science/admissions/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -461,7 +463,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "GSAS fee waivers only for US citizens/PRs/DACA meeting set criteria.",
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
@@ -489,15 +491,15 @@
       "undergrad_faculty_notes": [],
       "notes": "30 credits (36 with a concentration), 3-4 semesters.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "application.rounds: Fall 2027 year not confirmed",
-          "costs.application_fee: GSAS fee not retrieved",
-          "costs.tuition_per_year: not retrieved",
           "program.stem_designated: not stated",
           "english.duolingo: not stated",
-          "recommendations.count: from outdated page"
+          "recommendations.count: from outdated page",
+          "costs.application_fee: amount not stated on GSAS bulletin or application-policies pages (checked 2026-12-28)",
+          "costs.tuition_per_year: GSAS charges per credit; rates only in NYU Bursar lookup tool, which could not be read"
         ]
       }
     },
@@ -636,13 +638,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Civil engineering program page itself not reviewed; requirements are Tandon-wide.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "program: civil engineering program page not reviewed (duration, STEM, credits)",
-          "costs.tuition_per_year: not retrieved",
           "essays: prompts not published",
-          "application.rounds: year not stated on page"
+          "application.rounds: year not stated on page",
+          "costs.tuition_per_year: Tandon tuition and bulletin pages point only to the NYU Bursar lookup tool, which could not be read (checked 2026-12-28)"
         ]
       }
     },
@@ -770,14 +772,15 @@
         "application_fee": 85,
         "fee_currency": "USD",
         "fee_waiver_note": "Waivers for financial hardship, NYU alumni, Peace Corps, TFA etc.",
-        "tuition_per_year": null,
+        "tuition_per_year": 62184,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not retrieved.",
-        "source_url": "https://wagner.nyu.edu/admissions/degree-checklist/mpa",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Wagner 2026-27 rate $2,591 per credit (Fall 2026-Summer 2027); registration fees included. Per-year figure computed for 12 credits in each of fall and spring ($31,092 per semester); actual cost depends on credits taken.",
+        "source_url": "https://wagner.nyu.edu/admissions/financial-aid",
         "living_cost_per_year": 42274,
         "living_currency": "USD",
-        "living_source_note": "NYU 2026-27 graduate indirect cost estimate (on-campus programs, 2 semesters): housing $24,414, food $6,910, books $1,564, transport $2,438, personal $3,146, health insurance $5,100."
+        "living_source_note": "NYU 2026-27 graduate indirect cost estimate (on-campus programs, 2 semesters): housing $24,414, food $6,910, books $1,564, transport $2,438, personal $3,146, health insurance $5,100.",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -806,13 +809,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "essays: verbatim prompts for essays 1-2 not captured",
-          "costs.tuition_per_year: not retrieved",
           "program.duration_months: not stated",
-          "funding: amounts not stated"
+          "funding: amounts not stated",
+          "costs.tuition_per_year: computed from per-credit rate at 24 credits/year; MPA-PNP total credits not confirmed"
         ]
       }
     }

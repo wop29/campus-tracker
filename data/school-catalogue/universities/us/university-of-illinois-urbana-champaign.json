@@ -502,11 +502,12 @@
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
-        "tuition_note": "MCS becomes self-supporting from Fall 2027; rates only via cost.illinois.edu calculator, not retrieved. Fee $90 for all applicants (waivers available).",
+        "tuition_note": "Fall 2027 entrants: MCS becomes a self-supporting degree, and new students are not eligible for waiver-generating assistantships (unless statutory waivers apply). Self-supporting rate not published on Siebel page (points to cost.illinois.edu calculator). For reference, 2026-27 Grainger Engineering non-resident academic-year tuition on the Registrar page is $40,444 (pre-change rate, not the MCS self-supporting rate). Fee $90 for all applicants.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": "",
-        "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees"
+        "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -526,10 +527,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: Fall 2027 self-supporting rate not retrieved",
+          "costs.tuition_per_year: Fall 2027 self-supporting MCS rate not published (calculator only)",
           "english: MCS-specific minimum page not retrieved (Graduate College minimum used)",
           "program.duration_months: not stated",
           "program.stem_designated: not stated"
@@ -644,14 +645,15 @@
         "application_fee": 90,
         "fee_currency": "USD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 40444,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Tuition not retrieved; Grainger Engineering graduate rates via cost.illinois.edu calculator.",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar 2026-27 academic-year graduate tuition, non-resident/international, Grainger Engineering & engineering-related rate (graduate base rate $32,204). Mandatory fees extra (not on this page). 2027-28 rates not yet published.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": "",
-        "source_url": "https://cee.illinois.edu/admissions/graduate/admission-requirements-and-process"
+        "source_url": "https://registrar.illinois.edu/g-tuition-rates-2627/",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -671,10 +673,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not retrieved (web fetch limit)",
+          "costs.tuition: fees not included; 2027-28 rate not yet published",
           "costs.living_cost_per_year: not retrieved",
           "program.duration_months: not stated",
           "english: CEE-specific minimum not stated (Graduate College minimum used)",
@@ -776,17 +778,18 @@
         "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 90,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "fee_waiver_note": "Graduate College fee $90 for all applicants; international applicants not eligible for waivers unless under an exchange agreement.",
+        "tuition_per_year": 44920,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Cost-recovery program; students pay all assessed tuition and fees. Current year program costs page could not be retrieved.",
-        "living_cost_per_year": null,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "MSPE estimate for fall 2026, spring 2027 and summer 2027: tuition $17,968 per fall/spring semester + $8,984 summer; fees $7,634 for the year; tuition and fees $52,554. Extra: $80 international student fee per semester, $571 per ESL course. Cost-recovery program.",
+        "living_cost_per_year": 25268,
         "living_currency": "USD",
-        "living_source_note": "",
-        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/application-materials-deadlines"
+        "living_source_note": "MSPE 2026-27 estimate: room and board $19,253, other $3,915, books $2,100. Grand total with tuition and fees $77,822.",
+        "source_url": "https://economics.illinois.edu/academics/master-science-policy-economics/admission/program-costs/2026-2027-mspe-program-costs",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -806,10 +809,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "costs: tuition, living and application fee not retrieved",
+          "costs: 2027-28 MSPE costs not yet published (2026-27 used); application fee from Graduate College page",
           "program.duration_months: not stated",
           "english: exact program minimums in separate PDF (Fall 2024 version linked)",
           "interview: not stated"

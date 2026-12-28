@@ -762,6 +762,183 @@
           "living_cost_per_year: not found"
         ]
       }
+    },
+    {
+      "record_id": "us-purdue-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "Residential One-Year MBA, Mitch Daniels School of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 11,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://business.purdue.edu/master-of-business/one-year-mba/",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed. Applicants after this date may still get aid, not guaranteed."
+          },
+          {
+            "name": "International deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for non-US citizens. Rolling decisions."
+          },
+          {
+            "name": "US citizens / current Purdue students",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Not for international applicants."
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling review and rolling decisions. Deadlines published as month/day for the Fall start; years assumed for Fall 2027 entry. Purdue's only residential MBA is this one-year program (plus an Online MBA).",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a US four-year bachelor's (16 years of education), any major; GPA above 3.5 listed as a requirement; strong technical background preferred. Certified diploma with English translation; provisional certificates and 'True Copy' documents not accepted.",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "Preferred minimum listed as 4.5 overall and in each section (new 1-6 TOEFL scale). MyBest scores not accepted. Institution code 1631.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "Duolingo 130 overall and in each subscore (preferred minimums)",
+        "waiver_note": "Waived if you earned a bachelor's, graduate or professional degree within the past 36 months at an English-medium institution in a country where English is native. Scores valid 24 months. IELTS one-skill retakes not accepted.",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required; scores considered if submitted.",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic Statement of Purpose (max 2 pages: career goals, preparation, fit) plus a Personal History Statement (background, resilience, contribution to a diverse community; optional section on academic record concerns)",
+        "note": "Exact prompt wording not reproduced on the admissions page.",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Online letters only. Faculty/instructors preferred; one should be from a direct supervisor.",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume",
+        "Transcripts (official only when requested or after admission)",
+        "Certified diploma with English translation",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interview if selected.",
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "International fee $75, non-refundable. Waived for permanent residents, Purdue students/alumni, military/veterans and approved special programs.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "International rate $1,350 per credit hour; program is 44 credit hours (about $59,400 tuition before fees, our calculation). Fees on the Bursar's professional master's fee page.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/tuition.php",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Daniels One-Year MBA merit scholarship",
+            "amount_text": "Amounts not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.purdue.edu/master-of-business/one-year-mba/tuition.php"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All admitted applicants considered; awards released about every two weeks. Apply by the early deadline for best aid chances."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average 7.5 years work experience, average GPA 3.4, 34% international (year not stated).",
+          "source_url": "https://business.purdue.edu/master-of-business/one-year-mba/class-profile.php",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Admissions page mixes MS-style wording (1-2 internships, research interests, GPA above 3.5) with a class profile averaging 7.5 years of experience and GPA 3.4; treat the GPA and internship items as preferences and confirm with admissions.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: only per-credit rate published; academic year of rate not stated",
+          "costs.living_cost_per_year: no dollar estimate on program pages",
+          "english: TOEFL shown only on new 1-6 scale; PTE not mentioned",
+          "application.rounds: years not stated on page",
+          "outcomes.employment: on separate page not read",
+          "essays.items: exact prompts not published"
+        ]
+      }
     }
   ]
 }

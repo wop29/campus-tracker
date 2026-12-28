@@ -8087,38 +8087,927 @@
      "recommendations: not required (official international apply page)"
     ]
    }
-  }
- ],
- "skipped": [
+  },
   {
    "record_id": "ca-carleton-university-grad-business",
-   "school": "Carleton University",
-   "reason": "not reached"
+   "level": "graduate",
+   "school": {
+    "name": "Carleton University",
+    "country": "Canada",
+    "city": "Ottawa",
+    "control": "public",
+    "website": "https://carleton.ca",
+    "international_page_url": "https://admissions.carleton.ca/international/"
+   },
+   "program": {
+    "name": "MBA (Sprott School of Business)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 16,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://sprott.carleton.ca/mba/mba-admissions",
+    "source_url": "https://sprott.carleton.ca/mba/mba-admissions",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fall international",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Admissions page states international deadline March 1 for September start with rolling review; page text still refers to Fall 2025, so date assumed to carry over to Fall 2027."
+     }
+    ],
+    "rolling": true,
+    "notes": "Standard MBA 16 months (4 terms); Accelerated MBA 12 months. AI-generated application materials not accepted.",
+    "source_url": "https://sprott.carleton.ca/mba/mba-admissions",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Four-year bachelor's degree with cumulative GPA at least 8.0/12 (B) on Carleton scale. Carleton Indonesia page: Sarjana (S1) accepted as the four-year bachelor equivalent for master's; minimum overall 3 (B-), minimum in the major 3.3 (B+). Programs may set higher standards.",
+    "source_url": "https://graduate.carleton.ca/international/admission-requirements/indonesia/",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 86,
+    "toefl_note": "Tests before Jan 21, 2026: 20 reading/listening, 22 speaking/writing. From Jan 21, 2026: 4.5 overall, min 5.0 writing and 4.5 other bands.",
+    "duolingo": 125,
+    "pte": 60,
+    "other": "Duolingo min 120 each sub-score; PTE min 60 each skill; CAEL 70 (60 per band). Some programs set higher minimums.",
+    "waiver_note": "Exempt if most recent degree is from a Canadian institution or from a university in an English-speaking country taught in English. Medium-of-instruction letters not accepted (so an English-taught Indonesian degree does not exempt). MBA page only says 'proficiency in English'; general graduate minimums used.",
+    "source_url": "https://graduate.carleton.ca/international/english-second-language/",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "required",
+    "note": "GMAT 550 (GMAT Focus 515) or equivalent GRE. Discretionary waiver only for recent (5 yrs) Canadian four-year degree holders with B+ in eligible field.",
+    "source_url": "https://sprott.carleton.ca/mba/mba-admissions",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of Intent",
+    "note": "Three Statement of Intent questions appear in the online application; length not stated.",
+    "source_url": "https://sprott.carleton.ca/mba/mba-application-process/",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic (professional allowed with 2+ years as manager/supervisor)",
+    "note": "",
+    "source_url": "https://sprott.carleton.ca/mba/mba-admissions",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "professional resume",
+    "transcripts",
+    "GMAT/GRE score",
+    "English test scores",
+    "passport"
+   ],
+   "interview": {
+    "type": "by_invitation",
+    "note": "Video interview for shortlisted candidates only.",
+    "source_url": "https://sprott.carleton.ca/mba/mba-application-process/",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 175,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "Graduate application fees are not waived.",
+    "tuition_per_year": 46520.61,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "International full-time Fall+Winter 2026-27 fee for MBA, incl. compulsory misc. fees. Program is 16 months so a further term is payable; Sprott page's older estimate (2024-25) was $75,000 total for international 16-month MBA.",
+    "source_url": "https://carleton.ca/studentaccounts/tuition-fees/fw-gr/f26w27-gr-international",
+    "living_cost_per_year": 20400,
+    "living_currency": "CAD",
+    "living_source_note": "Carleton undergraduate 8-month estimate (off-campus $16,000 + books $1,400 + personal $3,000); no graduate-specific 12-month estimate found",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Merit-based entrance scholarships",
+      "amount_text": "Not published",
+      "international_eligible": null,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://sprott.carleton.ca/mba/mba-admissions"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "Funding not included in admission offers; some merit awards considered near start of term."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Sprott admissions page appears partly outdated (refers to Fall 2025 and 2024-25 tuition). Re-verify in early 2027.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "application.rounds: Fall 2027 deadline not explicitly published (page refers to Fall 2025)",
+     "english: MBA-specific minimums not published",
+     "funding: amounts not published",
+     "outcomes: not published",
+     "essays: Statement of Intent questions only visible inside application"
+    ]
+   }
   },
   {
    "record_id": "ca-carleton-university-grad-cs_data_ai",
-   "school": "Carleton University",
-   "reason": "not reached"
+   "level": "graduate",
+   "school": {
+    "name": "Carleton University",
+    "country": "Canada",
+    "city": "Ottawa",
+    "control": "public",
+    "website": "https://carleton.ca",
+    "international_page_url": "https://admissions.carleton.ca/international/"
+   },
+   "program": {
+    "name": "Master of Computer Science (MCS), coursework or project pathway",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://carleton.ca/scs/future-students/graduate-studies/masters-program/",
+    "source_url": "https://graduate.carleton.ca/program/computer-science-masters/",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fall 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-01-20",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Deadline shown as January 20 without year; assumed for Fall 2027 entry. No separate international deadline listed."
+     }
+    ],
+    "rolling": false,
+    "notes": "Thesis, project or coursework pathway; coursework pathway needs no supervisor. Co-op option. Program page lists Fall entry only, deadline January 20 (year not printed).",
+    "source_url": "https://graduate.carleton.ca/program/computer-science-masters/",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Minimum requirements not stated on program page (see Carleton graduate calendar). Carleton Indonesia page: Sarjana (S1) accepted as the four-year bachelor equivalent for master's; minimum overall 3 (B-), minimum in the major 3.3 (B+). Programs may set higher standards.",
+    "source_url": "https://graduate.carleton.ca/international/admission-requirements/indonesia/",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 86,
+    "toefl_note": "Tests before Jan 21, 2026: 20 reading/listening, 22 speaking/writing. From Jan 21, 2026: 4.5 overall, min 5.0 writing and 4.5 other bands.",
+    "duolingo": 125,
+    "pte": 60,
+    "other": "Duolingo min 120 each sub-score; PTE min 60 each skill; CAEL 70 (60 per band). Some programs set higher minimums.",
+    "waiver_note": "Exempt if most recent degree is from a Canadian institution or from a university in an English-speaking country taught in English. Medium-of-instruction letters not accepted (so an English-taught Indonesian degree does not exempt).",
+    "source_url": "https://graduate.carleton.ca/international/english-second-language/",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not mentioned. SCS how-to-apply: \"A Graduate Record Examination (GRE) is not required.\"",
+    "source_url": "https://graduate.carleton.ca/program/computer-science-masters/",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of Intent (if required by program)",
+    "note": "",
+    "source_url": "https://graduate.carleton.ca/apply-online/required-documents/",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": null,
+    "from": "faculty members (academic)",
+    "note": "Carleton requires 2 or 3 referees depending on program (required-documents page); neither the program page nor the graduate calendar states the number for this program.",
+    "source_url": "https://graduate.carleton.ca/apply-online/required-documents/",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "CV (if required)",
+    "transcripts and degree certificates",
+    "English test scores",
+    "WES ICAP evaluation may be required"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "None mentioned.",
+    "source_url": "https://graduate.carleton.ca/program/computer-science-masters/",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 125,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "Not waived.",
+    "tuition_per_year": 26787.39,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "International full-time Fall+Winter fee for Master of Computer Science, incl. compulsory misc. fees.",
+    "source_url": "https://carleton.ca/studentaccounts/tuition-fees/fw-gr/f26w27-gr-international",
+    "living_cost_per_year": 20400,
+    "living_currency": "CAD",
+    "living_source_note": "Carleton undergraduate 8-month estimate (off-campus $16,000 + books $1,400 + personal $3,000); no graduate-specific 12-month estimate found",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Carleton graduate funding package",
+      "amount_text": "Not published",
+      "international_eligible": null,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://carleton.ca/scs/future-students/graduate-studies/masters-program/"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "Applicants automatically considered for funding; mainly for thesis students (not confirmed)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application.rounds: year not printed",
+     "outcomes: not published",
+     "recommendations.count: 2 or 3 per Carleton; program-specific number not published on program page or calendar (checked 2026-12-28)"
+    ]
+   }
   },
   {
    "record_id": "ca-carleton-university-grad-engineering",
-   "school": "Carleton University",
-   "reason": "not reached"
+   "level": "graduate",
+   "school": {
+    "name": "Carleton University",
+    "country": "Canada",
+    "city": "Ottawa",
+    "control": "public",
+    "website": "https://carleton.ca",
+    "international_page_url": "https://admissions.carleton.ca/international/"
+   },
+   "program": {
+    "name": "Master of Engineering (MEng) in Civil Engineering",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027",
+     "January 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://carleton.ca/engineering-design/future-students/graduate-programs/civil-engineering-meng/",
+    "source_url": "https://carleton.ca/engineering-design/future-students/graduate-programs/civil-engineering-meng/",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "All terms",
+      "type": "rolling",
+      "binding": false,
+      "deadline": "2027-03-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Graduate site lists March 1 for all entry terms and says applications accepted any time before term starts; apply early (study permit time)."
+     }
+    ],
+    "rolling": true,
+    "notes": "Coursework (5.0 credits) or project pathway; no supervisor needed. Program page: deadline March 1; applications welcome any time before term start; entry terms Fall, Summer, Winter. Carleton also offers a Master of Engineering Practice (Civil) as an alternative for international students.",
+    "source_url": "https://graduate.carleton.ca/program/civil-engineering-masters/",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Bachelor's in Civil Engineering with at least high honours standing; other engineering/science degrees may be considered with extra courses. Carleton Indonesia page: Sarjana (S1) accepted as the four-year bachelor equivalent for master's; minimum overall 3 (B-), minimum in the major 3.3 (B+). Programs may set higher standards.",
+    "source_url": "https://graduate.carleton.ca/international/admission-requirements/indonesia/",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 86,
+    "toefl_note": "Tests before Jan 21, 2026: 20 reading/listening, 22 speaking/writing. From Jan 21, 2026: 4.5 overall, min 5.0 writing and 4.5 other bands.",
+    "duolingo": 125,
+    "pte": 60,
+    "other": "Duolingo min 120 each sub-score; PTE min 60 each skill; CAEL 70 (60 per band). Some programs set higher minimums.",
+    "waiver_note": "Exempt if most recent degree is from a Canadian institution or from a university in an English-speaking country taught in English. Medium-of-instruction letters not accepted (so an English-taught Indonesian degree does not exempt).",
+    "source_url": "https://graduate.carleton.ca/international/english-second-language/",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not mentioned.",
+    "source_url": "https://carleton.ca/engineering-design/future-students/graduate-programs/civil-engineering-meng/",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of Intent (if required)",
+    "note": "",
+    "source_url": "https://graduate.carleton.ca/apply-online/required-documents/",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": null,
+    "from": "faculty members",
+    "note": "Carleton requires 2 or 3 referees depending on program (required-documents page); neither the program page nor the graduate calendar states the number for this program.",
+    "source_url": "https://graduate.carleton.ca/apply-online/required-documents/",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "CV (if required)",
+    "transcripts and degree certificates",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "",
+    "source_url": "https://carleton.ca/engineering-design/future-students/graduate-programs/civil-engineering-meng/",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 125,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "Not waived.",
+    "tuition_per_year": 33477.86,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "International full-time Fall+Winter 'Master of Engineering' fee incl. compulsory misc. fees (not listed by discipline).",
+    "source_url": "https://carleton.ca/studentaccounts/tuition-fees/fw-gr/f26w27-gr-international",
+    "living_cost_per_year": 20400,
+    "living_currency": "CAD",
+    "living_source_note": "Carleton undergraduate 8-month estimate (off-campus $16,000 + books $1,400 + personal $3,000); no graduate-specific 12-month estimate found",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "outcomes: not published",
+     "recommendations.count: 2 or 3 per Carleton; program-specific number not published on program page or calendar (checked 2026-12-28)",
+     "application.rounds: March 1 listed without year; page says applications are welcome any time before term start"
+    ]
+   }
   },
   {
    "record_id": "ca-carleton-university-grad-policy_education_health",
-   "school": "Carleton University",
-   "reason": "not reached"
+   "level": "graduate",
+   "school": {
+    "name": "Carleton University",
+    "country": "Canada",
+    "city": "Ottawa",
+    "control": "public",
+    "website": "https://carleton.ca",
+    "international_page_url": "https://admissions.carleton.ca/international/"
+   },
+   "program": {
+    "name": "Master of Public Policy and Administration (MPPA)",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://carleton.ca/sppa/mppa-program/",
+    "source_url": "https://carleton.ca/sppa/mppa-admissions/",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "International funding-consideration deadline",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "International applicants wanting funding must apply by Dec 1 (passed for Fall 2027). Applications reviewed as received; page warns Fall 2027 changes not yet in calendar."
+     }
+    ],
+    "rolling": true,
+    "notes": "One intake per year (Fall). Final deadline for non-funding applicants not stated. Duration assumed 2 years (not stated on admissions page).",
+    "source_url": "https://carleton.ca/sppa/mppa-admissions/",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Honours bachelor's or equivalent with at least B+ on last 10 credits; first-year micro and macroeconomics (B+) required or admission is conditional. Carleton Indonesia page: Sarjana (S1) accepted as the four-year bachelor equivalent for master's; minimum overall 3 (B-), minimum in the major 3.3 (B+). Programs may set higher standards.",
+    "source_url": "https://graduate.carleton.ca/international/admission-requirements/indonesia/",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 86,
+    "toefl_note": "Tests before Jan 21, 2026: 20 reading/listening, 22 speaking/writing. From Jan 21, 2026: 4.5 overall, min 5.0 writing and 4.5 other bands.",
+    "duolingo": 125,
+    "pte": 60,
+    "other": "Duolingo min 120 each sub-score; PTE min 60 each skill; CAEL 70 (60 per band). Some programs set higher minimums.",
+    "waiver_note": "Exempt if most recent degree is from a Canadian institution or from a university in an English-speaking country taught in English. Medium-of-instruction letters not accepted (so an English-taught Indonesian degree does not exempt).",
+    "source_url": "https://graduate.carleton.ca/international/english-second-language/",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No test mentioned.",
+    "source_url": "https://carleton.ca/sppa/mppa-admissions/",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of intent, max 1 page single-spaced",
+    "note": "Plus a solely-authored writing sample, ideally 8-20 pages double-spaced.",
+    "source_url": "https://carleton.ca/sppa/mppa-admissions/",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic",
+    "note": "",
+    "source_url": "https://carleton.ca/sppa/mppa-admissions/",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV",
+    "transcripts",
+    "writing sample (8-20 pages)",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "",
+    "source_url": "https://carleton.ca/sppa/mppa-admissions/",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 125,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "Not waived.",
+    "tuition_per_year": 24619.75,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "International full-time Fall+Winter MPPA fee incl. compulsory misc. fees.",
+    "source_url": "https://carleton.ca/studentaccounts/tuition-fees/fw-gr/f26w27-gr-international",
+    "living_cost_per_year": 20400,
+    "living_currency": "CAD",
+    "living_source_note": "Carleton undergraduate 8-month estimate (off-campus $16,000 + books $1,400 + personal $3,000); no graduate-specific 12-month estimate found",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "Funding considered for applications by Dec 1 (international)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application.rounds: final (non-funding) deadline for Fall 2027 not published",
+     "program.duration_months: not stated on admissions page (assumed 24)",
+     "outcomes: not published"
+    ]
+   }
   },
   {
    "record_id": "ca-concordia-university-grad-business",
-   "school": "Concordia University",
-   "reason": "not reached"
+   "level": "graduate",
+   "school": {
+    "name": "Concordia University",
+    "country": "Canada",
+    "city": "Montreal",
+    "control": "public",
+    "website": "https://www.concordia.ca",
+    "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+   },
+   "program": {
+    "name": "MBA (John Molson School of Business)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 22,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027",
+     "January 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.concordia.ca/jmsb/mba.html",
+    "source_url": "https://www.concordia.ca/jmsb/mba/admissions/faq.html",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fall 2027 (study permit applicants)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Year not printed on FAQ; assumed for Fall 2027."
+     },
+     {
+      "name": "Winter 2028 (study permit applicants)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-06-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     }
+    ],
+    "rolling": false,
+    "notes": "Applications open 12 months before the intake term. 45 credits over about 20-24 months; international students must study full-time.",
+    "source_url": "https://www.concordia.ca/jmsb/mba/admissions/faq.html",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Undergraduate degree with minimum overall B (or equivalent) from an accredited university; at least 2 years full-time post-graduation work experience (admitted average about 6 years). Concordia equivalencies (master's): Indonesian Sarjana Strata Satu / Sarjana Teknik, Sarjana / Insinyur, or Diploma IV (D4), each a minimum 4-year program, with standing 3/4 (\"Good\"). Programs may require more; no WES evaluation needed.",
+    "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/minimum-requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": 6.5,
+    "toefl_ibt": 90,
+    "toefl_note": "No section below 20. For tests after Jan 2026: 4.5 overall, no section below 4.0.",
+    "duolingo": 120,
+    "pte": null,
+    "other": "",
+    "waiver_note": "Exempt with 3 years full-time study at an accredited university in an exempt country. Scores valid 2 years. Duolingo listed as 120 overall (page shows an odd 120 section minimum; confirm).",
+    "source_url": "https://www.concordia.ca/jmsb/mba/admissions/requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "required",
+    "note": "GMAT required (GRE accepted, GMAT 'highly preferred'). No minimum; successful applicants typically above 49th percentile. Waiver only for applicants with an eligible Canadian university degree. Scores within 5 years.",
+    "source_url": "https://concordia.ca/jmsb/mba/admissions/gmat.html",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of purpose, about 500 words",
+    "note": "",
+    "source_url": "https://www.concordia.ca/jmsb/mba/admissions/application-guide.html",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic or professional (at least two professional), senior to applicant",
+    "note": "Letters valid one academic year.",
+    "source_url": "https://www.concordia.ca/jmsb/mba/admissions/requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV",
+    "transcripts",
+    "GMAT/GRE score report",
+    "passport",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "video_assessment",
+    "note": "Video interview for eligible applicants; 14 days to complete after invitation.",
+    "source_url": "https://www.concordia.ca/jmsb/mba/admissions/application-guide.html",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 100,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "Non-refundable. (General Concordia grad fee is $103; MBA pages state $100.) $250 deposit to confirm offer.",
+    "tuition_per_year": 30100,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Estimated total program cost $60,200 for international full-time (45 credits, four terms); per-year figure is half of total, computed.",
+    "source_url": "https://www.concordia.ca/jmsb/mba/tuition-aid.html",
+    "living_cost_per_year": 26521,
+    "living_currency": "CAD",
+    "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "MBA entrance scholarships (merit)",
+      "amount_text": "Not published",
+      "international_eligible": null,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.concordia.ca/jmsb/mba/tuition-aid.html"
+     }
+    ],
+    "need_based_aid_for_international": "unknown",
+    "note": "Full-time admits automatically considered; amounts not published."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": "Successful applicants average 5.5 years of work experience; average grade above B.",
+     "source_url": "https://www.concordia.ca/jmsb/mba/admissions/faq.html"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Living cost from Concordia general estimate.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application.rounds: year not printed; assumed unchanged for 2027",
+     "costs.tuition_academic_year: estimate may be for 2026-27 cohort",
+     "funding: scholarship amounts not published",
+     "outcomes.employment: not published"
+    ]
+   }
   },
   {
    "record_id": "ca-concordia-university-grad-cs_data_ai",
-   "school": "Concordia University",
-   "reason": "not reached"
+   "level": "graduate",
+   "school": {
+    "name": "Concordia University",
+    "country": "Canada",
+    "city": "Montreal",
+    "control": "public",
+    "website": "https://www.concordia.ca",
+    "international_page_url": "https://www.concordia.ca/admissions/undergraduate/international/asia-pacific.html"
+   },
+   "program": {
+    "name": "Master of Applied Computer Science (MApCompSc)",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027",
+     "January 2028",
+     "May 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+    "source_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fall 2027 (US and international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "Winter 2028 (US and international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-07-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "Summer 2028 (US and international)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-11-01",
+      "deadline_time": null,
+      "timezone": "America/Toronto",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     }
+    ],
+    "rolling": false,
+    "notes": "45 credits, course-based; normal duration 2 years full-time (1-2 years). Year not printed; dates assumed to repeat.",
+    "source_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Undergraduate degree in computer science (or graduate diploma in CS) with high standing; Concordia defines high standing as at least B average (3.00/4.30). Concordia equivalencies (master's): Indonesian Sarjana Strata Satu / Sarjana Teknik, Sarjana / Insinyur, or Diploma IV (D4), each a minimum 4-year program, with standing 3/4 (\"Good\"). Programs may require more; no WES evaluation needed.",
+    "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/minimum-requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 86,
+    "toefl_note": "No part under 20 for no English courses; 79-85 may need English courses after placement test; below 79 refused. Applies to tests from Jan 2026.",
+    "duolingo": 120,
+    "pte": 61,
+    "other": "CAEL 70; Cambridge CAE/CPE 180. PTE 61 with no part under 53. Gina Cody: IELTS 6.0 (no part below 5.5), DET 110-115 or PTE 50-56 admitted with mandatory ENCS 5721/6721 English courses.",
+    "waiver_note": "IELTS 6.5 with 6.5 in every band avoids extra English courses. Waiver with 3 years of university study in a listed exempt country.",
+    "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/english-language-proficiency.html",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not mentioned on program or requirements page.",
+    "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of purpose, about 600 words",
+    "note": "",
+    "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Gina Cody course-based programs require two letters.",
+    "source_url": "https://www.concordia.ca/gradstudies/future-students/how-to-apply/requirements.html",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV",
+    "transcripts (unofficial at application)",
+    "proof of legal status/passport",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "No interview mentioned.",
+    "source_url": "https://www.concordia.ca/academics/graduate/computer-science-mcompsci-applied.html",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 103,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "Non-refundable; no fee waivers.",
+    "tuition_per_year": 17888,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "International course-based rate $795/credit (2026-27 cohort, fixed for program); 45 credits = $35,775 total, ~$17,888/yr over 2 years (computed). Excludes compulsory fees.",
+    "source_url": "https://www.concordia.ca/students/financial/tuition-fees/rates/grad.html",
+    "living_cost_per_year": 26521,
+    "living_currency": "CAD",
+    "living_source_note": "Concordia estimate for international student renting in Montreal (2026 data), excluding tuition/compulsory fees of $41,302 from the $67,823 total",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "International Tuition Award of Excellence is for doctoral students only."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Tuition computed from per-credit rate; confirm with Concordia's fee estimator.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application.rounds: year not printed; assumed unchanged",
+     "funding: no master's entrance scholarship identified",
+     "outcomes: not published"
+    ]
+   }
   }
- ]
+ ],
+ "skipped": []
 }

@@ -316,11 +316,11 @@
         "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "Not mentioned on admissions page.",
+        "note": "No reference letters listed among required documents (resume, two essays, transcripts, test results).",
         "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "resume",
@@ -338,10 +338,10 @@
         "application_fee": 145,
         "fee_currency": "CAD",
         "fee_waiver_note": "Non-refundable; UCalgary graduate fee CAD 145 international (CAD 125 Canadian/PR)",
-        "tuition_per_year": null,
+        "tuition_per_year": 72757.44,
         "tuition_currency": "CAD",
-        "tuition_academic_year": null,
-        "tuition_note": "CAD 72,757.44 international tuition listed for 2026-27; page does not say whether per year or whole program; excludes general fees, books",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time MBA international tuition as listed, based on the 2026-2027 academic year; page does not say whether this is per year or for the whole program. Excludes general fees and books.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
@@ -353,7 +353,7 @@
           {
             "name": "Haskayne MBA entrance scholarships",
             "amount_text": "CAD 1,500-20,000",
-            "international_eligible": true,
+            "international_eligible": null,
             "auto_considered": true,
             "deadline": null,
             "url": "https://haskayne.ucalgary.ca/future-students/mba-programs/daytime/tuition-funding"
@@ -362,7 +362,7 @@
             "name": "Donor-funded MBA scholarships",
             "amount_text": "CAD 800-18,000 per award",
             "international_eligible": null,
-            "auto_considered": null,
+            "auto_considered": false,
             "deadline": null,
             "url": "https://haskayne.ucalgary.ca/future-students/mba-programs/daytime/tuition-funding"
           }
@@ -387,8 +387,8 @@
         "confidence": "medium",
         "gaps": [
           "duration_months: not stated",
-          "costs.tuition_per_year: CAD 72,757.44 listed but unclear if per year or total",
-          "recommendations: not mentioned"
+          "recommendations: not required (not listed on official admissions page)",
+          "costs.tuition_per_year: 2026-27 figure; per-year vs whole-program not stated"
         ]
       }
     },
@@ -443,9 +443,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year degree; min GPA 3.0/4.0 over last two years; B or better in one programming, one statistics and one calculus/linear algebra course.",
-        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year baccalaureate or equivalent required (UCalgary FGS). Min GPA 3.0/4.0 over last two years; B or better in programming, statistics and calculus/linear algebra. UCalgary publishes no Indonesia-specific equivalency.",
+        "source_url": "https://grad.ucalgary.ca/future-students/graduate/admissions/how-apply",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -470,9 +470,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement listed.",
+        "note": "Not required: program page lists only transcripts/degrees (references: none; test scores: none).",
         "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/data-science-and-analytics-mdsa-course",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 0,
@@ -527,8 +527,10 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: only per-course rate published",
-          "funding: not detailed"
+          "funding: not detailed",
+          "essays: not required (official program page)",
+          "costs.tuition_per_year: not applicable as annual figure; charged per course (rate in tuition_note)",
+          "eligibility_indonesia: general four-year-degree rule only; no Indonesia statement"
         ]
       }
     },
@@ -584,9 +586,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year bachelor's in civil/environmental engineering (any engineering for Project Management specialization); min GPA 3.0/4.0 over last two years.",
-        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's in civil/environmental engineering; min GPA 3.0/4.0 over last two years. UCalgary FGS requires a four-year degree or equivalent; no Indonesia-specific equivalency published.",
+        "source_url": "https://grad.ucalgary.ca/future-students/graduate/admissions/how-apply",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -611,9 +613,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement or CV mentioned.",
+        "note": "Not required: program page lists only the final transcript (references: none).",
         "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 0,
@@ -666,9 +668,11 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: only per-course rate published",
           "english: FGS default minimums used (program page refers to calendar)",
-          "application.rounds: deadline year not printed"
+          "application.rounds: deadline year not printed",
+          "essays: not required (official program page)",
+          "costs.tuition_per_year: not applicable as annual figure; charged per course (rate in tuition_note)",
+          "eligibility_indonesia: general four-year-degree rule only; no Indonesia statement"
         ]
       }
     },
@@ -723,22 +727,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year bachelor's or equivalent; min GPA 3.3/4.0 over last two years.",
-        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's or equivalent; min GPA 3.3/4.0 over last two years. No Indonesia-specific equivalency published by UCalgary.",
+        "source_url": "https://grad.ucalgary.ca/future-students/graduate/admissions/how-apply",
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.5,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
+        "toefl_ibt": 105,
+        "toefl_note": "5.0 on the new TOEFL scale for tests taken after 2026-01-21",
         "duolingo": null,
         "pte": null,
-        "other": null,
+        "other": "PTE and Duolingo not listed in MPP calendar admissions",
         "waiver_note": "",
-        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/public-policy-mpp-course",
-        "accessed": "2026-12-22"
+        "source_url": "https://calendar.ucalgary.ca/programs/MPPMPP/admissions-cMwRI",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -804,11 +808,12 @@
       "notes": "",
       "status": {
         "last_verified": "2026-12-28",
-        "confidence": "low",
+        "confidence": "medium",
         "gaps": [
-          "english: minimums not on program page",
-          "costs.tuition_per_year: only per-course rate published",
-          "funding: international eligibility for internships not stated"
+          "funding: international eligibility for internships not stated",
+          "costs.tuition_per_year: not applicable as annual figure; charged per course (rate in tuition_note)",
+          "eligibility_indonesia: general four-year-degree rule only; no Indonesia statement",
+          "english.ielts_min_band: not stated"
         ]
       }
     }

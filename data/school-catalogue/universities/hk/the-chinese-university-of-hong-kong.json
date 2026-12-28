@@ -192,7 +192,7 @@
         ],
         "rounds": [
           {
-            "name": "Deadline 1",
+            "name": "Full-time deadline",
             "type": "rolling",
             "binding": false,
             "deadline": "2027-03-31",
@@ -200,23 +200,24 @@
             "timezone": "Asia/Hong_Kong",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page lists two dates without labels; may be by applicant type"
+            "note": "Rolling admission; may close early. Early applications strongly encouraged."
           },
           {
-            "name": "Deadline 2",
+            "name": "Part-time deadline",
             "type": "rolling",
             "binding": false,
             "deadline": "2027-04-30",
             "deadline_time": null,
             "timezone": "Asia/Hong_Kong",
             "decision_date": null,
-            "applies_to_international": true,
-            "note": ""
+            "applies_to_international": false,
+            "note": "Part-time mode; not the usual route for student-visa applicants."
           }
         ],
         "rolling": true,
         "notes": "Rolling admission until places are filled; early application strongly encouraged. Apply via CUHK Business School portal (apply.bschool.cuhk.edu.hk). Programme site: masters.bschool.cuhk.edu.hk/programmes/mscfin/.",
-        "source_url": "https://www.gs.cuhk.edu.hk/index.php/programmes/business-administration/msc-finance"
+        "source_url": "https://www.gs.cuhk.edu.hk/index.php/programmes/business-administration/msc-finance",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -245,22 +246,25 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "Not listed in CUHK Graduate School document list; programmes may ask for more.",
-        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+        "personal_statement": "Personal statement (uploaded with CV; no prompt or length published)",
+        "note": "CUHK Business School master's application procedures list personal statement and CV uploads (max 2MB each); no separate essays.",
+        "source_url": "https://masters.bschool.cuhk.edu.hk/apply",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 2,
         "from": null,
-        "note": "Two confidential referee reports.",
-        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+        "note": "Two referees submit recommendations through the Postgraduate Programmes Application Portal.",
+        "source_url": "https://masters.bschool.cuhk.edu.hk/apply",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts with grading scheme",
         "graduation certificates",
         "English test score or medium-of-instruction letter",
-        "ID document",
-        "CV (likely; check Business School portal)"
+        "ID document/passport",
+        "CV",
+        "personal statement"
       ],
       "interview": {
         "type": "unknown",
@@ -268,9 +272,9 @@
         "source_url": "https://www.gs.cuhk.edu.hk/index.php/programmes/business-administration/msc-finance"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 500,
         "fee_currency": "HKD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Non-refundable; \"subject to adjustments\".",
         "tuition_per_year": 460000,
         "tuition_currency": "HKD",
         "tuition_academic_year": "2027-28",
@@ -278,7 +282,8 @@
         "living_cost_per_year": null,
         "living_currency": "HKD",
         "living_source_note": "Not published on programme pages.",
-        "source_url": "https://www.gs.cuhk.edu.hk/index.php/programmes/business-administration/msc-finance"
+        "source_url": "https://www.gs.cuhk.edu.hk/index.php/programmes/business-administration/msc-finance",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -298,16 +303,17 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not found on CUHK Graduate School pages fetched",
           "personal statement/CV: not on general document list",
           "interview: not stated",
           "living_cost_per_year: not published",
           "outcomes: not researched",
           "indonesian_bachelor_accepted: no Indonesia-specific note; general 'recognised university' rule applied",
-          "deadlines: two unlabelled dates (31 Mar and 30 Apr 2027)"
+          "deadlines: two unlabelled dates (31 Mar and 30 Apr 2027)",
+          "essays: personal statement required; no prompt or length published",
+          "application_fee: from Business School master's apply page (covers all its master's programmes)"
         ]
       }
     },
@@ -384,14 +390,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not listed in CUHK Graduate School document list; programmes may ask for more.",
-        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+        "note": "Not required: the MSc CS application procedures list transcripts, degree certificate, English proof, optional referee reports and ID only.",
+        "source_url": "https://msc.cse.cuhk.edu.hk/?page_id=142&lang=en",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 2,
         "from": null,
-        "note": "Two confidential referee reports.",
-        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+        "note": "Optional: programme page says \"Confidential recommendations from 2 referees (optional)\". (Graduate School general list says two referee reports.)",
+        "source_url": "https://msc.cse.cuhk.edu.hk/?page_id=142&lang=en",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts with grading scheme",
@@ -405,9 +413,9 @@
         "source_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 500,
         "fee_currency": "HKD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "HK$500 per programme application; non-refundable.",
         "tuition_per_year": 300000,
         "tuition_currency": "HKD",
         "tuition_academic_year": "2027-28",
@@ -415,7 +423,8 @@
         "living_cost_per_year": null,
         "living_currency": "HKD",
         "living_source_note": "Not published on programme pages.",
-        "source_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science"
+        "source_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -435,16 +444,16 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not found on CUHK Graduate School pages fetched",
           "personal statement/CV: not on general document list",
           "interview: not stated",
           "living_cost_per_year: not published",
           "outcomes: not researched",
           "indonesian_bachelor_accepted: no Indonesia-specific note; general 'recognised university' rule applied",
-          "tuition: mode for each fee figure not labelled"
+          "tuition: mode for each fee figure not labelled",
+          "essays: no personal statement required (programme application procedures list none)"
         ]
       }
     },
@@ -554,8 +563,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not listed in CUHK Graduate School document list; programmes may ask for more.",
-        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+        "note": "Not listed: Graduate School documents list (certificates, transcripts, English proof, two referee reports, ID) has no personal statement; it notes programmes may ask for more. EE department admission page blocks outside access.",
+        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 2,
@@ -575,9 +585,9 @@
         "source_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-electronic-engineering"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 500,
         "fee_currency": "HKD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "HK$500 per programme application; non-refundable.",
         "tuition_per_year": 270000,
         "tuition_currency": "HKD",
         "tuition_academic_year": "2027-28",
@@ -585,7 +595,8 @@
         "living_cost_per_year": null,
         "living_currency": "HKD",
         "living_source_note": "Not published on programme pages.",
-        "source_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-electronic-engineering"
+        "source_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-electronic-engineering",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -605,16 +616,16 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not found on CUHK Graduate School pages fetched",
           "personal statement/CV: not on general document list",
           "interview: not stated",
           "living_cost_per_year: not published",
           "outcomes: not researched",
           "indonesian_bachelor_accepted: no Indonesia-specific note; general 'recognised university' rule applied",
-          "rounds: page does not label dates as 2027-28 intake (inferred from dates)"
+          "rounds: page does not label dates as 2027-28 intake (inferred from dates)",
+          "essays: not in Graduate School document list; department page not accessible to confirm"
         ]
       }
     },
@@ -648,7 +659,7 @@
         ],
         "rounds": [
           {
-            "name": "Priority round",
+            "name": "Full-time priority round",
             "type": "priority",
             "binding": false,
             "deadline": "2027-02-28",
@@ -656,10 +667,10 @@
             "timezone": "Asia/Hong_Kong",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page shows two date sets (28 Feb/1 May and 15 Mar/31 May) without saying which applies to whom"
+            "note": "Year not printed; for 2027 intake."
           },
           {
-            "name": "Final round",
+            "name": "Full-time final round",
             "type": "regular",
             "binding": false,
             "deadline": "2027-05-01",
@@ -667,12 +678,13 @@
             "timezone": "Asia/Hong_Kong",
             "decision_date": null,
             "applies_to_international": true,
-            "note": ""
+            "note": "Part-time rounds: 15 March (priority) and 31 May (final)."
           }
         ],
         "rolling": true,
         "notes": "Rolling processing until places filled. Programme site: mph.cuhk.edu.hk.",
-        "source_url": "https://www.gs.cuhk.edu.hk/programmes/medicine/master-public-health"
+        "source_url": "https://www.mph.cuhk.edu.hk/admissions",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -702,8 +714,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not listed in CUHK Graduate School document list; programmes may ask for more.",
-        "source_url": "https://www.gs.cuhk.edu.hk/admissions/documents-required"
+        "note": "Not listed in Graduate School documents list; MPH admissions page links a separate \"documents/additional information required\" page that was not read.",
+        "source_url": "https://www.mph.cuhk.edu.hk/admissions",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 2,
@@ -723,9 +736,9 @@
         "source_url": "https://www.gs.cuhk.edu.hk/programmes/medicine/master-public-health"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 500,
         "fee_currency": "HKD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "HK$500 application fee, mandatory, paid to the Graduate School; non-refundable.",
         "tuition_per_year": 237600,
         "tuition_currency": "HKD",
         "tuition_academic_year": "2027-28",
@@ -733,7 +746,8 @@
         "living_cost_per_year": null,
         "living_currency": "HKD",
         "living_source_note": "Not published on programme pages.",
-        "source_url": "https://www.gs.cuhk.edu.hk/programmes/medicine/master-public-health"
+        "source_url": "https://www.gs.cuhk.edu.hk/programmes/medicine/master-public-health",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -753,16 +767,16 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not found on CUHK Graduate School pages fetched",
           "personal statement/CV: not on general document list",
           "interview: not stated",
           "living_cost_per_year: not published",
           "outcomes: not researched",
           "indonesian_bachelor_accepted: no Indonesia-specific note; general 'recognised university' rule applied",
-          "deadlines: two unlabelled date sets; earliest set recorded"
+          "deadlines: two unlabelled date sets; earliest set recorded",
+          "essays: programme additional-documents page not read; statement requirement unconfirmed"
         ]
       }
     },

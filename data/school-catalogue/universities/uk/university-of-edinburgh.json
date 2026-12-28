@@ -325,22 +325,22 @@
             "required": true
           },
           {
-            "prompt": "What impact do you hope to make in your career?",
+            "prompt": "What impact do you hope to make in your career, and how will the programme help? (wording as summarised on apply-process page)",
             "word_limit": null,
             "required": true
           }
         ],
-        "personal_statement": "Personal statement covering three questions (paraphrased from school guidance)",
-        "note": "Applications scored 60% academic, 40% non-academic. Word limit not published.",
-        "source_url": "https://www.business-school.ed.ac.uk/msc/selection-admissions-strategy",
+        "personal_statement": "Personal statement of about 500 words answering three questions",
+        "note": "Applications scored 60% academic, 40% non-academic (selection strategy page). Statement about 500 words total (apply-process page).",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/apply/process",
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "References requested in online application; number not stated",
-        "source_url": "https://www.business-school.ed.ac.uk/msc/management/apply",
-        "accessed": "2026-12-22"
+        "note": "Not required at application; you may add one. The School may ask for a reference during review, and it must then be provided before a decision.",
+        "source_url": "https://www.business-school.ed.ac.uk/msc/management/apply/process",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts",
@@ -403,14 +403,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "recommendations.count: not stated",
-          "essays.word_limit: not published",
           "pte/duolingo: not accepted/listed",
           "scholarships: 2027/28 details not yet published",
-          "interview: not stated"
+          "interview: not stated",
+          "recommendations: not required at application (official apply-process page); may be requested later",
+          "essays.word_limit: about 500 words in total for the statement, not per question"
         ]
       }
     },
@@ -548,12 +548,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "tuition_per_year: 2027-28 amount not extractable from fee table",
           "pte/duolingo: not listed",
-          "scholarships: none programme-specific"
+          "scholarships: none programme-specific",
+          "tuition_per_year: 2027-28 amount sits in the registry fee table, which does not come through as text (rechecked 2026-12-28)"
         ]
       }
     },
@@ -691,11 +691,11 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "tuition_per_year: not retrievable",
-          "TOEFL new-scale figure looks like a typo on official page"
+          "TOEFL new-scale figure looks like a typo on official page",
+          "tuition_per_year: 2027-28 amount sits in the registry fee table, which does not come through as text (rechecked 2026-12-28)"
         ]
       }
     },
@@ -854,11 +854,11 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "tuition_per_year: not retrievable",
-          "scholarships: none named"
+          "scholarships: none named",
+          "tuition_per_year: 2027-28 amount sits in the registry fee table, which does not come through as text (rechecked 2026-12-28)"
         ]
       }
     },

@@ -712,6 +712,187 @@
           "program format: residential vs online not confirmed in bulletin"
         ]
       }
+    },
+    {
+      "record_id": "us-penn-state-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Penn State University (University Park)",
+        "country": "United States",
+        "city": "University Park, Pennsylvania",
+        "control": "public",
+        "website": "https://www.psu.edu",
+        "international_page_url": "https://www.psu.edu/resources/international-students/admission-requirements"
+      },
+      "program": {
+        "name": "One-Year MBA (residential), Smeal College of Business, University Park",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://oneyearmba.smeal.psu.edu/",
+        "source_url": "https://oneyearmba.smeal.psu.edu/program-details",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-01",
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-02-01",
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Round 3 (international priority)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "International applicants strongly encouraged to apply by this round."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-06-01",
+            "applies_to_international": true,
+            "note": "Late for visa processing."
+          }
+        ],
+        "rolling": true,
+        "notes": "Two parts: (1) Penn State Graduate School online application (select University Park, Business Administration M.B.A., Fall 2027, 1 year Resident MBA); (2) Kira Talent recorded interview and timed essay, both within seven business days of submitting part 1. Rounds published as month/day; years inferred from the page saying it is accepting applications for the Fall 2027 cohort. Applications reviewed on a rolling basis.",
+        "source_url": "https://oneyearmba.smeal.psu.edu/program-admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a four-year US bachelor's degree from an accredited institution (a 4-year Indonesian S1 fits this rule). Credential reviews from ECE accepted, not WES. Non-English transcripts need translations. No minimum GPA published. Preprogram competencies in accounting, economics, mathematics and statistics expected.",
+        "source_url": "https://oneyearmba.smeal.psu.edu/program-admissions/international-applicants",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Penn State Graduate School minimum: TOEFL iBT 80 with speaking at least 19. Some programs may set higher minimums; Smeal points to the Graduate School page.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exemptions exist (\"with some exceptions\") but the list was not readable on the Graduate School page.",
+        "source_url": "https://gradschool.psu.edu/graduate-admissions/how-to-apply/new-applicants/requirements-for-graduate-admission/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT required; the Graduate Bulletin says GMAT/GRE scores will not be accepted for this MBA.",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/business-administration-smeal-professional/",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Program-specific questions in the application, plus a timed written essay in Kira Talent (question shown only during the session)",
+        "note": "Essay question not published in advance.",
+        "source_url": "https://oneyearmba.smeal.psu.edu/apply",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "not required",
+        "note": "No letters; give contact details for three references (name, title, relationship, contact).",
+        "source_url": "https://oneyearmba.smeal.psu.edu/apply",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume",
+        "Official transcripts and degree certificates (with translations)",
+        "Three reference contacts",
+        "English test score (international)",
+        "Proof of funding (after admission, for I-20)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "One-way recorded Kira Talent interview: three behavioral questions, timed; invitation sent within 24 hours of starting the application.",
+        "source_url": "https://oneyearmba.smeal.psu.edu/program-admissions",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 65,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 51596,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2024-25",
+        "tuition_note": "Out-of-state rate from the 2024-25 table (the program is 9 months, so this is the full program tuition). Plus fees $530, pre-term/orientation $500, and Global Immersion about $2,475. 2026-27 rates not published on the page; the page also shows conflicting older figures ($49,612).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://oneyearmba.smeal.psu.edu/program-details/tuition-aid",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No scholarships listed on the program's tuition page."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Class of 2025 (94% response): 87% employed within six months, average starting salary $83,000, high $135,000.",
+          "source_url": "https://oneyearmba.smeal.psu.edu/program-admissions",
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "9-month, STEM-designated residential MBA. Suited to recent graduates as well as experienced professionals; no work experience minimum stated.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: only 2024-25 rates published",
+          "costs.living_cost_per_year: not found on program pages",
+          "english: Duolingo/PTE acceptance and waiver list not published on pages read",
+          "essays.items: Kira timed essay question not published",
+          "funding.scholarships: none listed",
+          "outcomes.class_profile: page could not be read",
+          "application.rounds: years inferred from 'Fall 2027 cohort' statement"
+        ]
+      }
     }
   ]
 }

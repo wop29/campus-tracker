@@ -191,15 +191,16 @@
         "source_url": "https://masters.brown.edu/admissions/application-process"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 8.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "TOEFL or IELTS required for non-native speakers without a degree from an English-language institution; no minimum published on pages read.",
+        "toefl_ibt": 105,
+        "toefl_note": "Brown CS will not consider applicants below TOEFL iBT 105; Graduate School's new-scale TOEFL minimum (tests from 21 Jan 2026) is 4.5 overall",
         "duolingo": null,
         "pte": null,
-        "other": null,
-        "waiver_note": "Exempt with a degree from an English-language institution.",
-        "source_url": "https://masters.brown.edu/admissions/application-process"
+        "other": "Duolingo not mentioned (not accepted per Graduate School page)",
+        "waiver_note": "Not required with a degree from a non-US university where English is the main language of instruction (registrar letter needed for unlisted countries), a US college, or an institution in Australia, Canada (not Quebec), Ireland, NZ, South Africa or the UK",
+        "source_url": "https://cs.brown.edu/degrees/masters/faq/",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 3,
@@ -291,11 +292,11 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "fee_waiver_note": "Fee waiver: automatic for US military; others with high financial need submit a waiver form at least three days before the deadline. Fee amount not stated on pages read",
+        "tuition_per_year": 87816,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "USD 10,977 per course x 8 courses = about USD 87,816 total program tuition (2026-27 rate). Plus fees ~1,496/yr and health insurance 5,283.",
+        "tuition_note": "2026-27 Computer Science rate $10,977 per course x 8 courses (program can be finished in 8 courses in one year) = $87,816 total program tuition. Plus fees and health insurance. 2027-28 rates not published",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
@@ -316,15 +317,14 @@
         "note": "Requested within the application."
       },
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: not found",
-          "english: no minimum scores published",
           "costs.living_cost_per_year: not captured",
           "application.rounds: deadline year not printed",
           "program.stem_designated: not confirmed",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "costs.application_fee: amount not stated on Brown CS FAQ or Graduate School pages read"
         ]
       }
     },
@@ -347,15 +347,16 @@
         "source_url": "https://masters.brown.edu/admissions/application-process"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "TOEFL or IELTS required for non-native speakers without a degree from an English-language institution; no minimum published on pages read.",
+        "toefl_ibt": 90,
+        "toefl_note": "Graduate School minimum: TOEFL iBT 90 (tests before 21 Jan 2026) or 4.5 on the new scale (tests from 21 Jan 2026); IELTS 7 is the recommended minimum. Programs may set higher standards; Engineering FAQ gives no figure",
         "duolingo": null,
         "pte": null,
-        "other": null,
-        "waiver_note": "Exempt with a degree from an English-language institution.",
-        "source_url": "https://masters.brown.edu/admissions/application-process"
+        "other": "Duolingo not mentioned",
+        "waiver_note": "Not required with a degree from a non-US university where English is the main language of instruction (registrar letter needed for unlisted countries), a US college, or an institution in Australia, Canada (not Quebec), Ireland, NZ, South Africa or the UK",
+        "source_url": "https://graduateschool.brown.edu/apply/international-applicants/language-proficiency-toefl-or-ielts",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 3,
@@ -448,10 +449,10 @@
         "application_fee": null,
         "fee_currency": "USD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 81784,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Engineering rate USD 10,223 per course x 8 courses = about USD 81,784 total program tuition. Plus required fees and health insurance.",
+        "tuition_note": "2026-27 Engineering rate $10,223 per course x 8 courses = $81,784 total tuition for the 12-month ScM. Plus fees and health insurance. 2027-28 rates not published",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
@@ -463,16 +464,16 @@
         "note": ""
       },
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "tests.gmat_gre: not confirmed",
-          "english: no minimum scores",
-          "costs.application_fee: not found",
           "costs.living_cost_per_year: not captured",
           "funding: not captured",
           "application.rounds: deadline year not printed",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "costs.application_fee: amount not stated on Brown pages read",
+          "english: Graduate School-wide minimums used; Engineering FAQ gives no program figure"
         ]
       }
     },
@@ -592,13 +593,13 @@
         "source_url": "https://sph.brown.edu/admission-aid/application-requirements"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 155,
         "fee_currency": "USD",
-        "fee_waiver_note": "SOPHAS fee applies; amount not captured.",
-        "tuition_per_year": null,
+        "fee_waiver_note": "SOPHAS fee: $155 first program, $65 each additional; international waivers only for citizens living in UN Least Developed Countries. Any Brown supplemental fee not confirmed",
+        "tuition_per_year": 49554,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "USD 8,259 per course x 12 courses = about USD 99,108 total program tuition (about 49,554 per year). Plus fees and health insurance.",
+        "tuition_note": "2026-27 MPH rate $8,259 per course x 12 courses = $99,108 total program tuition, about $49,554 per year over two years. Plus fees and health insurance",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
@@ -619,14 +620,14 @@
         "note": "All applicants automatically considered for merit scholarships."
       },
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: SOPHAS fee not captured",
           "recommendations.count: inferred from Brown master's general rule",
           "application.rounds: deadline year not printed",
           "costs.living_cost_per_year: not captured",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "costs.application_fee: SOPHAS fee (Liaison help page); Brown supplemental fee not confirmed"
         ]
       }
     }

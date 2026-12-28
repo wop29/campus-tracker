@@ -276,9 +276,9 @@
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "SGS list says 'reference letters (if any)'; programme page does not specify.",
+        "note": "Optional: Lingnan SGS supporting-documents list says \"Reference letters (if any)\"; no number set and programme page names none.",
         "source_url": "https://www.ln.edu.hk/sgs/for-prospective-students/taught-postgraduate-programmes/admission-information",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "passport/identity document",
@@ -327,17 +327,17 @@
       "undergrad_faculty_notes": [],
       "notes": "Duration not stated on current pages. Other Lingnan business master's: MSc Marketing and International Business, MSc International Banking and Finance, Master of Accountancy (all apply by 2027 mid-year, see programmes-on-offer list).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated",
           "costs.tuition: 2027/28 not posted (2026/27 used)",
-          "recommendations: not specified",
           "interview: not specified",
           "english.pte/duolingo: no score given",
           "funding: no scholarships listed",
           "costs.living_cost_per_year: not published",
-          "outcomes: not published"
+          "outcomes: not published",
+          "recommendations: optional (\"if any\") per official SGS document list; no count"
         ]
       }
     },
@@ -575,17 +575,17 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "Not stated; refers to School of Graduate Studies admission information.",
-        "source_url": "https://ln.edu.hk/sgs/cpa/admission",
-        "accessed": "2026-12-22"
+        "personal_statement": "Personal statement (required in the SGS supporting-documents list; no length or prompt published)",
+        "note": "",
+        "source_url": "https://www.ln.edu.hk/sgs/for-prospective-students/taught-postgraduate-programmes/admission-information",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Not stated on programme page (Lingnan HAM page requires 2 letters only for scholarship applicants).",
-        "source_url": "https://ln.edu.hk/sgs/cpa/admission",
-        "accessed": "2026-12-22"
+        "note": "Optional: Lingnan SGS supporting-documents list says \"Reference letters (if any)\"; no number set and programme page names none.",
+        "source_url": "https://www.ln.edu.hk/sgs/for-prospective-students/taught-postgraduate-programmes/admission-information",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "passport",
@@ -631,17 +631,17 @@
       "undergrad_faculty_notes": [],
       "notes": "Alternative in health: MSc Health Analytics and Management (https://www.ln.edu.hk/sgs/ham/admission), deadline 2027-06-30, fee HKD 205,000 (2026-27), Dean's Scholarship up to HKD 200,000.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated",
           "english.pte: score not captured",
           "english.ielts_min_band: not published",
-          "essays: not stated",
-          "recommendations: not stated",
           "funding: none listed",
           "costs.living_cost_per_year: not published",
-          "outcomes: not published"
+          "outcomes: not published",
+          "recommendations: optional (\"if any\") per official SGS document list; no count",
+          "essays: personal statement required but no prompt or length published"
         ]
       }
     }

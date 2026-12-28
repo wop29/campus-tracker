@@ -222,7 +222,7 @@
           }
         ],
         "rolling": false,
-        "notes": "Pre-experience: first degree must not be in business/management and you must be no more than one year since graduating.",
+        "notes": "Michaelmas 2027 entry: applications open 9 Sep 2026, close 25 Feb 2027 23:59 UK; course funding deadline 8 Dec 2026; Gates Cambridge US round 14 Oct 2026; course starts 1 Oct 2027. Decisions in stages from January, most by end of April.",
         "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
       },
       "eligibility_indonesia": {
@@ -251,10 +251,26 @@
         "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
       },
       "essays": {
-        "items": [],
-        "personal_statement": null,
-        "note": "Essay requirements not described on apply page.",
-        "source_url": "https://www.jbs.cam.ac.uk/masters-degrees/mphil-management/apply/"
+        "items": [
+          {
+            "prompt": "Reasons for applying: why you are applying and how the programme will help your career (1,500 characters; paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Teamwork: describe a time you acted as a leader and how your peers will benefit from your teamwork (3,000 characters; paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Quantitative skills: explain how you meet the expected quantitative level, or how you will build it before starting (2,000 characters; paraphrased)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Three short written answers in the Applicant Portal (limits in characters, not words)",
+        "note": "Prompts paraphrased from the 2027 course directory 'Things you'll need' list; check exact wording in the portal. Shortlisted applicants are invited to an online interview (JBS FAQ).",
+        "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/bmjbmpmgt/apply"
       },
       "recommendations": {
         "count": 2,
@@ -302,12 +318,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: fees page not read",
-          "essays: not described on apply page",
-          "outcomes.class_profile: class profile page not read"
+          "outcomes.class_profile: class profile page not read",
+          "costs.tuition_per_year: course finance page loads fees dynamically ('Loading...'); central fees page and JBS fees page give no 2027-28 figure (rechecked 2026-12-28)",
+          "essays: prompts paraphrased, not verbatim"
         ]
       }
     },
@@ -453,13 +469,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: course finance page did not load fee",
           "costs.living_cost_per_year: not read",
           "funding: Gates details not verified on Gates site",
-          "outcomes: not published"
+          "outcomes: not published",
+          "costs.tuition_per_year: course finance page loads fees dynamically ('Loading...'); central fees page and JBS fees page give no 2027-28 figure (rechecked 2026-12-28)"
         ]
       }
     },
@@ -612,13 +628,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not displayed on course page",
           "costs.living_cost_per_year: not read",
           "interview: not stated",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "costs.tuition_per_year: course finance page loads fees dynamically ('Loading...'); central fees page and JBS fees page give no 2027-28 figure (rechecked 2026-12-28)"
         ]
       }
     },

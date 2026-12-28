@@ -268,16 +268,16 @@
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 24 in speaking and writing (Smith School general international requirement; MMA page lists no scores).",
         "duolingo": null,
         "pte": null,
-        "other": null,
-        "waiver_note": "Required if first language is not English and degree was not in English; cannot be waived.",
-        "source_url": "https://smith.queensu.ca/grad_studies/mma/program-details/admissions-requirements.php",
-        "accessed": "2026-12-22"
+        "other": "PTE and Duolingo not listed by Smith",
+        "waiver_note": "Required if first language is not English and undergraduate studies were not in English; firm requirement, cannot be waived otherwise (MMA requirements page).",
+        "source_url": "https://smith.queensu.ca/about/international-information.php",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -357,10 +357,10 @@
         "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "english: accepted tests/minimums not listed",
           "deadline: rolling, none published",
           "interview/essays: none beyond cover letter and invited interview",
-          "study permit eligibility for while-you-work format not confirmed"
+          "study permit eligibility for while-you-work format not confirmed",
+          "english: scores are Smith School general minimums; MMA page states requirement but no scores"
         ]
       }
     },
@@ -415,22 +415,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Undergraduate degree, preferably quantitative/analytical (others considered); at least 2 years relevant work experience (exceptions possible); foundational Python before start.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Undergraduate degree, preferably quantitative; 2+ years work experience. Smith requires a WES course-by-course evaluation for degrees from outside North America to confirm equivalence to a four-year Canadian bachelor's (stated on MMA requirements page; assumed same for MMAI). No Indonesia-specific statement.",
         "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 24 in speaking and writing (Smith School general international requirement; MMAI page lists no scores).",
         "duolingo": null,
         "pte": null,
-        "other": null,
+        "other": "PTE and Duolingo not listed by Smith",
         "waiver_note": "Required if first language not English and undergraduate studies not in English; cannot be waived. Tests and minimums not listed.",
-        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
-        "accessed": "2026-12-22"
+        "source_url": "https://smith.queensu.ca/about/international-information.php",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -509,9 +509,10 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english minimums not listed",
           "deadlines: rolling",
-          "study permit eligibility for while-you-work format not confirmed"
+          "study permit eligibility for while-you-work format not confirmed",
+          "english: scores are Smith School general minimums; MMAI page lists no scores",
+          "eligibility_indonesia: Indonesian S1 accepted subject to WES evaluation; no Indonesia-specific statement"
         ]
       }
     },
@@ -566,9 +567,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year bachelor's with min B- (70%) average; more weight on last 2 years; science/math degrees may be admitted.",
-        "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's with min B- (70%); foreign degrees must come from an institution accredited in its national system (SGS calendar). Queen's publishes no country equivalency list, so Indonesian S1 is assessed case by case.",
+        "source_url": "https://queensu-ca-public.courseleaf.com/graduate-studies/admission-registration/admission-registration.pdf",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -576,9 +577,9 @@
         "ielts_min_band": null,
         "toefl_ibt": 88,
         "toefl_note": "iBT 88 with writing 24, speaking 22, reading 22, listening 20 (or paper 600).",
-        "duolingo": null,
-        "pte": null,
-        "other": null,
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Duolingo: no component below 120. SGS also accepts new-scale TOEFL 4.5 overall.",
         "waiver_note": "",
         "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
         "accessed": "2026-12-22"
@@ -593,15 +594,15 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "",
-        "source_url": null,
+        "note": "Neither the MEng page nor the SGS application guide lists a statement of interest for this program.",
+        "source_url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "",
-        "source_url": null,
+        "count": 2,
+        "from": "academic (research programs) or professional (professional programs) per SGS guide",
+        "note": "MEng page does not state a count; SGS application guide requires two letters.",
+        "source_url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
         "accessed": "2026-12-22"
       },
       "other_documents": [],
@@ -612,9 +613,9 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 120,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Non-refundable; Visa or Mastercard (SGS application guide).",
         "tuition_per_year": 29963,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
@@ -643,13 +644,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not found",
-          "references and statement: not on program page (see SGS application guide)",
           "gmat_gre: not mentioned",
-          "living_cost: not collected"
+          "living_cost: not collected",
+          "essays: no statement listed by program or SGS (treated as not required)",
+          "recommendations: count from SGS guide; MEng page silent",
+          "eligibility_indonesia: no Queen's country list; accredited-institution rule only"
         ]
       }
     },
@@ -704,22 +706,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year degree with at least B+ (3.3) in each of last two years; most admits A- (3.7) or higher.",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year degree with at least B+ (3.3) in each of last two years; foreign degrees must come from an institution accredited in its national system (SGS calendar). No Queen's country list; Indonesian S1 assessed case by case.",
         "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
-        "duolingo": null,
-        "pte": null,
-        "other": null,
-        "waiver_note": "",
-        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
-        "accessed": "2026-12-22"
+        "toefl_ibt": 88,
+        "toefl_note": "SGS calendar: iBT 88 with writing 24, speaking 22, reading 22, listening 20; new-scale TOEFL 4.5 overall (SGS guide).",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Duolingo: no component below 120 (SGS guide)",
+        "waiver_note": "School of Graduate Studies default minimums; MPA page gives no program-specific scores.",
+        "source_url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -753,9 +755,9 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 120,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Non-refundable (SGS application guide).",
         "tuition_per_year": 44212,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
@@ -793,13 +795,13 @@
       "undergrad_faculty_notes": [],
       "notes": "GRE requirement is important for Indonesian applicants (no exceptions).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: test minimums not on program page",
-          "application_fee: not found",
           "interview: not mentioned",
-          "living_cost: not collected"
+          "living_cost: not collected",
+          "english: SGS default minimums (TOEFL 88 from calendar PDF)",
+          "eligibility_indonesia: no Queen's country list; accredited-institution rule only"
         ]
       }
     },

@@ -654,24 +654,24 @@
       },
       "eligibility_indonesia": {
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Undergraduate transcripts (unofficial accepted to apply); prerequisites and foreign degree rules not stated on pages checked.",
+        "academic_requirement_note": "Undergraduate transcripts (unofficial accepted to apply). PME and UChicago graduate admissions publish no country-specific degree equivalency rule.",
         "source_url": "https://pme.uchicago.edu/admissions/master-engineering-admissions/requirements-deadlines",
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "New-scale TOEFL 4.5 overall for Molecular Engineering (tests from 2026-01-21); old-scale total not captured",
+        "toefl_ibt": 90,
+        "toefl_note": "Pritzker School of Molecular Engineering: TOEFL 4.5 overall (tests on/after 2026-01-21) or 90 total (before); IELTS Academic 7.0. Published for the 2026 admission cycle. Only TOEFL iBT and IELTS Academic accepted.",
         "duolingo": null,
         "pte": null,
         "other": null,
         "waiver_note": "University Graduate School rules on who must provide proof apply; Duolingo not listed.",
-        "source_url": "https://grad.uchicago.edu/admissions/apply/english-language-requirements/required-scores",
-        "accessed": "2026-12-22"
+        "source_url": "https://grad.uchicago.edu/admissions/apply/english-language-requirements/required-scores/",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "gmat_gre": "not_required",
@@ -718,7 +718,7 @@
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": "2025-26",
-        "tuition_note": "2025-26 per-quarter rates: 3 courses $22,365; 4 courses $29,820; more than 4 $37,275. Plus Graduate Student Services Fee $503/quarter and health insurance. 2026-27 rates and total course count not captured.",
+        "tuition_note": "2026-27 rates not readable (Bursar 2026-27 page fails to load; PME tuition page links out only). 2025-26 per-quarter rates: 3 courses $22,365; 4 courses $29,820; more than 4 $37,275. Plus Graduate Student Services Fee $503/quarter and health insurance. Applicants auto-considered for partial tuition scholarships.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
@@ -754,13 +754,12 @@
       "undergrad_faculty_notes": [],
       "notes": "One-year option or part-time. Tracks: Bio- and Immunoengineering; Quantum Engineering; Energy and Sustainability; Polymer Science and Engineering; AI/Computation for Materials.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: 2026-27 rate and total courses not found (2025-26 per-quarter only)",
+          "costs.tuition_per_year: 2026-27 rate not readable and total course count not found (2025-26 per-quarter only)",
           "costs.living_cost_per_year: not captured",
-          "english.toefl_ibt: only new-scale minimum (4.5) captured",
-          "eligibility_indonesia: prerequisites not stated",
+          "eligibility_indonesia: no country equivalency rule published",
           "program.stem_designated: not stated",
           "interview: not stated"
         ]

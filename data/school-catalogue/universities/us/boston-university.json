@@ -434,7 +434,18 @@
         ],
         "rounds": [
           {
-            "name": "Application deadline",
+            "name": "Priority (on campus, Fall)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "GRS lists 'January 15' without a year; read as Fall 2027 cycle"
+          },
+          {
+            "name": "Final (on campus, Fall)",
             "type": "regular",
             "binding": false,
             "deadline": "2027-03-15",
@@ -442,19 +453,20 @@
             "timezone": "America/New_York",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page shows 'March 15' without a year."
+            "note": "GRS lists 'March 15' without a year"
           }
         ],
         "rolling": false,
         "notes": "",
-        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+        "source_url": "https://www.bu.edu/cas/admissions/ma-ms/apply/",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Applicants missing one or two core areas (algorithms, systems, programming languages, theory) may be admitted with prerequisites.",
+        "academic_requirement_note": "Applicants missing one or two core areas (algorithms, systems, programming languages, theory) may be admitted with prerequisites. GRS: applicants with a bachelor's or master's degree may apply; foreign degree equivalency not addressed.",
         "source_url": "https://www.bu.edu/cs/masters/admissions/"
       },
       "english": {
@@ -500,14 +512,15 @@
         "application_fee": 95,
         "fee_currency": "USD",
         "fee_waiver_note": "Fee waiver available for eligible applicants.",
-        "tuition_per_year": null,
+        "tuition_per_year": 73024,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not retrieved (BU graduate per-credit pricing on separate tuition pages).",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "GRS full-time master's tuition $36,512 per semester (12-18 credits) x 2; plus per-semester fees $229 student services and $295 health and wellness. Most GRS master's need 32 credits. 2027-28 rates not yet published",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
-        "source_url": "https://www.bu.edu/cs/masters/admissions/"
+        "source_url": "https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -536,13 +549,14 @@
       "undergrad_faculty_notes": [],
       "notes": "8 courses (duration not stated).",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "application.rounds: year not stated",
           "program.duration_months/stem_designated: not stated",
-          "costs.tuition and living: not retrieved",
-          "funding: international eligibility not stated"
+          "funding: international eligibility not stated",
+          "eligibility_indonesia: BU pages read do not address foreign degree equivalency (only 'bachelor's degree' required); Indonesian S1 not explicitly confirmed",
+          "costs.tuition_per_year: 2026-27 GRS rate used; 2027-28 not published",
+          "application.rounds: GRS lists dates without year"
         ]
       }
     },
@@ -574,10 +588,45 @@
         "platforms": [
           "Direct (own portal)"
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "name": "Fall priority (scholarship consideration)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications by January 15 have the best chance for tuition scholarship (page gives no year)"
+          },
+          {
+            "name": "Fall regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After March 15, considered on a space-available basis"
+          },
+          {
+            "name": "Spring (MS Mechanical Engineering)",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "October 1 for spring entry (MS ME accepts spring)"
+          }
+        ],
         "rolling": false,
         "notes": "Deadlines on separate ENG 'Application Deadlines & Requirements' page (not retrieved). BU has no civil engineering master's; mechanical chosen as the closest infrastructure-relevant option.",
-        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+        "source_url": "https://www.bu.edu/eng/prospective-graduate/apply/how-to-apply/",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -600,9 +649,9 @@
       },
       "tests": {
         "sat_act": "not_applicable",
-        "gmat_gre": null,
-        "note": "No minimum GRE; requirement varies by program (not confirmed for MS ME). GMAT not accepted.",
-        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+        "gmat_gre": "required",
+        "note": "ENG Application Dates & Requirements page: GRE general test required (ETS code 3087), valid five years; subject tests not required",
+        "source_url": "https://www.bu.edu/eng/prospective-graduate/apply/how-to-apply/"
       },
       "essays": {
         "items": [],
@@ -611,10 +660,11 @@
         "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
       },
       "recommendations": {
-        "count": null,
+        "count": 2,
         "from": "faculty or employers",
-        "note": "Number not stated.",
-        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+        "note": "Minimum of two required; up to three can be submitted online",
+        "source_url": "https://www.bu.edu/eng/prospective-graduate/apply/how-to-apply/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "CV/resume",
@@ -634,12 +684,13 @@
         "fee_waiver_note": "Fee waivers for certain groups via enggrad@bu.edu. Per-credit pricing from Fall 2026.",
         "tuition_per_year": null,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not retrieved (BU graduate per-credit pricing on separate tuition pages).",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$2,282 per credit (2026-27); MS Mechanical Engineering is a 36-credit program, estimated total tuition $82,152. Full-time fees per semester: $229 student services, $295 health and wellness, $50 community service/program fee. Thesis option may add credits",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
-        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/admissions-faqs/"
+        "source_url": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/tuition-fees/",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -668,14 +719,14 @@
       "undergrad_faculty_notes": [],
       "notes": "Record built from College of Engineering admissions FAQ; MS ME program page not reviewed.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "program: MS ME program page not reviewed (duration, STEM, credits)",
-          "application.rounds: deadlines not retrieved",
-          "tests.gmat_gre: program-specific GRE policy unknown",
-          "recommendations.count: not stated",
-          "costs: tuition not retrieved"
+          "eligibility_indonesia: BU pages read do not address foreign degree equivalency (only 'bachelor's degree' required); Indonesian S1 not explicitly confirmed",
+          "costs.tuition_per_year: per-credit pricing; total program tuition $82,152 (36 credits, 2026-27) given in note instead of an annual figure",
+          "application.rounds: page gives dates without a year",
+          "english: TOEFL/IELTS required but minimum score not stated on ENG page"
         ]
       }
     },
@@ -795,17 +846,18 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 155,
         "fee_currency": "USD",
-        "fee_waiver_note": "SOPHAS fee applies (amount not stated on page).",
-        "tuition_per_year": null,
+        "fee_waiver_note": "SOPHAS fee: $155 for the first program, $65 each additional; international fee waivers only for citizens residing in UN Least Developed Countries (Indonesia not on the list)",
+        "tuition_per_year": 73024,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not retrieved (BU graduate per-credit pricing on separate tuition pages).",
-        "living_cost_per_year": null,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full-time (12+ credits) $36,512 per semester; fees per semester: $295 health and wellness, $150 graduate program fee. BU SPH cost of attendance 2026-27 total $97,357",
+        "living_cost_per_year": 23229,
         "living_currency": "USD",
-        "living_source_note": null,
-        "source_url": "https://www.bu.edu/sph/academics/masters-programs/master-of-public-health"
+        "living_source_note": "BU SPH cost of attendance 2026-27: rent/utilities, food, books, personal, transport for two semesters",
+        "source_url": "https://www.bumc.bu.edu/osfs/cost-of-attendance-bot/sph-coa/",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -825,12 +877,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs: application fee and tuition not stated",
           "program.duration_months: not stated",
-          "funding: no detail"
+          "funding: no detail",
+          "eligibility_indonesia: BU pages read do not address foreign degree equivalency (only 'bachelor's degree' required); Indonesian S1 not explicitly confirmed",
+          "costs: application fee is the SOPHAS fee (Liaison help page); 2027-28 tuition not published, 2026-27 used"
         ]
       }
     },

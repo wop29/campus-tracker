@@ -281,24 +281,24 @@
         "application_fee": 150,
         "fee_currency": "CAD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 67650,
         "tuition_currency": "CAD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not on admissions page",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "Total estimated program tuition, international, as listed for 2025/2026; subject to yearly changes. 2027 entry figure not yet published.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+        "source_url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/finance/"
       },
       "funding": {
         "scholarships": [
           {
-            "name": "Vector Scholarship in AI (Round 2 consideration)",
-            "amount_text": "Not stated",
+            "name": "MMAI entrance scholarships",
+            "amount_text": "CAD 2,000-15,000",
             "international_eligible": true,
             "auto_considered": true,
-            "deadline": "2026-11-25",
-            "url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/admissions/"
+            "deadline": null,
+            "url": "https://mmai.degroote.mcmaster.ca/full-time-master-of-management-in-ai-and-analytics/finance/"
           }
         ],
         "need_based_aid_for_international": "unknown",
@@ -317,13 +317,13 @@
       "undergrad_faculty_notes": [],
       "notes": "8-month practicum and 4-month industry work term.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not found",
           "essays.items: prompt not published",
           "english.ielts_min_band: not stated",
-          "eligibility.indonesian_bachelor_accepted: not stated"
+          "costs.tuition_per_year: latest published figure is 2025/26 total program estimate",
+          "eligibility_indonesia.indonesian_bachelor_accepted: McMaster SGS and DeGroote publish no Indonesia/country equivalency (checked 2026-12-28)"
         ]
       }
     },
@@ -461,17 +461,17 @@
       "undergrad_faculty_notes": [],
       "notes": "Six one-term graduate courses plus a project (no thesis). Courses within 16 months, project about 4 months; duration_months=20 is our sum of these, matching the department's '2 years (20 months)' note for full-time master's. Department info sheet and regulations PDF are undated/2025; check the department before applying.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: international fee not accessible",
           "interview: not stated",
           "essays: no length or prompt",
           "english.duolingo: not listed",
           "supervisor requirement for course-based MEng unclear",
           "funding: none listed",
           "costs.living_cost_per_year: not read",
-          "outcomes: not published"
+          "outcomes: not published",
+          "costs.tuition_per_year: program fees only in the registrar's 2026-27 Graduate Fee Schedule spreadsheet, not readable; department page defers to registrar (rechecked 2026-12-28)"
         ]
       }
     },
@@ -602,10 +602,10 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not found",
           "program.duration_months: published only as 1-2 years",
           "english: PTE minimum conflicts (record 70 from how-to-apply page, unreadable 2026-12-28; Engineering FAQ says 63)",
-          "costs.tuition_per_year: 2026-27 fee schedule is a SharePoint spreadsheet, not readable"
+          "costs.tuition_per_year: program fees only in the registrar's 2026-27 Graduate Fee Schedule spreadsheet, not readable (rechecked 2026-12-28)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: McMaster publishes no Indonesia/country equivalency (checked 2026-12-28)"
         ]
       }
     },
@@ -703,9 +703,9 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 150,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "McMaster School of Graduate Studies fee, non-refundable; no waiver mentioned.",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
@@ -737,9 +737,8 @@
         "confidence": "low",
         "gaps": [
           "application.rounds: deadline year not printed; MPH program site unreadable 2026-12-28",
-          "costs.application_fee: not found",
-          "costs.tuition_per_year: not found",
-          "interview: not stated"
+          "interview: not stated",
+          "costs.tuition_per_year: program fees only in the registrar's 2026-27 Graduate Fee Schedule spreadsheet, not readable (rechecked 2026-12-28)"
         ]
       }
     },

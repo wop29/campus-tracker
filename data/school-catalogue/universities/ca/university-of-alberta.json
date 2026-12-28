@@ -233,9 +233,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Recognized undergraduate degree in STEM or business; minimum GPA 3.0 over last two years / 60 credits",
-        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UAlberta graduate country list includes Indonesia with a minimum of 2.5/4 (general guideline); master's normally needs a four-year baccalaureate. MMA: recognized STEM or business degree, GPA 3.0 over last two years / 60 credits.",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/minimum-academic-requirements-by-country.html"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -281,17 +281,34 @@
         "application_fee": 150,
         "fee_currency": "CAD",
         "fee_waiver_note": "UAlberta graduate application fee: CAD 150 from 2027-01-01 (CAD 135 before)",
-        "tuition_per_year": null,
+        "tuition_per_year": 68000,
         "tuition_currency": "CAD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not on admissions page",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Estimated total program fees for the 12-month MMA starting Fall 2027 (instructional CAD 60,000 + non-instructional ~3,150 + lab fee 4,800). Figure is the higher of two fee sets shown under Domestic/International tabs; page text did not label it explicitly.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
+        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/financial-investment.html"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "MMA entrance awards",
+            "amount_text": "Up to CAD 4,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/financial-investment.html"
+          },
+          {
+            "name": "Alberta Graduate Excellence Scholarship (AGES)",
+            "amount_text": "CAD 12,000",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/financial-investment.html"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
         "note": ""
       },
@@ -311,8 +328,7 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not on MMA or graduate fee pages (MMA not listed)",
-          "funding: no scholarships listed on MMA pages"
+          "costs.tuition_per_year: international label inferred from page tab order; confirm with program"
         ]
       }
     },
@@ -365,9 +381,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Minimum GPA 3.0 typical; committee often admits 3.5+",
-        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UAlberta graduate country list includes Indonesia with a minimum of 2.5/4 (general guideline); master's normally needs a four-year baccalaureate. Department: GPA 3.0 typical, often 3.5+ admitted.",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/minimum-academic-requirements-by-country.html"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -443,10 +459,9 @@
         "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: only per-unit fee published; total not stated",
           "program.duration_months: not stated",
-          "eligibility.indonesian_bachelor_accepted: not stated",
-          "english: department table labelled Fall 2025 admission"
+          "english: department table labelled Fall 2025 admission",
+          "costs.tuition_per_year: not applicable as annual figure; charged per unit of course weight (rate in tuition_note)"
         ]
       }
     },
@@ -511,9 +526,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Average 3.0 in last two years of undergraduate work or equivalent",
-        "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UAlberta graduate country list includes Indonesia with a minimum of 2.5/4 (general guideline); program: four-year undergraduate degree with 3.0 average in last two years.",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/minimum-academic-requirements-by-country.html"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -535,8 +550,8 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement of intent listed on department page",
-        "source_url": "https://www.ualberta.ca/en/engineering/civil-environmental-engineering/graduate/master-of-engineering/index.html"
+        "note": "Not required: statement of purpose is for PhD only (department supporting documents page). CV and one reference letter required.",
+        "source_url": "https://ualberta.ca/engineering/civil-environmental-engineering/graduate-studies/how-to-apply/supporting-documents.html"
       },
       "recommendations": {
         "count": 1,
@@ -589,9 +604,10 @@
         "confidence": "medium",
         "gaps": [
           "application.rounds: deadline years not printed",
-          "costs.tuition_per_year: only per-credit rate published",
           "english: IELTS/Duolingo/PTE from UAlberta graduate defaults, not program page",
-          "program.duration_months: pages differ (8 vs 9 months minimum)"
+          "program.duration_months: pages differ (8 vs 9 months minimum)",
+          "essays: not required for MEng (official department page)",
+          "costs.tuition_per_year: not applicable as annual figure; charged per credit (rate in tuition_note)"
         ]
       }
     },
@@ -610,14 +626,14 @@
         "name": "Master of Public Health (MPH), General Public Health",
         "degree_type": "master",
         "field_group": "policy_education_health",
-        "duration_months": null,
+        "duration_months": 20,
         "format": "full-time",
         "start_terms": [
           "September 2027"
         ],
         "stem_designated": null,
         "program_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html",
-        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
+        "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-public-health-course-based.html"
       },
       "application": {
         "platforms": [
@@ -625,25 +641,25 @@
         ],
         "rounds": [],
         "rolling": false,
-        "notes": "Fall 2027 application opened Oct 1, 2026; closing date not stated on requirements page.",
+        "notes": "Fall 2027 applications opened 2026-10-01. Closing date is on the UAlberta deadlines page, which loads dynamically and could not be read (2026-12-28).",
         "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's from a recognized institution; GPA 3.0/4 (B) over last two years or 60 credits; public-health experience preferred",
-        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UAlberta graduate country list includes Indonesia with a minimum of 2.5/4 (general guideline). MPH: recognized bachelor's, GPA 3.0/4 over last two years or 60 credits; public-health experience preferred.",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/minimum-academic-requirements-by-country.html"
       },
       "english": {
         "ielts_overall": 7.0,
         "ielts_min_band": 6.0,
         "toefl_ibt": 92,
-        "toefl_note": "At least 21 per skill",
+        "toefl_note": "At least 21 in each section",
         "duolingo": 125,
         "pte": 61,
-        "other": "Duolingo 125 (no subscore below 105); PTE 61 (band 60)",
+        "other": "PTE min band 60; Duolingo no integrated subscore below 105",
         "waiver_note": "Exempt if from a country/institution on the university exemption list; letters of proficiency not accepted",
         "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/admission-requirements.html"
       },
@@ -660,10 +676,10 @@
         "source_url": "https://www.ualberta.ca/public-health/programs/admissions/supporting-documents.html"
       },
       "recommendations": {
-        "count": null,
-        "from": "any combination of academic and work references",
-        "note": "Count not stated for MPH",
-        "source_url": "https://www.ualberta.ca/public-health/programs/admissions/supporting-documents.html"
+        "count": 3,
+        "from": "any combination of academic and work",
+        "note": "Referees submit a form and letter through the portal.",
+        "source_url": "https://www.ualberta.ca/en/public-health/programs/admissions/supporting-documents.html"
       },
       "other_documents": [
         "CV/resume",
@@ -709,13 +725,11 @@
       "notes": "",
       "status": {
         "last_verified": "2026-12-28",
-        "confidence": "low",
+        "confidence": "medium",
         "gaps": [
-          "application.rounds: Fall 2027 closing date not stated (opened 2026-10-01)",
-          "recommendations.count: not stated for MPH",
           "tests.gmat_gre: not mentioned",
-          "costs.tuition_per_year: only per-credit rate published",
-          "program.duration_months: not stated"
+          "application.rounds: Fall 2027 closing date not published in readable form (deadlines page dynamic)",
+          "costs.tuition_per_year: not applicable as annual figure; charged per credit (rate in tuition_note)"
         ]
       }
     },
