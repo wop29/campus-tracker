@@ -326,14 +326,14 @@
       "undergrad_faculty_notes": [],
       "notes": "36 credit hours over 12 months.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "english: TOEFL total stated on new 1-6 scale only (4.5); old-scale equivalent not given",
           "essays: no verbatim program-specific prompts beyond Purdue standard statements",
           "living_cost_per_year: no dollar estimate on official page",
           "tuition_academic_year: per-credit rate page does not state year",
-          "indonesian_bachelor_accepted: not addressed on official page"
+          "indonesian_bachelor_accepted: not addressed on program page; Purdue Graduate School degree-equivalency sections render empty (checked 2026-12-28)"
         ]
       }
     },
@@ -417,8 +417,9 @@
       "recommendations": {
         "count": null,
         "from": "academic",
-        "note": "Letters of recommendation required; number not stated on CS pages.",
-        "source_url": "https://www.cs.purdue.edu/graduate/admission/faq-application.html"
+        "note": "Letters of recommendation required; recommenders are contacted by the portal after you submit and upload directly. One letter can cover two programs. Number not stated on CS FAQ or Graduate School how-to-apply page (rechecked 2026-12-28).",
+        "source_url": "https://www.cs.purdue.edu/graduate/admission/faq-application.html",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "resume",
@@ -461,14 +462,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "duration_months: not stated on accessible pages",
-          "recommendations: number not stated",
           "english: department gives recommended scores, Graduate School minimums not readable",
           "application_fee: taken from another Purdue department page ($75 international)",
-          "living_cost_per_year: not found"
+          "living_cost_per_year: not found",
+          "recommendations.count: not stated on CS FAQ or Graduate School how-to-apply page (checked 2026-12-28)"
         ]
       }
     },
@@ -751,15 +752,16 @@
       "undergrad_faculty_notes": [],
       "notes": "Standalone MPH is 2 years.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "deadlines: only 2025 document found; 2027 cycle dates not confirmed",
-          "english: numeric minimums not stated",
           "gmat_gre: not mentioned",
-          "application_fee: SOPHAS and Purdue fees not stated",
           "tuition: derived from general graduate rate",
-          "living_cost_per_year: not found"
+          "living_cost_per_year: not found",
+          "english: numeric minimums not stated; Purdue Graduate School requirement pages render empty or blocked (checked 2026-12-28)",
+          "application_fee: not stated; Graduate School fee section renders empty (checked 2026-12-28)",
+          "indonesian_bachelor_accepted: not addressed on official pages read"
         ]
       }
     },

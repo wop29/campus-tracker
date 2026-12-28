@@ -269,11 +269,11 @@
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "International tuition CAD 1,074-1,611 per semester plus business special fees (amount in Minimum Expense form, not captured).",
-        "living_cost_per_year": null,
-        "living_currency": null,
-        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
-        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/business-administration/"
+        "tuition_note": "International base tuition CAD 1,074-1,611 per semester plus MBA special fee CAD 24,000 total (CAD 4,000 in each of semesters 1-6), 2026-27. No single annual figure published.",
+        "living_cost_per_year": 21180,
+        "living_currency": "CAD",
+        "living_source_note": "Memorial Minimum Expense form 2026-27: single student off-campus approx CAD 21,180-21,800/yr (on-campus approx 19,090-19,710)",
+        "source_url": "https://www.mun.ca/sgs/media/production/memorial/academic/school-of-graduate-studies/school-of-graduate-studies/media-library/MinimumExpense.pdf"
       },
       "funding": {
         "scholarships": [
@@ -302,12 +302,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: special fee amount not captured",
           "interview: not stated",
-          "english: duolingo acceptance for MBA not stated"
+          "english: duolingo acceptance for MBA not stated",
+          "costs.tuition_per_year: charged per semester plus program special fee; no annual total published (details in tuition_note)"
         ]
       }
     },
@@ -412,11 +412,11 @@
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "International tuition CAD 1,074-2,218 per semester plus a program special fee (amount not captured).",
-        "living_cost_per_year": null,
-        "living_currency": null,
-        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
-        "source_url": "https://www.mun.ca/become/graduate/programs-and-courses/data-science/"
+        "tuition_note": "Special fee CAD 20,282 total (non-refundable; 6,760 / 6,761 / 6,761 over three semesters), 2026-27. Form also lists the program under Master's Payment Plan C (CAD 2,218 per semester international); unclear whether this is charged on top. No single annual figure published.",
+        "living_cost_per_year": 21180,
+        "living_currency": "CAD",
+        "living_source_note": "Memorial Minimum Expense form 2026-27: single student off-campus approx CAD 21,180-21,800/yr (on-campus approx 19,090-19,710)",
+        "source_url": "https://www.mun.ca/sgs/media/production/memorial/academic/school-of-graduate-studies/school-of-graduate-studies/media-library/MinimumExpense.pdf"
       },
       "funding": {
         "scholarships": [],
@@ -436,11 +436,11 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs: special fee amount not captured",
-          "english: program-specific level not confirmed"
+          "english: program-specific level not confirmed",
+          "costs.tuition_per_year: charged per semester plus program special fee; no annual total published (details in tuition_note)"
         ]
       }
     },
@@ -545,10 +545,10 @@
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "International tuition CAD 1,074-1,611 per semester.",
-        "living_cost_per_year": null,
-        "living_currency": null,
-        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
+        "tuition_note": "International base tuition CAD 1,074-1,611 per semester (program page). MEng not listed on the 2026-27 Minimum Expense form, so no special fee recorded. No single annual figure published.",
+        "living_cost_per_year": 21180,
+        "living_currency": "CAD",
+        "living_source_note": "Memorial Minimum Expense form 2026-27: single student off-campus approx CAD 21,180-21,800/yr (on-campus approx 19,090-19,710)",
         "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
       },
       "funding": {
@@ -584,7 +584,8 @@
           "program: Civil MEng confirmed thesis-based (out of scope per spec); consider replacing record",
           "application.rounds: deadline year not stated",
           "tests: not stated",
-          "funding: eligibility conditions for MEng minimum funding not stated"
+          "funding: eligibility conditions for MEng minimum funding not stated",
+          "costs.tuition_per_year: charged per semester plus program special fee; no annual total published (details in tuition_note)"
         ]
       }
     },
@@ -689,11 +690,11 @@
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "International tuition CAD 1,074-2,218 per semester plus CAD 1,460 special fee.",
-        "living_cost_per_year": null,
-        "living_currency": null,
-        "living_source_note": "Not captured; SGS publishes a Minimum Expense form not read.",
-        "source_url": "https://mun.ca/become/graduate/programs-and-courses/medicine/"
+        "tuition_note": "International base tuition CAD 1,074-2,218 per semester plus MPH special fee CAD 1,460 total (CAD 730 in each of semesters 1-2), 2026-27. No single annual figure published.",
+        "living_cost_per_year": 21180,
+        "living_currency": "CAD",
+        "living_source_note": "Memorial Minimum Expense form 2026-27: single student off-campus approx CAD 21,180-21,800/yr (on-campus approx 19,090-19,710)",
+        "source_url": "https://www.mun.ca/sgs/media/production/memorial/academic/school-of-graduate-studies/school-of-graduate-studies/media-library/MinimumExpense.pdf"
       },
       "funding": {
         "scholarships": [],
@@ -713,12 +714,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.start_terms: not stated (assumed September)",
           "tests: not stated",
-          "costs.tuition_per_year: semester range only"
+          "costs.tuition_per_year: charged per semester plus program special fee; no annual total published (details in tuition_note)"
         ]
       }
     }

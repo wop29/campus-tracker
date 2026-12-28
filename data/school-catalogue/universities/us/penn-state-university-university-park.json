@@ -610,7 +610,9 @@
         "field_group": "policy_education_health",
         "duration_months": null,
         "format": "full-time",
-        "start_terms": [],
+        "start_terms": [
+          "Fall 2027"
+        ],
         "stem_designated": null,
         "program_url": "https://bulletins.psu.edu/graduate/programs/majors/public-health/public-health.pdf",
         "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-health/public-health.pdf"
@@ -619,10 +621,23 @@
         "platforms": [
           "Direct (own portal)"
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "name": "Fall admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page says all applicants must apply by February 15 (year not printed; taken as Fall 2027 entry). Spring entry (Oct 15) is only for the online World Campus Global Health option."
+          }
+        ],
         "rolling": false,
-        "notes": "Deadlines not listed in the graduate bulletin.",
-        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-health/public-health.pdf"
+        "notes": "Fall start for the Hershey MPH. International applicants submit TOEFL or IELTS; minimums and exemptions per The Graduate School.",
+        "source_url": "https://med.psu.edu/education/degree-programs/masters-public-health-mph/apply",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -674,14 +689,15 @@
         "application_fee": 85,
         "fee_currency": "USD",
         "fee_waiver_note": "$85 fee for applicants with an international degree.",
-        "tuition_per_year": null,
+        "tuition_per_year": 50608,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Hershey (College of Medicine) tuition rates not collected.",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "MPH students pay standard Penn State graduate tuition at the College of Medicine (Hershey) rate: non-Pennsylvania resident full-time $25,304 per semester (Fall 2026) x 2 = $50,608 (computed); part-time $2,109/credit. 42-credit program.",
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "",
-        "source_url": "https://gradschool.psu.edu/admissions/prepare-to-apply"
+        "source_url": "https://tuition.psu.edu/rates-effective-2026-fall-semester-medicine-law-great-valley-school-graduate-professional-studies",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -701,15 +717,14 @@
       "undergrad_faculty_notes": [],
       "notes": "42 credits; campus listed as Hershey.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "deadlines: not found",
-          "start_terms: not found",
-          "tuition: Hershey rates not found",
           "duration_months: not stated",
           "living_cost_per_year: not found",
-          "program format: residential vs online not confirmed in bulletin"
+          "program format: residential vs online not confirmed in bulletin",
+          "application.rounds: deadline year not printed on apply page; assumed Feb 15, 2027",
+          "costs.tuition_per_year: computed from Fall 2026 semester rate; Spring 2027 rate assumed equal"
         ]
       }
     },

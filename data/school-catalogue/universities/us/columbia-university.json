@@ -309,7 +309,8 @@
         "pte": null,
         "other": null,
         "waiver_note": "No English test required for any applicant.",
-        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions"
+        "source_url": "https://academics.business.columbia.edu/admissions/mba/frequently-asked-questions",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -343,7 +344,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "USD",
-        "fee_waiver_note": "Waivers for current full-time students, active military, eligible displaced persons, Peace Corps, Teach For All.",
+        "fee_waiver_note": "Fee waivers for full-time students, active-duty military and eligible displaced persons (proof required). Fee amount not shown on the official FAQ or application requirements pages",
         "tuition_per_year": 106864,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
@@ -380,14 +381,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "essays.items: August 2027 prompts not readable from official page",
-          "costs.application_fee: amount not shown on pages read",
           "costs.tuition_per_year: 2027-28 not published; 2026-27 used",
           "funding: fellowship amounts and international eligibility not confirmed",
-          "outcomes: class profile/employment not collected"
+          "outcomes: class profile/employment not collected",
+          "english: not required; CBS says international students need no TOEFL, GMAT/GRE verbal is sufficient (official FAQ, rechecked)",
+          "costs.application_fee: amount not shown on official FAQ or application requirements pages"
         ]
       }
     },
@@ -579,18 +581,18 @@
         ],
         "rounds": [
           {
-            "name": "Fall priority",
-            "type": "priority",
+            "name": "Fall regular (most MS-only programs)",
+            "type": "regular",
             "binding": false,
-            "deadline": null,
+            "deadline": "2027-02-15",
             "deadline_time": null,
             "timezone": "America/New_York",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "2026 cycle date was February 1; Fall 2027 date not yet published."
+            "note": "Columbia Engineering bulletin: February 15 for most MS-only applicants (no year printed); check Engineering Student Affairs site for the program's exact deadline. 2026 cycle also had a February 1 priority date"
           },
           {
-            "name": "Fall regular",
+            "name": "Spring",
             "type": "regular",
             "binding": false,
             "deadline": null,
@@ -598,12 +600,13 @@
             "timezone": "America/New_York",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "2026 cycle date was February 15; Fall 2027 date not yet published."
+            "note": "October 1 for all departments (spring entry)"
           }
         ],
         "rolling": false,
         "notes": "SEAS requirements page showed only the 2026 cycle when read. Mandatory video interview after submission.",
-        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+        "source_url": "https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-admissions/",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -620,9 +623,10 @@
         "toefl_note": "No minimum. SEAS says applicants at or below TOEFL 99 / IELTS 7 / PTE 68 / Duolingo 134 may need English improvement.",
         "duolingo": null,
         "pte": null,
-        "other": null,
+        "other": "Accepted: TOEFL, IELTS, Duolingo, PTE (valid two years); bulletin lists no minimum scores",
         "waiver_note": "Required unless bachelor's or master's is from Australia, Canada, Ghana, Ireland, Kenya, New Zealand, Nigeria, Singapore, UK or US. Indonesian graduates must submit.",
-        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs"
+        "source_url": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -684,16 +688,16 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application.rounds: Fall 2027 deadlines not yet published (2026: Feb 1 priority, Feb 15 regular)",
           "tests.gmat_gre: Fall 2027 GRE policy not confirmed",
-          "english: no published minimum scores",
           "program.duration_months: not stated (about 30 points)",
           "program.stem_designated: not confirmed",
           "costs: 2025-26 COA used",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "application.rounds: bulletin gives February 15 without a year; program-specific Fall 2027 date not confirmed",
+          "english: no minimum scores published (bulletin and SEAS FAQ)"
         ]
       }
     },

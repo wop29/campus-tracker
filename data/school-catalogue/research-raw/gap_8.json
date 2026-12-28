@@ -3836,6 +3836,454 @@
      "outcomes.employment: no placement statistics published"
     ]
    }
+  },
+  {
+   "record_id": "us-university-of-minnesota-twin-cities-grad-engineering",
+   "level": "graduate",
+   "school": {
+    "name": "University of Minnesota Twin Cities",
+    "country": "United States",
+    "city": "Minneapolis",
+    "control": "public",
+    "website": "https://twin-cities.umn.edu",
+    "international_page_url": "https://admissions.tc.umn.edu/admissions/international-freshman-admissions-overview"
+   },
+   "program": {
+    "name": "MS in Civil Engineering",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027",
+     "Spring 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fall",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-03",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Year not printed; rolling review afterwards but funding may not be available"
+     },
+     {
+      "name": "Spring",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-08-31",
+      "deadline_time": null,
+      "timezone": null,
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Spring entry, usually no financial assistance"
+     }
+    ],
+    "rolling": true,
+    "notes": "Page covers all CEGE graduate programs; does not say whether a coursework-only plan exists for MS Civil Engineering.",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's from a US regionally accredited institution or a comparable degree from an officially recognized (nationally accredited) university abroad. No Indonesia-specific rule; a 4-year S1 from an accredited Indonesian university is the comparable degree. Upload institution-issued documents in the original language plus translations; credential evaluations are not accepted in their place. Unsure applicants can email credentials to Graduate School Admissions for a preliminary check.",
+    "source_url": "https://grad.umn.edu/admissions/application-instructions",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.5,
+    "toefl_ibt": 79,
+    "toefl_note": "TOEFL 79 (Writing 21, Reading 19) for tests before Jan 21 2026; 4.5 (Writing, Reading 4.5) on new scale after; IELTS Writing and Reading 6.5",
+    "duolingo": 115,
+    "pte": 59,
+    "other": "Cambridge C1 Advanced 180",
+    "waiver_note": "Some countries exempt.",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE not required and not reviewed.",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement 1: immediate and long-range goals, optionally naming faculty; 1-2 pages double-spaced. Statement 2 (DOVE) for US citizens/PR only.",
+    "note": "",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic preferred (employers acceptable)",
+    "note": "",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV",
+    "unofficial transcripts",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "No interview mentioned.",
+    "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 95,
+    "fee_currency": "USD",
+    "fee_waiver_note": "Department cannot waive the fee.",
+    "tuition_per_year": 34728,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "General graduate non-resident rate USD 17,364 per semester x 2; excludes fees.",
+    "living_cost_per_year": null,
+    "living_currency": "USD",
+    "living_source_note": null,
+    "source_url": "https://onestop.umn.edu/finances/costs/tuition",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "Funding mainly for fall applicants meeting Dec 3 deadline; details not published on this page."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Check whether a non-thesis (Plan B) option is available; programme page not reviewed.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "eligibility_indonesia: no Indonesia-specific statement; general comparable-degree rule only; GPA minimum not stated",
+     "program.duration_months: not stated",
+     "program: Plan A/B (thesis vs coursework) not confirmed",
+     "deadlines: no year printed",
+     "funding: not described",
+     "living cost not collected"
+    ]
+   }
+  },
+  {
+   "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "University of North Carolina at Chapel Hill",
+    "country": "United States",
+    "city": "Chapel Hill",
+    "control": "public",
+    "website": "https://www.unc.edu",
+    "international_page_url": null
+   },
+   "program": {
+    "name": "MS in Computer Science",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://cs.unc.edu/graduate/graduate-admissions",
+    "source_url": "https://cs.unc.edu/graduate/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [],
+    "rolling": false,
+    "notes": "Fall entry only; applicants are automatically considered for funding per the department deadlines page. Fall 2027 deadline not readable: the CS deadlines page fails to load and the Graduate School's CS program page still shows an old cycle (MS Fall deadline June 14, 2022). The Graduate School recommends internationals submit a complete application by December 1.",
+    "source_url": "https://cs.unc.edu/graduate/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Four-year bachelor's (or international equivalent) from an accredited institution; cumulative GPA at least 3.0 (B average).",
+    "source_url": "https://gradschool.unc.edu/applicant_dom.html",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 90,
+    "toefl_note": "Graduate School minimums; some programs set higher. CS dept says no score automatically disqualifies.",
+    "duolingo": 110,
+    "pte": null,
+    "other": "No other tests accepted; TOEFL MyBest not accepted",
+    "waiver_note": "Exempt if degree from a university where English is the sole language of instruction (official verification needed) or a US degree. Indonesia is not an automatic-exempt country.",
+    "source_url": "https://gradschool.unc.edu/applicant_dom.html",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "optional",
+    "note": "GRE not required but recommended; no penalty without it.",
+    "source_url": "https://cs.unc.edu/graduate/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "1-2 page statement of purpose: objectives, interests, qualifications, course details",
+    "note": "",
+    "source_url": "https://cs.unc.edu/graduate/graduate-admissions",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic or professional",
+    "note": "More allowed.",
+    "source_url": "https://cs.unc.edu/graduate/graduate-admissions/admissions-faq",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "Resume/CV",
+    "Unofficial transcripts with certified English translation",
+    "Financial Certification Worksheet (after offer)"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned.",
+    "source_url": "https://cs.unc.edu/graduate/graduate-admissions/admissions-faq",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 95,
+    "fee_currency": "USD",
+    "fee_waiver_note": "Fee waiver can be requested in the application (Graduate School program).",
+    "tuition_per_year": null,
+    "tuition_currency": "USD",
+    "tuition_academic_year": null,
+    "tuition_note": "No program-specific figure found. UNC Student Aid graduate budget (year not labelled on page; 9 credit hours full-time) lists out-of-state tuition $28,844 and fees $1,982, total budget $58,270 with living costs. Cashier page points to a tuition schedule (MSCS listed) that could not be read.",
+    "living_cost_per_year": null,
+    "living_currency": "USD",
+    "living_source_note": null,
+    "source_url": "https://studentaid.unc.edu/?p=190",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "All applicants automatically considered for department financial support; funding mostly described for PhD students."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "deadlines: Fall 2027 MS deadline not published on readable pages (department deadlines page fails to load)",
+     "tuition: official schedule not readable; only an unlabelled-year Student Aid budget found",
+     "living cost not captured for 2026-27",
+     "duration and thesis options not stated",
+     "interview not mentioned",
+     "outcomes not collected"
+    ]
+   }
+  },
+  {
+   "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-policy_education_health",
+   "level": "graduate",
+   "school": {
+    "name": "University of North Carolina at Chapel Hill",
+    "country": "United States",
+    "city": "Chapel Hill",
+    "control": "public",
+    "website": "https://www.unc.edu",
+    "international_page_url": null
+   },
+   "program": {
+    "name": "Master of Public Health (Residential MPH), Gillings School of Global Public Health",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://sph.unc.edu/?p=323020",
+    "source_url": "https://sph.unc.edu/?p=323020",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "SOPHAS",
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fellowship consideration",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2026-12-15",
+      "deadline_time": null,
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "SOPHAS by 2026-12-01; UNC supplemental application by 2026-12-15."
+     },
+     {
+      "name": "Final deadline (Fall 2027)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-02-09",
+      "deadline_time": null,
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "SOPHAS must be submitted by 2027-02-01; UNC supplemental application by 2027-02-09."
+     }
+    ],
+    "rolling": false,
+    "notes": "Apply via SOPHAS (first-choice concentration, up to two more), then a supplemental UNC Graduate School application. Fall start only. Asheville site admissions paused for fall 2027.",
+    "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Graduate School minimum: four-year bachelor's or international equivalent, GPA 3.0.",
+    "source_url": "https://gradschool.unc.edu/applicant_dom.html",
+    "accessed": "2026-12-22"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 90,
+    "toefl_note": "Graduate School minimums; program publishes none of its own. TOEFL, IELTS or Duolingo, no more than two years old.",
+    "duolingo": 110,
+    "pte": null,
+    "other": null,
+    "waiver_note": "Exempt with degree from an English-only-instruction university (verification needed).",
+    "source_url": "https://gradschool.unc.edu/applicant_dom.html",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE neither required nor typically recommended for MPH.",
+    "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+    "accessed": "2026-12-28"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of purpose describing interest in your primary concentration and in public health more broadly (no length published)",
+    "note": "",
+    "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "writers who can attest to your potential for graduate public health training; at least one academic if graduated within 5 years",
+    "note": "",
+    "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "SOPHAS application",
+    "UNC Graduate School supplemental application",
+    "Transcripts"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "FAQ says no interview.",
+    "source_url": "https://sph.unc.edu/?p=323020",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 240,
+    "fee_currency": "USD",
+    "fee_waiver_note": "SOPHAS $145 (first school; $55 each extra) + Graduate School $95. Enrollment deposit $250.",
+    "tuition_per_year": null,
+    "tuition_currency": "USD",
+    "tuition_academic_year": null,
+    "tuition_note": "Tuition set by the NC Legislature; MPH pages give no amount and the Cashier tuition schedule could not be read. Some concentrations add fees. UNC Student Aid general graduate budget (year not labelled) lists out-of-state tuition $28,844 + fees $1,982 for 9 credit hours; MPH may differ.",
+    "living_cost_per_year": null,
+    "living_currency": "USD",
+    "living_source_note": null,
+    "source_url": "https://sph.unc.edu/?p=323020",
+    "accessed": "2026-12-28"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "Need-based, merit and assistantship funding mentioned (decisions Feb-Sept); international eligibility not stated; federal loans US only."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": null,
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "application_fee is SOPHAS + Graduate School combined.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "tuition: MPH nonresident rate not found (Cashier schedule not readable)",
+     "essays: length not published",
+     "living cost not captured",
+     "outcomes not collected"
+    ]
+   }
   }
  ],
  "skipped": []

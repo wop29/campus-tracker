@@ -819,14 +819,15 @@
         "application_fee": 105,
         "fee_currency": "USD",
         "fee_waiver_note": "Waivers not need-based: automatic for US military; on request for AmeriCorps, Rangel/Pickering fellows, RPCVs, Teach for America etc.",
-        "tuition_per_year": null,
+        "tuition_per_year": 48414,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "MPA tuition tier not shown on pages read.",
-        "living_cost_per_year": null,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Brooks School residential MPA 'Tuition and Fees (2026-2027)'. Plus student activity fee $110, health fee $580, health insurance $4,092 (waivable). Total estimated cost of attendance $89,340. 2027-28 not yet published",
+        "living_cost_per_year": 36144,
         "living_currency": "USD",
-        "living_source_note": null,
-        "source_url": "https://gradschool.cornell.edu/admissions/application-steps/pay-fees/international/"
+        "living_source_note": "Brooks School estimate for nine months: housing, food, books, transport, personal",
+        "source_url": "https://publicpolicy.cornell.edu/masters/mpa/residential/costs-and-aid/",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -835,14 +836,13 @@
       },
       "notes": "Application fee from Cornell Graduate School general rule; English per Graduate School professional-master's minimums.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: MPA tuition tier not confirmed",
-          "costs.living_cost_per_year: not captured",
           "funding: not captured",
           "application.rounds: deadline year not printed",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "costs.tuition_per_year: 2026-27 figure; 2027-28 not yet published"
         ]
       }
     }

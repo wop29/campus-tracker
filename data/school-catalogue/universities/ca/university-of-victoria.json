@@ -335,13 +335,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "costs.tuition_per_year: only available via interactive estimator",
           "english: program-specific English section empty; university graduate minimums used",
           "application.rounds: deadline year not stated on page",
-          "outcomes.employment: not published"
+          "outcomes.employment: not published",
+          "costs.tuition_per_year: only via UVic tuition estimator, not published on pages (rechecked 2026-12-28)"
         ]
       }
     },
@@ -469,12 +469,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application.rounds: international deadline not labeled on page",
-          "costs.tuition_per_year: estimator only",
-          "tests: GRE not mentioned (assumed not required)"
+          "tests: GRE not mentioned (assumed not required)",
+          "costs.tuition_per_year: page heading 'Estimated minimum program cost' shows no figure; estimator only (rechecked 2026-12-28)",
+          "application.rounds: two unlabelled deadline sets on credential page (Apr 30/Aug 31 and Jun 30/Oct 31); international set not identified (rechecked 2026-12-28)"
         ]
       }
     },
@@ -575,7 +575,7 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No statement listed on credential page.",
+        "note": "No statement listed on UVic credential page; ECE MEng page defers documents to admissions page (rechecked 2026-12-28).",
         "source_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/electrical-computer-engineering-cred/electrical-and-computer-engineering-meng.php"
       },
       "recommendations": {
@@ -626,12 +626,13 @@
       "undergrad_faculty_notes": [],
       "notes": "UVic civil engineering master's is thesis-based (MASc), so ECE MEng used as the taught engineering option. Project-based, not purely taught.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "costs.tuition_per_year: estimator only",
           "eligibility: program GPA not stated",
-          "english: program section empty; university minimums used"
+          "english: program section empty; university minimums used",
+          "essays: none listed on official pages; requirement unconfirmed",
+          "costs.tuition_per_year: program fee is 5.0 tuition instalments; international amounts only in accounting fee tables/estimator (rechecked 2026-12-28)"
         ]
       }
     },

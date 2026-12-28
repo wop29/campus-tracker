@@ -378,7 +378,471 @@
      "interview: not stated"
     ]
    }
+  },
+  {
+   "record_id": "ca-university-of-alberta-grad-policy_education_health-2",
+   "level": "graduate",
+   "school": {
+    "name": "University of Alberta",
+    "country": "Canada",
+    "city": "Edmonton",
+    "control": "public",
+    "website": "https://www.ualberta.ca",
+    "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+   },
+   "program": {
+    "name": "Master of Education (MEd), Educational Policy Studies, Social Justice and International Studies in Education (SJI)",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [],
+    "stem_designated": null,
+    "program_url": "https://www.ualberta.ca/en/educational-policy-studies/graduate-programs/sji-specialization.html",
+    "source_url": "https://ualberta.ca/en/graduate-programs/master-of-education-with-a-specialization-in-social-justice-and-international-studies-in-education-educational-policy-studies.html"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [],
+    "rolling": false,
+    "notes": "All master's applicants are admitted to the course-based route (30 units: 27 coursework + 3-unit capping exercise); thesis route can be requested later. On campus (North Campus, Edmonton). Deadlines not printed on department pages.",
+    "source_url": "https://ualberta.ca/en/graduate-programs/master-of-education-with-a-specialization-in-social-justice-and-international-studies-in-education-educational-policy-studies.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "UAlberta country list includes Indonesia (general guideline 2.5/4). Program prefers strong background in social foundations of education or related humanities/social sciences and substantial education-sector work experience; no program GPA printed.",
+    "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/minimum-academic-requirements-by-country.html"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 90,
+    "toefl_note": "90 (min 21 per section) before 2026-01-21; on/after: 4.5 overall, no band below 4.5",
+    "duolingo": 120,
+    "pte": 61,
+    "other": "Duolingo no integrated subscore below 100; PTE min band 60; CAEL 70 (60 per subtest)",
+    "waiver_note": "UAlberta FGPS minimums shown; department says no exceptions to the English requirement unless degree is from an exempt country/institution",
+    "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/english-language-proficiency/index.html"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GRE mentioned",
+    "source_url": "https://www.ualberta.ca/educational-policy-studies/graduate-admissions/application-documentation"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of intent focused on research interests and fit with program and Faculty research areas (no length given)",
+    "note": "",
+    "source_url": "https://www.ualberta.ca/educational-policy-studies/graduate-admissions/application-documentation"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "not specified",
+    "note": "Referee form plus signed letter on letterhead, due by deadline",
+    "source_url": "https://www.ualberta.ca/educational-policy-studies/graduate-admissions/application-documentation"
+   },
+   "other_documents": [
+    "CV",
+    "statement of intent",
+    "transcripts",
+    "English test if required"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "UAlberta graduate application fee CAD 150 from 2027-01-01 (CAD 135 before)",
+    "tuition_per_year": null,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": null,
+    "tuition_note": "UAlberta standard course-based international rate 2026-27: CAD 826.36 per credit (per existing UAlberta records); total not published",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "",
+    "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "Department says full-time students can receive teaching/research assistantships, scholarships, awards and bursaries"
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "application.rounds: deadline not published on department pages",
+     "program.start_terms and duration not stated",
+     "eligibility: program GPA not stated",
+     "costs.tuition_per_year: total not published"
+    ]
+   }
+  },
+  {
+   "record_id": "ca-university-of-british-columbia-grad-business-2",
+   "level": "graduate",
+   "school": {
+    "name": "University of British Columbia",
+    "country": "Canada",
+    "city": "Vancouver",
+    "control": "public",
+    "website": "https://www.ubc.ca",
+    "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+   },
+   "program": {
+    "name": "Master of Management (MM), Sauder School of Business, Vancouver",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 9,
+    "format": "full-time",
+    "start_terms": [
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm",
+    "source_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-management"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Early Bird",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2026-08-04",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": "2026-09-25",
+      "applies_to_international": true,
+      "note": "Decisions week of Sept 21-25, 2026"
+     },
+     {
+      "name": "First Round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-10-06",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": "2026-12-04",
+      "applies_to_international": true,
+      "note": "Rolling decisions"
+     },
+     {
+      "name": "Second Round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-01-08",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": "2027-03-05",
+      "applies_to_international": true,
+      "note": "Recommended deadline for international applicants (visa timelines)"
+     },
+     {
+      "name": "Third Round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-02",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": "2027-04-23",
+      "applies_to_international": true,
+      "note": "Final deadline for international applicants; international supporting documents due 2027-03-16"
+     },
+     {
+      "name": "Final Round",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-04",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": "2027-06-11",
+      "applies_to_international": false,
+      "note": "Canadian citizens and PR only"
+     }
+    ],
+    "rolling": false,
+    "notes": "Rolling review. For non-business graduates; applicants with a business/commerce/management degree or minor, or more than two years of full-time work, are not eligible. Official documents due 2027-06-30.",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/how-apply/deadlines"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Sauder MM: 3- or 4-year bachelor's with B+ average or recognized equivalent; no business degree. UBC Grad Indonesia page: S1 Sarjana accepted, overall 3.5/4 UBC minimum.",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/admission-finance"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 100,
+    "toefl_note": "100 (or 5.0 on the 1-6 scale); Home Edition accepted",
+    "duolingo": 130,
+    "pte": 70,
+    "other": "CAEL 70; IELTS Indicator 7.0 with no section below 7.0",
+    "waiver_note": "Required if degree is from outside Canada/US where English was not the language of instruction; scores valid two years",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/admission-finance"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "waivable",
+    "note": "GMAT/GRE or approved waiver. GRE min 155 V and Q (competitive 320+); GMAT Focus min 515 with 50th percentile in each section (competitive 605+)",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/admission-finance"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Essay questions in the online application (prompts not published on the page)",
+    "note": "",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/admission-finance"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "professional preferred (supervisors) or academic",
+    "note": "Submitted online; separate letters not accepted",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/admission-finance"
+   },
+   "other_documents": [
+    "resume",
+    "unofficial transcripts",
+    "degree certificates",
+    "GMAT/GRE or waiver",
+    "English test if required"
+   ],
+   "interview": {
+    "type": "by_invitation",
+    "note": "Interview is part of assessment; format not described",
+    "source_url": "https://www.sauder.ubc.ca/programs/masters-degrees/ubc-mm/admission-finance"
+   },
+   "costs": {
+    "application_fee": 168.25,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "UBC graduate application fee for international applicants (Sept 2027-Aug 2028); waived only for UN least developed countries (Indonesia is not one)",
+    "tuition_per_year": 63375.18,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": null,
+    "tuition_note": "International tuition for the 9-month program as listed on UBC Grad Studies page (first year; currency not printed, CAD assumed)",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "",
+    "source_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-management"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "essays.items: prompts not published",
+     "costs: tuition academic year not labelled on page",
+     "interview format not described"
+    ]
+   }
+  },
+  {
+   "record_id": "ca-university-of-british-columbia-grad-business-3",
+   "level": "graduate",
+   "school": {
+    "name": "University of British Columbia",
+    "country": "Canada",
+    "city": "Kelowna",
+    "control": "public",
+    "website": "https://www.ubc.ca",
+    "international_page_url": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/"
+   },
+   "program": {
+    "name": "Master of Management (full-time), Faculty of Management, UBC Okanagan",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "May 2027",
+     "September 2027",
+     "January 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://management.ok.ubc.ca/?p=9531",
+    "source_url": "https://management.ok.ubc.ca/?p=9531"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "May 2027 start",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-15",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Single set of dates for all applicants"
+     },
+     {
+      "name": "September 2027 start",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-03-15",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "January 2028 start",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-07-15",
+      "deadline_time": null,
+      "timezone": "America/Vancouver",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     }
+    ],
+    "rolling": false,
+    "notes": "Open to all academic backgrounds. Part-time intakes temporarily unavailable. CAD 1,000 non-refundable acceptance deposit.",
+    "source_url": "https://management.ok.ubc.ca/?p=9531"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Four-year bachelor's equivalent; minimum 76% (or equivalent) in 300/400-level courses; most admits exceed it. UBC Grad Indonesia page: S1 Sarjana accepted for master's.",
+    "source_url": "https://okanagan.calendar.ubc.ca/faculties-schools-and-colleges/faculty-management/master-management-program/admission-requirements"
+   },
+   "english": {
+    "ielts_overall": null,
+    "ielts_min_band": null,
+    "toefl_ibt": null,
+    "toefl_note": "Program refers to UBC Okanagan College of Graduate Studies list of tests; minimums not printed on program pages",
+    "duolingo": null,
+    "pte": null,
+    "other": null,
+    "waiver_note": "Required if previous degree was not from an English-primary university; tests within 24 months",
+    "source_url": "https://management.ok.ubc.ca/?p=9531"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GMAT/GRE not mentioned in requirements",
+    "source_url": "https://okanagan.calendar.ubc.ca/faculties-schools-and-colleges/faculty-management/master-management-program/admission-requirements"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Documents not listed on program pages",
+    "source_url": null
+   },
+   "recommendations": {
+    "count": null,
+    "from": null,
+    "note": "Not stated",
+    "source_url": null
+   },
+   "other_documents": [],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": 168.25,
+    "fee_currency": "CAD",
+    "fee_waiver_note": "UBC graduate application fee for international applicants (Sept 2027-Aug 2028); waived only for UN least developed countries (Indonesia is not one)",
+    "tuition_per_year": 58588.46,
+    "tuition_currency": "CAD",
+    "tuition_academic_year": null,
+    "tuition_note": "International program tuition for the 12-month full-time MM, paid in three instalments (currency not printed; CAD)",
+    "living_cost_per_year": null,
+    "living_currency": "CAD",
+    "living_source_note": "",
+    "source_url": "https://management.ok.ubc.ca/?p=9531"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "Financial support available on a competitive basis"
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "english: minimum scores not on program pages",
+     "essays, recommendations, interview: not stated on program pages",
+     "costs.tuition_academic_year: not labelled",
+     "application_fee: assumed UBC graduate fee (CAD 168.25) from existing UBC records"
+    ]
+   }
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "school": "University of Alberta",
+   "reason": "business: no further taught business master for international applicants (MAcc discourages applicants outside Canada; MFM offered only in China); MBA handled separately"
+  },
+  {
+   "school": "University of Alberta",
+   "reason": "cs_data_ai: only one more course-based option found (MDP added); course-based MSc Computing Science discontinued; Statistical Machine Learning MSc is thesis-based"
+  },
+  {
+   "school": "University of Alberta",
+   "reason": "policy_education_health: only one extra added (MEd SJI); FGPS deadline pages load dynamically, limiting further records"
+  }
+ ]
 }

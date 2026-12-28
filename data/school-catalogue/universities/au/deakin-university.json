@@ -812,6 +812,502 @@
           "application_fee: not stated on official international application or fee pages"
         ]
       }
+    },
+    {
+      "record_id": "au-deakin-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Deakin University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.deakin.edu.au",
+        "international_page_url": "https://www.deakin.edu.au/international-students"
+      },
+      "program": {
+        "name": "Master of Professional Accounting (M742)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027",
+          "November 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.deakin.edu.au/course/master-professional-accounting-international",
+        "source_url": "https://www.deakin.edu.au/course/master-professional-accounting-international"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed date published; Deakin says closing dates vary by intake and country to allow time for visa processing"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through Deakin's StudyLink Connect portal directly or via a Deakin authorised agent. Agent is mandatory only for applicants from Africa, India, Philippines, Sri Lanka, Thailand, Vietnam (not Indonesia). Three intakes: March, July, November. Application dates page (checked 2026-12-28): closing dates vary by intake and by country; no 2027 coursework dates listed.",
+        "source_url": "https://www.deakin.edu.au/study/how-to-apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree or higher in any discipline (2 years, 16 credit points). 1.5 years with a related bachelor or any bachelor plus 2 years relevant work; 1 year with related honours, graduate certificate/diploma, or bachelor plus 2 years related work. No WAM/GPA stated.",
+        "source_url": "https://www.deakin.edu.au/course/master-professional-accounting-international"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "IELTS 6.5 equivalent: TOEFL iBT 79 with Writing 21, Reading/Listening/Speaking 18. (IELTS 6.0 level: 69.)",
+        "duolingo": null,
+        "pte": 60,
+        "other": "PTE Academic 60 with no band below 52; Cambridge C1 Advanced 176 with no band below 169. Duolingo not listed as accepted. Test taken no more than 2 years before course start.",
+        "waiver_note": "Waived with a bachelor degree from a recognised English-speaking country.",
+        "source_url": "https://www.deakin.edu.au/international-students/entry-requirements/english"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-professional-accounting-international"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement listed among documents for international applications",
+        "note": "",
+        "source_url": "https://www.deakin.edu.au/study/how-to-apply/international-student-applications"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed in entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-professional-accounting-international"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree/completion certificate",
+        "English test results",
+        "personal statement",
+        "CV / evidence of work experience (for credit pathways)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-business-analytics-international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee mentioned on the international how-to-apply or international fee pages",
+        "tuition_per_year": 48000,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Estimated AU$48,000 for 1 year full-time (8 credit points), shown with the 2027 course information; guide only. Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.deakin.edu.au/course/master-professional-accounting-international"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Deakin Vice-Chancellor's International Scholarship",
+            "amount_text": "100% or 50% of tuition for normal course duration; UG and PG coursework; needs 85%+ in previous studies; separate application form, 300-word statement, two references; possible interview; submit at least one month before course start; assessed on rolling basis",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "Deakin International 20% Merit Scholarship",
+            "amount_text": "20% of tuition for normal course duration; UG and PG coursework; min 65% average in previous studies; Indonesia eligible; some limited-place health courses excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-20-merit-scholarship"
+          },
+          {
+            "name": "Southeast Asia Priority Bursary",
+            "amount_text": "One-off AUD 2,000 if firm offer accepted within 2 weeks (AUD 1,500 within 4 weeks); Indonesian nationals starting 2026 or 2027; UG and PG; full fee-paying only; paid in second trimester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/southeast-asia-priority-bursary"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "VC, 20% Merit and Southeast Asia Priority Bursary verified 2026-12-28. Deakin International Scholarship for Excellence (25%, select countries) also listed; Indonesia eligibility not verified. See https://www.deakin.edu.au/international-students/international-student-scholarships"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Melbourne Burwood campus (also online). CRICOS 102876K. Leads to CPA Australia associate membership eligibility and meets CA ANZ and IPA education requirements; possible ACCA exemptions. Deakin Business School is AACSB and EQUIS accredited. Optional work-integrated learning.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: Deakin gives no estimate (points to Study Australia cost-of-living calculator)",
+          "outcomes: no class profile or employment data captured",
+          "scholarships: VC scholarship country list and Scholarship for Excellence (25%) eligible countries not verified",
+          "application.rounds.deadline: no 2027 closing dates published; vary by intake and country (official application dates page)",
+          "application_fee: not stated on official international application or fee pages",
+          "eligibility_indonesia: no WAM/GPA or Indonesia-specific equivalence stated on the course page"
+        ]
+      }
+    },
+    {
+      "record_id": "au-deakin-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Deakin University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.deakin.edu.au",
+        "international_page_url": "https://www.deakin.edu.au/international-students"
+      },
+      "program": {
+        "name": "Master of Information Technology (S776)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027",
+          "November 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.deakin.edu.au/course/master-information-technology-international",
+        "source_url": "https://www.deakin.edu.au/course/master-information-technology-international"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed date published; Deakin says closing dates vary by intake and country to allow time for visa processing"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through Deakin's StudyLink Connect portal directly or via a Deakin authorised agent. Agent is mandatory only for applicants from Africa, India, Philippines, Sri Lanka, Thailand, Vietnam (not Indonesia). Three intakes: March, July, November. Application dates page (checked 2026-12-28): closing dates vary by intake and by country; no 2027 coursework dates listed.",
+        "source_url": "https://www.deakin.edu.au/study/how-to-apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree in any discipline (2 years, 16 credit points). 1.5 years with a related bachelor (AI, cyber security, data science, computing, software engineering, etc.) or any bachelor plus 2 years relevant work; 1 year with related honours/graduate certificate or related bachelor plus 2 years work. No WAM/GPA stated.",
+        "source_url": "https://www.deakin.edu.au/course/master-information-technology-international"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "IELTS 6.5 equivalent: TOEFL iBT 79 with Writing 21, Reading/Listening/Speaking 18. (IELTS 6.0 level: 69.)",
+        "duolingo": null,
+        "pte": 60,
+        "other": "PTE Academic 60 with no band below 52; Cambridge C1 Advanced 176 with no band below 169. Duolingo not listed as accepted. Test taken no more than 2 years before course start.",
+        "waiver_note": "Waived with a bachelor degree from a recognised English-speaking country.",
+        "source_url": "https://www.deakin.edu.au/international-students/entry-requirements/english"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-information-technology-international"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement listed among documents for international applications",
+        "note": "",
+        "source_url": "https://www.deakin.edu.au/study/how-to-apply/international-student-applications"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed in entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-information-technology-international"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree/completion certificate",
+        "English test results",
+        "personal statement",
+        "CV / evidence of work experience (for credit pathways)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-data-science-international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee mentioned on the international how-to-apply or international fee pages",
+        "tuition_per_year": 45800,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Estimated AU$45,800 for 1 year full-time (8 credit points), shown with the 2027 course information; guide only. Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.deakin.edu.au/course/master-information-technology-international"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Deakin Vice-Chancellor's International Scholarship",
+            "amount_text": "100% or 50% of tuition for normal course duration; UG and PG coursework; needs 85%+ in previous studies; separate application form, 300-word statement, two references; possible interview; submit at least one month before course start; assessed on rolling basis",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "Deakin International 20% Merit Scholarship",
+            "amount_text": "20% of tuition for normal course duration; UG and PG coursework; min 65% average in previous studies; Indonesia eligible; some limited-place health courses excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-20-merit-scholarship"
+          },
+          {
+            "name": "Southeast Asia Priority Bursary",
+            "amount_text": "One-off AUD 2,000 if firm offer accepted within 2 weeks (AUD 1,500 within 4 weeks); Indonesian nationals starting 2026 or 2027; UG and PG; full fee-paying only; paid in second trimester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/southeast-asia-priority-bursary"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "VC, 20% Merit and Southeast Asia Priority Bursary verified 2026-12-28. Deakin International Scholarship for Excellence (25%, select countries) also listed; Indonesia eligibility not verified. See https://www.deakin.edu.au/international-students/international-student-scholarships"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Melbourne Burwood campus (also online). CRICOS 102805C. ACS accredited (Seoul Accord). Study focus areas include software development, data analytics, cloud computing and cyber security; capstone team project.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: Deakin gives no estimate (points to Study Australia cost-of-living calculator)",
+          "outcomes: no class profile or employment data captured",
+          "scholarships: VC scholarship country list and Scholarship for Excellence (25%) eligible countries not verified",
+          "application.rounds.deadline: no 2027 closing dates published; vary by intake and country (official application dates page)",
+          "application_fee: not stated on official international application or fee pages",
+          "eligibility_indonesia: no WAM/GPA or Indonesia-specific equivalence stated on the course page"
+        ]
+      }
+    },
+    {
+      "record_id": "au-deakin-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Deakin University",
+        "country": "Australia",
+        "city": "Melbourne",
+        "control": "public",
+        "website": "https://www.deakin.edu.au",
+        "international_page_url": "https://www.deakin.edu.au/international-students"
+      },
+      "program": {
+        "name": "Master of Applied Artificial Intelligence (S736)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "March 2027",
+          "July 2027",
+          "November 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.deakin.edu.au/course/master-applied-artificial-intelligence-international",
+        "source_url": "https://www.deakin.edu.au/course/master-applied-artificial-intelligence-international"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Trimester 1 2027 (March intake)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Australia/Melbourne",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed date published; Deakin says closing dates vary by intake and country to allow time for visa processing"
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through Deakin's StudyLink Connect portal directly or via a Deakin authorised agent. Agent is mandatory only for applicants from Africa, India, Philippines, Sri Lanka, Thailand, Vietnam (not Indonesia). Three intakes: March, July, November. Application dates page (checked 2026-12-28): closing dates vary by intake and by country; no 2027 coursework dates listed.",
+        "source_url": "https://www.deakin.edu.au/study/how-to-apply/application-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor degree in any discipline (2 years, 16 credit points). 1.5 years with a related bachelor or any bachelor plus 2 years relevant work; 1 year with related honours/graduate certificate or related bachelor plus 2 years work. No WAM/GPA stated.",
+        "source_url": "https://www.deakin.edu.au/course/master-applied-artificial-intelligence-international"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 79,
+        "toefl_note": "IELTS 6.5 equivalent: TOEFL iBT 79 with Writing 21, Reading/Listening/Speaking 18. (IELTS 6.0 level: 69.)",
+        "duolingo": null,
+        "pte": 60,
+        "other": "PTE Academic 60 with no band below 52; Cambridge C1 Advanced 176 with no band below 169. Duolingo not listed as accepted. Test taken no more than 2 years before course start.",
+        "waiver_note": "Waived with a bachelor degree from a recognised English-speaking country.",
+        "source_url": "https://www.deakin.edu.au/international-students/entry-requirements/english"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE in published entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-applied-artificial-intelligence-international"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement listed among documents for international applications",
+        "note": "",
+        "source_url": "https://www.deakin.edu.au/study/how-to-apply/international-student-applications"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "No referees listed in entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-applied-artificial-intelligence-international"
+      },
+      "other_documents": [
+        "passport",
+        "transcripts",
+        "degree/completion certificate",
+        "English test results",
+        "personal statement",
+        "CV / evidence of work experience (for credit pathways)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview listed in entry requirements.",
+        "source_url": "https://www.deakin.edu.au/course/master-data-science-international"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "AUD",
+        "fee_waiver_note": "No application fee mentioned on the international how-to-apply or international fee pages",
+        "tuition_per_year": 45800,
+        "tuition_currency": "AUD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "Estimated AU$45,800 for 1 year full-time (8 credit points), shown with the 2027 course information; guide only. Total not published.",
+        "living_cost_per_year": null,
+        "living_currency": "AUD",
+        "living_source_note": null,
+        "source_url": "https://www.deakin.edu.au/course/master-applied-artificial-intelligence-international"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Deakin Vice-Chancellor's International Scholarship",
+            "amount_text": "100% or 50% of tuition for normal course duration; UG and PG coursework; needs 85%+ in previous studies; separate application form, 300-word statement, two references; possible interview; submit at least one month before course start; assessed on rolling basis",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-vice-chancellors-international-scholarship"
+          },
+          {
+            "name": "Deakin International 20% Merit Scholarship",
+            "amount_text": "20% of tuition for normal course duration; UG and PG coursework; min 65% average in previous studies; Indonesia eligible; some limited-place health courses excluded",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-20-merit-scholarship"
+          },
+          {
+            "name": "Southeast Asia Priority Bursary",
+            "amount_text": "One-off AUD 2,000 if firm offer accepted within 2 weeks (AUD 1,500 within 4 weeks); Indonesian nationals starting 2026 or 2027; UG and PG; full fee-paying only; paid in second trimester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/southeast-asia-priority-bursary"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "VC, 20% Merit and Southeast Asia Priority Bursary verified 2026-12-28. Deakin International Scholarship for Excellence (25%, select countries) also listed; Indonesia eligibility not verified. See https://www.deakin.edu.au/international-students/international-student-scholarships"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Geelong Waurn Ponds campus (also online). ACS accredited (Seoul Accord). Machine learning, deep learning, reinforcement learning, computer vision, speech processing and AI deployment, with robotics/VR work and a capstone team project.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: Deakin gives no estimate (points to Study Australia cost-of-living calculator)",
+          "outcomes: no class profile or employment data captured",
+          "scholarships: VC scholarship country list and Scholarship for Excellence (25%) eligible countries not verified",
+          "application.rounds.deadline: no 2027 closing dates published; vary by intake and country (official application dates page)",
+          "application_fee: not stated on official international application or fee pages",
+          "eligibility_indonesia: no WAM/GPA or Indonesia-specific equivalence stated on the course page",
+          "notes.cricos: CRICOS code shown on the page (\"0100305\") looks malformed; not recorded"
+        ]
+      }
     }
   ]
 }

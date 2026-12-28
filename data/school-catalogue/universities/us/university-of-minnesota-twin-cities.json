@@ -640,10 +640,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://cse.umn.edu/cege/how-apply-cege-graduate-programs",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's from a US regionally accredited institution or a comparable degree from an officially recognized (nationally accredited) university abroad. No Indonesia-specific rule; a 4-year S1 from an accredited Indonesian university is the comparable degree. Upload institution-issued documents in the original language plus translations; credential evaluations are not accepted in their place. Unsure applicants can email credentials to Graduate School Admissions for a preliminary check.",
+        "source_url": "https://grad.umn.edu/admissions/application-instructions",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -723,12 +723,12 @@
       "undergrad_faculty_notes": [],
       "notes": "Check whether a non-thesis (Plan B) option is available; programme page not reviewed.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
+          "eligibility_indonesia: no Indonesia-specific statement; general comparable-degree rule only; GPA minimum not stated",
           "program.duration_months: not stated",
           "program: Plan A/B (thesis vs coursework) not confirmed",
-          "eligibility: GPA/degree equivalence not stated",
           "deadlines: no year printed",
           "funding: not described",
           "living cost not collected"

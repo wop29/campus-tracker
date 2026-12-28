@@ -252,12 +252,13 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "Non-native speakers submit TOEFL iBT, IELTS Academic, PTE Academic or Duolingo; no preference, at-home versions accepted, no minimum published.",
+        "toefl_note": "Non-native speakers submit TOEFL iBT, IELTS Academic, PTE Academic or Duolingo; no preference, at-home versions accepted; no minimum score published. Scores must be valid on submission date (report expiring before 1 Aug 2027 must be released at least 10 days before expiry)",
         "duolingo": null,
         "pte": null,
         "other": null,
         "waiver_note": "Waived if bachelor's was taught solely in English (tick box in Degrees section).",
-        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck"
+        "source_url": "https://tuck.dartmouth.edu/admissions/applying-to-tuck",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -347,13 +348,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "high",
         "gaps": [
-          "english: no minimum scores",
           "essays: prompts 1-2 summarized",
           "funding: international eligibility not explicit",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "english: no minimum score published (official Applying to Tuck page, rechecked)"
         ]
       }
     },
@@ -385,10 +386,23 @@
         "platforms": [
           "Direct (own portal)"
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "name": "MS deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Guarini programs-and-deadlines list (current cycle); entry term not printed, read as Fall 2027. Already passed as of 2026-12-28"
+          }
+        ],
         "rolling": false,
         "notes": "Fall 2027 application is open; deadline date not shown on pages read (see apply.gs.dartmouth.edu programs and deadlines list).",
-        "source_url": "https://web.cs.dartmouth.edu/graduate/graduate-admissions/masters-computer-science"
+        "source_url": "https://apply.gs.dartmouth.edu/portal/graduate_programs_admission",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -402,12 +416,13 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "TOEFL, IELTS or Duolingo accepted (ETS code 3351); minimums not shown on page read.",
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted (ETS code 3351); no minimum score published on Guarini CS page",
         "duolingo": null,
         "pte": null,
         "other": null,
         "waiver_note": "Not needed with a degree from a US/Canadian institution or if primary language of instruction was English.",
-        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -440,14 +455,15 @@
         "application_fee": 100,
         "fee_currency": "USD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 92276,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": "Not captured.",
-        "living_cost_per_year": null,
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "Guarini master's tuition $23,069 per term x 4 terms (12 months), 2025-26 rates (latest published). Plus health access fee $129/term, international student fee $121/term, health plan $4,371",
+        "living_cost_per_year": 48320,
         "living_currency": "USD",
-        "living_source_note": null,
-        "source_url": "https://graduate.dartmouth.edu/admissions/programs/computer-science"
+        "living_source_note": "Guarini estimate for 4 terms: housing, food, books, personal, transport (2025-26)",
+        "source_url": "https://graduate.dartmouth.edu/admissions-financial-aid/tuition-living-costs",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -467,15 +483,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Coursework track requires 13 courses (thesis track: 9 courses plus thesis). Digital Arts concentration also offered.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "application.rounds: Fall 2027 deadline not found",
-          "english: minimums not found",
-          "costs.tuition_per_year: not found",
           "program.duration_months: not stated",
           "funding: not found",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "english: no minimum score published (Guarini CS page)",
+          "costs.tuition_per_year: only 2025-26 Guarini rates published",
+          "eligibility_indonesia: Guarini pages read do not address foreign degree equivalency"
         ]
       }
     },
@@ -702,9 +718,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": null
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's degree conferred before enrolment. Degrees from outside the US/Canada need an official WES evaluation sent to SOPHAS, or the application is not reviewed",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -745,9 +762,9 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 155,
         "fee_currency": "USD",
-        "fee_waiver_note": "SOPHAS base fee only (amount not stated); no Dartmouth supplemental fee; limited SOPHAS fee waivers.",
+        "fee_waiver_note": "Only the SOPHAS fee applies (Dartmouth adds no supplemental fee); SOPHAS charges $155 for the first program, $65 each additional. Limited first-come waivers via SOPHAS",
         "tuition_per_year": 79450,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
@@ -784,15 +801,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.start_terms: not stated",
-          "costs.application_fee: SOPHAS fee amount not captured",
           "costs.tuition_academic_year: not stated",
           "costs.living_cost_per_year: not captured",
-          "eligibility_indonesia: not captured",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "costs.application_fee: SOPHAS amount from Liaison help page; Dartmouth page confirms no supplemental fee"
         ]
       }
     }

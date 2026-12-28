@@ -227,15 +227,15 @@
         ],
         "rounds": [
           {
-            "name": "Fall 2027 international (generic table on page)",
-            "type": "rolling",
+            "name": "Fall 2027 international",
+            "type": "regular",
             "binding": false,
             "deadline": "2026-12-01",
             "deadline_time": null,
             "timezone": "America/Winnipeg",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Program reviews applications on a rolling basis; page's generic table shows Dec 1 for international (Jan 15 Canada/US) but is not labelled MFin-specific. Confirm with Asper."
+            "note": "MFin table lists international Fall (September) annual deadline as December 1 (year not printed); passed for Fall 2027. Earlier check noted rolling review."
           }
         ],
         "rolling": true,
@@ -274,9 +274,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No personal statement listed on program page.",
+        "note": "No statement of intent or essay listed on program page (rechecked 2026-12-28); references are a questionnaire from two former professors.",
         "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/finance-mfin",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 2,
@@ -338,12 +338,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application.rounds: MFin-specific Fall 2027 deadline not confirmed",
           "costs.living_cost_per_year: not found",
-          "outcomes: not published"
+          "outcomes: not published",
+          "essays: not required (none listed on official program page)",
+          "application.rounds: Dec 1 printed without year; taken as 2026-12-01 for Fall 2027"
         ]
       }
     },
@@ -476,7 +477,8 @@
         "gaps": [
           "application.rounds: Civil Engineering deadline not identifiable on page (several conflicting generic tables)",
           "costs.tuition: MEng fee category assumed",
-          "outcomes: not published"
+          "outcomes: not published",
+          "application.rounds: rechecked 2026-12-28; page shows several unlabelled international tables (Jan 15, or Dec 1 / Mar 1) and none is tied to Civil Engineering; confirm with department"
         ]
       }
     },
@@ -558,9 +560,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "No personal statement listed.",
+        "note": "Not required: 'How to apply' lists fee, transcripts/degree certificates, CV, three recommendation letters and English proof only (rechecked 2026-12-28).",
         "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/community-health-sciences-mph",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 3,
@@ -618,7 +620,8 @@
           "costs.tuition: fee category assumed",
           "interview: unknown",
           "english: Duolingo/PTE not listed on program page",
-          "outcomes: not published"
+          "outcomes: not published",
+          "essays: not required (official program page)"
         ]
       }
     },

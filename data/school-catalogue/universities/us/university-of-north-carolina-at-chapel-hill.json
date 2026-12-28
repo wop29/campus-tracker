@@ -404,7 +404,7 @@
         ],
         "rounds": [],
         "rolling": false,
-        "notes": "Fall entry only. Department deadline page could not be read. The Graduate School recommends internationals submit a complete application by December 1.",
+        "notes": "Fall entry only; applicants are automatically considered for funding per the department deadlines page. Fall 2027 deadline not readable: the CS deadlines page fails to load and the Graduate School's CS program page still shows an old cycle (MS Fall deadline June 14, 2022). The Graduate School recommends internationals submit a complete application by December 1.",
         "source_url": "https://cs.unc.edu/graduate/graduate-admissions",
         "accessed": "2026-12-22"
       },
@@ -468,12 +468,12 @@
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
-        "tuition_note": "Nonresident graduate tuition not found on pages read.",
+        "tuition_note": "No program-specific figure found. UNC Student Aid graduate budget (year not labelled on page; 9 credit hours full-time) lists out-of-state tuition $28,844 and fees $1,982, total budget $58,270 with living costs. Cashier page points to a tuition schedule (MSCS listed) that could not be read.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "source_url": "https://studentaid.unc.edu/?p=190",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -495,11 +495,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "deadlines: department deadline page not read",
-          "tuition/living: not found",
+          "deadlines: Fall 2027 MS deadline not published on readable pages (department deadlines page fails to load)",
+          "tuition: official schedule not readable; only an unlabelled-year Student Aid budget found",
+          "living cost not captured for 2026-27",
           "duration and thesis options not stated",
           "interview not mentioned",
           "outcomes not collected"
@@ -536,11 +537,34 @@
           "SOPHAS",
           "Direct (own portal)"
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "name": "Fellowship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "SOPHAS by 2026-12-01; UNC supplemental application by 2026-12-15."
+          },
+          {
+            "name": "Final deadline (Fall 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-09",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "SOPHAS must be submitted by 2027-02-01; UNC supplemental application by 2027-02-09."
+          }
+        ],
         "rolling": false,
-        "notes": "Apply via SOPHAS (first-choice concentration, up to two more), then a supplemental UNC Graduate School application. Fall start only. 2026-27 deadlines not found on pages read; Graduate School advises internationals to apply by Dec 1.",
-        "source_url": "https://sph.unc.edu/?p=323020",
-        "accessed": "2026-12-22"
+        "notes": "Apply via SOPHAS (first-choice concentration, up to two more), then a supplemental UNC Graduate School application. Fall start only. Asheville site admissions paused for fall 2027.",
+        "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -555,7 +579,7 @@
         "ielts_overall": 7.0,
         "ielts_min_band": null,
         "toefl_ibt": 90,
-        "toefl_note": "Graduate School minimums; program may set higher.",
+        "toefl_note": "Graduate School minimums; program publishes none of its own. TOEFL, IELTS or Duolingo, no more than two years old.",
         "duolingo": 110,
         "pte": null,
         "other": null,
@@ -565,24 +589,24 @@
       },
       "tests": {
         "sat_act": "not_applicable",
-        "gmat_gre": null,
-        "note": "GRE policy not found on pages read.",
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "gmat_gre": "not_required",
+        "note": "GRE neither required nor typically recommended for MPH.",
+        "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+        "accessed": "2026-12-28"
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "Statement requirements not found on pages read.",
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "personal_statement": "Statement of purpose describing interest in your primary concentration and in public health more broadly (no length published)",
+        "note": "",
+        "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "Not found.",
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "count": 3,
+        "from": "writers who can attest to your potential for graduate public health training; at least one academic if graduated within 5 years",
+        "note": "",
+        "source_url": "https://gradschool.sites.unc.edu/master-of-public-health/",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "SOPHAS application",
@@ -602,12 +626,12 @@
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
-        "tuition_note": "Set by NC legislature; refer to University Cashier. Some concentrations add fees. Not found.",
+        "tuition_note": "Tuition set by the NC Legislature; MPH pages give no amount and the Cashier tuition schedule could not be read. Some concentrations add fees. UNC Student Aid general graduate budget (year not labelled) lists out-of-state tuition $28,844 + fees $1,982 for 9 credit hours; MPH may differ.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
         "source_url": "https://sph.unc.edu/?p=323020",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -629,13 +653,12 @@
       "undergrad_faculty_notes": [],
       "notes": "application_fee is SOPHAS + Graduate School combined.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "deadlines: 2026-27 MPH deadlines not found",
-          "gre policy not found",
-          "statement and recommendations not found",
-          "tuition not found",
+          "tuition: MPH nonresident rate not found (Cashier schedule not readable)",
+          "essays: length not published",
+          "living cost not captured",
           "outcomes not collected"
         ]
       }

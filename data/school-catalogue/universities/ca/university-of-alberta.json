@@ -1252,6 +1252,126 @@
           "interview: not stated"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-alberta-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Alberta",
+        "country": "Canada",
+        "city": "Edmonton",
+        "control": "public",
+        "website": "https://www.ualberta.ca",
+        "international_page_url": "https://www.ualberta.ca/en/admissions/how-to-apply/international-admission-requirements/international-curricula/indonesia.html"
+      },
+      "program": {
+        "name": "Master of Education (MEd), Educational Policy Studies, Social Justice and International Studies in Education (SJI)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://www.ualberta.ca/en/educational-policy-studies/graduate-programs/sji-specialization.html",
+        "source_url": "https://ualberta.ca/en/graduate-programs/master-of-education-with-a-specialization-in-social-justice-and-international-studies-in-education-educational-policy-studies.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "All master's applicants are admitted to the course-based route (30 units: 27 coursework + 3-unit capping exercise); thesis route can be requested later. On campus (North Campus, Edmonton). Deadlines not printed on department pages.",
+        "source_url": "https://ualberta.ca/en/graduate-programs/master-of-education-with-a-specialization-in-social-justice-and-international-studies-in-education-educational-policy-studies.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UAlberta country list includes Indonesia (general guideline 2.5/4). Program prefers strong background in social foundations of education or related humanities/social sciences and substantial education-sector work experience; no program GPA printed.",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/minimum-academic-requirements-by-country.html"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "90 (min 21 per section) before 2026-01-21; on/after: 4.5 overall, no band below 4.5",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "Duolingo no integrated subscore below 100; PTE min band 60; CAEL 70 (60 per subtest)",
+        "waiver_note": "UAlberta FGPS minimums shown; department says no exceptions to the English requirement unless degree is from an exempt country/institution",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/english-language-proficiency/index.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE mentioned",
+        "source_url": "https://www.ualberta.ca/educational-policy-studies/graduate-admissions/application-documentation"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent focused on research interests and fit with program and Faculty research areas (no length given)",
+        "note": "",
+        "source_url": "https://www.ualberta.ca/educational-policy-studies/graduate-admissions/application-documentation"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "not specified",
+        "note": "Referee form plus signed letter on letterhead, due by deadline",
+        "source_url": "https://www.ualberta.ca/educational-policy-studies/graduate-admissions/application-documentation"
+      },
+      "other_documents": [
+        "CV",
+        "statement of intent",
+        "transcripts",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 150,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "UAlberta graduate application fee CAD 150 from 2027-01-01 (CAD 135 before)",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "UAlberta standard course-based international rate 2026-27: CAD 826.36 per credit (per existing UAlberta records); total not published",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Department says full-time students can receive teaching/research assistantships, scholarships, awards and bursaries"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: deadline not published on department pages",
+          "program.start_terms and duration not stated",
+          "eligibility: program GPA not stated",
+          "costs.tuition_per_year: total not published"
+        ]
+      }
     }
   ]
 }
