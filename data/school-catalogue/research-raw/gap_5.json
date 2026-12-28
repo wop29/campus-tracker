@@ -8141,6 +8141,294 @@
      "recommendations: not required (official MPH page lists no reference)"
     ]
    }
+  },
+  {
+   "record_id": "uk-university-of-leeds-grad-business",
+   "level": "graduate",
+   "school": {
+    "name": "University of Leeds",
+    "country": "United Kingdom",
+    "city": "Leeds",
+    "control": "public",
+    "website": "https://www.leeds.ac.uk",
+    "international_page_url": "https://www.leeds.ac.uk/dir-record/profiles/21865/indonesia"
+   },
+   "program": {
+    "name": "MSc International Business",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://courses.leeds.ac.uk/e763/international-business-msc",
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Final deadline",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Deadline not stated on programme page; LUBS may use round deadlines"
+     }
+    ],
+    "rolling": true,
+    "notes": "Business School masters; deadline not shown on programme page.",
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Leeds Indonesia page: 4-year Sarjana (S1) or Diploma IV (D4) accepted; UK 2:1 = GPA 3.01/4, 2:2 = 2.76/4, First = 3.51/4. Programme asks: 2:1 (hons) bachelor's in any subject",
+    "source_url": "https://www.leeds.ac.uk/dir-record/profiles/21865/indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": null,
+    "duolingo": null,
+    "pte": null,
+    "other": "Equivalent tests accepted per Leeds English language qualifications page (not retrieved)",
+    "waiver_note": "",
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE mentioned",
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement, max 500 words, in English: skills and experience, how the School will help your development, career aspirations (LUBS guidance)",
+    "note": "",
+    "source_url": "https://business.leeds.ac.uk/masters/doc/apply-2"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic",
+    "note": "Two academic references",
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "other_documents": [
+    "degree certificate and transcript",
+    "CV",
+    "English test",
+    "sponsorship letter if applicable"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned",
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned on Leeds application pages.",
+    "tuition_per_year": 33500,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International total fee for the 12-month programme, 2027 entry",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": null,
+    "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "University of Leeds scholarships directory",
+      "amount_text": "Various; see directory",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.leeds.ac.uk/scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "No programme-specific scholarships named on page."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "Graduates joined Sky, Bank of England, HSBC, EY, Amazon, Accenture, Tencent, PwC, L'Oreal as business analysts, product managers, etc.",
+     "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "living_cost_per_year: not retrieved (web-fetch limit)",
+     "english: only IELTS given on programme page; other tests on separate page",
+     "application.rounds: international deadline not published on programme page",
+     "deposit: not stated",
+     "application_fee: not published (central 'How to apply for Masters' page, LUBS apply page and programme page mention none; rechecked 2026-12-28)"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-university-of-leeds-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "University of Leeds",
+    "country": "United Kingdom",
+    "city": "Leeds",
+    "control": "public",
+    "website": "https://www.leeds.ac.uk",
+    "international_page_url": "https://www.leeds.ac.uk/dir-record/profiles/21865/indonesia"
+   },
+   "program": {
+    "name": "MSc Data Science and Analytics",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc",
+    "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "International application deadline",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-07-30",
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "UK applicants: 10 Sep 2027. Apply as early as possible."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply early; documents per Leeds 'How to apply' page.",
+    "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "Leeds Indonesia page: 4-year Sarjana (S1) or Diploma IV (D4) accepted; UK 2:1 = GPA 3.01/4, 2:2 = 2.76/4, First = 3.51/4. Programme asks: 2:1 (hons) in a subject with significant maths, statistics or computing content; list modules studied; accountancy/finance degrees not normally considered",
+    "source_url": "https://www.leeds.ac.uk/dir-record/profiles/21865/indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": null,
+    "duolingo": null,
+    "pte": null,
+    "other": "Equivalent tests accepted per Leeds English language qualifications page (not retrieved)",
+    "waiver_note": "",
+    "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "No GMAT/GRE mentioned",
+    "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Not usually required; optional statement up to one A4 page (central guidance)",
+    "note": "Programme page lists no statement requirement; central guidance says a statement is needed only where the course asks for one.",
+    "source_url": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic (professional if out of education 5+ years or applying on work experience)",
+    "note": "Central guidance: where references are required you give two referees; referees are contacted only if a reference is needed to decide.",
+    "source_url": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
+   },
+   "other_documents": [
+    "degree certificate/transcript",
+    "English test",
+    "list of modules studied"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not mentioned",
+    "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned on Leeds application pages.",
+    "tuition_per_year": 34600,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International total fee for the 12-month programme, 2027 entry",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": null,
+    "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "University of Leeds scholarships directory",
+      "amount_text": "Various; see directory",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.leeds.ac.uk/scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "No programme-specific scholarships named on page."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "Page describes demand for data scientists; no figures",
+     "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "living_cost_per_year: not retrieved (web-fetch limit)",
+     "english: only IELTS given on programme page; other tests on separate page",
+     "deposit: not stated",
+     "application_fee: not published (central 'How to apply for Masters' page, LUBS apply page and programme page mention none; rechecked 2026-12-28)",
+     "essays/statement: not required unless requested (central guidance; programme page lists none)",
+     "recommendations: programme page silent; central guidance says two referees where required"
+    ]
+   }
   }
  ],
  "skipped": []

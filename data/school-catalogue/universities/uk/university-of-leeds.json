@@ -249,9 +249,9 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": "Personal statement required",
+        "personal_statement": "Personal statement, max 500 words, in English: skills and experience, how the School will help your development, career aspirations (LUBS guidance)",
         "note": "",
-        "source_url": "https://courses.leeds.ac.uk/e763/international-business-msc"
+        "source_url": "https://business.leeds.ac.uk/masters/doc/apply-2"
       },
       "recommendations": {
         "count": 2,
@@ -273,7 +273,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "Not stated on programme page",
+        "fee_waiver_note": "No application fee mentioned on Leeds application pages.",
         "tuition_per_year": 33500,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -310,14 +310,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated",
           "living_cost_per_year: not retrieved (web-fetch limit)",
           "english: only IELTS given on programme page; other tests on separate page",
           "application.rounds: international deadline not published on programme page",
-          "deposit: not stated"
+          "deposit: not stated",
+          "application_fee: not published (central 'How to apply for Masters' page, LUBS apply page and programme page mention none; rechecked 2026-12-28)"
         ]
       }
     },
@@ -359,7 +359,7 @@
             "timezone": "Europe/London",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "UK deadline 10 Sep 2027"
+            "note": "UK applicants: 10 Sep 2027. Apply as early as possible."
           }
         ],
         "rolling": true,
@@ -393,15 +393,15 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "",
-        "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+        "personal_statement": "Not usually required; optional statement up to one A4 page (central guidance)",
+        "note": "Programme page lists no statement requirement; central guidance says a statement is needed only where the course asks for one.",
+        "source_url": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "Not stated on programme page",
-        "source_url": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+        "count": 2,
+        "from": "academic (professional if out of education 5+ years or applying on work experience)",
+        "note": "Central guidance: where references are required you give two referees; referees are contacted only if a reference is needed to decide.",
+        "source_url": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
       },
       "other_documents": [
         "degree certificate/transcript",
@@ -416,7 +416,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "Not stated on programme page",
+        "fee_waiver_note": "No application fee mentioned on Leeds application pages.",
         "tuition_per_year": 34600,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -453,14 +453,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated",
           "living_cost_per_year: not retrieved (web-fetch limit)",
           "english: only IELTS given on programme page; other tests on separate page",
-          "recommendations/personal statement: not stated on programme page",
-          "deposit: not stated"
+          "deposit: not stated",
+          "application_fee: not published (central 'How to apply for Masters' page, LUBS apply page and programme page mention none; rechecked 2026-12-28)",
+          "essays/statement: not required unless requested (central guidance; programme page lists none)",
+          "recommendations: programme page silent; central guidance says two referees where required"
         ]
       }
     },
