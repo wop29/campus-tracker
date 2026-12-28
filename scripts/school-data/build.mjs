@@ -235,7 +235,16 @@ if (outName) {
     const setup = i === 0 ? `alter table public.program_requirements add column if not exists research_key text;
 create unique index if not exists program_requirements_research_key_idx on public.program_requirements (research_key) where research_key is not null;
 ${removed.length ? `delete from public.program_requirements where research_key in (${removed.map(q).join(', ')});\n` : ''}` : '';
-    const ins = chunk.length ? `
+    // A renamed school or program keeps its row (and anything linked to its id): rename it by research_key first,
+    // so the upsert below matches it instead of inserting a duplicate research_key.
+    const rename = chunk.length ? `
+update public.program_requirements p set school_name = v.school_name, program_name = v.program_name
+from (values
+${chunk.map((r) => `(${[q(r.research_key), q(r.school_name), q(r.program_name)].join(',')})`).join(',\n')}
+) as v(research_key, school_name, program_name)
+where p.research_key = v.research_key and (p.school_name, p.program_name) is distinct from (v.school_name, v.program_name);
+` : '';
+    const ins = chunk.length ? `${rename}
 insert into public.program_requirements (school_name, program_name, degree_type, format, duration, intake, program_url, data, decision_dates, collected_on, research_key) values
 ${chunk.map(value).join(',\n')}
 on conflict (school_name, program_name) do update set

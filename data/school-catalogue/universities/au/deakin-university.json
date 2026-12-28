@@ -56,8 +56,8 @@
           "Deakin College foundation/diploma pathway"
         ],
         "indonesian_bachelor_accepted": null,
-        "academic_requirement_note": "Deakin's UG admission table lists 'Indonesia SMA 3' with 75% for most bachelor degrees and 80% for law-related degrees; Bachelor of Engineering (Honours) shows no Indonesia band. Document is undated (appears to be for 2025 entry). Per-course requirements are on each course page.",
-        "source_url": "https://ww3.deakin.edu.au/__data/assets/pdf_file/0019/2612323/deakin-ug-academic-admission-requirements.pdf"
+        "academic_requirement_note": "Deakin's 2027 International Course Guide lists an 'Indonesia SMA 3' percentage per course, commonly 75% (e.g. Bachelor of Arts) and higher for some (e.g. Commerce at Burwood 80%, Medical Imaging 85%). Check each course page.",
+        "source_url": "https://www.deakin.edu.au/__data/assets/pdf_file/0034/274669/deakin-international-course-guide.pdf"
       },
       "english": {
         "ielts_overall": 6.0,
@@ -125,15 +125,23 @@
           },
           {
             "name": "Deakin International 20% Merit Scholarship",
-            "amount_text": "20% tuition reduction per name; eligibility and countries not verified in this pass",
+            "amount_text": "20% of tuition for normal course duration; UG and PG coursework; min 65% average in previous studies; Indonesia eligible; some limited-place health courses excluded",
             "international_eligible": true,
-            "auto_considered": null,
+            "auto_considered": true,
             "deadline": null,
             "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-20-merit-scholarship"
+          },
+          {
+            "name": "Southeast Asia Priority Bursary",
+            "amount_text": "One-off AUD 2,000 if firm offer accepted within 2 weeks (AUD 1,500 within 4 weeks); Indonesian nationals starting 2026 or 2027; UG and PG; full fee-paying only; paid in second trimester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/southeast-asia-priority-bursary"
           }
         ],
         "need_based_aid_for_international": "unknown",
-        "note": "Vice-Chancellor scholarship verified; 20% Merit Scholarship details not verified (fetch budget ran out). See https://www.deakin.edu.au/international-students/international-student-scholarships"
+        "note": "VC, 20% Merit and Southeast Asia Priority Bursary verified 2026-12-28. Deakin International Scholarship for Excellence (25%, select countries) also listed; Indonesia eligibility not verified. See https://www.deakin.edu.au/international-students/international-student-scholarships"
       },
       "outcomes": {
         "class_profile": {
@@ -157,17 +165,16 @@
       ],
       "notes": "Baseline IELTS for undergraduate entry not confirmed; English block shows the IELTS 6.0 equivalence row as the lowest level on Deakin's table.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "application deadline: Deakin does not publish fixed international closing dates (vary by country)",
           "application_fee: not found on official pages",
-          "living_cost_per_year: Deakin estimate not captured",
-          "scholarships: 20% Merit Scholarship details and Indonesia eligibility not verified; VC scholarship country list truncated",
+          "living_cost_per_year: Deakin gives no estimate (points to Study Australia cost-of-living calculator)",
           "outcomes: no class profile or employment data captured",
-          "ug Indonesia requirement: from an undated (likely 2025) PDF; 2027 per-course values not verified",
           "english: standard undergraduate IELTS level not confirmed (6.0 vs 6.5 varies by course)",
-          "tuition_per_year: not captured for undergraduate"
+          "tuition_per_year: not captured for undergraduate",
+          "scholarships: VC scholarship country list and Scholarship for Excellence (25%) eligible countries not verified"
         ]
       }
     },
@@ -507,8 +514,8 @@
           "November 2027"
         ],
         "stem_designated": null,
-        "program_url": "https://deakin.edu.au/course/master-engineering-professional",
-        "source_url": "https://deakin.edu.au/course/master-engineering-professional"
+        "program_url": "https://www.deakin.edu.au/course/master-engineering-professional-international",
+        "source_url": "https://www.deakin.edu.au/course/master-engineering-professional-international"
       },
       "application": {
         "platforms": [
@@ -536,8 +543,8 @@
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "yes",
-        "academic_requirement_note": "4-year Bachelor of Engineering (non-accredited) or 3-year Bachelor of Engineering Science in same/cognate discipline with credit average (Deakin WAM 60); or 3-year+ BSc/Technology with cognate major; or Engineers Australia Technologist membership. Read from the domestic course page because the international page was under maintenance.",
-        "source_url": "https://deakin.edu.au/course/master-engineering-professional"
+        "academic_requirement_note": "4-year non-accredited Bachelor of Engineering or 3-year Bachelor of Engineering Science in same/cognate discipline with credit average (Deakin WAM 60); or 3-year+ BSc/Technology with cognate major; or Engineers Australia Technologist membership (or Sydney Accord equivalent).",
+        "source_url": "https://www.deakin.edu.au/course/master-engineering-professional-international"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -554,7 +561,7 @@
         "sat_act": "not_applicable",
         "gmat_gre": "not_required",
         "note": "No GMAT/GRE in published entry requirements.",
-        "source_url": "https://deakin.edu.au/course/master-engineering-professional"
+        "source_url": "https://www.deakin.edu.au/course/master-engineering-professional-international"
       },
       "essays": {
         "items": [],
@@ -566,7 +573,7 @@
         "count": 0,
         "from": null,
         "note": "No referees listed in entry requirements.",
-        "source_url": "https://deakin.edu.au/course/master-engineering-professional"
+        "source_url": "https://www.deakin.edu.au/course/master-engineering-professional-international"
       },
       "other_documents": [
         "passport",
@@ -579,20 +586,20 @@
       "interview": {
         "type": "none",
         "note": "No interview listed in entry requirements.",
-        "source_url": "https://deakin.edu.au/course/master-engineering-professional"
+        "source_url": "https://www.deakin.edu.au/course/master-engineering-professional-international"
       },
       "costs": {
         "application_fee": null,
         "fee_currency": "AUD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 47800,
         "tuition_currency": "AUD",
         "tuition_academic_year": null,
-        "tuition_note": "International tuition not available: international course page under maintenance on 2026-12-22.",
+        "tuition_note": "International estimate AUD 47,800 for 1 year full-time (8 credit points), guide only; fee year not stated on page. 2-year program.",
         "living_cost_per_year": null,
         "living_currency": "AUD",
         "living_source_note": null,
-        "source_url": "https://deakin.edu.au/course/master-engineering-professional"
+        "source_url": "https://www.deakin.edu.au/course/master-engineering-professional-international"
       },
       "funding": {
         "scholarships": [
@@ -606,15 +613,23 @@
           },
           {
             "name": "Deakin International 20% Merit Scholarship",
-            "amount_text": "20% tuition reduction per name; eligibility and countries not verified in this pass",
+            "amount_text": "20% of tuition for normal course duration; UG and PG coursework; min 65% average in previous studies; Indonesia eligible; some limited-place health courses excluded",
             "international_eligible": true,
-            "auto_considered": null,
+            "auto_considered": true,
             "deadline": null,
             "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-international-20-merit-scholarship"
+          },
+          {
+            "name": "Southeast Asia Priority Bursary",
+            "amount_text": "One-off AUD 2,000 if firm offer accepted within 2 weeks (AUD 1,500 within 4 weeks); Indonesian nationals starting 2026 or 2027; UG and PG; full fee-paying only; paid in second trimester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/southeast-asia-priority-bursary"
           }
         ],
         "need_based_aid_for_international": "unknown",
-        "note": "Vice-Chancellor scholarship verified; 20% Merit Scholarship details not verified (fetch budget ran out). See https://www.deakin.edu.au/international-students/international-student-scholarships"
+        "note": "VC, 20% Merit and Southeast Asia Priority Bursary verified 2026-12-28. Deakin International Scholarship for Excellence (25%, select countries) also listed; Indonesia eligibility not verified. See https://www.deakin.edu.au/international-students/international-student-scholarships"
       },
       "outcomes": {
         "class_profile": {
@@ -629,17 +644,16 @@
       "undergrad_faculty_notes": [],
       "notes": "Taught at Geelong Waurn Ponds campus only. Specialisations: Civil Infrastructure, Electrical and Renewable Energy, Mechanical, Robotics and Automation, Smart Manufacturing.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "application deadline: Deakin does not publish fixed international closing dates (vary by country)",
           "application_fee: not found on official pages",
-          "living_cost_per_year: Deakin estimate not captured",
-          "scholarships: 20% Merit Scholarship details and Indonesia eligibility not verified; VC scholarship country list truncated",
+          "living_cost_per_year: Deakin gives no estimate (points to Study Australia cost-of-living calculator)",
           "outcomes: no class profile or employment data captured",
-          "tuition_per_year: international page under maintenance",
           "engineers_australia_accreditation: not stated on page",
-          "requirements taken from domestic page; confirm international version"
+          "scholarships: VC scholarship country list and Scholarship for Excellence (25%) eligible countries not verified",
+          "tuition_academic_year: course page does not state which year the fee estimate is for"
         ]
       }
     },

@@ -61,14 +61,15 @@
         "source_url": "https://www.latrobe.edu.au/international/applying/how-to-apply"
       },
       "eligibility_indonesia": {
-        "ijazah_sma_accepted": "unknown",
-        "foundation_required": "unknown",
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
         "accepted_alternatives": [
+          "MA (Madrasah Aliyah)",
           "La Trobe College Australia foundation/diploma pathways"
         ],
         "indonesian_bachelor_accepted": null,
-        "academic_requirement_note": "Australian Year 12 or accepted international equivalent with a set grade; country-specific scores are on course pages (dynamic, not readable). Indonesian SMA score not confirmed.",
-        "source_url": "https://www.latrobe.edu.au/international/applying/entry-requirements"
+        "academic_requirement_note": "2027 international course guides list 'Indonesia SMA III or MA' (criteria minimum achievement 65). Course thresholds map ATAR 55-95 to SMA 69%-95% (e.g. ATAR 60 = 73%, ATAR 70 = 79%, ATAR 80 = 85%); each course sets its ATAR.",
+        "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Science.pdf"
       },
       "english": {
         "ielts_overall": 6.0,
@@ -168,15 +169,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Standard UG English: IELTS 6.0 overall, no band below 6.0 (some courses higher).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "ijazah_sma_accepted / SMA score: not published on readable pages",
           "tuition_per_year: dynamic course pages only",
           "international closing dates: not published",
           "living_cost_per_year: not captured",
           "subject prerequisites: not captured",
-          "class_profile/employment: not published"
+          "class_profile/employment: not published",
+          "SMA score per course: ATAR per course on dynamic course pages (not readable)"
         ]
       }
     },
@@ -192,7 +193,7 @@
         "international_page_url": "https://www.latrobe.edu.au/international"
       },
       "program": {
-        "name": "Master of Business Analytics",
+        "name": "Master of Business Analytics and AI",
         "degree_type": "master",
         "field_group": "business",
         "duration_months": 24,
@@ -203,7 +204,7 @@
         ],
         "stem_designated": null,
         "program_url": "https://www.latrobe.edu.au/courses/master-of-business-analytics",
-        "source_url": "https://search.studyaustralia.gov.au/course/master-of-business-analytics/3c4628fb3033f3645944391e4a2c2b80"
+        "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
       },
       "application": {
         "platforms": [
@@ -290,14 +291,14 @@
         "application_fee": 0,
         "fee_currency": "AUD",
         "fee_waiver_note": "No application fee when applying directly; agents may charge a service fee.",
-        "tuition_per_year": null,
+        "tuition_per_year": 46800,
         "tuition_currency": "AUD",
         "tuition_academic_year": "2027",
-        "tuition_note": "Fees shown only on international course pages (dynamic, not readable). Based on 120 credit points/year; increases typically capped at 7%/yr. ",
+        "tuition_note": "Annual international fee from La Trobe 2027 international course guide; based on 120 credit points/year; fees reviewed annually and may increase the following year.",
         "living_cost_per_year": null,
         "living_currency": "AUD",
         "living_source_note": "Not captured (cost-of-living page not reachable during research)",
-        "source_url": "https://www.latrobe.edu.au/international/applying/fees"
+        "source_url": "https://www.latrobe.edu.au/international/documents/international-handbooks/International-course-guides-2027-Business,-Commerce-and-Analytics.pdf"
       },
       "funding": {
         "scholarships": [
@@ -348,17 +349,16 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "CRICOS 087774A. Campuses: Melbourne Bundoora and Melbourne City. 2 years full-time (240 credit points) per Australian Government Study Australia listing. ",
+      "notes": "Renamed Master of Business Analytics and AI (2027 guide, course page). CRICOS 087774A (as previously listed). 2 years full-time, Melbourne; intakes Semester 1, Semester 2 and Summer per 2027 guide.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "academic entry requirements: not readable",
-          "tuition_per_year: not readable",
           "international closing dates: not published",
-          "intake months not confirmed (S1/S2 assumed from general key dates)",
           "living_cost_per_year: not captured",
-          "class_profile/employment: not published"
+          "class_profile/employment: not published",
+          "summer intake: month/start date not stated in 2027 guide"
         ]
       }
     },
@@ -540,7 +540,7 @@
       "undergrad_faculty_notes": [],
       "notes": "CRICOS 092396B. Campuses: Melbourne Bundoora and online. 2 years full-time (240 credit points) per Australian Government Study Australia listing. ",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "academic entry requirements: not readable",
@@ -714,7 +714,7 @@
       "undergrad_faculty_notes": [],
       "notes": "CRICOS 113899A. Campuses: Bendigo and Melbourne Bundoora. 2 years full-time (240 credit points) per Australian Government Study Australia listing. 240 CP: 180 core, 60 specialisation.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "academic entry requirements: not readable",
@@ -896,7 +896,7 @@
       "undergrad_faculty_notes": [],
       "notes": "CRICOS 019986G. Campuses: Melbourne City, Sydney, online. 2 years full-time (240 credit points) per Australian Government Study Australia listing. Percent scholarships do not apply at Sydney campus.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "academic entry requirements: not readable",

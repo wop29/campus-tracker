@@ -41,7 +41,7 @@
             "timezone": "America/Edmonton",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Includes non-refundable fee. International application opens Aug 15. Page shows recurring dates without a year."
+            "note": "Includes non-refundable fee. Applications open 2026-08-15 (fall 2027 viewbook)."
           },
           {
             "name": "Unofficial transcripts and supporting documents",
@@ -78,9 +78,9 @@
           }
         ],
         "rolling": false,
-        "notes": "Offer acceptance by May 1 (offers dated April 1 or earlier). Residence guarantee application due May 1. Dance/Music/Visual Studies portfolios due Mar 4; Health Sciences supplemental documents Mar 1.",
+        "notes": "Offer acceptance by May 1 (offers dated April 1 or earlier). Residence guarantee application due May 1. Dance/Music/Visual Studies portfolios due Mar 4; Health Sciences supplemental documents Mar 1. Dates confirmed for fall 2027 in international viewbook.",
         "source_url": "https://ucalgary.ca/future-students/undergraduate/admissions/dates",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": "unknown",
@@ -137,23 +137,56 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 145,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "fee_waiver_note": "CAD 145 for international credentials (CAD 125 Canadian education only)",
+        "tuition_per_year": 30782,
         "tuition_currency": "CAD",
-        "tuition_academic_year": null,
-        "tuition_note": "International students receive a guaranteed maximum tuition amount in their admission letter; published rates not retrieved.",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International range CAD 30,782-40,283 per 8-month year depending on program (2026-27 fees); guaranteed max tuition in admission letter",
         "living_cost_per_year": null,
         "living_currency": "CAD",
-        "living_source_note": "",
-        "source_url": "https://discover.ucalgary.ca/portal/tuitionfees",
-        "accessed": "2026-12-22"
+        "living_source_note": "Viewbook (8 months): residence + meal plan CAD 9,682-17,086; general fees and books CAD 2,000-2,500",
+        "source_url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-international.pdf",
+        "accessed": "2026-12-28"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "University of Calgary International Entrance Scholarship",
+            "amount_text": "CAD 20,000, renewable for four years",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-international.pdf"
+          },
+          {
+            "name": "Prestige awards",
+            "amount_text": "Up to CAD 25,000 per year",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-01",
+            "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-international.pdf"
+          },
+          {
+            "name": "President's Admission Scholarship",
+            "amount_text": "CAD 5,000 for admission average 95%+",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-international.pdf"
+          },
+          {
+            "name": "UCCSSA Entrance Award",
+            "amount_text": "CAD 2,500 (community service/volunteering)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-international.pdf"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
-        "note": ""
+        "note": "High school awards application due 2027-03-01; Prestige documents due 2026-12-15."
       },
       "outcomes": {
         "class_profile": {
@@ -168,16 +201,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "eligibility_indonesia: no Indonesia-specific page found; Ijazah SMA acceptance unconfirmed",
-          "application_fee: not found",
-          "tuition_per_year: international rates not retrieved (fetch budget exhausted)",
-          "living_cost: not found",
-          "scholarships: not retrieved",
-          "tests, recommendations, interview: not checked",
-          "deadlines: recurring dates shown without year"
+          "eligibility_indonesia: country requirements tool is JS-only; Ijazah SMA acceptance unconfirmed",
+          "living_cost_per_year: only component ranges published",
+          "tests, recommendations, interview: not mentioned on how-to-apply page",
+          "scholarships: application method for International Entrance Scholarship not stated"
         ]
       }
     },
@@ -252,13 +282,13 @@
         "ielts_overall": 7.0,
         "ielts_min_band": 6.0,
         "toefl_ibt": 97,
-        "toefl_note": "97 overall, 20 per section; 5.0 overall for tests after 2026-01-21.",
+        "toefl_note": "97 overall, 20 per section; tests after 2026-01-21: 5.0 overall, 4.0 reading/writing/speaking, 4.5 listening",
         "duolingo": null,
         "pte": null,
-        "other": "CAEL 70.",
+        "other": "CAEL 70; Academic Communication Certificate A-",
         "waiver_note": "Exemptions may apply.",
         "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -270,20 +300,20 @@
       "essays": {
         "items": [
           {
-            "prompt": "Essay 1: how an MBA fits your career goals (summary)",
+            "prompt": "How, considering your career progress to date, does an MBA/EMBA fit in with your future career goals? Please describe.",
             "word_limit": 250,
             "required": true
           },
           {
-            "prompt": "Essay 2: three strengths that will help you succeed (summary)",
+            "prompt": "What are three strengths you believe will help you succeed in this program?",
             "word_limit": 250,
             "required": true
           }
         ],
         "personal_statement": "Two essays, 250 words each",
-        "note": "Prompts summarized; exact wording not captured.",
+        "note": "",
         "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
@@ -305,23 +335,40 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 145,
         "fee_currency": "CAD",
-        "fee_waiver_note": "Non-refundable; amount not listed.",
+        "fee_waiver_note": "Non-refundable; UCalgary graduate fee CAD 145 international (CAD 125 Canadian/PR)",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "",
+        "tuition_note": "CAD 72,757.44 international tuition listed for 2026-27; page does not say whether per year or whole program; excludes general fees, books",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://haskayne.ucalgary.ca/future-students/mba/daytime/admissions",
-        "accessed": "2026-12-22"
+        "source_url": "https://haskayne.ucalgary.ca/future-students/mba-programs/daytime/tuition-funding",
+        "accessed": "2026-12-28"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "Haskayne MBA entrance scholarships",
+            "amount_text": "CAD 1,500-20,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://haskayne.ucalgary.ca/future-students/mba-programs/daytime/tuition-funding"
+          },
+          {
+            "name": "Donor-funded MBA scholarships",
+            "amount_text": "CAD 800-18,000 per award",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://haskayne.ucalgary.ca/future-students/mba-programs/daytime/tuition-funding"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
-        "note": ""
+        "note": "Entrance scholarships awarded on a rolling basis; apply early. Donor awards shared each spring."
       },
       "outcomes": {
         "class_profile": {
@@ -336,14 +383,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "duration_months: not stated",
-          "application_fee: amount not listed",
-          "tuition: on separate page not retrieved",
-          "recommendations: not mentioned",
-          "essay prompts: exact wording not captured"
+          "costs.tuition_per_year: CAD 72,757.44 listed but unclear if per year or total",
+          "recommendations: not mentioned"
         ]
       }
     },
@@ -448,18 +493,18 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 145,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "UCalgary graduate fee CAD 145 international (CAD 125 Canadian/PR)",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "",
+        "tuition_note": "International 2026-27: CAD 5,046.54 per 3-unit DATA/ISEC/QUAC course (some capstone courses CAD 2,034.42); total not published",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "source_url": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -479,11 +524,10 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "application_fee: not listed",
-          "tuition: not listed on program page; not retrieved",
+          "costs.tuition_per_year: only per-course rate published",
           "funding: not detailed"
         ]
       }
@@ -546,16 +590,16 @@
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
-        "duolingo": null,
-        "pte": null,
-        "other": null,
-        "waiver_note": "",
-        "source_url": "https://grad.ucalgary.ca/future-students/explore-programs/civil-engineering-meng-course",
-        "accessed": "2026-12-22"
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "86, no section below 20; tests after 2026-01-21: 4.5 overall, 4.0 R/W/S, 4.5 L",
+        "duolingo": 125,
+        "pte": 59,
+        "other": "Duolingo no sub-score below 105; CAEL 70 (60 per section); Cambridge C1/C2 180",
+        "waiver_note": "Faculty of Graduate Studies defaults; program calendar lists no higher minimums",
+        "source_url": "https://grad.ucalgary.ca/future-students/graduate/admissions/how-apply",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -588,18 +632,18 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 145,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "UCalgary graduate fee CAD 145 international (CAD 125 Canadian/PR)",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "",
+        "tuition_note": "International 2026-27: CAD 4,148.73 per 3-unit course (course-based MEng rate); total not published",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "source_url": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -619,12 +663,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "english: minimums not on program page",
-          "application_fee: not listed",
-          "tuition: not listed; not retrieved"
+          "costs.tuition_per_year: only per-course rate published",
+          "english: FGS default minimums used (program page refers to calendar)",
+          "application.rounds: deadline year not printed"
         ]
       }
     },
@@ -728,18 +772,18 @@
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 145,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "UCalgary graduate fee CAD 145 international (CAD 125 Canadian/PR)",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "",
+        "tuition_note": "International 2026-27: CAD 4,547.34 per 3-unit PPOL course; total not published",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": null,
-        "accessed": "2026-12-22"
+        "source_url": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -759,12 +803,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "english: minimums not on program page",
-          "application_fee: not mentioned",
-          "tuition: not retrieved"
+          "costs.tuition_per_year: only per-course rate published",
+          "funding: international eligibility for internships not stated"
         ]
       }
     }

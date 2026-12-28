@@ -486,7 +486,7 @@
           }
         ],
         "rolling": false,
-        "notes": "Page describes the MEng as involving courses and a thesis; whether a course-only route exists for civil was not confirmed.",
+        "notes": "Civil Engineering department page describes the MEng as thesis-based: at least four courses, a seminar course and a thesis, normally two years.",
         "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
       },
       "eligibility_indonesia": {
@@ -552,7 +552,16 @@
         "source_url": "https://mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "MEng minimum funding",
+            "amount_text": "CAD 18,000 (minimum)",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.mun.ca/become/graduate/programs-and-courses/engineering-and-applied-science/"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
         "note": ""
       },
@@ -569,12 +578,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "program: may be thesis-based (out of scope); course-based route not confirmed",
+          "program: Civil MEng confirmed thesis-based (out of scope per spec); consider replacing record",
           "application.rounds: deadline year not stated",
-          "tests: not stated"
+          "tests: not stated",
+          "funding: eligibility conditions for MEng minimum funding not stated"
         ]
       }
     },

@@ -394,16 +394,16 @@
         "accessed": "2026-12-22"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 6.5,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
-        "duolingo": null,
-        "pte": null,
-        "other": "",
-        "waiver_note": "Program refers to FGPS general English requirements (scores not captured).",
-        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/civil-engineering-msc-meng",
-        "accessed": "2026-12-22"
+        "toefl_ibt": 86,
+        "toefl_note": "20 in each section; tests from 2026-01-21: 4.5 overall, 4.0 each section. Best score not accepted.",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "Duolingo min 100 each section; Cambridge C1/C2 180; IAEP Level 5 (65%).",
+        "waiver_note": "FGPS general requirements (program refers to them). Exempt with degree from Canada or a country on the FGPS exemption list.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/requirements",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -471,11 +471,10 @@
       "undergrad_faculty_notes": [],
       "notes": "Requires finding a faculty advisor before admission, unusual for a course-based MEng.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application.rounds: deadline not found",
-          "english: scores not captured",
+          "application.rounds: Civil Engineering deadline not identifiable on page (several conflicting generic tables)",
           "costs.tuition: MEng fee category assumed",
           "outcomes: not published"
         ]
@@ -512,21 +511,21 @@
         ],
         "rounds": [
           {
-            "name": "Fall 2027 international (generic table on page)",
+            "name": "Fall 2027 (Canadian, US and international)",
             "type": "regular",
             "binding": false,
-            "deadline": "2026-12-01",
+            "deadline": "2027-01-10",
             "deadline_time": null,
             "timezone": "America/Winnipeg",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Page table shows Dec 1 international / Jan 15 Canada-US for Fall; not confirmed as MPH-specific. Dec 1, 2026 has passed."
+            "note": "Program-specific annual deadline for all applicants; committee reviews applications in January/February."
           }
         ],
         "rolling": false,
         "notes": "30+ credit hours coursework plus practicum or capstone. Fall entry only.",
         "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/community-health-sciences-mph",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -613,13 +612,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "application.rounds: MPH-specific deadline not confirmed",
           "costs.tuition: fee category assumed",
           "interview: unknown",
-          "english: Duolingo/PTE not captured",
+          "english: Duolingo/PTE not listed on program page",
           "outcomes: not published"
         ]
       }

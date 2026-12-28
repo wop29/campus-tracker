@@ -226,8 +226,8 @@
         "name": "Smith Master of Management Analytics (MMA)",
         "degree_type": "master",
         "field_group": "business",
-        "duration_months": null,
-        "format": "full-time",
+        "duration_months": 12,
+        "format": "part-time (while working; Toronto classroom or blended online, two one-week on-site sessions)",
         "start_terms": [
           "May 2027"
         ],
@@ -288,26 +288,29 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
+        "personal_statement": "One-page cover letter: current responsibilities, achievements, reasons for applying, career goals",
         "note": "",
-        "source_url": null,
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/apply.php",
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
+        "count": 2,
+        "from": "professional",
         "note": "",
-        "source_url": null,
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/apply.php",
         "accessed": "2026-12-22"
       },
       "other_documents": [
+        "resume",
+        "one-page cover letter",
+        "transcripts (unofficial at application)",
         "WES course-by-course evaluation (degrees outside North America)",
         "English test score"
       ],
       "interview": {
-        "type": "unknown",
-        "note": "",
-        "source_url": null,
+        "type": "by_invitation",
+        "note": "30-minute virtual interview once file is complete.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/apply.php",
         "accessed": "2026-12-22"
       },
       "costs": {
@@ -325,7 +328,16 @@
         "accessed": "2026-12-22"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "Vector Institute Scholarship",
+            "amount_text": "CAD 21,000; typically A- GPA or higher",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://smith.queensu.ca/grad_studies/mma/index.php"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
         "note": ""
       },
@@ -340,16 +352,15 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "Program taught by Smith School of Business (Kingston/Toronto offices); program length and campus format not confirmed.",
+      "notes": "12-month while-you-work program (Toronto). Smith also runs a separate Full-time MMA (FTMMA) accepting applications for September 2027; it may suit international students better.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "duration_months: not on admissions page",
           "english: accepted tests/minimums not listed",
-          "references, essays, resume, interview: not on admissions page",
           "deadline: rolling, none published",
-          "scholarships: not reviewed"
+          "interview/essays: none beyond cover letter and invited interview",
+          "study permit eligibility for while-you-work format not confirmed"
         ]
       }
     },
@@ -368,12 +379,14 @@
         "name": "Smith Master of Management in Artificial Intelligence (MMAI)",
         "degree_type": "master",
         "field_group": "cs_data_ai",
-        "duration_months": null,
-        "format": "full-time",
-        "start_terms": [],
+        "duration_months": 12,
+        "format": "part-time (while working; one night a week and every other weekend; in person at SmithToronto or online)",
+        "start_terms": [
+          "May 2027"
+        ],
         "stem_designated": null,
         "program_url": "https://smith.queensu.ca/grad_studies/mmai/",
-        "source_url": "https://smith.queensu.ca/grad_studies/mmai/admissions-requirements.php",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
         "accessed": "2026-12-22"
       },
       "application": {
@@ -394,8 +407,8 @@
           }
         ],
         "rolling": true,
-        "notes": "No 2027 dates published on admissions page.",
-        "source_url": "https://smith.queensu.ca/grad_studies/mmai/admissions-requirements.php",
+        "notes": "Accepting applications for class beginning May 2027; applications reviewed as received.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
         "accessed": "2026-12-22"
       },
       "eligibility_indonesia": {
@@ -403,8 +416,8 @@
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Degree in Math, Business, CS, Economics, Engineering or Science; courses in two of Math/Stats, CS, Business; typically 2+ years work experience.",
-        "source_url": "https://smith.queensu.ca/grad_studies/mmai/admissions-requirements.php",
+        "academic_requirement_note": "Undergraduate degree, preferably quantitative/analytical (others considered); at least 2 years relevant work experience (exceptions possible); foundational Python before start.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
         "accessed": "2026-12-22"
       },
       "english": {
@@ -414,43 +427,46 @@
         "toefl_note": "",
         "duolingo": null,
         "pte": null,
-        "other": "TOEFL, IELTS, MELAB, PTE accepted (minimums not listed)",
-        "waiver_note": "Required if native language not English and degree not in English.",
-        "source_url": "https://smith.queensu.ca/grad_studies/mmai/admissions-requirements.php",
+        "other": null,
+        "waiver_note": "Required if first language not English and undergraduate studies not in English; cannot be waived. Tests and minimums not listed.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
         "accessed": "2026-12-22"
       },
       "tests": {
         "sat_act": "not_applicable",
-        "gmat_gre": "waivable",
-        "note": "GMAT 650+; may be waived for exceptional candidates.",
-        "source_url": "https://smith.queensu.ca/grad_studies/mmai/admissions-requirements.php",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional; one of four ways to show quantitative proficiency. No minimum score stated.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
         "accessed": "2026-12-22"
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
+        "personal_statement": "One-page cover letter: current responsibilities, achievements, reasons for applying, career goals",
         "note": "",
-        "source_url": null,
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/apply.php",
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
+        "count": 2,
+        "from": "professional",
         "note": "",
-        "source_url": null,
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/apply.php",
         "accessed": "2026-12-22"
       },
       "other_documents": [
+        "resume",
+        "one-page cover letter",
+        "transcripts (unofficial at application)",
         "English test score"
       ],
       "interview": {
-        "type": "unknown",
-        "note": "",
-        "source_url": null,
+        "type": "by_invitation",
+        "note": "30-minute virtual interview once file is complete.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/apply.php",
         "accessed": "2026-12-22"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 125,
         "fee_currency": "CAD",
         "fee_waiver_note": "",
         "tuition_per_year": 91175,
@@ -464,7 +480,16 @@
         "accessed": "2026-12-22"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "Vector Institute Scholarship",
+            "amount_text": "CAD 21,000 (may be eligible)",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://smith.queensu.ca/grad_studies/mmai/index.php"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
         "note": ""
       },
@@ -479,15 +504,14 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "",
+      "notes": "Page says program is PGWP-eligible.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "duration_months, start term: not published on admissions page",
           "english minimums not listed",
-          "references, essays, interview, application fee: not on admissions page",
-          "deadlines: rolling"
+          "deadlines: rolling",
+          "study permit eligibility for while-you-work format not confirmed"
         ]
       }
     },

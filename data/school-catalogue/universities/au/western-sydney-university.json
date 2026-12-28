@@ -50,7 +50,7 @@
         "source_url": "https://www.westernsydney.edu.au/international/applying/how-to-apply"
       },
       "eligibility_indonesia": {
-        "ijazah_sma_accepted": "unknown",
+        "ijazah_sma_accepted": "yes",
         "foundation_required": "depends",
         "accepted_alternatives": [
           "Western Sydney University International College Foundation or Diploma",
@@ -58,14 +58,14 @@
           "Australian HSC"
         ],
         "indonesian_bachelor_accepted": null,
-        "academic_requirement_note": "University says internationals must meet the same standards as Australian students, with details in an Entry Qualifications Table (not found). Pathway college: Foundation needs SMA 2 with 60% (or SMK 70%); 3-semester Diploma needs SMA 3 average 60% in best 4 academic subjects; 2-semester Diploma SMA 3 average 65%.",
-        "source_url": "https://internationalcollege.westernsydney.edu.au/wp-content/uploads/Academic-entry-requirements-June-2025.pdf"
+        "academic_requirement_note": "Entry Qualifications Table (linked from international entry requirements page): Indonesia SMA3 75% or GPA 7.5; some degrees individually assessed. Below this, pathway college: Foundation needs SMA 2 with 60% (or SMK 70%); 3-semester Diploma needs SMA 3 average 60% in best 4 academic subjects; 2-semester Diploma SMA 3 average 65%.",
+        "source_url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL0910_Entry_Qualifications_v07.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
         "ielts_min_band": 6.0,
         "toefl_ibt": 82,
-        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted",
+        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted. New 1-6 scale: overall 4.5, each section 4.0.",
         "duolingo": null,
         "pte": 58,
         "other": "PTE: no communicative skill below 50. Some programs (e.g. nursing, medicine, teaching, social work, psychology) need higher scores.",
@@ -149,17 +149,17 @@
       ],
       "notes": "Main campus Parramatta; Western Sydney University also has a campus in Surabaya, Indonesia (separate admissions).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "ijazah_sma_accepted: direct-entry SMA requirement not published on pages found (Entry Qualifications Table not located)",
           "faculty subject prerequisites not verified",
           "application deadlines: international closing dates not published (domestic only)",
-          "application_fee: not published",
+          "application_fee: not published (international how-to-apply page could not be fetched 2026-12-28)",
           "living_cost_per_year: not collected",
           "recommendations: not listed",
           "interview: not mentioned",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "eligibility: Entry Qualifications Table (v07) is undated; program-specific ranks may be higher"
         ]
       }
     },
@@ -407,15 +407,15 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Entry requirements not listed on the course page (refers to handbook).",
-        "source_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-data-science"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Entry Qualifications Table (Indonesia row): recognised bachelor degree equivalent to an Australian degree; program-specific requirements (handbook) not read.",
+        "source_url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL0910_Entry_Qualifications_v07.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
         "ielts_min_band": 6.0,
         "toefl_ibt": 82,
-        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted",
+        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted. New 1-6 scale: overall 4.5, each section 4.0.",
         "duolingo": null,
         "pte": 58,
         "other": "PTE: no communicative skill below 50. Some programs (e.g. nursing, medicine, teaching, social work, psychology) need higher scores.",
@@ -490,12 +490,12 @@
       "undergrad_faculty_notes": [],
       "notes": "Parramatta South campus. CRICOS 089442E. Western Sydney also offers a Master of Artificial Intelligence at the same fee.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "academic entry requirement: not shown on course page; handbook not accessible",
+          "academic entry requirement: program-specific prerequisites not read (handbook not accessible); general Indonesia rule from Entry Qualifications Table",
           "application deadlines: international closing dates not published (domestic only)",
-          "application_fee: not published",
+          "application_fee: not published (international how-to-apply page could not be fetched 2026-12-28)",
           "living_cost_per_year: not collected",
           "recommendations: not listed",
           "interview: not mentioned",
@@ -565,15 +565,15 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Entry requirements not listed on the course page (refers to handbook).",
-        "source_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-engineering"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Entry Qualifications Table (Indonesia row): recognised bachelor degree equivalent to an Australian degree; program-specific requirements (handbook) not read.",
+        "source_url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL0910_Entry_Qualifications_v07.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
         "ielts_min_band": 6.0,
         "toefl_ibt": 82,
-        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted",
+        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted. New 1-6 scale: overall 4.5, each section 4.0.",
         "duolingo": null,
         "pte": 58,
         "other": "PTE: no communicative skill below 50. Some programs (e.g. nursing, medicine, teaching, social work, psychology) need higher scores.",
@@ -648,12 +648,12 @@
       "undergrad_faculty_notes": [],
       "notes": "Majors: Civil, Electrical, Environmental, Mechanical, Mechatronic, Telecommunication; all accredited by Engineers Australia at Professional Engineer level. Parramatta City campus. CRICOS 042034J.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "academic entry requirement: not shown on course page; handbook not accessible",
+          "academic entry requirement: program-specific prerequisites not read (handbook not accessible); general Indonesia rule from Entry Qualifications Table",
           "application deadlines: international closing dates not published (domestic only)",
-          "application_fee: not published",
+          "application_fee: not published (international how-to-apply page could not be fetched 2026-12-28)",
           "living_cost_per_year: not collected",
           "recommendations: not listed",
           "interview: not mentioned",
@@ -723,15 +723,15 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Entry requirements not listed on the course page (refers to handbook). Advanced standing may allow 1 or 1.5-year versions.",
-        "source_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-public-health"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Advanced standing may allow 1 or 1.5-year versions. Entry Qualifications Table (Indonesia row): recognised bachelor degree equivalent to an Australian degree; program-specific requirements (handbook) not read.",
+        "source_url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL0910_Entry_Qualifications_v07.pdf"
       },
       "english": {
         "ielts_overall": 6.5,
         "ielts_min_band": 6.0,
         "toefl_ibt": 82,
-        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted",
+        "toefl_note": "Writing 21, Speaking 18, Reading 13, Listening 13; TOEFL iBT Home Edition not accepted. New 1-6 scale: overall 4.5, each section 4.0.",
         "duolingo": null,
         "pte": 58,
         "other": "PTE: no communicative skill below 50. Some programs (e.g. nursing, medicine, teaching, social work, psychology) need higher scores.",
@@ -806,12 +806,12 @@
       "undergrad_faculty_notes": [],
       "notes": "Parramatta South campus. CRICOS 014002E.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "academic entry requirement: not shown on course page; handbook not accessible",
+          "academic entry requirement: program-specific prerequisites not read (handbook not accessible); general Indonesia rule from Entry Qualifications Table",
           "application deadlines: international closing dates not published (domestic only)",
-          "application_fee: not published",
+          "application_fee: not published (international how-to-apply page could not be fetched 2026-12-28)",
           "living_cost_per_year: not collected",
           "recommendations: not listed",
           "interview: not mentioned",

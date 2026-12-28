@@ -554,25 +554,25 @@
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's with minimum 3.0/4.0",
+        "academic_requirement_note": "Bachelor's with minimum CGPA 3.0/4.0, or 3.2/4.0 over the last two years.",
         "source_url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-meng-non-thesis"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 94,
+        "toefl_note": "Minimum 20 in each of the four components.",
         "duolingo": null,
         "pte": null,
         "other": null,
-        "waiver_note": "English proficiency required; minimums on McGill grad proficiency page (not read)",
-        "source_url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-meng-non-thesis"
+        "waiver_note": "Civil Engineering department minimums (Academic IELTS / TOEFL iBT); other tests per McGill graduate proficiency page (not read).",
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
       },
       "tests": {
         "sat_act": "not_applicable",
-        "gmat_gre": null,
-        "note": "Not stated",
-        "source_url": null
+        "gmat_gre": "optional",
+        "note": "GRE not required but highly recommended (department page).",
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
       },
       "essays": {
         "items": [],
@@ -581,13 +581,15 @@
         "source_url": null
       },
       "recommendations": {
-        "count": null,
-        "from": null,
+        "count": 2,
+        "from": "at least one academic",
         "note": "",
-        "source_url": null
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
       },
       "other_documents": [
-        "transcripts"
+        "transcripts",
+        "CV",
+        "English test scores"
       ],
       "interview": {
         "type": "unknown",
@@ -601,7 +603,7 @@
         "tuition_per_year": 32832.6,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "McGill general international non-thesis master's rate per 30 credits (total with fees $36,057.95); M.Eng credit load and whether this rate applies not confirmed",
+        "tuition_note": "McGill general international non-thesis master's rate per 30 credits (total with fees $36,057.95). The M.Eng. non-thesis is 45 credits (department roadmap), so total program cost is higher; rate applicability not confirmed.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
@@ -623,17 +625,18 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "",
+      "notes": "45 credits, course-based with optional small project; department roadmap spreads it over about two academic years.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "application.rounds: year not stated",
-          "english: minimums not read",
-          "recommendations: not stated",
           "essays: not stated",
           "program.duration_months: not stated",
-          "costs.tuition_per_year: general non-thesis rate, program applicability unconfirmed"
+          "costs.tuition_per_year: general non-thesis rate, program applicability unconfirmed",
+          "english: Duolingo/PTE minimums not read",
+          "tests: GRE status taken from department page covering all master's programs",
+          "essays: statement of purpose requirement not stated"
         ]
       }
     },

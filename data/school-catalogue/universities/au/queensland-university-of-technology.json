@@ -41,18 +41,18 @@
             "timezone": "Australia/Brisbane",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25). QUT says apply as early as possible; key-dates page shows an old 'last updated' stamp, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-01-25); offshore applicants must accept unconditional offers and pay deposit by 2027-02-08. Key-dates page last updated 30 Jul 2025, so reconfirm. Teaching starts 2027-02-22 (Welcome Week 15-19 Feb)."
           },
           {
             "name": "Semester 2 2027 (July intake)",
             "type": "regular",
             "binding": false,
-            "deadline": null,
+            "deadline": "2027-06-28",
             "deadline_time": null,
             "timezone": "Australia/Brisbane",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Closing date not published; teaching starts 2027-07-19."
+            "note": "Final date for offshore applicants (offshore Indian applicants: 2027-06-21; onshore applicants: 2027-07-05). Teaching starts 2027-07-19."
           }
         ],
         "rolling": false,
@@ -137,11 +137,11 @@
           },
           {
             "name": "International Talent Scholarship",
-            "amount_text": "20% of tuition per semester (criteria not verified)",
+            "amount_text": "20% of tuition per semester, ongoing; eligible nationalities and courses only (Indonesia not confirmed on page); cannot combine with another QUT academic scholarship",
             "international_eligible": true,
-            "auto_considered": null,
+            "auto_considered": true,
             "deadline": null,
-            "url": "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf"
+            "url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-talent-scholarship"
           }
         ],
         "need_based_aid_for_international": "no",
@@ -160,8 +160,8 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "application fee currency not stated (shown as $100, presumably AUD)",
           "living_cost_per_year: QUT gives only accommodation ranges (student apartments A$419-550/week; rentals from ~A$300/week)",
@@ -169,7 +169,8 @@
           "outcomes: no class profile or employment data captured",
           "ijazah minimum average for general entry: not found on official pages",
           "faculty prerequisites (maths for engineering/IT/business): not captured",
-          "english: TOEFL/PTE equivalents not captured"
+          "english: TOEFL/PTE equivalents not captured",
+          "funding: International Talent Scholarship eligible-nationality list not shown; Indonesia unconfirmed"
         ]
       }
     },

@@ -419,42 +419,53 @@
         ],
         "rounds": [
           {
-            "name": "Fall 2027 (international)",
-            "type": "regular",
+            "name": "Fall 2027 international first consideration",
+            "type": "priority",
             "binding": false,
-            "deadline": null,
+            "deadline": "2026-12-04",
             "deadline_time": null,
             "timezone": "America/Toronto",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Open for international applicants; dates on program website (not found). TMU general first consideration date is 2027-01-22."
+            "note": "First-consideration date for international applications (passed)."
+          },
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-22",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All international applications close on this date (program website)."
           }
         ],
         "rolling": false,
         "notes": "One year full-time (MRP) or two years (thesis). Delivery fully virtual or mixed virtual/in-person; check study-permit implications of virtual delivery.",
-        "source_url": "https://www.torontomu.ca/graduate/future-students/application-dates/",
-        "accessed": "2026-12-22"
+        "source_url": "https://www.torontomu.ca/graduate/programs/datascience/",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Four-year degree in engineering, science, business, economics or related; B (3.00/4.33) in last two years; working knowledge of statistics, data structures/algorithms, databases and Python/R.",
-        "source_url": "https://www.torontomu.ca/graduate/programs/datascience/admission/requirements/",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year degree in engineering, science, business, economics or related; B (3.00/4.33) in last two years; working knowledge of statistics, data structures/algorithms, databases and Python/R. TMU lists Indonesian Sarjana (S1) as bachelor's equivalent; master's minimum 3.0/4.0 (B), informational only.",
+        "source_url": "https://www.torontomu.ca/graduate/future-students/requirements/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
         "ielts_min_band": null,
         "toefl_ibt": 93,
         "toefl_note": "Institution code 0886. Home Edition accepted.",
-        "duolingo": null,
+        "duolingo": 130,
         "pte": 63,
-        "other": "CAEL 70; Cambridge 185. Duolingo NOT accepted.",
+        "other": "CAEL 70; Cambridge 185.",
         "waiver_note": "Exempt with 2+ years full-time study at a university where English was the primary language of instruction (Registrar's statement required).",
-        "source_url": "https://torontomu.ca/graduate/future-students/apply/requirements",
-        "accessed": "2026-12-22"
+        "source_url": "https://www.torontomu.ca/graduate/future-students/requirements/",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -492,15 +503,15 @@
         "application_fee": 110,
         "fee_currency": "CAD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 29006.15,
         "tuition_currency": "CAD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Full-time international fee not retrieved; part-time international listed as 15,387.02.",
+        "tuition_note": "Full-time international fee for Fall 2026/Winter 2027/Spring 2027 (includes ancillary fees); covers the one-year full-time MRP option. Part-time international 15,387.02.",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
         "source_url": "https://www.torontomu.ca/current-students/tuition-fees/graduate/",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -520,13 +531,12 @@
       "undergrad_faculty_notes": [],
       "notes": "Prerequisite language listed inconsistently (Python on requirements, R on statement prompt).",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "international deadline not found",
-          "full-time international tuition not found",
-          "Indonesian degree equivalency not checked",
-          "interview unknown"
+          "interview unknown",
+          "tuition: 2027-28 rates not yet published",
+          "application_fee not re-verified on 2026-12-28"
         ]
       }
     },

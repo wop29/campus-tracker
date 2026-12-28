@@ -199,14 +199,14 @@
         "name": "Master of Management Analytics (MMA), Alberta School of Business",
         "degree_type": "master",
         "field_group": "business",
-        "duration_months": null,
+        "duration_months": 12,
         "format": "full-time",
         "start_terms": [
           "September 2027"
         ],
         "stem_designated": null,
         "program_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html",
-        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+        "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-management-analytics-business.html"
       },
       "application": {
         "platforms": [
@@ -238,15 +238,15 @@
         "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "",
-        "duolingo": null,
-        "pte": null,
-        "other": null,
-        "waiver_note": "University of Alberta English requirements apply unless exempt (minimums not on page)",
-        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "90 (min 21 per section) before 2026-01-21; on/after: 4.5 overall, no band below 4.5",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "Duolingo no integrated subscore below 100; PTE min band 60; CAEL 70 (60 per subtest)",
+        "waiver_note": "MMA page defers to UAlberta graduate ELP minimums (shown) unless exempt; tests within 2 years",
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/english-language-proficiency/index.html"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -278,9 +278,9 @@
         "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 150,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "UAlberta graduate application fee: CAD 150 from 2027-01-01 (CAD 135 before)",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
@@ -288,7 +288,7 @@
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://www.ualberta.ca/en/business/programs/master-management-analytics/admissions.html"
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
       },
       "funding": {
         "scholarships": [],
@@ -306,16 +306,13 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "",
+      "notes": "12 months without internship; 16 months with internship.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "english: minimums not on page",
-          "costs.application_fee: not stated",
-          "costs.tuition_per_year: not found",
-          "program.duration_months: not stated",
-          "funding: not found"
+          "costs.tuition_per_year: not on MMA or graduate fee pages (MMA not listed)",
+          "funding: no scholarships listed on MMA pages"
         ]
       }
     },
@@ -361,7 +358,7 @@
           }
         ],
         "rolling": true,
-        "notes": "Course-based MSc in Computing Science discontinued since 2021; Multimedia is the open non-thesis-style option (course-based status assumed from context, not stated explicitly).",
+        "notes": "Course-based MSc in Computing Science discontinued since 2021; page confirms MSc in Multimedia is still offered as a course-based program. Documents (transcripts, ELP) due 2027-01-15.",
         "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
       },
       "eligibility_indonesia": {
@@ -413,17 +410,17 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": 135,
+        "application_fee": 150,
         "fee_currency": "CAD",
-        "fee_waiver_note": "Small number of waivers for applicants from underdeveloped countries via departmental form; fee listed under Fall 2026 fees",
+        "fee_waiver_note": "UAlberta graduate fee CAD 150 from 2027-01-01 (CAD 135 before; dept page still shows 135 under Fall 2026 fees). Small number of waivers for applicants from underdeveloped countries via departmental form",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "Not found",
+        "tuition_note": "Non-standard international fee 2026-27: CAD 2,659.80 per unit of course weight (MSc Multimedia); yearly total not published",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
       },
       "funding": {
         "scholarships": [],
@@ -443,13 +440,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "program: course-based status of MSc Multimedia not explicitly confirmed",
-          "costs.tuition_per_year: not found",
+          "costs.tuition_per_year: only per-unit fee published; total not stated",
           "program.duration_months: not stated",
-          "eligibility.indonesian_bachelor_accepted: not stated"
+          "eligibility.indonesian_bachelor_accepted: not stated",
+          "english: department table labelled Fall 2025 admission"
         ]
       }
     },
@@ -470,7 +467,10 @@
         "field_group": "engineering",
         "duration_months": 9,
         "format": "full-time",
-        "start_terms": [],
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
         "stem_designated": null,
         "program_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html",
         "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
@@ -479,10 +479,33 @@
         "platforms": [
           "Direct (own portal)"
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "name": "Fall (September 2027) international deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed on department page"
+          },
+          {
+            "name": "Winter (January 2028) international deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": "America/Edmonton",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed on department page"
+          }
+        ],
         "rolling": false,
-        "notes": "Department deadline page (last updated Feb 2021, dates without year) lists MEng course-based September admission: international April 15, Canadian July 15; no Winter admission. Treat as indicative only and confirm for 2027.",
-        "source_url": "https://ualberta.ca/engineering/civil-environmental-engineering/graduate-studies/how-to-apply/application-document-deadlines.html"
+        "notes": "Department MEng page lists Fall and Winter admission; international deadlines April 15 (Fall) and July 15 (Winter), no year printed.",
+        "source_url": "https://www.ualberta.ca/en/engineering/civil-environmental-engineering/graduate/master-of-engineering/index.html"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -493,35 +516,36 @@
         "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
       },
       "english": {
-        "ielts_overall": null,
-        "ielts_min_band": null,
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
         "toefl_ibt": 90,
-        "toefl_note": "90 with at least 21 per section for tests before 21 Jan 2026; new-scale requirement listed as 4.5 (possible typo)",
-        "duolingo": null,
-        "pte": null,
-        "other": null,
+        "toefl_note": "90 (min 21 per section) before 2026-01-21; on/after: 4.5 (min 4.5 per section)",
+        "duolingo": 120,
+        "pte": 61,
+        "other": "IELTS/Duolingo/PTE are UAlberta graduate defaults (program accepts approved equivalent exams); CAEL 70",
         "waiver_note": "Other approved English exams accepted",
         "source_url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
       },
       "tests": {
         "sat_act": "not_applicable",
-        "gmat_gre": null,
-        "note": "Not stated",
-        "source_url": null
+        "gmat_gre": "not_required",
+        "note": "GRE not required nor used in evaluation",
+        "source_url": "https://www.ualberta.ca/en/engineering/civil-environmental-engineering/graduate/master-of-engineering/index.html"
       },
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not stated",
-        "source_url": null
+        "note": "No statement of intent listed on department page",
+        "source_url": "https://www.ualberta.ca/en/engineering/civil-environmental-engineering/graduate/master-of-engineering/index.html"
       },
       "recommendations": {
-        "count": null,
-        "from": null,
-        "note": "",
-        "source_url": null
+        "count": 1,
+        "from": "academic or professional",
+        "note": "Not needed for U of A graduates",
+        "source_url": "https://www.ualberta.ca/en/engineering/civil-environmental-engineering/graduate/master-of-engineering/index.html"
       },
       "other_documents": [
+        "CV",
         "transcripts",
         "English test"
       ],
@@ -531,17 +555,17 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": 135,
+        "application_fee": 150,
         "fee_currency": "CAD",
-        "fee_waiver_note": "Alberta graduate (GPS) application fee as listed on Computing Science page (Fall 2026 fees)",
+        "fee_waiver_note": "UAlberta graduate fee CAD 150 from 2027-01-01 (CAD 135 before; dept page shows 135); cannot be waived",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "Not found",
+        "tuition_note": "UAlberta standard course-based international rate 2026-27: CAD 826.36 per credit; program total not published",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
       },
       "funding": {
         "scholarships": [],
@@ -559,16 +583,15 @@
         }
       },
       "undergrad_faculty_notes": [],
-      "notes": "Minimum 9 months.",
+      "notes": "Minimum 9 months per graduate programs page; department page says minimum 8 months.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "application.rounds: only an outdated (2021) deadline page found; 2027 dates unconfirmed",
-          "program.start_terms: September only per old page",
-          "costs.tuition_per_year: not found",
-          "recommendations: not stated",
-          "english.ielts: not stated"
+          "application.rounds: deadline years not printed",
+          "costs.tuition_per_year: only per-credit rate published",
+          "english: IELTS/Duolingo/PTE from UAlberta graduate defaults, not program page",
+          "program.duration_months: pages differ (8 vs 9 months minimum)"
         ]
       }
     },
@@ -632,18 +655,21 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "Not stated on requirements page",
-        "source_url": null
+        "personal_statement": "Statement of intent, max 2 pages single-spaced (12pt): academic interest, preparation, goals, why this program",
+        "note": "",
+        "source_url": "https://www.ualberta.ca/public-health/programs/admissions/supporting-documents.html"
       },
       "recommendations": {
         "count": null,
-        "from": null,
-        "note": "",
-        "source_url": null
+        "from": "any combination of academic and work references",
+        "note": "Count not stated for MPH",
+        "source_url": "https://www.ualberta.ca/public-health/programs/admissions/supporting-documents.html"
       },
       "other_documents": [
+        "CV/resume",
+        "statement of intent",
         "transcripts",
+        "degree certificates",
         "English test if required"
       ],
       "interview": {
@@ -652,17 +678,17 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 150,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "UAlberta graduate application fee: CAD 150 from 2027-01-01 (CAD 135 before)",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
-        "tuition_note": "Not found",
+        "tuition_note": "UAlberta standard course-based international rate 2026-27: CAD 826.36 per credit; program total not published",
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": null
+        "source_url": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/index.html"
       },
       "funding": {
         "scholarships": [],
@@ -682,14 +708,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application.rounds: Fall 2027 closing date not stated",
-          "recommendations: not stated",
-          "essays: not stated",
-          "costs.application_fee: not stated for MPH",
-          "costs.tuition_per_year: not found",
+          "application.rounds: Fall 2027 closing date not stated (opened 2026-10-01)",
+          "recommendations.count: not stated for MPH",
+          "tests.gmat_gre: not mentioned",
+          "costs.tuition_per_year: only per-credit rate published",
           "program.duration_months: not stated"
         ]
       }

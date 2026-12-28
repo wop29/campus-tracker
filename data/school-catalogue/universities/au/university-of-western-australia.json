@@ -118,15 +118,24 @@
         "fee_waiver_note": "Non-refundable; charged for direct and agent applications",
         "tuition_per_year": null,
         "tuition_currency": "AUD",
-        "tuition_academic_year": null,
-        "tuition_note": "Charged per credit point by course; 2027 figures not retrieved",
+        "tuition_academic_year": "2026",
+        "tuition_note": "Varies by course. 2027 International Course Guide gives first-year estimates based on 2026 fees: Arts A$42,500, Environmental Design A$42,000, Commerce/Business A$50,700, Science A$52,000, Advanced Computer Science (Hons) A$52,000, Engineering (Hons) A$53,700.",
         "living_cost_per_year": null,
         "living_currency": "AUD",
         "living_source_note": "",
-        "source_url": "https://uwa.edu.au/study/How-to-apply/Undergraduate-international"
+        "source_url": "https://www.assethub.uwa.edu.au/api/public/content/6c9d60476b3d4e75afe43f5efb9b9373?v=0781fb37"
       },
       "funding": {
-        "scholarships": [],
+        "scholarships": [
+          {
+            "name": "Global Excellence Scholarship",
+            "amount_text": "10% (ATAR-equivalent 85) or 20% (ATAR-equivalent 90) off tuition for the normal course duration; 2027 offers (deferral to 2028-2029 allowed). Excludes Assured Pathways to Medicine/Dental Medicine.",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/global-excellence-scholarship"
+          }
+        ],
         "need_based_aid_for_international": "unknown",
         "note": ""
       },
@@ -144,18 +153,20 @@
         {
           "faculty": "Business (Commerce)",
           "note": "Minimum ATAR 80; no course-wide maths prerequisite, but some majors have prerequisites"
+        },
+        {
+          "faculty": "Engineering (Honours)",
+          "note": "ATAR 80 equivalent. Recommended prior study: Mathematics Methods and Mathematics Specialist, or Chemistry, or Physics (WA ATAR level); up to two first-year electives can be used to cover missing knowledge (2027 international guide)."
         }
       ],
       "notes": "Intakes February and July.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "tuition_per_year: 2027 international fee not retrieved (web-fetch budget ran out)",
           "living_cost_per_year: not retrieved",
-          "scholarships: not retrieved",
-          "engineering prerequisites: not retrieved",
-          "outcomes: not retrieved"
+          "outcomes: not retrieved",
+          "tuition_per_year: varies by course; 2027 guide shows 2026-based estimates only (see tuition_note)"
         ]
       }
     },

@@ -496,7 +496,7 @@
           "September 2027"
         ],
         "stem_designated": null,
-        "program_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/",
+        "program_url": "https://www.eng.mcmaster.ca/civil/degree-options/civil-engineering-meng/",
         "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
       },
       "application": {
@@ -513,56 +513,55 @@
             "timezone": "America/Toronto",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Faculty of Engineering general graduate deadline; Civil listed under general table"
+            "note": "Civil MEng page: applications opened 2026-09-01; international deadline 2027-02-28. Engineering FAQ: allow at least 10 weeks after the deadline for a decision."
           }
         ],
         "rolling": false,
-        "notes": "Faculty also lists January 2027 (intl deadline June 30, 2026) and May 2027 (intl Oct 31, 2026) starts; whether Civil MEng admits in those terms not confirmed.",
-        "source_url": "https://www.eng.mcmaster.ca/?p=3144"
+        "notes": "January 2027 intake international deadline already passed (Civil page: June 1, 2026; Graduate Studies page: June 30). Program is project-based, aimed mainly at part-time students but full-time allowed; co-op available; duration 1-2 years.",
+        "source_url": "https://www.eng.mcmaster.ca/civil/degree-options/civil-engineering-meng/"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Minimum average not stated on faculty page",
-        "source_url": null
+        "academic_requirement_note": "Honours four-year bachelor's in engineering, sciences or equivalent; anticipated admission range minimum B (75%).",
+        "source_url": "https://www.eng.mcmaster.ca/civil/degree-options/civil-engineering-meng/"
       },
       "english": {
         "ielts_overall": 6.5,
         "ielts_min_band": 5.5,
         "toefl_ibt": 88,
-        "toefl_note": "",
+        "toefl_note": "Minimum 20 per band (Faculty of Engineering). Duolingo not accepted for Civil MEng. Test within last two years.",
         "duolingo": null,
         "pte": 70,
         "other": "CAEL 70 (60 per band); MELAB 85",
-        "waiver_note": "Applicants whose previous studies were in English may be exempt",
+        "waiver_note": "Exempt if degree taught in English (FAQ); Civil page lists exemption for university study in Canada, US, UK or Australia.",
         "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
       },
       "tests": {
         "sat_act": "not_applicable",
-        "gmat_gre": null,
-        "note": "Not stated",
-        "source_url": null
+        "gmat_gre": "not_required",
+        "note": "GRE not required (Civil MEng page and Engineering FAQ).",
+        "source_url": "https://www.eng.mcmaster.ca/civil/degree-options/civil-engineering-meng/"
       },
       "essays": {
         "items": [],
-        "personal_statement": "Statement of interest",
+        "personal_statement": "One-page statement of interest",
         "note": "",
-        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
+        "source_url": "https://www.eng.mcmaster.ca/civil/degree-options/civil-engineering-meng/"
       },
       "recommendations": {
-        "count": null,
+        "count": 2,
         "from": "academic",
-        "note": "Count not stated",
-        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/"
+        "note": "Submitted through McMaster e-reference system; Civil page says work/professional references not accepted.",
+        "source_url": "https://www.eng.mcmaster.ca/civil/degree-options/civil-engineering-meng/"
       },
       "other_documents": [
-        "official transcripts",
-        "academic references",
+        "transcripts (official only after offer)",
+        "one-page statement of interest",
         "English test",
-        "statement of interest",
-        "program-specific documents"
+        "two academic references"
       ],
       "interview": {
         "type": "unknown",
@@ -570,9 +569,9 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 150,
         "fee_currency": "CAD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "Application fees are not waived.",
         "tuition_per_year": null,
         "tuition_currency": "CAD",
         "tuition_academic_year": null,
@@ -580,7 +579,7 @@
         "living_cost_per_year": null,
         "living_currency": "CAD",
         "living_source_note": "",
-        "source_url": null
+        "source_url": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/faqs/"
       },
       "funding": {
         "scholarships": [],
@@ -600,15 +599,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "eligibility: minimum average not found",
-          "costs.application_fee: not found",
           "costs.tuition_per_year: not found",
-          "recommendations.count: not stated",
-          "program.duration_months: not stated",
-          "tests.gmat_gre: not stated"
+          "program.duration_months: published only as 1-2 years",
+          "english: PTE minimum conflicts (record 70 from how-to-apply page, unreadable 2026-12-28; Engineering FAQ says 63)",
+          "costs.tuition_per_year: 2026-27 fee schedule is a SharePoint spreadsheet, not readable"
         ]
       }
     },
@@ -627,7 +624,7 @@
         "name": "Master of Public Health (MPH)",
         "degree_type": "master",
         "field_group": "policy_education_health",
-        "duration_months": null,
+        "duration_months": 16,
         "format": "full-time",
         "start_terms": [
           "September 2027"
@@ -640,10 +637,22 @@
         "platforms": [
           "Direct (own portal)"
         ],
-        "rounds": [],
+        "rounds": [
+          {
+            "name": "September 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-14",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Graduate Studies program page lists typical international deadline January 14 (no year). MPH site unreadable 2026-12-28; confirm before applying."
+          }
+        ],
         "rolling": false,
         "notes": "2027 deadline not published on pages checked. Requirements page says references are due Feb 14, two weeks after the application deadline (implying about Jan 31) but year not given. First offers typically early April.",
-        "source_url": "https://mph.healthsci.mcmaster.ca/education/admissions/application-process"
+        "source_url": "https://gs.mcmaster.ca/program/public-health/"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -724,13 +733,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application.rounds: 2027 deadline not published",
+          "application.rounds: deadline year not printed; MPH program site unreadable 2026-12-28",
           "costs.application_fee: not found",
           "costs.tuition_per_year: not found",
-          "program.duration_months: not stated",
           "interview: not stated"
         ]
       }
