@@ -920,6 +920,235 @@
           "outcomes.employment: on separate page, not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-carnegie-mellon-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Carnegie Mellon University",
+        "country": "United States",
+        "city": "Pittsburgh",
+        "control": "private",
+        "website": "https://www.cmu.edu",
+        "international_page_url": "https://www.cmu.edu/admission/admission/international-applicants"
+      },
+      "program": {
+        "name": "Full-Time MBA, Tepper School of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.cmu.edu/tepper/programs/mba/full-time",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-30",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2026-12-09",
+            "applies_to_international": true,
+            "note": "Passed. Deposit due 2027-02-09."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-08",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-03-10",
+            "applies_to_international": true,
+            "note": "Deposit date printed as 2026-04-20 on the page (likely 2027). Fee waived for submissions 2026-12-07 to 2027-01-08."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-03",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": "2027-04-22",
+            "applies_to_international": true,
+            "note": "Final round for international applicants. Deposit due 2027-05-13."
+          },
+          {
+            "name": "Round 4",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-05",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Domestic only; rolling decisions."
+          },
+          {
+            "name": "Round 4 Final",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-15",
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Domestic only; rolling decisions."
+          }
+        ],
+        "rolling": false,
+        "notes": "Only complete applications are reviewed.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; upload unofficial transcripts with grading scale, degree certificate and official translations. One semester of college calculus with B or better, otherwise a calculus fundamentals course before matriculation.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "Recommended (not hard minimum): new iBT 5 overall and 5 per section (older scale: 25 per section).",
+        "duolingo": 120,
+        "pte": null,
+        "other": "All figures are recommendations",
+        "waiver_note": "Not required if bachelor's or graduate degree was taught solely in English. TOEFL/IELTS valid 2 years.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GMAT Focus, GRE or Executive Assessment (EA for candidates with strong quant/STEM background). Case-by-case waivers, answered by email within 10 business days of the deadline. No superscoring; scores valid 5 years.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Partly verbatim] Option 1: \"At the Tepper School, we value leaders who can make confident decisions when facing complexity and uncertainty.\" Describe a time you acted without having all the answers, how you navigated it, and the outcome.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "[Partly verbatim] Option 2: \"The Tepper School of Business is committed to helping students reach their full potential.\" Describe how you hope to develop professionally and personally during the program, your goals and the steps to reach them.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Optional essay for additional information about your candidacy (e.g. resume gaps, recommender choice, re-applicant updates).",
+            "word_limit": null,
+            "required": false
+          },
+          {
+            "prompt": "Video essay: \"Please describe your post-MBA career goals.\"",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Choose one of two essays (500 words), plus a 2-minute video essay",
+        "note": "Options 1 and 2 are alternatives (answer one). Full prompt text could only be partly captured verbatim.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "GMAC Common Letter of Recommendation; a supervisor is preferred.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume (1-2 pages, month/year for each role)",
+        "Unofficial transcripts with grading scale",
+        "Degree certificate",
+        "Official translations",
+        "Video essay",
+        "Test score (or waiver)",
+        "English test score",
+        "Proof of finances (after admission)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Required for admission, invitation only; behavioral (teamwork, leadership, success, failure). Invitations start within a week of the deadline.",
+        "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/apply/index.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 200,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived for submissions 2026-12-07 to 2027-01-08, or by attending an admissions event.",
+        "tuition_per_year": 84186,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$42,093 per semester; four-semester program (about $168,372 total at 2026-27 rates). Plus activity $248, transportation $302, technology $490 per year. Accelerated path shortens by one semester.",
+        "living_cost_per_year": 30720,
+        "living_currency": "USD",
+        "living_source_note": "University 2026-27 estimate: housing $10,350, food $5,176, books $1,450, travel $3,220, personal $10,524. Health insurance $3,352 extra. Total COA $120,798.",
+        "source_url": "https://www.cmu.edu/sfs/tuition/graduate/tepper/full-accel-mba.html",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Tepper merit scholarship",
+            "amount_text": "Middle 80% of recipients receive $64,500-$127,650",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.cmu.edu/tepper/programs/mba/admissions/tuition-and-scholarships-full-time-mba"
+          },
+          {
+            "name": "Dean Scholars",
+            "amount_text": "Full tuition, up to 20 candidates per year",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.cmu.edu/tepper/programs/mba/admissions/tuition-and-scholarships-full-time-mba"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All applicants auto-considered; awards announced at admission. International eligibility not stated explicitly. Forte, ROMBA and Consortium awards also listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2027: 144 students, 38% international, 21 countries, avg age 29, avg GPA 3.33, GMAT (10th ed) avg 707, GMAT Focus avg 659, GRE Q/V avg 163/159, EA avg 155, avg work experience 5.2 years.",
+          "source_url": "https://www.cmu.edu/tepper/programs/mba/admissions/mba-class-profiles/full-time-mba.html",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "confidence": "high",
+        "gaps": [
+          "essays.items: prompt text only partly verbatim (lead sentences quoted, rest summarized)",
+          "outcomes.employment: no employment report figures found on pages read",
+          "funding: international eligibility of merit awards not stated"
+        ],
+        "last_verified": "2026-12-28"
+      }
     }
   ]
 }

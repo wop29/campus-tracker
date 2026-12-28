@@ -536,15 +536,15 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "",
-        "source_url": "https://courses.leeds.ac.uk/f094/structural-engineering-msc-eng-"
+        "personal_statement": "Not required by the course page; Leeds says personal statements are not usually required but may strengthen an application (max one A4 page)",
+        "note": "Course page lists no statement; general Leeds masters guidance applies",
+        "source_url": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Not stated on programme page",
-        "source_url": "https://courses.leeds.ac.uk/f094/structural-engineering-msc-eng-"
+        "note": "Course page does not ask for references. Leeds general guidance: courses that need them ask for two referees, typically academic (professional if out of education 5+ years)",
+        "source_url": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
       },
       "other_documents": [
         "degree certificate/transcript",
@@ -558,7 +558,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "Not stated on programme page",
+        "fee_waiver_note": "No application fee mentioned on the Leeds How to apply page or course page. International unconditional offer holders pay a tuition fee deposit",
         "tuition_per_year": 33800,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -595,14 +595,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Leeds has no MSc titled Civil Engineering; Structural Engineering chosen as closest civil/infrastructure option.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated",
           "living_cost_per_year: not retrieved (web-fetch limit)",
           "english: only IELTS given on programme page; other tests on separate page",
-          "recommendations/personal statement: not stated on programme page",
-          "deposit: not stated"
+          "deposit: not stated",
+          "recommendations: not required by course page (Leeds How to apply page)",
+          "essays: personal statement not required by course page; optional, max one A4 page",
+          "application_fee: none listed on official How to apply or course page"
         ]
       }
     },
@@ -685,14 +686,15 @@
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "References not mentioned on programme page",
+        "note": "Course page asks for CV, supporting statement, signed and stamped transcript and degree certificate; no references listed. Leeds general guidance: where needed, two referees, typically academic",
         "source_url": "https://courses.leeds.ac.uk/i185/public-health-international-mph"
       },
       "other_documents": [
         "degree certificate",
         "official signed and stamped transcript",
         "CV (mandatory)",
-        "English test"
+        "English test",
+        "CV (mandatory)"
       ],
       "interview": {
         "type": "unknown",
@@ -702,7 +704,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "GBP",
-        "fee_waiver_note": "Not stated on programme page",
+        "fee_waiver_note": "No application fee mentioned on the Leeds How to apply page or course page",
         "tuition_per_year": 30100,
         "tuition_currency": "GBP",
         "tuition_academic_year": "2027-28",
@@ -739,13 +741,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Work experience requirement makes this unsuitable for fresh graduates.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated",
           "living_cost_per_year: not retrieved (web-fetch limit)",
           "english: only IELTS given on programme page; other tests on separate page",
-          "recommendations: not mentioned on programme page"
+          "recommendations: not listed on course page (CV and supporting statement required instead)",
+          "application_fee: none listed on official How to apply or course page"
         ]
       }
     }

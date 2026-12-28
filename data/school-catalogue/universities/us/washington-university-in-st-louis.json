@@ -965,6 +965,224 @@
           "outcomes not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://admissions.washu.edu/how-to-apply/first-year-international-applicants/"
+      },
+      "program": {
+        "name": "Full-Time MBA, Olin Business School",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://olin.washu.edu/programs/mbas/full-time-mba/index.php",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/index.php",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-08",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2026-11-12",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-02-18",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-05-13",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Rolling",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "After 2027-04-15; decision before program start. Late rounds may be tight for visa processing."
+          }
+        ],
+        "rolling": true,
+        "notes": "Median 4.3 years work experience (past three years). Up to 9 transfer credits possible.",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/apply.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a US bachelor's by enrolment; international documents need original-language copy plus English translation.",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/apply.php"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "New scale: 5.0 overall, or 4.5 with 90+ on the old 0-120 scale",
+        "duolingo": 125,
+        "pte": null,
+        "other": "Gateway English 495",
+        "waiver_note": "Exemption requested in the portal, reviewed by the Provost's Office; committee may still ask for a score",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/apply.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Recommended, not required. Without a test the committee weighs GPA, quant coursework, advanced degrees, CPA/CFA, military rank or an expired score.",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/apply.php"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "(Paraphrased) Personal statement: how your life experiences shaped your decision to apply to graduate school.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Please describe your ideal career path after graduation from business school.",
+            "word_limit": 250,
+            "required": true
+          },
+          {
+            "prompt": "What distinguishes WashU Olin from other programs you are considering, and why is that important to you?",
+            "word_limit": 250,
+            "required": false
+          },
+          {
+            "prompt": "Is there anything else you would like to share?",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "500-word personal statement plus 250-word career prompt",
+        "note": "The FAQ PDF describes the personal essay as optional (required only with disciplinary/criminal history), while the apply page lists it as required; check the portal.",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/apply.php"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "not required",
+        "note": "FAQ states letters of recommendation are not required",
+        "source_url": "https://olin.washu.edu/docs/programs/ftmba-faqs.pdf"
+      },
+      "other_documents": [
+        "one-page resume",
+        "unofficial transcripts",
+        "English test score (if not exempt)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not described on the pages read",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No application fee",
+        "tuition_per_year": 72700,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "For the Fall 2026 entering class: $36,350 per semester; with fees, $150,920 for the four-semester program. Fall 2027 rates not yet published; usually rise 3-5% a year.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/cost-aid-scholarships.php"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merit scholarships (incl. Dean's Scholarship)",
+            "amount_text": "Amount stated at admission",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://olin.washu.edu/programs/mbas/full-time-mba/cost-aid-scholarships.php"
+          },
+          {
+            "name": "Signature scholarships (Health Leadership, Gateway Leaders, Entrepreneurial Leaders, Ownership & Private Enterprise, Finance & Capital Markets)",
+            "amount_text": "Up to $60,000-$100,000; one per student; chosen via a short survey in the application",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://olin.washu.edu/programs/mbas/full-time-mba/cost-aid-scholarships.php"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Class of 2025: average compensation (salary + bonus) $162,560",
+          "source_url": "https://olin.washu.edu/programs/mbas/full-time-mba/index.php"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "School mentions a STEM degree option; details not read.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "interview: format not found",
+          "costs: 2027-28 tuition not published; living cost not on page",
+          "outcomes.class_profile: Student Snapshot page not read",
+          "program.stem_designated: STEM option exists but details not read",
+          "essays: personal statement prompt paraphrased; required vs optional conflicts between pages"
+        ]
+      }
     }
   ]
 }

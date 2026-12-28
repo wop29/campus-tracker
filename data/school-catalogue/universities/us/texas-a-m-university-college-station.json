@@ -692,6 +692,184 @@
           "class_profile: not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-texas-am-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Texas A&M University (College Station)",
+        "country": "United States",
+        "city": "College Station, Texas",
+        "control": "public",
+        "website": "https://www.tamu.edu",
+        "international_page_url": "https://admissions.tamu.edu/apply/international/international-freshman.html"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, Mays Business School",
+        "duration_months": null,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mays.tamu.edu/full-time-mba/",
+        "source_url": "https://mays.tamu.edu/full-time-mba/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)",
+          "BusinessCAS"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-30",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2 (fellowship consideration; final deadline for international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-28",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for international applicants."
+          },
+          {
+            "name": "Final (domestic only)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-26",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Two steps: Mays program application (pre-application form) first, then Texas A&M university application via BusinessCAS after program acceptance. Applications open Aug 1. Two years, 49 credit hours. Decision dates not published.",
+        "source_url": "https://mays.tamu.edu/full-time-mba/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year degree transcripts; non-US transcripts translated into English, WES or TEC course-by-course evaluation if GPA is not on a 4-point scale. Minimum 3 years relevant work experience.",
+        "source_url": "https://mays.tamu.edu/graduate/mba/full-time-mba/application"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT new scale overall 5.0 with at least 4.0 per section; also CBT 250, PBT 600, TOEFL Essentials 10. Scores no older than two years.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Waiver by request with GMAT Verbal 77 or GRE Verbal 146 (automatic qualification); citizens of listed English-speaking countries exempt. Indonesia not exempt.",
+        "source_url": "https://mays.tamu.edu/graduate/mba/full-time-mba/international-student-information/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT or GRE score report (or scheduled exam date) required; exam waivers are limited.",
+        "source_url": "https://mays.tamu.edu/graduate/mba/full-time-mba/application"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What is your post-MBA career goal and how will the degree help you to achieve that goal?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Career-goal question in the pre-application form, plus evidence of quantitative ability",
+        "note": "No word limit published.",
+        "source_url": "https://mays.tamu.edu/graduate/mba/full-time-mba/application"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on the application page.",
+        "source_url": "https://mays.tamu.edu/graduate/mba/full-time-mba/application"
+      },
+      "other_documents": [
+        "pre-application form",
+        "resume",
+        "unofficial transcripts (translated)",
+        "WES/TEC evaluation if needed",
+        "GMAT/GRE score report",
+        "TOEFL/IELTS score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Evaluative interview if selected.",
+        "source_url": "https://mays.tamu.edu/graduate/mba/full-time-mba/application"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee paid in the university (BusinessCAS) step; amount not published on Mays pages.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Non-resident tuition listed as $104,799 (subject to change; page does not say per year or total; likely program total for 49 credits but unconfirmed). $2,000 deposit.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not published on Mays pages.",
+        "source_url": "https://mays.tamu.edu/full-time-mba/pricing/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Mays merit scholarships and in-state tuition waivers",
+            "amount_text": "Not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2027-01-28",
+            "url": "https://mays.tamu.edu/full-time-mba/pricing/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All admitted students automatically considered for merit scholarships and in-state tuition waivers; Round 2 is labelled fellowship consideration."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "96.3% received offers within 90 days of graduation; average salary $133,075; average signing bonus $20,000.",
+          "source_url": "https://mays.tamu.edu/full-time-mba/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Minimum 3 years work experience. A dual degree with MS Analytics is STEM-designated; standalone MBA STEM status not stated.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.decision_date: not published",
+          "recommendations: not listed",
+          "costs.application_fee: not published",
+          "costs.tuition_per_year: $104,799 not labelled per year or total",
+          "costs.living_cost_per_year: not published",
+          "english.duolingo/pte: not listed",
+          "outcomes.class_profile: no figures published",
+          "program.stem_designated: not stated for standalone MBA"
+        ]
+      }
     }
   ]
 }

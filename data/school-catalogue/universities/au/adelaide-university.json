@@ -226,7 +226,7 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published; deadlines vary by degree"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           },
           {
             "name": "Semester 2 2027 (July)",
@@ -237,19 +237,19 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           }
         ],
-        "rolling": false,
-        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "rolling": true,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment). Official FAQ: most programs have no international closing date; apply at least three months before the program starts.",
+        "source_url": "https://adelaideuni.edu.au/about/faqs/answer/4179"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Completed bachelor (AQF 7) or equivalent from a recognised institution, any field; GPA equivalent to Adelaide University 4.5 on a 7-point scale. Maths is useful background.",
+        "academic_requirement_note": "Completed bachelor (AQF 7) or equivalent from a recognised institution, any field; GPA equivalent to Adelaide University 4.5 on a 7-point scale. Maths is useful background. Overseas qualifications assessed as equivalent are accepted; no Indonesia-specific postgraduate guidance published.",
         "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/"
       },
       "english": {
@@ -272,13 +272,13 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not required generally; some programs may ask for a personal statement",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "note": "Not required: the degree page and the international how-to-apply page list no personal statement for this program (some other programs ask for one)",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/"
       },
       "recommendations": {
         "count": 0,
         "from": null,
-        "note": "Not listed among required documents",
+        "note": "Not required: not listed among required documents (employer references only if relevant work experience is claimed)",
         "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
       },
       "other_documents": [
@@ -349,14 +349,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). 2 years full-time; part-time not available to internationals. CRICOS 115900H. Alternatives in the 2027 guide: Master of Finance AUD 54,300, Master of Management AUD 52,500, MBA AUD 57,100 (IELTS 7.0).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application.rounds.deadline: no international closing dates published; vary by degree",
-          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
           "costs.living_cost_per_year: only weekly ranges published",
-          "essays/recommendations: not listed; program portal may request",
-          "outcomes: no employment data on program page"
+          "outcomes: no employment data on program page",
+          "application.rounds.deadline: no closing date for most programs (official FAQ); apply 3+ months before start",
+          "essays: not required (degree page lists none)",
+          "recommendations: not required (official how-to-apply page)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: no Indonesia-specific postgraduate equivalence published; general rule accepts equivalent overseas bachelor degrees"
         ]
       }
     },
@@ -399,7 +400,7 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published; deadlines vary by degree"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           },
           {
             "name": "Semester 2 2027 (July)",
@@ -410,19 +411,19 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           }
         ],
-        "rolling": false,
-        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "rolling": true,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment). Official FAQ: most programs have no international closing date; apply at least three months before the program starts.",
+        "source_url": "https://adelaideuni.edu.au/about/faqs/answer/4179"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor (AQF 7) in computer science, computer systems engineering or software engineering (or AQF 8 graduate diploma in CS); GPA equivalent to Adelaide University 4.5/7.",
+        "academic_requirement_note": "Bachelor (AQF 7) in computer science, computer systems engineering or software engineering (or AQF 8 graduate diploma in CS); GPA equivalent to Adelaide University 4.5/7. Overseas qualifications assessed as equivalent are accepted; no Indonesia-specific postgraduate guidance published.",
         "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/"
       },
       "english": {
@@ -445,13 +446,13 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not required generally; some programs may ask for a personal statement",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "note": "Not required: the degree page and the international how-to-apply page list no personal statement for this program (some other programs ask for one)",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/"
       },
       "recommendations": {
         "count": 0,
         "from": null,
-        "note": "Not listed among required documents",
+        "note": "Not required: not listed among required documents (employer references only if relevant work experience is claimed)",
         "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
       },
       "other_documents": [
@@ -522,14 +523,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). CRICOS 117267A. Provisionally accredited by the Australian Computer Society. Non-CS graduates: Master of Data Science and Master of AI and Machine Learning also AUD 57,100 (2027 guide).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application.rounds.deadline: no international closing dates published; vary by degree",
-          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
           "costs.living_cost_per_year: only weekly ranges published",
-          "essays/recommendations: not listed; program portal may request",
-          "outcomes: no employment data on program page"
+          "outcomes: no employment data on program page",
+          "application.rounds.deadline: no closing date for most programs (official FAQ); apply 3+ months before start",
+          "essays: not required (degree page lists none)",
+          "recommendations: not required (official how-to-apply page)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: no Indonesia-specific postgraduate equivalence published; general rule accepts equivalent overseas bachelor degrees"
         ]
       }
     },
@@ -572,7 +574,7 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published; deadlines vary by degree"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           },
           {
             "name": "Semester 2 2027 (July)",
@@ -583,19 +585,19 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           }
         ],
-        "rolling": false,
-        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "rolling": true,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment). Official FAQ: most programs have no international closing date; apply at least three months before the program starts.",
+        "source_url": "https://adelaideuni.edu.au/about/faqs/answer/4179"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Completed 4-year bachelor (or higher) in a field relevant to the specialisation from a recognised institution; no GPA minimum stated. First-year credit possible via online Credit Assessor.",
+        "academic_requirement_note": "Completed 4-year bachelor (or higher) in a field relevant to the specialisation from a recognised institution; no GPA minimum stated. First-year credit possible via online Credit Assessor. Overseas qualifications assessed as equivalent are accepted; no Indonesia-specific postgraduate guidance published.",
         "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/"
       },
       "english": {
@@ -618,13 +620,13 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not required generally; some programs may ask for a personal statement",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "note": "Not required: the degree page and the international how-to-apply page list no personal statement for this program (some other programs ask for one)",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-professional-engineering-civil/int/"
       },
       "recommendations": {
         "count": 0,
         "from": null,
-        "note": "Not listed among required documents",
+        "note": "Not required: not listed among required documents (employer references only if relevant work experience is claimed)",
         "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
       },
       "other_documents": [
@@ -695,14 +697,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). 2 years full-time. CRICOS 115943H. Provisionally accredited by Engineers Australia (full accreditation after first cohort graduates).",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application.rounds.deadline: no international closing dates published; vary by degree",
-          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
           "costs.living_cost_per_year: only weekly ranges published",
-          "essays/recommendations: not listed; program portal may request",
-          "outcomes: no employment data on program page"
+          "outcomes: no employment data on program page",
+          "application.rounds.deadline: no closing date for most programs (official FAQ); apply 3+ months before start",
+          "essays: not required (degree page lists none)",
+          "recommendations: not required (official how-to-apply page)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: no Indonesia-specific postgraduate equivalence published; general rule accepts equivalent overseas bachelor degrees"
         ]
       }
     },
@@ -745,7 +748,7 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published; deadlines vary by degree"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           },
           {
             "name": "Semester 2 2027 (July)",
@@ -756,19 +759,19 @@
             "timezone": "Australia/Adelaide",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "No closing date published"
+            "note": "No fixed closing date for most programs; apply at least 3 months before the start date (official FAQ)"
           }
         ],
-        "rolling": false,
-        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment).",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "rolling": true,
+        "notes": "Apply via the International Application System or an official education agent. Indonesia is not on the list of regions that must use an agent. Assessment takes up to 2 weeks (3 with credit assessment). Official FAQ: most programs have no international closing date; apply at least three months before the program starts.",
+        "source_url": "https://adelaideuni.edu.au/about/faqs/answer/4179"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Any completed bachelor (AQF 7) or equivalent; competitive GPA equivalent to Adelaide University 5.0/7. Alternative: 7+ years public-health-related professional experience.",
+        "academic_requirement_note": "Any completed bachelor (AQF 7) or equivalent; competitive GPA equivalent to Adelaide University 5.0/7. Alternative: 7+ years public-health-related professional experience. Overseas qualifications assessed as equivalent are accepted; no Indonesia-specific postgraduate guidance published.",
         "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/"
       },
       "english": {
@@ -791,13 +794,13 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not required generally; some programs may ask for a personal statement",
-        "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
+        "note": "Not required: the degree page and the international how-to-apply page list no personal statement for this program (some other programs ask for one)",
+        "source_url": "https://adelaide.edu.au/study/degrees/2027/master-of-public-health/int/"
       },
       "recommendations": {
         "count": 0,
         "from": null,
-        "note": "Not listed among required documents",
+        "note": "Not required: not listed among required documents (employer references only if relevant work experience is claimed)",
         "source_url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
       },
       "other_documents": [
@@ -868,14 +871,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Adelaide University is the merged institution of the University of Adelaide and University of South Australia (teaching from 2026). 2 years full-time. CRICOS 115956C.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application.rounds.deadline: no international closing dates published; vary by degree",
-          "eligibility_indonesia: no Indonesia-specific postgraduate GPA conversion published",
           "costs.living_cost_per_year: only weekly ranges published",
-          "essays/recommendations: not listed; program portal may request",
-          "outcomes: no employment data on program page"
+          "outcomes: no employment data on program page",
+          "application.rounds.deadline: no closing date for most programs (official FAQ); apply 3+ months before start",
+          "essays: not required (degree page lists none)",
+          "recommendations: not required (official how-to-apply page)",
+          "eligibility_indonesia.indonesian_bachelor_accepted: no Indonesia-specific postgraduate equivalence published; general rule accepts equivalent overseas bachelor degrees"
         ]
       }
     }

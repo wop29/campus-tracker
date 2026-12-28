@@ -286,9 +286,9 @@
         "duolingo": null,
         "pte": null,
         "other": null,
-        "waiver_note": "TOEFL, IELTS, PTE or Duolingo required if your undergraduate institution's sole language of instruction was not English. No minimum scores published.",
+        "waiver_note": "TOEFL, IELTS, PTE or Duolingo required unless your undergraduate institution's sole language of instruction was English (rechecked 2026-12-28). HBS publishes no minimum scores.",
         "source_url": "https://apply.hbs.edu/www/documents/HBS%20MBA%20Application%20Guide%202026-2027.pdf",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -335,7 +335,7 @@
         "living_currency": "USD",
         "living_source_note": "HBS 9-month budget: housing $18,600, food $9,400, transport $1,860, other $8,800",
         "source_url": "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -365,13 +365,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Round 1 deadline and decision have passed; Round 2 (Jan 5, 2027) is the last regular round for fall 2027.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs.application_fee: amount not shown on public pages",
           "essays.items: exact prompts/word limits only in application portal",
-          "english: no minimum scores published",
-          "outcomes.employment: not retrieved"
+          "outcomes.employment: not retrieved",
+          "costs.application_fee: not published on public HBS pages or 2026-27 Application Guide (shown in portal only); rechecked 2026-12-28",
+          "english: score minimums not published by HBS (no minimum); test required only if undergrad was not solely English-taught"
         ]
       }
     },

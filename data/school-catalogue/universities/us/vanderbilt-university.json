@@ -905,6 +905,212 @@
           "application.rounds: Feb 3 secondary deadline appears only in checklist"
         ]
       }
+    },
+    {
+      "record_id": "us-vanderbilt-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Vanderbilt University",
+        "country": "United States",
+        "city": "Nashville",
+        "control": "private",
+        "website": "https://www.vanderbilt.edu",
+        "international_page_url": "https://admissions.vanderbilt.edu/apply/international.php"
+      },
+      "program": {
+        "name": "Full-Time MBA, Owen Graduate School of Management",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://business.vanderbilt.edu/mba/",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2026-12-18",
+            "applies_to_international": true,
+            "note": "Deposit 2027-01-20"
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-03-12",
+            "applies_to_international": true,
+            "note": "Deposit 2027-04-21"
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-10",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-04-23",
+            "applies_to_international": true,
+            "note": "Deposit 2027-05-12. International candidates must apply by 2027-04-05."
+          },
+          {
+            "name": "Round 4",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-05",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Rolling decisions; after the 2027-04-05 international cutoff"
+          }
+        ],
+        "rolling": false,
+        "notes": "Most students have 2+ years of work experience.",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year US bachelor's or equivalent (Indonesian S1 is four years); non-English records need certified translation and graduation certificate. Credential evaluation optional.",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/application-instructions/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS, Duolingo or TOEFL Essentials accepted; no minimum published; scores valid 2 years",
+        "duolingo": null,
+        "pte": null,
+        "other": "TOEFL Essentials accepted",
+        "waiver_note": "Waived with a degree from a country where English is official, 2+ years living and working in such a country, or 90th percentile+ on GMAT/GRE verbal",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/application-instructions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GRE or Executive Assessment; waiver by request form before the round deadline (2 weeks ahead advised), once per cycle, not if a score was already sent. Class of 2028 average GMAT 666.",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/application-instructions/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "(Paraphrased) Walk us through your career journey thus far; share two post-MBA career paths you aim to explore, what led you to pursue an MBA, and skills that will help.",
+            "word_limit": 400,
+            "required": true
+          },
+          {
+            "prompt": "Reflect on a challenge or stressful situation you have faced. (Continues: how you responded and what you learned about yourself.)",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "Optional explanatory statement (bullet points acceptable).",
+            "word_limit": null,
+            "required": false
+          },
+          {
+            "prompt": "Video response: unscripted, small-talk style questions recorded in the application.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two statements plus video response",
+        "note": "Full verbatim prompt text could not be extracted; quoted fragments are exact.",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/application-instructions/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional preferred (supervisor, client, project manager)",
+        "note": "GMAC Common LOR accepted; due on deadline date",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/application-instructions/"
+      },
+      "other_documents": [
+        "one-page resume",
+        "unofficial transcripts",
+        "video response"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Behavioral evaluative interview with Admissions Fellows or staff; virtual and in person weighted equally",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/application-instructions/"
+      },
+      "costs": {
+        "application_fee": 200,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 76700,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Annual tuition; fees ~$9,780 more (incl. waivable health insurance). Total cost of attendance ~$113,500/yr.",
+        "living_cost_per_year": 27057,
+        "living_currency": "USD",
+        "living_source_note": "School estimate (housing 9 months, food, personal, transport)",
+        "source_url": "https://business.vanderbilt.edu/mba/admissions/tuition-financing-scholarships/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merit scholarships",
+            "amount_text": "$10,000 per year up to full tuition",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.vanderbilt.edu/mba/admissions/tuition-financing-scholarships/"
+          },
+          {
+            "name": "Dean's Scholars",
+            "amount_text": "Full tuition",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://business.vanderbilt.edu/mba/admissions/tuition-financing-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "About 50 endowed scholarships; some prefer US citizens. Partner-program guaranteed scholarships are for Latin American countries only."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2028: 126 students, average GMAT 666, median GPA 3.5, average 6 years work experience, middle 80% age 25-35; % international not stated",
+          "source_url": "https://business.vanderbilt.edu/mba/admissions/"
+        },
+        "employment": {
+          "note": "Class of 2026: 85% had full-time offers within 90 days; average base $148,054; average signing bonus $31,401",
+          "source_url": "https://business.vanderbilt.edu/mba/outcomes/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: no minimum scores published",
+          "essays: prompts partly paraphrased",
+          "program.stem_designated: not checked",
+          "funding: international eligibility of merit awards not stated"
+        ]
+      }
     }
   ]
 }

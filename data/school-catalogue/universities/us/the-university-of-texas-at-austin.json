@@ -671,9 +671,9 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://lbj.utexas.edu/mpaff-how-to-apply"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "UT Graduate School requires a bachelor's from a regionally accredited US institution or a comparable degree from a foreign institution; Graduate Admissions judges comparability with the program. No Indonesia-specific rule published; a 4-year Indonesian S1 is the usual comparable degree.",
+        "source_url": "https://catalog.utexas.edu/general-information/admission/graduate-admission/"
       },
       "english": {
         "ielts_overall": null,
@@ -745,14 +745,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Important for Indonesian applicants: IELTS is not accepted for this program.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "application_fee: not stated on LBJ page",
+          "application_fee: not stated on LBJ page ($90 from UT graduate page)",
           "english: LBJ-specific TOEFL minimum not stated",
           "deadlines: priority year inferred",
           "tuition: general graduate estimate used",
-          "scholarships: international eligibility not found"
+          "scholarships: international eligibility not found",
+          "eligibility_indonesia: no Indonesia-specific equivalency published; general 'comparable foreign degree' rule only"
         ]
       }
     }

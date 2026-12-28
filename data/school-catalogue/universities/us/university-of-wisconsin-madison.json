@@ -810,6 +810,215 @@
           "essays: SOP question wording only in application"
         ]
       }
+    },
+    {
+      "record_id": "us-university-of-wisconsin-madison-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "University of Wisconsin-Madison",
+        "country": "United States",
+        "city": "Madison",
+        "control": "public",
+        "website": "https://www.wisc.edu",
+        "international_page_url": "https://admissions.wisc.edu/international/"
+      },
+      "program": {
+        "name": "Full-Time MBA (Wisconsin School of Business)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://business.wisc.edu/graduate/mba/full-time/",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-09-04",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2026-10-16",
+            "applies_to_international": true,
+            "note": "Deposit due 2026-12-18"
+          },
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-12",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2026-12-11",
+            "applies_to_international": true,
+            "note": "Deposit date shown as 'Feb. 11, 2026' on page (apparent typo, likely 2027)"
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-03-05",
+            "applies_to_international": true,
+            "note": "Scholarship priority deadline; deposit 2027-04-23"
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-25",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": "2027-04-30",
+            "applies_to_international": true,
+            "note": "Last deadline for international applicants living outside the US; deposit 2027-05-28"
+          },
+          {
+            "name": "Round 4",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-25",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Only for international applicants already in the US (and domestic); rolling decisions"
+          }
+        ],
+        "rolling": false,
+        "notes": "Two tracks: traditional MBA and STEM-designated MBA. Internationals choose STEM before applying; the non-STEM track was awaiting SEVP approval, so F-1 students cannot yet be issued an I-20 for it. Minimum 2 years full-time work (average 4). Consortium deadlines 2026-10-15 and 2027-01-05.",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's comparable to a US accredited degree; UW Graduate School minimum 3.00 GPA (international: comparable achievement on own scale).",
+        "source_url": "https://info.grad.wisc.edu/requirements-for-admission"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "92 for TOEFL taken before 21 Jan 2026; 5.0 on new scale for tests after",
+        "duolingo": 125,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if degree was taught in English",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required, no minimum; GMAT superscore accepted. Waiver needs accredited bachelor's, 3+ years full-time work, 3.0 GPA and 2 quantitative-readiness indicators plus a 250-word Quantitative Readiness Statement; request 2+ weeks before deadline.",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "(Paraphrased) Reflect on your professional journey and why you want an MBA now; your immediate post-MBA goals, longer-term impact, and how Wisconsin will be a catalyst for your next step.",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "Describe a professional challenge or setback you have faced. (Continues: how you responded, what you learned about yourself as a leader or teammate, and how those lessons will shape your contributions to the Wisconsin MBA community.)",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "Please share any information that will complement what you have already provided in your application.",
+            "word_limit": 300,
+            "required": false
+          },
+          {
+            "prompt": "Video essay: two randomized questions recorded in the portal within 72 hours of submitting.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two essays (Essay 1: 150-300 words) plus optional supplemental statement and video essay",
+        "note": "Essay 1 and the end of Essay 2 are paraphrased; full verbatim text could not be extracted.",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional, addressing leadership or management potential",
+        "note": "1 required, up to 2 accepted; application not reviewed until it arrives",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "video essay"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "After review; in person or virtual with admissions committee member",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/"
+      },
+      "costs": {
+        "application_fee": 81,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 fee plus $6 international processing fee; waivers for recent US military",
+        "tuition_per_year": 51413,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident tuition; plus segregated fees $1,699 and $400 first-year program fee. Total cost of attendance $82,669/yr.",
+        "living_cost_per_year": 23456,
+        "living_currency": "USD",
+        "living_source_note": "University estimate: room and board $16,956 + miscellaneous $6,500 (9 months)",
+        "source_url": "https://business.wisc.edu/graduate/mba/full-time/tuition/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merit scholarships / tuition awards / graduate assistantships",
+            "amount_text": "Average first-year nonresident scholarship $47,599 (2023-25); 71% got a second-year assistantship with tuition plus ~$20k-30k stipend",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-07",
+            "url": "https://business.wisc.edu/graduate/mba/full-time/tuition/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "School says 100% of eligible students received a scholarship (2023-25). Round 2 is the scholarship priority deadline."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": "https://business.wisc.edu/graduate/mba/full-time/admissions/class-profile/"
+        },
+        "employment": {
+          "note": "Class of 2026: average starting salary plus signing bonus $154,090; career switchers' average salary increase 65%",
+          "source_url": "https://business.wisc.edu/graduate/mba/full-time/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Program starts September; 2 years in Madison.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "outcomes.class_profile: page not read (session interrupted)",
+          "essays: Essay 1 not verbatim",
+          "application: deadline times not published",
+          "need_based_aid_for_international: assumed no; not stated"
+        ]
+      }
     }
   ]
 }

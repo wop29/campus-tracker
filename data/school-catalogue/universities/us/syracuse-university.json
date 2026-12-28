@@ -832,6 +832,185 @@
           "application.rounds: no year printed"
         ]
       }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, Whitman School of Management",
+        "duration_months": null,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Early",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants strongly encouraged to apply by November or January."
+          },
+          {
+            "name": "Regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines published without a year; dated here for Fall 2027 entry. Fall intake only. 54 credits over two academic years. Decision dates not published.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/full-time-mba-application-deadlines-and-review-process"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "US bachelor's or equivalent from an accredited institution; recommended minimum GPA 3.0/4.0; credential evaluation (WES or approved agency) if the degree does not meet US bachelor's equivalency.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL iBT 100 (original scale) or 5 on new 1-6 scale.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exempt if citizen of an exempt country, or at least three years of in-person study or work in the US, UK, Australia or English-speaking Canada.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program/MBA-application-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE strongly recommended, not required. Recommended minimum GMAT 600 / GMAT Focus 565; GRE Q160 V150. Class averages GMAT 650, Focus 615, GRE Q165 V155.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program/MBA-application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One required essay plus one optional essay inside the online application",
+        "note": "Prompts and word limits not shown on public pages.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional preferred (at least one current or former supervisor); academic accepted if no work experience",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "other_documents": [
+        "resume (reverse chronological)",
+        "unofficial transcripts (official after admission)",
+        "English test",
+        "financial support documents (first year)",
+        "credential evaluation if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "No admissions interview mentioned on official pages.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waived for GMAT 640+, GMAT Focus 595+ or GRE 320+ (email official score PDF).",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "Per-credit rate only: $2,086 per credit on program page (cost page shows $2,015 for 2025-26). 54 credits total, so roughly $112,600 for the program at $2,086; per-year figure not published.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not published as a dollar figure.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Whitman merit scholarships (partial tuition)",
+            "amount_text": "Percentage of tuition each semester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://whitman.syracuse.edu/full-time-masters-program/admitted-graduate-students/tuition-cost-of-attendance-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "FAQ says all students are eligible for merit scholarships; apply early. Need-based aid via FAFSA is for US citizens/permanent residents."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average GMAT 650 (20th-80th pct 574-698); average GPA 3.68; average work experience 44 months. Class size and % international not published.",
+          "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/full-time-mba-class-profile"
+        },
+        "employment": {
+          "note": "81% employed within three months (five-year average, CSEA standards); classes of 2024-26 mean base $111,037, median $105,967.",
+          "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/full-time-mba-class-profile"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Two-year residential MBA in Syracuse, NY. Work experience (2+ years) preferred but optional.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts not published on public pages",
+          "application.rounds.decision_date: not published",
+          "program.stem_designated: not stated for the MBA",
+          "costs.tuition_per_year: only per-credit rate published; two figures ($2,015 and $2,086) on different pages",
+          "costs.living_cost_per_year: no figure",
+          "outcomes.class_profile: class size and % international not published"
+        ]
+      }
     }
   ]
 }
