@@ -459,13 +459,13 @@
         "accessed": "2026-12-22"
       },
       "eligibility_indonesia": {
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "No specific prerequisites; foundational CS/math expected (linear algebra, discrete structures, algorithms, data structures, programming). Unofficial English-language transcripts for review. No minimum GPA published.",
-        "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "No specific prerequisites; foundational CS/math expected (linear algebra, discrete structures, algorithms, data structures, programming). Unofficial English-language transcripts for review. No minimum GPA published. Laney Graduate School: bachelor's or equivalent from an accredited institution by first semester; international transcripts in English or with notarized translation; credential evaluation optional, encouraged by some programs. No Indonesia-specific statement.",
+        "source_url": "https://gs.emory.edu/admissions/requirements.html",
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -554,13 +554,13 @@
       "undergrad_faculty_notes": [],
       "notes": "Required practicum (usually a software engineering internship) the summer after year one. Most finish in 2 years; some in 3 semesters.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "costs.living_cost_per_year: not captured from Laney cost of attendance",
           "costs.tuition_per_year: annual figure assumes three terms; program-specific CS rate not listed",
-          "eligibility_indonesia: no statement on foreign/3-year degrees",
-          "outcomes: not published"
+          "outcomes: not published",
+          "eligibility_indonesia: general Laney rule (bachelor's or equivalent from accredited institution); no Indonesia-specific statement"
         ]
       }
     },

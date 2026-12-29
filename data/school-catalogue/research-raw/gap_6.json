@@ -8294,12 +8294,302 @@
      "eligibility_indonesia: general rule for nationally accredited foreign institutions; no Indonesia-specific statement"
     ]
    }
+  },
+  {
+   "record_id": "us-emory-university-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "Emory University",
+    "country": "United States",
+    "city": "Atlanta",
+    "control": "private",
+    "website": "https://www.emory.edu",
+    "international_page_url": "https://isss.emory.edu"
+   },
+   "program": {
+    "name": "MS in Computer Science",
+    "degree_type": "master",
+    "duration_months": 24,
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": true,
+    "program_url": "https://computerscience.emory.edu/graduate-ms/index.html",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/ms-faq.html",
+    "field_group": "cs_data_ai",
+    "format": "full-time",
+    "accessed": "2026-12-22"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Priority",
+      "type": "priority",
+      "binding": false,
+      "deadline": "2027-01-15",
+      "deadline_time": null,
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": ""
+     },
+     {
+      "name": "Final",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-04-15",
+      "deadline_time": null,
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Tuition deposit due 2027-05-15"
+     }
+    ],
+    "rolling": false,
+    "notes": "Apply via Laney Connect (Laney Graduate School portal).",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+    "accessed": "2026-12-22"
+   },
+   "eligibility_indonesia": {
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "No specific prerequisites; foundational CS/math expected (linear algebra, discrete structures, algorithms, data structures, programming). Unofficial English-language transcripts for review. No minimum GPA published. Laney Graduate School: bachelor's or equivalent from an accredited institution by first semester; international transcripts in English or with notarized translation; credential evaluation optional, encouraged by some programs. No Indonesia-specific statement.",
+    "source_url": "https://gs.emory.edu/admissions/requirements.html",
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 85,
+    "toefl_note": "90 recommended to be competitive",
+    "duolingo": 120,
+    "pte": 60,
+    "other": null,
+    "waiver_note": "Waived if undergrad (or 2+ year MS) was from a country where English is the primary language or medium of instruction.",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+    "accessed": "2026-12-22"
+   },
+   "tests": {
+    "gmat_gre": "optional",
+    "note": "GRE not required; self-reporting encouraged, no penalty without it. Code 5187.",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+    "sat_act": "not_applicable",
+    "accessed": "2026-12-22"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "One-page statement of purpose on why you want to attend",
+    "note": "May address low CS grades, gaps, or evidence of CS preparation.",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+    "accessed": "2026-12-22"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "instructor or professional with a CS orientation",
+    "note": "Additional letters optional",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html",
+    "accessed": "2026-12-22"
+   },
+   "other_documents": [
+    "CV/resume",
+    "Unofficial transcripts (in English)",
+    "English test scores"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "No interview mentioned",
+    "source_url": "https://computerscience.emory.edu/graduate-ms/admissions/ms-faq.html",
+    "accessed": "2026-12-22"
+   },
+   "costs": {
+    "application_fee": 75,
+    "fee_currency": "USD",
+    "fee_waiver_note": "Hardship waivers available through the application",
+    "tuition_per_year": 74700,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Laney Graduate School master's rate: $24,900 per term (fall, spring, summer); $2,767/credit. Fall+spring only = $49,800. Plus Laney $50 enrollment and $50 technology fees per term and university fees.",
+    "living_cost_per_year": null,
+    "living_currency": "USD",
+    "living_source_note": null,
+    "source_url": "https://studentfinancials.emory.edu/_includes/documents/website_eu_bot_2026-2027-tuition-and-fee-schedule_final-3_updated-7.16.26.pdf",
+    "accessed": "2026-12-22"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "MS partial tuition scholarship",
+      "amount_text": "Partial tuition; amount varies by year",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://computerscience.emory.edu/graduate-ms/admissions/index.html"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "All admitted students (domestic and international) automatically considered for partial tuition scholarships."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": "Not published on pages checked",
+     "source_url": null,
+     "accessed": "2026-12-22"
+    },
+    "employment": {
+     "note": "Not published on pages checked",
+     "source_url": null,
+     "accessed": "2026-12-22"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Required practicum (usually a software engineering internship) the summer after year one. Most finish in 2 years; some in 3 semesters.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "costs.living_cost_per_year: not captured from Laney cost of attendance",
+     "costs.tuition_per_year: annual figure assumes three terms; program-specific CS rate not listed",
+     "outcomes: not published",
+     "eligibility_indonesia: general Laney rule (bachelor's or equivalent from accredited institution); no Indonesia-specific statement"
+    ]
+   }
+  },
+  {
+   "record_id": "us-georgia-institute-of-technology-grad-engineering",
+   "level": "graduate",
+   "school": {
+    "name": "Georgia Institute of Technology",
+    "country": "United States",
+    "city": "Atlanta",
+    "control": "public",
+    "website": "https://www.gatech.edu",
+    "international_page_url": "https://admission.gatech.edu/international/first-year"
+   },
+   "program": {
+    "name": "Master of Science in Civil Engineering (MSCE)",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 18,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://ce.gatech.edu/academics/graduate/masters",
+    "source_url": "https://ce.gatech.edu/admissions-information"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [],
+    "rolling": false,
+    "notes": "CEE FAQ: deadlines only in Georgia Tech's graduate application portal (gradapp.gatech.edu), which could not be read; master's applicants should apply for fall (spring mostly for PhD). No rolling admission; fall decisions by email by March 30. Application fee cannot be waived.",
+    "source_url": "https://ce.gatech.edu/prospective/graduate/faq",
+    "accessed": "2026-12-28"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "No set minimum GPA. 30 credit hours (non-thesis) or 24 + 6 thesis. Indonesian S1 listed on GT country requirements.",
+    "source_url": "https://grad.gatech.edu/admissions/international/country-specific-requirements"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 90,
+    "toefl_note": "TOEFL 90 with 19 per section (old scale); GT grad school new-scale minimum 4.5. IELTS R/L/S 6.5, W 5.5.",
+    "duolingo": null,
+    "pte": null,
+    "other": "",
+    "waiver_note": "Per GT grad policy: https://grad.gatech.edu/english-proficiency",
+    "source_url": "https://ce.gatech.edu/admissions-information"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GRE no longer required.",
+    "source_url": "https://ce.gatech.edu/admissions-information"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of purpose: why graduate school, why CEE at Georgia Tech, fit with long-term goals.",
+    "note": "",
+    "source_url": "https://ce.gatech.edu/admissions-information"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "2 academic + 1 professional",
+    "note": "",
+    "source_url": "https://ce.gatech.edu/admissions-information"
+   },
+   "other_documents": [
+    "statement of purpose",
+    "transcripts",
+    "English test"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "",
+    "source_url": "https://ce.gatech.edu/admissions-information"
+   },
+   "costs": {
+    "application_fee": 105,
+    "fee_currency": "USD",
+    "fee_waiver_note": "",
+    "tuition_per_year": 33662,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Fall 2026 non-resident general graduate rate $16,073 + $758 fees per semester, x2; no CE differential listed. Fee non-waivable per CEE FAQ.",
+    "living_cost_per_year": 25396,
+    "living_currency": "USD",
+    "living_source_note": "GT graduate COA 2026-27 off campus excl. tuition: https://finaid.gatech.edu/costs/graduate-costs",
+    "source_url": "https://bursar.gatech.edu/Fall_2026"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "CEE graduate research/teaching assistantships",
+      "amount_text": "Avg $2,300/month, 20 hrs/week, generally waives most tuition; ~50% of CEE grad students funded",
+      "international_eligible": null,
+      "auto_considered": null,
+      "deadline": null,
+      "url": "https://ce.gatech.edu/academics/graduate/faqs"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": ""
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Typical full-time completion about 1.5 years.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "program.stem_designated: not confirmed",
+     "interview: not stated",
+     "outcomes: not researched",
+     "application.rounds: Fall 2027 deadline only in Georgia Tech application portal (JavaScript page, not readable); not printed on CEE FAQ or catalog"
+    ]
+   }
   }
  ],
- "skipped": [
-  {
-   "school": "University of Waterloo",
-   "reason": "Waterloo does not offer an MBA. Its business master's are the MBET (already the catalogue's business record) and MMSc; official program listings show no MBA."
-  }
- ]
+ "skipped": []
 }
