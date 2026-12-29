@@ -1,0 +1,2083 @@
+{
+  "school": "Cornell University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-cornell-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": "https://finaid.cornell.edu/frequently-asked-questions-about-international-financial-aid"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+        "source_url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Application, fee and any portfolio by Nov 1; other materials by Nov 13. International aid application due Nov 1. Decisions mid-December."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-02",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Application, fee and portfolio by Jan 2; other materials by Jan 19. Aid priority date 2027-03-01. Decisions late March."
+          }
+        ],
+        "rolling": false,
+        "notes": "Common App plus Cornell supplement; Cornell Applicant Portal after submission. Applicants apply to one of Cornell's undergraduate colleges/schools. Music supplement Nov 6 (ED) / Jan 7 (RD).",
+        "source_url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific guidance found; first-year applicants apply directly with secondary school transcript and school report.",
+        "source_url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 for TOEFL taken before Jan 2026; for tests from Jan 2026 on the new scale: 5.0 minimum, 5.5 recommended.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "Cambridge C1 Advanced / C2 Proficiency 191",
+        "waiver_note": "Not required for US citizens/PRs, native English speakers, or if English was the primary language of instruction for the past four years. Self-reported scores accepted; official if enrolling.",
+        "source_url": "https://admissions.cornell.edu/policies/standardized-testing-policy"
+      },
+      "tests": {
+        "sat_act": "required",
+        "gmat_gre": "not_applicable",
+        "note": "SAT or ACT required for first-year applicants; self-reporting accepted, official scores if enrolling. SAT code 2098, ACT 2726.",
+        "source_url": "https://admissions.cornell.edu/policies/standardized-testing-policy"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Arts & Sciences: an intellectual passion or question and which parts of the liberal arts curriculum you would draw on",
+            "word_limit": 650,
+            "required": true
+          },
+          {
+            "prompt": "Duffield Engineering: two essays (why engineering; why Duffield) at 200 words each, plus four 100-word short answers",
+            "word_limit": 200,
+            "required": true
+          },
+          {
+            "prompt": "SC Johnson College of Business (Dyson, Nolan Hotel): topics you care about and how they align with the school",
+            "word_limit": 650,
+            "required": true
+          },
+          {
+            "prompt": "ILR School: topics you care about and how they align with ILR",
+            "word_limit": 650,
+            "required": true
+          },
+          {
+            "prompt": "CALS: two essays on your major and what draws you to CALS",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "Human Ecology: an experience connected to CHE's mission and your major, and your intended impact",
+            "word_limit": 550,
+            "required": true
+          },
+          {
+            "prompt": "Brooks School of Public Policy: interest in policy (DC Start applicants add a 350-word essay)",
+            "word_limit": 650,
+            "required": true
+          },
+          {
+            "prompt": "AAP: program-specific essay (B.Arch, BFA artist statement, or URS)",
+            "word_limit": 650,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App essay (650 words)",
+        "note": "Fall 2027: no university-wide essay; answer only the essay(s) for the college/school you apply to. Prompts summarized; copy exact wording from the official page.",
+        "source_url": "https://faq.enrollment.cornell.edu/admissions/application-process-requirements/what-are-essay-questions-for-fall-2027-application"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "One counselor recommendation plus two teacher recommendations.",
+        "source_url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants"
+      },
+      "other_documents": [
+        "official high school transcript",
+        "school report",
+        "mid-year grades",
+        "portfolio/design supplement (AAP and some programs)",
+        "CSS Profile if applying for aid"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on first-year page.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Common App fee waiver plus Cornell waiver questions for students applying for aid; no documentation needed.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Same rate for endowed colleges and non-NY-resident contract colleges; plus student activity fee 424.",
+        "living_cost_per_year": 24764,
+        "living_currency": "USD",
+        "living_source_note": "Cornell estimate: housing 13,744, food 7,604, books 1,234, personal 2,182; transport extra. Table labeled 2025-26 on the page.",
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Cornell need-based grant aid",
+            "amount_text": "100% of demonstrated need for admitted international aid applicants; no partial awards",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-11-01",
+            "url": "https://finaid.cornell.edu/frequently-asked-questions-about-international-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "yes",
+        "note": "Need-aware admission for internationals. Must apply for aid with the admission application; cannot apply after enrolling. No merit scholarships. CSS Profile expected to reopen 2027-01-15 after a College Board security incident."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Architecture, Art and Planning (AAP)",
+          "note": "Portfolio/design supplement due with the application (Nov 1 ED / Jan 2 RD)."
+        },
+        {
+          "faculty": "Duffield Engineering",
+          "note": "Two 200-word essays and four 100-word short answers."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "english.pte: not accepted/listed",
+          "eligibility_indonesia.ijazah_sma_accepted: no Indonesia guidance",
+          "interview: not mentioned",
+          "costs.living_cost_per_year: table labeled 2025-26",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Two-Year MBA (Cornell SC Johnson College of Business, Ithaca)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.johnson.cornell.edu/programs/full-time-mba/two-year-mba/",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-17",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2026-12-09",
+            "applies_to_international": true,
+            "note": "Initial notification 2026-10-27; deposit 2027-01-29."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-26",
+            "applies_to_international": true,
+            "note": "Initial notification 2027-03-03; deposit 2027-04-30."
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-06",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-05-21",
+            "applies_to_international": true,
+            "note": "Initial notification 2027-05-07; deposit 2027-06-04."
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-2027 cycle. Consortium deadlines (Oct 15, Jan 5) also exist but Consortium is mainly for US citizens/PRs. Second deposit USD 1,500 due 2027-06-04. Duration 21 months approximate (two academic years).",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/important-dates/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree required. Non-English records need certified English translation (WES recommended). Work experience not required; students average about five years.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 25 per section. MyBest and TOEFL Essentials not accepted. IELTS minimum 7.0 applies to speaking and writing.",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for native citizens/degree holders of US, UK, Ireland, Australia, New Zealand, South Africa, Ghana, Canada, or with documentation that English was the sole language of instruction. Residency/work experience do not qualify.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GRE or EA. Waiver possible with 3.0 GPA in STEM/business/quant degree, CPA/CFA, or full-time quantitative work (100-word waiver statement). Test score needed for Sage Scholarship. Middle 80% GMAT 660-740.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Goals statement: short- and long-term career goals (immediate and 5-10 years post-MBA)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How do you intend to make a meaningful impact on the Johnson community?",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "You are the author of your Life Story… (Table of Contents essay; written or multimedia under 3 minutes)",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay (required for reapplicants)",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "Test waiver statement (only if requesting a waiver)",
+            "word_limit": 100,
+            "required": false
+          }
+        ],
+        "personal_statement": "Goals statement plus two essays",
+        "note": "2026-2027 prompts. Park Leadership Fellows essay (500 words) by invitation, US citizens/PRs only.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "One required, up to two; GMAC Common Letter of Recommendation.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts (official with deposit)",
+        "certified English translation of records"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Page refers to 'if invited to interview'.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+      },
+      "costs": {
+        "application_fee": 250,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for US military/veterans, Forte MBALaunch, Peace Corps, Teach for America alumni, current Cornell students; request by email 3 business days before deadline.",
+        "tuition_per_year": 88934,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Two-Year MBA tuition (USD 44,467 per semester).",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Johnson merit scholarships",
+            "amount_text": null,
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+          },
+          {
+            "name": "Park Leadership Fellowship",
+            "amount_text": null,
+            "international_eligible": false,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit scholarship applicants considered holistically; Park Fellowship limited to US citizens/PRs. Auto-consideration for merit awards is implied, not explicitly confirmed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Middle 80% GMAT 660-740; average about five years work experience.",
+          "source_url": "https://business.cornell.edu/admissions/graduate/mba/application-guide/mba-application-requirements-faqs/"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Cornell also offers a Management Science (STEM-certified) track of the two-year MBA per the course catalog; STEM status of the default MBA not confirmed.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "costs.living_cost_per_year: not captured",
+          "english.pte: not listed",
+          "funding: merit award amounts not published",
+          "outcomes.employment: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "CS department minimums (new TOEFL scale): Writing 5, Listening 5, Reading 4.5, Speaking 4.5. Graduate School professional-master's floor: S4/R4/L3.5/W4 (new) or S22/R20/L15/W20 (pre-2026). Only TOEFL iBT and IELTS accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo, PTE and TOEFL Essentials NOT accepted",
+        "waiver_note": "Standing exemptions: first-language English citizen of English-official country; US bachelor's; bachelor's taught in English in an English-official country; or 2+ consecutive years of English-taught study/work in such a country in last 10 years. Indonesian S1 graduates generally must submit scores.",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "record_id": "us-cornell-university-grad-cs_data_ai",
+      "program": {
+        "name": "Master of Engineering (MEng) in Computer Science, Ithaca",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'February 1' without year; late applications not processed."
+          },
+          {
+            "name": "Spring admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "October 1 each year (Spring 2027 already passed)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applied through Cornell Graduate School online application.",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Must have equivalents of CS 2110, CS 3110, CS 3410, CS 2800 plus calculus and linear algebra; MOOCs do not count. No minimum GPA published.",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required and not considered.",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (max 1,000 words: CS interests, why Cornell MEng, qualifications, fit with goals) plus personal statement (max 1,000 words: background and contribution to collaborative problem-solving)",
+        "note": "",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts"
+      ],
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Hardship waivers for select programs, requested on payment page.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Professional master's Tier 1 (MEng) rate; program is two semesters so this is about the full program tuition.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Knight Scholarship",
+            "amount_text": "up to USD 60,000",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+          },
+          {
+            "name": "Brown Scholarship",
+            "amount_text": "subject to availability",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Department offers no financial aid; limited hourly course staff jobs."
+      },
+      "notes": "English: CS page states TOEFL Writing 5, Listening 5, Reading 4.5, Speaking 4.5 (new scale) and IELTS 7.0; these are higher than the Graduate School minimums, so use the CS figures.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline year not printed on page",
+          "costs.living_cost_per_year: not captured",
+          "english: no total TOEFL score (section minimums only)",
+          "program.stem_designated: not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Cornell Graduate School (professional master's) uses TOEFL section minimums, no total: before Jan 2026 tests: Speaking 22, Reading 20, Listening 15, Writing 20; from Jan 2026 (new scale): Speaking 4, Reading 4, Listening 3.5, Writing 4. Only TOEFL iBT and IELTS Academic accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo, PTE and TOEFL Essentials NOT accepted",
+        "waiver_note": "Standing exemptions: first-language English citizen of English-official country; US bachelor's; bachelor's taught in English in an English-official country; or 2+ consecutive years of English-taught study/work in such a country in last 10 years. Indonesian S1 graduates generally must submit scores.",
+        "source_url": "https://gradschool.cornell.edu/admissions/application-steps/required-tests/english-language-proficiency-requirement-2/"
+      },
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": null
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "record_id": "us-cornell-university-grad-engineering",
+      "program": {
+        "name": "Master of Engineering (MEng) in Civil and Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://catalog.cornell.edu/programs/civil-environmental-engineering-meng/",
+        "source_url": "https://www.duffield.cornell.edu/cee/civil-environmental-engineering-meng/meng-admission-requirements/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives 'January 4' without year."
+          },
+          {
+            "name": "Spring admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "November 2 each year (Spring 2027 already passed)."
+          }
+        ],
+        "rolling": false,
+        "notes": "Concentrations: Environmental, Structural, Transportation Engineering.",
+        "source_url": "https://www.duffield.cornell.edu/cee/civil-environmental-engineering-meng/meng-admission-requirements/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's in engineering, physical or biological science with strong maths and physics. No minimum GPA published.",
+        "source_url": "https://www.duffield.cornell.edu/cee/civil-environmental-engineering-meng/meng-admission-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://www.duffield.cornell.edu/cee/civil-environmental-engineering-meng/meng-admission-requirements/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose plus a separate personal statement",
+        "note": "",
+        "source_url": "https://www.duffield.cornell.edu/cee/civil-environmental-engineering-meng/meng-admission-requirements/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.duffield.cornell.edu/cee/civil-environmental-engineering-meng/meng-admission-requirements/"
+      },
+      "other_documents": [
+        "transcripts",
+        "resume (optional)"
+      ],
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Hardship waivers for select programs.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Professional master's Tier 1 (MEng) rate.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Primarily self-funded; merit scholarships/fellowships for professional students may be explored."
+      },
+      "notes": "Application fee from Cornell Graduate School.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline year not printed on page",
+          "program.duration_months: not stated on CEE page",
+          "costs.living_cost_per_year: not captured",
+          "program.stem_designated: not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Cornell Graduate School (professional master's) uses TOEFL section minimums, no total: before Jan 2026 tests: Speaking 22, Reading 20, Listening 15, Writing 20; from Jan 2026 (new scale): Speaking 4, Reading 4, Listening 3.5, Writing 4. Only TOEFL iBT and IELTS Academic accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo, PTE and TOEFL Essentials NOT accepted",
+        "waiver_note": "Standing exemptions: first-language English citizen of English-official country; US bachelor's; bachelor's taught in English in an English-official country; or 2+ consecutive years of English-taught study/work in such a country in last 10 years. Indonesian S1 graduates generally must submit scores.",
+        "source_url": "https://gradschool.cornell.edu/admissions/application-steps/required-tests/english-language-proficiency-requirement-2/"
+      },
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded online video interview with prerecorded questions after submission.",
+        "source_url": "https://publicpolicy.cornell.edu/masters/mpa/residential/apply/"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "record_id": "us-cornell-university-grad-policy_education_health",
+      "program": {
+        "name": "Master of Public Administration (MPA), Cornell Brooks School of Public Policy (residential)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://publicpolicy.cornell.edu/masters/mpa/residential/apply/",
+        "source_url": "https://gradschool.cornell.edu/academics/fields-of-study/subject/public-affairs-all-degrees-administered-by-school-of-public-policy/public-administration-mpa-ithaca/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions mid-March. Page gives 'January 15' without year. Fall entry only."
+          }
+        ],
+        "rolling": false,
+        "notes": "Two years, minimum 65.5 credits, seven concentrations; summer internship expected; professional writing project required.",
+        "source_url": "https://gradschool.cornell.edu/academics/fields-of-study/subject/public-affairs-all-degrees-administered-by-school-of-public-policy/public-administration-mpa-ithaca/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; unofficial transcripts at application. No minimum GPA published.",
+        "source_url": "https://gradschool.cornell.edu/academics/fields-of-study/subject/public-affairs-all-degrees-administered-by-school-of-public-policy/public-administration-mpa-ithaca/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE/GMAT not required.",
+        "source_url": "https://gradschool.cornell.edu/academics/fields-of-study/subject/public-affairs-all-degrees-administered-by-school-of-public-policy/public-administration-mpa-ithaca/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 500 words (reasons for applying, future goals, relevant volunteer work, responsibilities and life experiences)",
+        "note": "",
+        "source_url": "https://publicpolicy.cornell.edu/masters/mpa/residential/apply/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://publicpolicy.cornell.edu/masters/mpa/residential/apply/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts"
+      ],
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers not need-based: automatic for US military; on request for AmeriCorps, Rangel/Pickering fellows, RPCVs, Teach for America etc.",
+        "tuition_per_year": 48414,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Brooks School residential MPA 'Tuition and Fees (2026-2027)'. Plus student activity fee $110, health fee $580, health insurance $4,092 (waivable). Total estimated cost of attendance $89,340. 2027-28 not yet published",
+        "living_cost_per_year": 36144,
+        "living_currency": "USD",
+        "living_source_note": "Brooks School estimate for nine months: housing, food, books, transport, personal",
+        "source_url": "https://publicpolicy.cornell.edu/masters/mpa/residential/costs-and-aid/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Fellowships for international MPA students not described on pages read."
+      },
+      "notes": "Application fee from Cornell Graduate School general rule; English per Graduate School professional-master's minimums.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "funding: not captured",
+          "application.rounds: deadline year not printed",
+          "outcomes: not collected",
+          "costs.tuition_per_year: 2026-27 figure; 2027-28 not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Professional Studies (MPS) in Applied Economics and Management, Dyson School (Cornell SC Johnson)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://business.cornell.edu/admissions/graduate/mps-aem/",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-12-01",
+            "note": "Page gives 'Dec 1' without year; earliest round has priority for merit scholarships",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-01-15",
+            "note": "Year inferred for Fall 2027 entry",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-01",
+            "note": "Year inferred",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 4",
+            "deadline": "2027-04-15",
+            "note": "Year inferred",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open in September via the Cornell Graduate School application. 10-month, 30-credit residential program in Ithaca with concentrations (behavioral finance, behavioral marketing, sustainable business and economic policy, business of food, international development economics, technology management); concentration fixed at submission. Optional CEMS MIM dual certification.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in any field; non-US degrees must be the recognised equivalent of a US bachelor's (WES-type evaluation suggested if title or length differs). No minimum GPA.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No total score; section minimums. Tests before Jan 2026: Speaking 22, Reading 20, Listening 15, Writing 20. From Jan 2026 (new scale): Speaking 4, Reading 4, Listening 3.5, Writing 4. MyBest not accepted. Scores within 2 years of deadline.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not listed",
+        "waiver_note": "Waivers follow Cornell Graduate School criteria (e.g. degree taught in English in an English-official country). Indonesian S1 graduates generally must submit scores.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required, no minimum; waiver can be requested in the application for strong quantitative ability (decision within 7 business days).",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose (max 500 words: academic interests, background and training incl. work experience, why this program, professional goals) plus personal statement (300-500 words: how your background shaped your decision and ability to pursue graduate study)",
+        "note": "",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic (instructor), one advisor/mentor/supervisor",
+        "note": "",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "other_documents": [
+        "transcripts (certified English translation)",
+        "resume/CV (optional, encouraged)",
+        "GMAT/GRE score report",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded video interview with pre-recorded questions; invitation emailed automatically after submission.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived for US military and Cornell students/recent alumni only.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Page estimate not labeled by year (matches Cornell 2026-27 professional master's rate); 10-month program so about the full tuition. Mandatory fees $701 plus required health insurance. Total estimated cost about $110,791.",
+        "living_cost_per_year": 36144,
+        "living_currency": "USD",
+        "living_source_note": "School estimate: housing 19,962 + food 5,768 + transportation 3,754 + personal 4,196 + books 2,464",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/tuition-financing/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MPS-AEM merit scholarships",
+            "amount_text": "amount not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.cornell.edu/admissions/graduate/mps-aem/tuition-financing/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All applicants automatically considered for merit awards; early applicants get priority."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2025: 105 graduates; % international not stated",
+          "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/career-outcomes/"
+        },
+        "employment": {
+          "note": "Class of 2025: 82% accepted offers within 6 months; median base $80,000 (North America), $47,300 (Asia)",
+          "source_url": "https://business.cornell.edu/admissions/graduate/mps-aem/career-outcomes/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline years not printed (inferred for Fall 2027)",
+          "costs.tuition_academic_year: estimate not labeled by year",
+          "funding: scholarship amounts and international eligibility not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Management in Hospitality (MMH), Nolan School of Hotel Administration (Cornell SC Johnson)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://business.cornell.edu/admissions/graduate/mmh/",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-12-01",
+            "note": "Page gives 'December 1' without year; application fee waived for Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-01-15",
+            "note": "Year inferred for Fall 2027 entry",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-01",
+            "note": "Year inferred",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 4",
+            "deadline": "2027-04-15",
+            "note": "Year inferred",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Three semesters, 48 credits (30 core, 18 elective). Apply via Cornell Graduate School application; applications open in September. Start term not printed (Fall entry assumed). Work experience not required.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in any major; non-US degree must be equivalent to a US bachelor's (credential evaluation may be needed). No minimum GPA.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT section minimums (Cornell Graduate School professional-master's levels; changed Jan 2026). MyBest not accepted. Scores within 2 years of deadline.",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waiver possible under Cornell Graduate School criteria.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT or GRE required, no minimum, scores within 5 years; waiver for strong quantitative ability.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose (max 500 words) plus personal statement (300-500 words)",
+        "note": "",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one current/recent supervisor, one academic or professional",
+        "note": "",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "other_documents": [
+        "transcripts",
+        "resume/CV (optional, recommended)",
+        "GMAT/GRE score report",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded video interview sent automatically after applying.",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived for Round 1 applicants, US military, Cornell students/recent alumni.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Per academic year (fall+spring), page not labeled by year; program is 3 semesters. Mandatory fees $701; optional course travel ~$2,000. Total estimate $110,791 (without travel).",
+        "living_cost_per_year": 36144,
+        "living_currency": "USD",
+        "living_source_note": "School estimate: housing 19,962 + food 5,768 + transportation 3,754 + personal 4,196 + books 2,464",
+        "source_url": "https://business.cornell.edu/admissions/graduate/mmh/tuition-financing/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MMH merit scholarships",
+            "amount_text": "amount not published",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://business.cornell.edu/admissions/graduate/mmh/tuition-financing/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Automatic merit consideration; early applicants get priority."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline years not printed",
+          "english: TOEFL section figures not restated on MMH page",
+          "costs.tuition_academic_year: not labeled",
+          "program.stem_designated: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Professional Studies (MPS) in Information Science, Ithaca",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "deadline": "2027-02-01",
+            "deadline_time": "23:59",
+            "decision_date": "2027-04-01",
+            "note": "Decisions by April 1, 2027; classes start August 23, 2027",
+            "type": "regular",
+            "binding": false,
+            "timezone": "America/New_York",
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Two-semester (30 credits) or three-semester (39 credits) track; track choice must be justified at application and affects visa compliance. Applied through Cornell Graduate School application. $1,000 non-refundable deposit on accepting an offer.",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No minimum GPA published. Coding experience strongly recommended (Python, Java, C/C++ or R); calculus, probability, statistics and linear algebra recommended. Non-English transcripts need certified translations and course descriptions.",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL section minimums (new scale, tests from Jan 2026): Speaking 4.5, Reading 4, Listening 3.5, Writing 4. IELTS also needs Speaking 8.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": "IELTS Speaking 8.0 required; Duolingo not listed",
+        "waiver_note": "Waivers under Cornell Graduate School exceptions.",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required or accepted.",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (max 1,000 words) plus personal statement (max 1,000 words)",
+        "note": "",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professors or supervisors",
+        "note": "",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "other_documents": [
+        "transcripts (with certified translations and course descriptions)",
+        "resume/CV",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Video interview: 3 non-technical questions, 1 minute each.",
+        "source_url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee not restated on program page; $105 is the Cornell Graduate School standard fee.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cornell Tier 1 professional master's rate ($36,973/semester); 3-semester track pays one more semester. Health insurance mandatory unless waived.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Ann S. Bowers Fellowship",
+            "amount_text": "two semesters of tuition plus health insurance and activity fee",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2027-02-01",
+            "url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+          },
+          {
+            "name": "William Lewis Brown Scholarship",
+            "amount_text": "USD 5,000 toward fall tuition",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2027-02-01",
+            "url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+          },
+          {
+            "name": "Bowers MPS Excellence Scholarship",
+            "amount_text": "one semester of tuition",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": "2027-02-01",
+            "url": "https://infosci.cornell.edu/master-professional-studies-information-science/apply"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Apply via a checkbox in the application."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "costs.application_fee: taken from Graduate School standard, not program page",
+          "costs.living_cost_per_year: not captured",
+          "english: no total TOEFL score (section minimums only)",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Professional Studies (MPS) in Applied Statistics (data science), Ithaca",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": true,
+        "program_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "deadline": "2027-02-15",
+            "note": "Page gives 'February 15' without year; first-round decisions early April. Scholarship consideration requires applying by February 1.",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Spring 2028",
+            "deadline": "2027-12-01",
+            "note": "International Spring applicants should apply by December 1 (general Spring deadline December 15); year inferred",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Typically one year (spring entrants usually three semesters). Apply through Cornell Graduate School application. $1,000 deposit on acceptance, refunded after enrollment.",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Quantitative bachelor's with Calculus II and III, one non-calculus statistics course and one matrix algebra course on an official transcript.",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT section minimums: Listening 15, Speaking 22, Reading 20, Writing 20 (pre-2026 scale as printed).",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not listed",
+        "waiver_note": "Waived after 2 years of continuous US study, or 2 full-time academic years at an English-speaking university in the last 5 years.",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE not mentioned on the how-to-apply page.",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose plus personal statement (no word limits given on program page)",
+        "note": "",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic; other academic or professional",
+        "note": "",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "other_documents": [
+        "transcripts (with English translations)",
+        "resume/CV",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Video interview link emailed within 10 minutes of submitting: 3 non-technical questions, 1 minute each.",
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee not stated on program page; $105 is the Cornell Graduate School standard fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program page says Cornell's endowed rate applies; the Bursar tier list does not name this MPS, so the exact rate is not confirmed. Health insurance required.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Partial tuition scholarships",
+            "amount_text": "limited number, amount not published",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": "2027-02-01",
+            "url": "https://stat.cornell.edu/academics/masters-applied-statistics-and-data-science/how-apply-mps-program"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Apply by February 1 (Fall) or October 1 (Spring) for consideration."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline years not printed",
+          "tests.gmat_gre: not stated",
+          "essays: word limits not given",
+          "costs.tuition_per_year: tier not confirmed",
+          "costs.application_fee: Graduate School standard, not program page",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Electrical and Computer Engineering, Ithaca",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "deadline": "2027-01-17",
+            "type": "rolling",
+            "note": "Page gives 'January 17' without year; applications reviewed on a rolling basis",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Spring 2028",
+            "deadline": "2027-10-15",
+            "type": "rolling",
+            "note": "October 15 Spring deadline; year inferred",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Rolling review. Apply through Cornell Graduate School application. English and fee rules from the Duffield MEng application guide.",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recommended minimum GPA 3.5/4.0; rigorous ECE degree ideal, with circuits, digital logic, calculus/linear algebra, probability/statistics and programming. Non-US degree must be on Cornell's list of equivalent 4-year bachelor's degrees.",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT section minimums (new scale): Speaking 4.5, Reading 4.5, Listening 5.0, Writing 5.0. Only TOEFL iBT and IELTS Academic accepted. Scores valid (2 years) as of deadline.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted/listed",
+        "waiver_note": "Standing exemptions for native English speakers from English-speaking countries and US bachelor's holders; special exemptions by request to meng-programs@cornell.edu. Indonesian S1 graduates generally must submit scores.",
+        "source_url": "https://www.duffield.cornell.edu/meng/admissions-meng-students/application-guide/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose (about one page, why the MEng) plus personal statement (no stated length)",
+        "note": "",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "faculty strongly suggested",
+        "note": "",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "other_documents": [
+        "unofficial transcripts (English translation, GPA converted to 4.0 scale)",
+        "resume (optional/encouraged)",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.duffield.cornell.edu/ece/meng-electrical-computer-engineering-ithaca/admission-requirements-ithaca-campus/"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers generally not available for MEng applicants.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cornell Tier 1 (MEng) rate, $36,973/semester; standard MEng is two semesters, so about the full program tuition.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Self-funded degree; limited merit-based aid and a small number of College of Engineering fellowships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline years not printed",
+          "program.duration_months: not stated on page (standard MEng two semesters assumed)",
+          "program.stem_designated: not confirmed",
+          "costs.living_cost_per_year: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Mechanical Engineering, Ithaca (on campus)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "deadline": "2027-02-01",
+            "note": "Page gives 'February 1' without year",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Self-funded; no RA/TA positions. Apply through Cornell Graduate School application.",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Engineering or STEM degree with at least differential equations, linear algebra and a physics sequence; typical admit GPA about 3.6/4.0.",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL iBT section minimums (new scale): Speaking 4.5, Reading 4.5, Listening 5.0, Writing 5.0. Only TOEFL iBT and IELTS Academic accepted. Scores valid (2 years) as of deadline.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted/listed",
+        "waiver_note": "Standing exemptions for native English speakers from English-speaking countries and US bachelor's holders; special exemptions by request to meng-programs@cornell.edu. Indonesian S1 graduates generally must submit scores.",
+        "source_url": "https://www.duffield.cornell.edu/meng/admissions-meng-students/application-guide/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose (about one page, why the MEng) plus personal statement (no stated length)",
+        "note": "",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional (submitted electronically)",
+        "note": "",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "other_documents": [
+        "unofficial transcripts (English translation, GPA converted to 4.0 scale)",
+        "resume (optional/encouraged)",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://www.duffield.cornell.edu/mae/meng-admissions-on-campus/"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers generally not available for MEng applicants.",
+        "tuition_per_year": 73946,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cornell Tier 1 (MEng) rate, $36,973/semester; standard MEng is two semesters, so about the full program tuition.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Self-funded degree; limited merit-based aid and a small number of College of Engineering fellowships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadline year not printed",
+          "program.duration_months: not stated on page (standard MEng two semesters assumed)",
+          "program.stem_designated: not confirmed",
+          "costs.living_cost_per_year: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), Cornell Public Health (Ithaca)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://publichealth.cornell.edu/admissions/",
+        "source_url": "https://publichealth.cornell.edu/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "rolling",
+            "deadline": null,
+            "note": "No fixed deadline published; applications reviewed through late spring or early summer for Fall entry",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via SOPHAS plus the Cornell Graduate School Quick Application. Standard pathway is 50 credits over four semesters; accelerated 12-month pathway starts in summer and is only for applicants with advanced degrees or public health experience. Cohort about 60.",
+        "source_url": "https://publichealth.cornell.edu/admissions/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Accredited bachelor's, GPA 3.0+ preferred; WES evaluation required for foreign transcripts.",
+        "source_url": "https://publichealth.cornell.edu/?p=948"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL section minimums: Speaking 22, Reading 20, Listening 15, Writing 20 (pre-2026 scale as printed). Scores within 2 years of deadline.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Very few exceptions; English-medium instruction does not automatically waive.",
+        "source_url": "https://publichealth.cornell.edu/admissions/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://publichealth.cornell.edu/admissions/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (experiences that sparked interest in public health) plus statement of intent (why Cornell, fit with curriculum, faculty and One Health approach); no word limits on page",
+        "note": "",
+        "source_url": "https://publichealth.cornell.edu/admissions/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://publichealth.cornell.edu/admissions/"
+      },
+      "other_documents": [
+        "official transcripts",
+        "WES evaluation",
+        "resume",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 190,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS $150 (first program, $60 each additional) plus Cornell Graduate School Quick Application $40.",
+        "tuition_per_year": 48414,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cornell Tier 2 (MPH) rate, $24,207/semester; standard pathway pays four semesters.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Cornell Global Game Changer Scholarship",
+            "amount_text": "partial, amount not published",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://publichealth.cornell.edu/?p=948"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No fully funded assistantships; scholarships are partial."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-eligible for international students since Fall 2021 (program page).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published",
+          "essays: word limits not given",
+          "costs.living_cost_per_year: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-cornell-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Cornell University",
+        "country": "United States",
+        "city": "Ithaca",
+        "control": "private",
+        "website": "https://www.cornell.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Professional Studies (MPS) in Global Development, CALS (Ithaca)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca",
+        "source_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "deadline": "2027-02-01",
+            "note": "Priority deadline Feb 1 (year inferred)",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Fall 2027",
+            "deadline": "2027-03-15",
+            "note": "Later applications considered if space remains; no Spring admission",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "One-year program. Requires at least two years of development experience; recent graduates not eligible. Apply via Cornell Graduate School application.",
+        "source_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Strong academic background plus at least 2 years of development-related experience.",
+        "source_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Program page gives no scores; Cornell Graduate School professional-master's floor applies: Speaking 22, Reading 20, Listening 15, Writing 20 (pre-2026) or 4/4/3.5/4 (new scale).",
+        "duolingo": null,
+        "pte": null,
+        "other": "Only TOEFL iBT and IELTS Academic accepted by the Graduate School",
+        "waiver_note": "Graduate School standing exemptions.",
+        "source_url": "https://gradschool.cornell.edu/admissions/application-steps/required-tests/english-language-proficiency-requirement-2/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required or accepted.",
+        "source_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose plus personal statement (Graduate School format)",
+        "note": "",
+        "source_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://www.gradschool.cornell.edu/academics/fields-of-study/subject/global-development/global-development-mps-ithaca"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "resume/CV"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Cornell Graduate School standard fee (not restated on program page).",
+        "tuition_per_year": 48414,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Cornell Tier 2 rate (CALS MPS programs), $24,207/semester.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: not stated on program page (Graduate School floor used)",
+          "application.rounds: years not printed",
+          "funding: not researched",
+          "costs.living_cost_per_year: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    }
+  ]
+}

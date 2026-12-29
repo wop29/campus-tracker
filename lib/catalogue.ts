@@ -26,7 +26,7 @@ export const SCHOOL_PLACES: Record<string, { country: string; city: string }> = 
 };
 
 /* ------------------------------------------------------------------ fields of study */
-export type FieldKey = 'business' | 'finance' | 'analytics' | 'management' | 'marketing' | 'accounting' | 'cs' | 'engineering';
+export type FieldKey = 'business' | 'finance' | 'analytics' | 'management' | 'marketing' | 'accounting' | 'cs' | 'engineering' | 'policy' | 'health' | 'education';
 export const FIELDS: { key: FieldKey; label: string; re: RegExp }[] = [
   { key: 'business', label: 'Business / MBA', re: /\bmba\b|\bbusiness\b|\badministration\b/i },
   { key: 'finance', label: 'Finance', re: /financ/i },
@@ -34,8 +34,11 @@ export const FIELDS: { key: FieldKey; label: string; re: RegExp }[] = [
   { key: 'management', label: 'Management', re: /management|\bmim\b|\bmsm\b/i },
   { key: 'marketing', label: 'Marketing', re: /marketing/i },
   { key: 'accounting', label: 'Accounting', re: /accounting|accountancy/i },
-  { key: 'cs', label: 'Computer Science', re: /computer|computing|software|\bcs\b/i },
+  { key: 'cs', label: 'Computer Science', re: /computer|computing|software|\bcs\b|artificial intelligence|\bai\b/i },
   { key: 'engineering', label: 'Engineering', re: /engineering/i },
+  { key: 'policy', label: 'Public policy', re: /public policy|public administration|\bmpp\b|\bmpa\b|international affairs|global affairs|development studies|international development|public affairs|public service|social policy/i },
+  { key: 'health', label: 'Public health', re: /public health|\bmph\b|global health|health administration/i },
+  { key: 'education', label: 'Education', re: /\beducation\b|\bm\.?ed\b|teaching/i },
 ];
 export const FIELD_LABEL = Object.fromEntries(FIELDS.map((f) => [f.key, f.label])) as Record<FieldKey, string>;
 const FIELD_KEYS = FIELDS.map((f) => f.key);
@@ -45,11 +48,12 @@ export function fieldsFor(programName: string): FieldKey[] {
   return FIELDS.filter((f) => f.re.test(programName)).map((f) => f.key);
 }
 
-/** Onboarding field keys (lib/onboarding.ts Field) to catalogue fields. Design, health, social sciences and other have no researched programs yet, so they do not narrow the list. */
+/** Onboarding field keys (lib/onboarding.ts Field) to catalogue fields. Design and other have no researched programs yet, so they do not narrow the list. */
 const ONBOARDING_FIELD: Record<string, FieldKey[]> = {
   business: ['business', 'management', 'marketing', 'accounting'], cs: ['cs'], engineering: ['engineering'], 'econ-finance': ['finance'], 'data-science': ['analytics'],
+  health: ['health'], 'social-sciences': ['policy', 'education'],
 };
-const NO_FILTER = new Set(['design', 'health', 'social-sciences', 'other']);
+const NO_FILTER = new Set(['design', 'other']);
 
 /**
  * The student's fields of interest from settings.onboarding.fields, when present. Accepts our keys or free text

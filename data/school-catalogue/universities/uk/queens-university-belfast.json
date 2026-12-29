@@ -1,0 +1,1686 @@
+{
+  "school": "Queen's University Belfast",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-queens-university-belfast-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/Study/undergraduate/",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UCAS main deadline for 2027 entry; medicine/dentistry close 15 October 2026."
+          },
+          {
+            "name": "QUB international applicant deadline",
+            "type": "other",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Indonesia page gives 30 June as the international deadline (shown for 2025); 2027 date not confirmed."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply through UCAS (institution code Q75). Most bachelor's degrees are 3 years; MEng 4 years.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "STTB-SMA plus a recognised Foundation Programme",
+          "QUB International Study Centre 9-month Foundation (SMU II GPA 7.2+) into Stage 1",
+          "ISC 9-month Diploma (SMU III GPA 7.5+) into Stage 2 Management/Finance or Engineering",
+          "Diploma D2 or higher with very high grades",
+          "A-levels",
+          "IB Diploma (30-36 points)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "STTB-SMA with good grades is considered only with a recognised foundation programme.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "General figure on the Indonesia page; many courses differ.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests for most courses; medicine and dentistry use UCAT.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total",
+        "note": "Prompts set by UCAS for all UK universities.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school teacher/counsellor) via UCAS reference",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test certificate",
+        "passport",
+        "foundation certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Interviews only for some courses (e.g. medicine, dentistry).",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS charges its own application fee.",
+        "tuition_per_year": 22400,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International FR1 classroom-based; FR2 laboratory £26,600; medicine £39,200 pre-clinical / £47,000 clinical.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/Study/international-students/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (undergraduate)",
+            "amount_text": "£3,500 (FR1) or £4,000 (FR2) per year",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship",
+            "amount_text": "50% tuition for up to 4 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "International Excellence Award",
+            "amount_text": "£3,000 (60% GPA required)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Foundation/Diploma route via QUB International Study Centre leads to Stage 1 or Stage 2 Engineering."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: QUB international deadline for 2027 entry not confirmed",
+          "costs.application_fee: UCAS fee for 2027 not checked",
+          "costs.tuition: 2027-28 fees not published; 2026-27 shown",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: course-level UG English varies; equivalents page could not be read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "Queen's MBA (full-time)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No fixed date published; a deadline applies due to demand, apply early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "2:1 honours or equivalent (S1 GPA 3.0/4 per Indonesia page) plus at least 3 years' professional experience; internships and part-time work do not count.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "Not stated for MBA.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "3-5 minute video statement (public link)",
+        "note": "Video statement required with the application.",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "other_documents": [
+        "CV with full work history",
+        "video statement (3-5 minutes)",
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://qub.ac.uk/courses/postgraduate-taught/master-business-administration-mba"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 29400,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International 2026-27 MBA fee per international fees page; the postgraduate fees page lists £25,000 with a £6,000 international scholarship for 2026 entry. Figures conflict; check before applying.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/Study/international-students/tuition-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MBA international scholarship",
+            "amount_text": "£6,000 (2026 entry)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qub.ac.uk/Study/postgraduate/tuition-fees"
+          },
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Queen's Business School £5,000 award excludes the MBA."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "recommendations: number of referees not stated on course page",
+          "cycle: MBA course page read shows 2025 entry (£28,000 less £6,000 discount)",
+          "costs.tuition: two QUB pages give different MBA fees (£29,400 vs £25,000)",
+          "program.duration_months: about 12 months (fee for a full year) but not stated",
+          "application.rounds: deadline not published",
+          "tests: GMAT not mentioned",
+          "outcomes: class profile and employment not published on page read"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 14 August (2026 date); may close early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a strong 2:2 (55%+) in Finance, Maths, Economics or another quantitative subject. Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 26500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International fee; £6,000 QBS discount for 2026 entry (net £20,500); £1,000 deposit.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Queen's Business School international scholarship",
+            "amount_text": "£6,000 tuition discount (2026 entry)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+          },
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates joined Morgan Stanley, Citi, Deloitte; roles include investment analyst, equity research analyst (no figures).",
+          "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc International Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 14 August (2026 date); may close early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a strong 2:2 in any discipline (managerial experience may offset lower grades). Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 26500,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International fee; £6,000 QBS discount for 2026 entry; £1,000 deposit.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Queen's Business School international scholarship",
+            "amount_text": "£6,000 tuition discount (2026 entry)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.qub.ac.uk/courses/postgraduate-taught/finance-msc/"
+          },
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates joined Meta, Google, Deloitte, PwC, JP Morgan (no figures).",
+          "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/international-business-msc/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Software Development",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 30 June; applications after 12 August may not be accepted (2026 dates)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a 2:2 or above in any discipline other than computer science. Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 27600,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International fee (FR2), single year.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/software-development-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Conversion master's for non-computing graduates.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 30 June (2026 date); may close early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a 2:1 in computing, software/electrical engineering, maths or physics with CS, or related; strong maths and programming. Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 27600,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International fee, single year.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Employers listed include BT, BBC, PwC, Google, Microsoft (no figures).",
+          "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/artificial-intelligence-msc/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Data Analytics",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Closing date 30 June for September entry; later only if places remain."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a 2:1 in Maths, Statistics, Computer Science or closely related (2:2 cognate or 2:1 non-cognate case by case). Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 27600,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International fee, single year; deposit required.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/data-analytics-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Environmental Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 30 June (2025 date shown)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a 2:2 or above in a relevant Engineering or Science discipline plus A-level maths or equivalent. Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 25800,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "International fee shown on course page; year not stated (page reflects 2025 entry).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/environmental-engineering-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "QUB has no taught civil/structural engineering MSc; this is its main civil-engineering-school taught MSc.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published",
+          "costs.tuition: fee year not stated; page shows 2025 entry"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "MSc Construction and Project Management",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 30 June (2026 date); may close early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a 2:2 or above in Science, Engineering, Architecture, Management or Social Science. Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 23000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "International fee (FR1), single year; fee year not stated.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/construction-project-management-msc/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published",
+          "costs.tuition: fee year not stated on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-queens-university-belfast-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University Belfast",
+        "country": "United Kingdom",
+        "city": "Belfast",
+        "control": "public",
+        "website": "https://www.qub.ac.uk",
+        "international_page_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply ideally by 31 July (2026 date); may close early."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via the Queen's Portal; places may be allocated in date order and the portal can close early.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Course needs a 2:2 in a health-related subject (MBBS, BDS, BSc, BVSc or experience considered). Indonesia page: 4-year S1 GPA 3.0/4 = UK 2:1; GPA 2.8/4 = UK 2:2.",
+        "source_url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 90,
+        "toefl_note": "Indonesia page gives IELTS 6.5 / TOEFL iBT 90 as the normal requirement; course-specific TOEFL not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Test must be taken within the last 2 years.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts (including in-progress study)",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "Indonesia page: no application fee.",
+        "tuition_per_year": 23000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "International fee (FR1); year not stated.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Office Award (postgraduate)",
+            "amount_text": "£2,000 to £5,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Vice-Chancellor's International Scholarship (postgraduate)",
+            "amount_text": "50% tuition, up to 2 years",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          },
+          {
+            "name": "Early Confirmation Award",
+            "amount_text": "£1,500",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://qub.ac.uk/Study/international-students/your-country/indonesia"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "International Office award is automatic; check the international scholarships page for each year's list."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduates work at the Public Health Agency, Department of Health, NHS (no figures).",
+          "source_url": "https://www.qub.ac.uk/courses/postgraduate-taught/public-health-mph/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: QUB says no application fee (Indonesia page); confirm at application",
+          "costs.living_cost_per_year: no university estimate found",
+          "english: TOEFL/PTE/Duolingo equivalents page could not be read (TOEFL iBT 90 is the general figure on the Indonesia page)",
+          "essays: course page does not list personal statement requirements",
+          "recommendations: number of referees not stated on course page",
+          "cycle: course page reflects 2026 entry; 2027 entry details not yet published",
+          "costs.tuition: fee year not stated"
+        ]
+      }
+    }
+  ]
+}

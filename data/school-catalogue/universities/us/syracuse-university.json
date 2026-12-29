@@ -1,0 +1,2334 @@
+{
+  "school": "Syracuse University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-syracuse-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist",
+        "source_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Coalition"
+        ],
+        "rounds": [
+          {
+            "name": "Early Decision I",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Notification begins late December; reply Feb 15 (first choice)"
+          },
+          {
+            "name": "Early Decision II",
+            "type": "early_decision",
+            "binding": true,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Notification begins mid-January; reply March 1"
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-05",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Notification begins mid-March; reply May 1"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines page prints dates without years; years inferred for Fall 2027. Acting/musical theater prescreen by Dec 1; some VPA/architecture portfolio deadlines differ. ED Agreement required for ED.",
+        "source_url": "https://syracuse.edu/admissions/undergraduate/apply/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "No Indonesia-specific note found. Official academic credentials must be mailed.",
+        "source_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "Preferred minimums vary by school: most schools TOEFL 85 (4.5 new scale)/IELTS 6.5/Duolingo 125; Whitman & Architecture TOEFL 90/IELTS 7.0; Newhouse TOEFL 102/IELTS 7.0/Duolingo 130. IELTS Indicator, TOEFL Essentials/MyBest not accepted.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "Cambridge 176+ (185+ Whitman/Architecture/Newhouse); PTE accepted (no minimum published)",
+        "waiver_note": "Possible waiver for 3 full years (grades 10-12) at in-person US secondary school. Conditional admission possible if English is short.",
+        "source_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT optional for Fall 2026 through Spring 2028.",
+        "source_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Common App or Coalition personal essay",
+        "note": "Syracuse supplemental prompt not captured.",
+        "source_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (teacher or counselor)",
+        "note": "One academic recommendation required",
+        "source_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist"
+      },
+      "other_documents": [
+        "mailed official academic credentials",
+        "English test scores",
+        "Visa/Financial Support Information Form",
+        "bank statement/letter (one year of funds)",
+        "portfolio/audition for some VPA and Architecture programs"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on checklist",
+        "source_url": "https://syracuse.edu/admissions-aid/application-process/international/first-year-checklist"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for SAT/ACT or NACAC waiver holders, or counselor written request",
+        "tuition_per_year": 69180,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Tuition; plus misc fees $1,869 and program/technology fees $1,000. Total on-campus estimate $100,526.",
+        "living_cost_per_year": 28477,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (on campus): housing & food $20,580, books $1,847, transport $1,888, personal $1,294, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Undergraduate merit scholarship",
+            "amount_text": "Not published; based on academic and personal achievement",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "International applicants considered for merit scholarships, notified at admission. No mention of need-based aid for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Whitman School of Management, Architecture",
+          "note": "Higher English: TOEFL 90 / IELTS 7.0"
+        },
+        {
+          "faculty": "Newhouse (communications)",
+          "note": "Higher English: TOEFL 102 / IELTS 7.0 / Duolingo 130"
+        },
+        {
+          "faculty": "Visual & Performing Arts, Architecture",
+          "note": "Portfolio or audition; some earlier deadlines"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "essays: Syracuse supplemental prompt not captured",
+          "english.pte: minimum not published",
+          "interview: not stated",
+          "funding: merit scholarship amounts not published",
+          "outcomes: not collected",
+          "application.rounds: years not printed on deadlines page"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Business Analytics (full-time, Whitman School)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Early",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines shared by all full-time Whitman MS programs; page prints no years. Decisions up to ~10 business days. Internationals urged to apply early.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Syracuse requires a US bachelor's or equivalent; for countries not listed individually (incl. Indonesia), a university degree requiring four years of study is the equivalent, so a four-year S1 qualifies (confirm with the program).",
+        "source_url": "https://www.syracuse.edu/admissions-aid/application-process/international/graduate/equivalence-us-bachelors/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Whitman MS minimum: iBT 100 or 5 on new 1-6 scale",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required for current cycle but strongly recommended.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "One required essay in the online application (prompt not published on website)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional additional-context essay",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One required essay plus 5-minute video answering three questions",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional preferred (at least one supervisor); academic if no work experience",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "other_documents": [
+        "business resume",
+        "unofficial transcripts",
+        "English test scores",
+        "video essay (3 questions)",
+        "financial documents (upload with application)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Five-minute video with three questions; no interview mentioned",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). Program-specific Whitman rate not checked.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarships not described on admissions pages."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee waiver possible with GMAT 640+/Focus 595+/GRE 320+.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program page not read: duration, credits, STEM designation unconfirmed",
+          "essays: prompts not published",
+          "funding: not found",
+          "english.pte: not listed",
+          "outcomes: not collected",
+          "application.rounds: no year printed",
+          "eligibility_indonesia: Indonesia not named; 'other countries' four-year rule applied"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/computer-science-ms/",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "College of Engineering & Computer Science (ECS) MS deadlines; page prints dates without year but references Spring/Fall 2027 applications.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Syracuse requires a US bachelor's or equivalent; for countries not listed individually (incl. Indonesia), a university degree requiring four years of study is the equivalent, so a four-year S1 qualifies (confirm with the program).",
+        "source_url": "https://www.syracuse.edu/admissions-aid/application-process/international/graduate/equivalence-us-bachelors/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL most common; IELTS and Duolingo accepted in its place (MS programs). No numeric minimums published by ECS or the university graduate requirements page (rechecked 2026-12-28); requirements shown in the application's program list.",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE not mentioned",
+        "waiver_note": "Exempt after 1 year of higher education in US/UK/Canada/Australia, or citizens of listed countries; US advanced degree waives.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE recommended, optional for Spring and Fall 2027.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Letters of recommendation required; number not stated on ECS application-requirements or academic-credentials pages (rechecked 2026-12-28).",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores",
+        "financial documents (optional at application)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). ",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "ECS MS merit tuition grant",
+            "amount_text": "5% to 50% of tuition for selected admits",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-05-01",
+            "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit-based, based on grades and test scores; must meet deadlines."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Shared ECS graduate requirements; program-specific page not read.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months/STEM: not confirmed",
+          "outcomes: not collected",
+          "english: no numeric minimums published (ECS or university page)",
+          "recommendations.count: not stated on public pages",
+          "eligibility_indonesia: Indonesia not named; 'other countries' four-year rule applied"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "College of Engineering & Computer Science (ECS) MS deadlines; page prints dates without year but references Spring/Fall 2027 applications.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Syracuse requires a US bachelor's or equivalent; for countries not listed individually (incl. Indonesia), a university degree requiring four years of study is the equivalent, so a four-year S1 qualifies (confirm with the program).",
+        "source_url": "https://www.syracuse.edu/admissions-aid/application-process/international/graduate/equivalence-us-bachelors/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL most common; IELTS and Duolingo accepted in its place (MS programs). No numeric minimums published by ECS or the university graduate requirements page (rechecked 2026-12-28); requirements shown in the application's program list.",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE not mentioned",
+        "waiver_note": "Exempt after 1 year of higher education in US/UK/Canada/Australia, or citizens of listed countries; US advanced degree waives.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE recommended, optional for Spring and Fall 2027.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Letters of recommendation required; number not stated on ECS application-requirements or academic-credentials pages (rechecked 2026-12-28).",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores",
+        "financial documents (optional at application)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). ",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "ECS MS merit tuition grant",
+            "amount_text": "5% to 50% of tuition for selected admits",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-05-01",
+            "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit-based, based on grades and test scores; must meet deadlines."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Shared ECS graduate requirements; program-specific page not read.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months/STEM: not confirmed",
+          "outcomes: not collected",
+          "english: no numeric minimums published (ECS or university page)",
+          "recommendations.count: not stated on public pages",
+          "eligibility_indonesia: Indonesia not named; 'other countries' four-year rule applied"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA), Maxwell School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027 (preferred)",
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (summer/fall, aid and international)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Spring priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-10-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For Spring 2028"
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling, space-available after priority deadline. Page prints no years. Preferred start is summer (July).",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Syracuse requires a US bachelor's or equivalent; for countries not listed individually (incl. Indonesia), a university degree requiring four years of study is the equivalent, so a four-year S1 qualifies (confirm with the program).",
+        "source_url": "https://www.syracuse.edu/admissions-aid/application-process/international/graduate/equivalence-us-bachelors/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 120,
+        "pte": null,
+        "other": "Cambridge English 185",
+        "waiver_note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required; recommended if no college quantitative coursework. Strong benchmarks V158/Q156/AW4.5.",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no prompt/length published)",
+        "note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "faculty (strongly encouraged) or professional supervisor",
+        "note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). MPA-specific total not listed; fee sometimes waived.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Maxwell merit scholarships and fellowships",
+            "amount_text": "Not specified; express interest on application",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://www.maxwell.syr.edu/academics/public-administration-international-affairs-department/public-administration-all-programs/master-of-public-administration/admission-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "International eligibility not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Ranked #1 public affairs (US News 2026) per page.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not on admissions page",
+          "costs: MPA program fee not listed; general grad estimate used",
+          "funding international eligibility: unclear",
+          "english.pte: not listed",
+          "application.rounds: no year printed",
+          "eligibility_indonesia: Indonesia not named; 'other countries' four-year rule applied"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "name": "Full-Time MBA, Whitman School of Management",
+        "duration_months": null,
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Early",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants strongly encouraged to apply by November or January."
+          },
+          {
+            "name": "Regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines published without a year; dated here for Fall 2027 entry. Fall intake only. 54 credits over two academic years. Decision dates not published.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/full-time-mba-application-deadlines-and-review-process"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "US bachelor's or equivalent from an accredited institution; recommended minimum GPA 3.0/4.0; credential evaluation (WES or approved agency) if the degree does not meet US bachelor's equivalency.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL iBT 100 (original scale) or 5 on new 1-6 scale.",
+        "duolingo": 130,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exempt if citizen of an exempt country, or at least three years of in-person study or work in the US, UK, Australia or English-speaking Canada.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program/MBA-application-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE strongly recommended, not required. Recommended minimum GMAT 600 / GMAT Focus 565; GRE Q160 V150. Class averages GMAT 650, Focus 615, GRE Q165 V155.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program/MBA-application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One required essay plus one optional essay inside the online application",
+        "note": "Prompts and word limits not shown on public pages.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional preferred (at least one current or former supervisor); academic accepted if no work experience",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "other_documents": [
+        "resume (reverse chronological)",
+        "unofficial transcripts (official after admission)",
+        "English test",
+        "financial support documents (first year)",
+        "credential evaluation if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "No admissions interview mentioned on official pages.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/mba-application-checklist"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waived for GMAT 640+, GMAT Focus 595+ or GRE 320+ (email official score PDF).",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2025-26",
+        "tuition_note": "Per-credit rate only: $2,086 per credit on program page (cost page shows $2,015 for 2025-26). 54 credits total, so roughly $112,600 for the program at $2,086; per-year figure not published.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Not published as a dollar figure.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-MBA-program"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Whitman merit scholarships (partial tuition)",
+            "amount_text": "Percentage of tuition each semester",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://whitman.syracuse.edu/full-time-masters-program/admitted-graduate-students/tuition-cost-of-attendance-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "FAQ says all students are eligible for merit scholarships; apply early. Need-based aid via FAFSA is for US citizens/permanent residents."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Average GMAT 650 (20th-80th pct 574-698); average GPA 3.68; average work experience 44 months. Class size and % international not published.",
+          "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/full-time-mba-class-profile"
+        },
+        "employment": {
+          "note": "81% employed within three months (five-year average, CSEA standards); classes of 2024-26 mean base $111,037, median $105,967.",
+          "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-mba-program/full-time-mba-class-profile"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Two-year residential MBA in Syracuse, NY. Work experience (2+ years) preferred but optional.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "essays.items: prompts not published on public pages",
+          "application.rounds.decision_date: not published",
+          "program.stem_designated: not stated for the MBA",
+          "costs.tuition_per_year: only per-credit rate published; two figures ($2,015 and $2,086) on different pages",
+          "costs.living_cost_per_year: no figure",
+          "outcomes.class_profile: class size and % international not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Finance (full-time, Whitman School)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-finance",
+        "source_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-finance"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Early",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines shared by all full-time Whitman MS programs; page prints no years. Decisions up to ~10 business days. Internationals urged to apply early.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "US bachelor's or equivalent required; no formula for decisions.",
+        "source_url": "https://syracuse.edu/admissions/graduate/international/requirements"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Whitman MS minimum: iBT 100 or 5 on new 1-6 scale",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required for current cycle but strongly recommended.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "One required essay in the online application (prompt not published on website)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional additional-context essay",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One required essay plus 5-minute video answering three questions",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional preferred (at least one supervisor); academic if no work experience",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "other_documents": [
+        "business resume",
+        "unofficial transcripts",
+        "English test scores",
+        "video essay (3 questions)",
+        "financial documents (upload with application)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Five-minute video with three questions; no interview mentioned",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers generally not available; request with GMAT 640+, GMAT Focus 595+ or GRE 320+.",
+        "tuition_per_year": 62580,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "30 credits x $2,086 per credit (Whitman program page); one-year program, so roughly total tuition. Fees and insurance extra.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-finance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Whitman master's merit scholarship",
+            "amount_text": "Not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-finance"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Most master's students are considered for merit scholarships automatically; GMAT/GRE scores can help."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No statistics; employers listed include AIG, BNY Mellon, EY, JP Morgan Chase, PwC.",
+          "source_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-finance"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits; one year full-time, or 16-month (with summer internship) and 21-month options. Shares Whitman full-time MS admissions process and deadlines.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: Whitman page prints no years (years inferred for Fall 2027)",
+          "essays: prompt not published",
+          "english.pte: not listed",
+          "outcomes: no employment statistics or class profile",
+          "costs.living: university-wide grad estimate, not program-specific"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Professional Accounting (MSA, full-time, Whitman School)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-accounting",
+        "source_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-accounting"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring intake priority (international)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Spring start is offered only for Professional Accounting. Passed for Spring 2027; page prints no year."
+          },
+          {
+            "name": "Fall Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall Early",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall Regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Whitman full-time MS deadlines; page prints no years (inferred for 2027 entry). 11:59 pm US Eastern.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "US bachelor's or equivalent required; no formula for decisions.",
+        "source_url": "https://syracuse.edu/admissions/graduate/international/requirements"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Whitman MS minimum: iBT 100 or 5 on new 1-6 scale",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Not required for current cycle but strongly recommended.",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "One required essay in the online application (prompt not published on website)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional additional-context essay",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One required essay plus 5-minute video answering three questions",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional preferred (at least one supervisor); academic if no work experience",
+        "note": "",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "other_documents": [
+        "business resume",
+        "unofficial transcripts",
+        "English test scores",
+        "video essay (3 questions)",
+        "financial documents (upload with application)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Five-minute video with three questions; no interview mentioned",
+        "source_url": "https://whitman.syracuse.edu/graduate-programs/full-time-ms-admissions/full-time-ms-admissions"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waivers generally not available; request with GMAT 640+, GMAT Focus 595+ or GRE 320+.",
+        "tuition_per_year": 62580,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "30 credits x $2,086 per credit; program total if finished in 9 months. Fees and insurance extra.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-accounting"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Whitman master's merit scholarship",
+            "amount_text": "Not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-accounting"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit awards based on the admission application; no separate form."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "No statistics. NY State CPA licensure-qualifying program; employers listed include Deloitte, EY, KPMG, Grant Thornton, Crowe, RSM.",
+          "source_url": "https://whitman.syracuse.edu/full-time-masters-program/masters-in-accounting"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits in 9, 16 (with summer internship) or 21 months. Non-accounting graduates may need extra courses.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no years printed",
+          "essays: prompt not published",
+          "english.pte: not listed",
+          "outcomes: no statistics",
+          "costs.living: university-wide grad estimate"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Applied Data Science (on campus, School of Information Studies)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://ischool.syracuse.edu/academics/applied-data-science-masters-degree/",
+        "source_url": "https://ischool.syracuse.edu/academics/applied-data-science-masters-degree/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027 deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Priority Oct 1 and Nov 15 (passed). Page prints no year."
+          },
+          {
+            "name": "Fall 2027 priority 1",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 priority 2",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Space-available after priority dates"
+          }
+        ],
+        "rolling": true,
+        "notes": "iSchool checklist prints dates without years. International applicants outside the US should start in fall or spring (summer start also exists).",
+        "source_url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Official proof of bachelor's degree required; GPA minimum not published.",
+        "source_url": "https://syracuse.edu/admissions/graduate/international/requirements"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted; no minimum published. Below TOEFL 100 / IELTS 7.0 you must take IST 678 (3 credits, not counted toward degree).",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE not mentioned",
+        "waiver_note": "Exempt for native speakers/citizens of English-speaking countries; four-year US degree may qualify for a waiver.",
+        "source_url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; GMAT or LSAT also welcome.",
+        "source_url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, about 500 words: academic and personal interests, relevant experience, why this degree and Syracuse, future plans",
+        "note": "",
+        "source_url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Submitted through OnBase",
+        "source_url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts (unofficial accepted at review)",
+        "English test scores",
+        "financial documents after admission (for I-20)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned on checklist",
+        "source_url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waiver for Post-9/11 veterans only",
+        "tuition_per_year": 64666,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "31 credits x $2,086 per credit = program total (can finish in about a year). Fees extra.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://ischool.syracuse.edu/academics/applied-data-science-masters-degree/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "iSchool merit award",
+            "amount_text": "Not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://ischool.syracuse.edu/admissions-aid/how-to-apply/masters-applied-data-science-application-checklist/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "All applicants considered for merit awards."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "31 credits; STEM, so up to 36 months OPT. Online version also exists; this record is on campus.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no years printed",
+          "english: no minimum scores published",
+          "outcomes: not published (page shows placeholders)",
+          "costs.living: university-wide grad estimate"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Information Systems (on campus, School of Information Studies)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Deadlines not listed on the program page. The iSchool's on-campus Applied Data Science checklist uses Fall priority Jan 1 / Feb 1 and a June 1 deadline, but this was not confirmed for Information Systems.",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Official proof of bachelor's degree required; GPA minimum not published.",
+        "source_url": "https://syracuse.edu/admissions/graduate/international/requirements"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted unless exempt; no minimum published on program page. iSchool rule: below TOEFL 100 / IELTS 7.0 requires the extra IST 678 course.",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE not mentioned",
+        "waiver_note": "Exempt for native speakers/citizens of English-speaking countries; four-year US degree may qualify for a waiver.",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE/GMAT/LSAT optional.",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, about 500 words",
+        "note": "",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts (unofficial accepted at review)",
+        "English test scores",
+        "proof of first-year funding (international)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waiver possible for veterans",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "36 credits x $2,086 per credit = $75,096 program total; usually 1.5 to 2 years (one calendar year possible with summer and Winterlude courses).",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://ischool.syracuse.edu/academics/information-systems-masters-degree/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Program page does not describe scholarships; iSchool says all applicants are considered for merit awards on its other checklists."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "On-campus only; 36 credits; STEM (up to 36 months OPT). Duration stated variously as 1 year to 2 years; 18 months used as midpoint of the FAQ's 1.5 to 2 years.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: deadlines not published on program page",
+          "english: no minimums published",
+          "costs.tuition_per_year: only program total ($75,096) published",
+          "funding: not described",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Electrical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/electrical-engineering-ms/",
+        "source_url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/electrical-engineering-ms/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "College of Engineering & Computer Science (ECS) MS deadlines; page prints dates without year but references Spring/Fall 2027 applications.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's in a related engineering field; GPA about 3.0/4.0 expected. No Indonesia-specific note.",
+        "source_url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/electrical-engineering-ms/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "Catalog guideline for EE MS: TOEFL iBT 85 (CBT 223, PBT 563). ECS admissions page itself lists no minimums; IELTS/Duolingo accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt after 1 year of higher education in US/UK/Canada/Australia, or citizens of listed countries; US advanced degree waives.",
+        "source_url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/electrical-engineering-ms/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE recommended, optional for Spring and Fall 2027.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Number not stated on ECS page",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores",
+        "financial documents (optional at application)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). ",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "ECS MS merit tuition grant",
+            "amount_text": "5% to 50% of tuition for selected admits",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-05-01",
+            "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit-based on grades and test scores; apply by the deadline."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits beyond the BS; thesis optional (coursework-only route available). Catalog guidelines: GPA 3.0/4.0, GRE V150/Q155 (GRE currently optional), TOEFL iBT 85. Spring 2027 deadline (Nov 1, 2026) has passed.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated (30 credits, typically 3 semesters)",
+          "english: ECS publishes no minimums",
+          "recommendations.count: not stated",
+          "program.stem_designated: not confirmed on program page",
+          "outcomes: not collected",
+          "application.rounds: page prints no years"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.S. in Mechanical and Aerospace Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ecs.syracuse.edu/academics/mechanical-and-aerospace-engineering/programs/mechanical-aerospace-engineering-master-program",
+        "source_url": "https://ecs.syracuse.edu/academics/mechanical-and-aerospace-engineering/programs/mechanical-aerospace-engineering-master-program"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "College of Engineering & Computer Science (ECS) MS deadlines; page prints dates without year but references Spring/Fall 2027 applications.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's in a related engineering field; GPA about 3.0/4.0 expected. No Indonesia-specific note.",
+        "source_url": "https://ecs.syracuse.edu/academics/mechanical-and-aerospace-engineering/programs/mechanical-aerospace-engineering-master-program"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo accepted; ECS lists no minimum scores.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt after 1 year of higher education in US/UK/Canada/Australia, or citizens of listed countries; US advanced degree waives.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE recommended, optional for Spring and Fall 2027.",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Number not stated on ECS page",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores",
+        "financial documents (optional at application)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). ",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "ECS MS merit tuition grant",
+            "amount_text": "5% to 50% of tuition for selected admits",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-05-01",
+            "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit-based on grades and test scores; apply by the deadline."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits including a capstone project. Expected: bachelor's in mechanical/aerospace or related engineering, GPA about 3.0/4.0, GRE Quant about 155 (GRE optional for 2027 applications per ECS). Spring 2027 deadline (Nov 1, 2026) has passed.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated (30 credits, typically 3 semesters)",
+          "english: ECS publishes no minimums",
+          "recommendations.count: not stated",
+          "program.stem_designated: not confirmed on program page",
+          "outcomes: not collected",
+          "application.rounds: page prints no years"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "M.A. in International Relations (MAIR), Maxwell School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority (aid and international)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling, space-available after this"
+          },
+          {
+            "name": "Spring priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-10-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For Spring 2028"
+          }
+        ],
+        "rolling": true,
+        "notes": "Page prints no years. International and aid applicants strongly encouraged to apply by priority dates.",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Not specified; quantitative coursework (economics/statistics) valued.",
+        "source_url": "https://syracuse.edu/admissions/graduate/international/requirements"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 120,
+        "pte": null,
+        "other": "Cambridge B2 First / C1 Advanced / C2 Proficiency 185",
+        "waiver_note": "",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required for any department master's program.",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no prompt/length published) plus foreign language statement",
+        "note": "",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "faculty or professional supervisor",
+        "note": "",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "English test scores",
+        "foreign language statement"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 fee, sometimes waived",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). MAIR total not listed.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Maxwell merit scholarships and fellowships",
+            "amount_text": "Not specified; express interest on application (some fellowships need extra materials)",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://maxwell.syr.edu/academics/public-administration-international-affairs-department/international-relations-all-programs/master-of-arts-in-international-relations/admission-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit-based; international eligibility not stated."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Maxwell professional master's in international affairs.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months/credits: not on admissions page",
+          "costs: program-specific tuition not listed; general grad estimate used",
+          "english.pte: not listed",
+          "funding international eligibility: unclear",
+          "application.rounds: no year printed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-syracuse-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Syracuse University",
+        "country": "United States",
+        "city": "Syracuse",
+        "control": "private",
+        "website": "https://www.syracuse.edu",
+        "international_page_url": "https://www.syracuse.edu/admissions/undergraduate/international/requirements/"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), Maxwell School Department of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority (aid and international)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling, space-available after this"
+          },
+          {
+            "name": "Spring priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-10-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For Spring 2028"
+          }
+        ],
+        "rolling": true,
+        "notes": "CEPH-accredited MPH, now housed in the Maxwell School. Apply through SOPHAS. Page prints no years.",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No GPA cutoff; admits average 3.5/4.0. Math/statistics coursework recommended.",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 115,
+        "pte": null,
+        "other": "Duolingo listed as 115 to 120; Cambridge B2/C1/C2 185",
+        "waiver_note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Recommended for applicants without college-level quantitative coursework.",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (no prompt/length published)",
+        "note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "faculty (strongly encouraged) or professional supervisor",
+        "note": "",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS fee applies; amount not listed on Maxwell page.",
+        "tuition_per_year": 37548,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "University international estimate: $2,086 per credit x 18 credits (fall+spring). MPH total not listed.",
+        "living_cost_per_year": 26145,
+        "living_currency": "USD",
+        "living_source_note": "University estimate (grad, 9 months): housing & food $16,780, misc $1,028, books $1,128, transport $1,889, personal $2,452, health insurance $2,868",
+        "source_url": "https://www.syracuse.edu/admissions-aid/cost/international-costs/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Financial assistance mentioned but not detailed; apply early."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Admitted students average GPA 3.5/4.0",
+          "source_url": "https://www.maxwell.syr.edu/academics/public-health-department/graduate-studies/admission"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "MPH/MBA dual degree also offered (separate SU application).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: SOPHAS fee amount not listed",
+          "program.duration_months/credits: not on admissions page",
+          "costs: program-specific tuition not listed",
+          "funding: not detailed",
+          "application.rounds: no year printed"
+        ]
+      }
+    }
+  ]
+}

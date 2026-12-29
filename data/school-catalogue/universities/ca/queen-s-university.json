@@ -1,0 +1,1937 @@
+{
+  "school": "Queen's University",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-queens-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.queensu.ca/admission/",
+        "source_url": "https://www.queensu.ca/admission/applying/dates-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "OUAC"
+        ],
+        "rounds": [
+          {
+            "name": "Major Admission Award application",
+            "type": "other",
+            "binding": false,
+            "deadline": "2026-12-08",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Apply on OUAC by Nov 15-20, 2026 to access the MAA application on SOLUS"
+          },
+          {
+            "name": "Commerce, Health Sciences, Nursing",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Mandatory Supplementary Application due 2027-02-15"
+          },
+          {
+            "name": "All other first-year programs",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "All documents (transcripts, English scores)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications open 2026-10-01. Dates are the general undergraduate cycle (page does not separate international). Required items appear on the SOLUS To-Do List after applying.",
+        "source_url": "https://www.queensu.ca/admission/applying/dates-deadlines",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Ijazah SMA accepted. Competitive average about 80% on Indonesia's 100-point scale; varies by program and year.",
+        "source_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Before Jan 2026: 88 overall, 20 each section. New format: 4.5 overall, no skill below 4.0.",
+        "duolingo": 120,
+        "pte": 60,
+        "other": "CAEL 70 (no band below 60); Cambridge 175 (none below 170); LanguageCert Academic 70 (none below 65). Scores valid 2 years; due by March 31.",
+        "waiver_note": "Waived with IB diploma, or 3 most recent years living in an English-primary country, or 3 most recent years at an English-medium full-time institution (request by email).",
+        "source_url": "https://www.queensu.ca/admission/applicants/english-proficiency",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT not mentioned on the Indonesia requirements page.",
+        "source_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Mandatory Supplementary Application only for Smith Commerce, Health Sciences and Nursing",
+        "note": "Questions for the supplementary application not reviewed.",
+        "source_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "None listed for general admission.",
+        "source_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "high school transcripts",
+        "English test score"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None listed for general admission.",
+        "source_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 159,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "OUAC fee for 3 choices; +CAD 51 per extra choice; Queen's document evaluation fee CAD 95 for Group B applicants (per OUAC fee page).",
+        "tuition_per_year": 47324,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International Year 1 total incl. ancillary fees and UHIP: Arts & Science CAD 47,324; Computing CAD 57,367; Smith Engineering CAD 61,868; Smith Commerce CAD 63,424.",
+        "living_cost_per_year": 15357,
+        "living_currency": "CAD",
+        "living_source_note": "Queen's first-year residence budget (8 months, residence+food+personal): CAD 15,357 to 22,670+; year not stated.",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/undergraduate-26-27",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Admission Award",
+            "amount_text": "CAD 40,000 to 100,000 over four years",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.queensu.ca/admission/international/south-east-asia"
+          },
+          {
+            "name": "International Admission Scholarship",
+            "amount_text": "CAD 9,000 total",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.queensu.ca/admission/international/south-east-asia"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "International Admission Award: automatic only for Arts and Science, Commerce, Health Science, and Engineering applicants."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Smith Commerce",
+          "note": "Math; min 80% in English and Math; Supplementary Application; earlier deadline 2027-02-01"
+        },
+        {
+          "faculty": "Smith Engineering",
+          "note": "Math, Chemistry and Physics"
+        },
+        {
+          "faculty": "Computing",
+          "note": "Math"
+        },
+        {
+          "faculty": "Science",
+          "note": "Math plus two of Biology, Chemistry, Physics"
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "tuition: 2026-27 figures; 2027-28 not published",
+          "essays: supplementary application questions not reviewed",
+          "need_based_aid_for_international: not checked",
+          "outcomes: not collected",
+          "tests: SAT/ACT policy not explicitly stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Smith Master of Management Analytics (MMA)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "part-time (while working; Toronto classroom or blended online, two one-week on-site sessions)",
+        "start_terms": [
+          "May 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smith.queensu.ca/grad_studies/mma/",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/program-details/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling review",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Accepting applications for class starting May 2027; apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "No fixed deadline published.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/program-details/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Undergraduate degree (quantitative preferred); B or higher in university quantitative coursework or relevant experience; usually 2+ years work experience. Degrees from outside North America need a WES course-by-course evaluation.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/program-details/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 24 in speaking and writing (Smith School general international requirement; MMA page lists no scores).",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE and Duolingo not listed by Smith",
+        "waiver_note": "Required if first language is not English and undergraduate studies were not in English; firm requirement, cannot be waived otherwise (MMA requirements page).",
+        "source_url": "https://smith.queensu.ca/about/international-information.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional supporting evidence.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/program-details/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page cover letter: current responsibilities, achievements, reasons for applying, career goals",
+        "note": "",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/apply.php",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/apply.php",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume",
+        "one-page cover letter",
+        "transcripts (unofficial at application)",
+        "WES course-by-course evaluation (degrees outside North America)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "30-minute virtual interview once file is complete.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mma/apply.php",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 83625,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program for international students (2026 starts): tuition CAD 73,850 + program fee CAD 9,775; total CAD 83,658 incl. other fees.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vector Institute Scholarship",
+            "amount_text": "CAD 21,000; typically A- GPA or higher",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://smith.queensu.ca/grad_studies/mma/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "12-month while-you-work program (Toronto). Smith also runs a separate Full-time MMA (FTMMA) accepting applications for September 2027; it may suit international students better.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "deadline: rolling, none published",
+          "interview/essays: none beyond cover letter and invited interview",
+          "study permit eligibility for while-you-work format not confirmed",
+          "english: scores are Smith School general minimums; MMA page states requirement but no scores"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Smith Master of Management in Artificial Intelligence (MMAI)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "part-time (while working; one night a week and every other weekend; in person at SmithToronto or online)",
+        "start_terms": [
+          "May 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smith.queensu.ca/grad_studies/mmai/",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Classes fill quickly; apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Accepting applications for class beginning May 2027; applications reviewed as received.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Undergraduate degree, preferably quantitative; 2+ years work experience. Smith requires a WES course-by-course evaluation for degrees from outside North America to confirm equivalence to a four-year Canadian bachelor's (stated on MMA requirements page; assumed same for MMAI). No Indonesia-specific statement.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 24 in speaking and writing (Smith School general international requirement; MMAI page lists no scores).",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE and Duolingo not listed by Smith",
+        "waiver_note": "Required if first language not English and undergraduate studies not in English; cannot be waived. Tests and minimums not listed.",
+        "source_url": "https://smith.queensu.ca/about/international-information.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional; one of four ways to show quantitative proficiency. No minimum score stated.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/program/admissions-requirements.php",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One-page cover letter: current responsibilities, achievements, reasons for applying, career goals",
+        "note": "",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/apply.php",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/apply.php",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "resume",
+        "one-page cover letter",
+        "transcripts (unofficial at application)",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "30-minute virtual interview once file is complete.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mmai/apply.php",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 91175,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program for international students (May 2026 start): tuition CAD 82,038 + program fee CAD 9,137; total CAD 91,208 incl. other fees.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Vector Institute Scholarship",
+            "amount_text": "CAD 21,000 (may be eligible)",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://smith.queensu.ca/grad_studies/mmai/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Page says program is PGWP-eligible.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "deadlines: rolling",
+          "study permit eligibility for while-you-work format not confirmed",
+          "english: scores are Smith School general minimums; MMAI page lists no scores",
+          "eligibility_indonesia: Indonesian S1 accepted subject to WES evaluation; no Indonesia-specific statement"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "March 1 each year, without exception (year not printed). Decisions rolling, ~8 weeks after complete application."
+          }
+        ],
+        "rolling": false,
+        "notes": "Course-based: 8 courses, optional project; 2 or 3 terms.",
+        "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's with min B- (70%); foreign degrees must come from an institution accredited in its national system (SGS calendar). Queen's publishes no country equivalency list, so Indonesian S1 is assessed case by case.",
+        "source_url": "https://queensu-ca-public.courseleaf.com/graduate-studies/admission-registration/admission-registration.pdf",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 88,
+        "toefl_note": "iBT 88 with writing 24, speaking 22, reading 22, listening 20 (or paper 600).",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Duolingo: no component below 120. SGS also accepts new-scale TOEFL 4.5 overall.",
+        "waiver_note": "",
+        "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "GRE not mentioned.",
+        "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Neither the MEng page nor the SGS application guide lists a statement of interest for this program.",
+        "source_url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic (research programs) or professional (professional programs) per SGS guide",
+        "note": "MEng page does not state a count; SGS application guide requires two letters.",
+        "source_url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; Visa or Mastercard (SGS application guide).",
+        "tuition_per_year": 29963,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "General MEng international rate CAD 9,987.66 per term x 3 terms = CAD 29,962.98; total with ancillary/UHIP CAD 32,588. No Civil-specific line.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Department provides no funding to MEng students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "gmat_gre: not mentioned",
+          "living_cost: not collected",
+          "essays: no statement listed by program or SGS (treated as not required)",
+          "recommendations: count from SGS guide; MEng page silent",
+          "eligibility_indonesia: no Queen's country list; accredited-institution rule only"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.queensu.ca/sps/mpa",
+        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 intake",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Late applications may be considered case by case"
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year degree with at least B+ (3.3) in each of last two years; foreign degrees must come from an institution accredited in its national system (SGS calendar). No Queen's country list; Indonesian S1 assessed case by case.",
+        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 88,
+        "toefl_note": "SGS calendar: iBT 88 with writing 24, speaking 22, reading 22, listening 20; new-scale TOEFL 4.5 overall (SGS guide).",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Duolingo: no component below 120 (SGS guide)",
+        "waiver_note": "School of Graduate Studies default minimums; MPA page gives no program-specific scores.",
+        "source_url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE required if previous degree is not from a Canadian or US university (no exceptions): Verbal 152, Quant 149, Writing 3.8.",
+        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Interest, up to 4,000 characters",
+        "note": "No prompt given.",
+        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic (professional allowed if out of school 5+ years)",
+        "note": "",
+        "source_url": "https://www.queensu.ca/sps/graduate-program/admissions",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "GRE scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable (SGS application guide).",
+        "tuition_per_year": 44212,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International: CAD 14,737.49 per term x 3 terms = CAD 44,212.47; total with ancillary, UHIP, SAL CAD 46,838.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-22"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Ontario Graduate Scholarship",
+            "amount_text": "CAD 15,000 (one year)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.queensu.ca/sps/graduate-program/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "No guaranteed funding; limited internal awards CAD 1,000-10,000."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "GRE requirement is important for Indonesian applicants (no exceptions).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "interview: not mentioned",
+          "living_cost: not collected",
+          "english: SGS default minimums (TOEFL 88 from calendar PDF)",
+          "eligibility_indonesia: no Queen's country list; accredited-institution rule only"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Smith Full-Time MBA, Smith School of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "January 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smith.queensu.ca/mba_programs/mba/",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "Rolling admission for the January 2027 class: files reviewed as they arrive and decided once reference checks are done. No fixed deadlines published; apply early because seats and scholarships are limited. An Application Advisor makes contact within 2-3 business days of submission. Optional internship stream extends the program.",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Undergraduate degree; WES evaluation required for degrees from outside North America before an offer is made. Most candidates have at least 2 years of work experience.",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "At least 24 in Speaking and Writing",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if you graduated from an English-language university or studied in English",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, Executive Assessment or GRE (within 5 years; GMAT superscore used) is expected and affects scholarships. Waivers for CFA Level I+, CPA CFE/designation, P.Eng, PMP, competitive LSAT/MCAT, or Queen's undergrad GPA 3.5+.",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Cover letter (current responsibilities, accomplishments, reasons for applying, professional and personal goals) plus a video essay: three timed video responses to random questions and one written response",
+        "note": "No fixed written essay prompts; video questions are random.",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "Current or previous supervisors; a client or mentor can replace one",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "other_documents": [
+        "CV",
+        "official transcripts",
+        "WES evaluation (non-North American degree)",
+        "GMAT/EA/GRE score or waiver",
+        "English test score",
+        "cover letter",
+        "video essay"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Compulsory if invited; with the Admissions Committee in person or on Zoom",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/admissions/index.php"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "No application fee",
+        "tuition_per_year": 110000,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027",
+        "tuition_note": "International all-inclusive program fee for the 12-month January 2027 class (CAD 110,033 with internship). Includes books and case materials. Plus about CAD 1,600 student activity fees and UHIP. CAD 6,000 non-refundable deposit.",
+        "living_cost_per_year": 19000,
+        "living_currency": "CAD",
+        "living_source_note": "Smith estimates CAD 18,000-20,000 per year; midpoint shown",
+        "source_url": "https://smith.queensu.ca/mba_programs/mba/program-details/fees.php"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Smith Full-Time MBA scholarships",
+            "amount_text": "70% of Full-time MBA students receive scholarships; amounts not listed",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://smith.queensu.ca/mba_programs/mba/program-details/fees.php"
+          },
+          {
+            "name": "Libro Credit Union student loan (non-co-signed)",
+            "amount_text": "Limited number; selected at offer stage on merit, leadership and need",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://smith.queensu.ca/mba_programs/mba/program-details/fees.php"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Stronger test scores linked to larger scholarships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2027: 63 students, 16% international plus 16% permanent residents, average 4 years work experience, average age 28.",
+          "source_url": "https://smith.queensu.ca/mba_programs/mba/our-students/class-profile.php"
+        },
+        "employment": {
+          "note": "Class of 2025: 82% accepted an offer before graduation; average total compensation CAD 113,490.",
+          "source_url": "https://smith.queensu.ca/mba_programs/mba/get_to_know.php"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "12-month MBA starting each January. Small cohort.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: rolling, no fixed deadlines published",
+          "essays.items: no fixed prompts (cover letter + random video questions)",
+          "english.ielts_min_band: not stated",
+          "outcomes: average GMAT not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Smith Master of International Business (MIB), 12-month single degree",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smith.queensu.ca/grad_studies/mib/program-details/admission-requirements.php",
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/admission-requirements.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": true,
+        "notes": "Pre-experience program. 16- and 24-month options and double-degree routes with partner schools also exist.",
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling, subject to availability; apply early"
+          }
+        ],
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/application-process.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in business or any discipline, B+ (about 75%) in final two years; non-business grads need prerequisites in financial accounting, macroeconomics, finance and marketing. Smith requires WES course-by-course evaluation for degrees from outside North America.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/admission-requirements.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 24 in speaking and writing (Smith general requirement)",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE and Duolingo not listed by Smith",
+        "waiver_note": "Not required for graduates of an English-language university",
+        "source_url": "https://smith.queensu.ca/about/international-information.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "Required for non-business degree holders (GMAT 600 / Focus 565 or GRE 315); business grads below B+ may also need it.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/admission-requirements.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Cover letter on relevant skills including international experience, plus a video essay with three randomized questions (no advance preparation)",
+        "note": "",
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/application-process.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/application-process.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "CV",
+        "official transcripts",
+        "WES evaluation",
+        "GMAT/GRE (if applicable)",
+        "cover letter",
+        "video essay"
+      ],
+      "interview": {
+        "type": "required",
+        "note": "Interview with an admissions committee member, by phone or in person",
+        "source_url": "https://smith.queensu.ca/grad_studies/mib/program-details/application-process.php",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Smith international page says no application fee for postgraduate programs (other Smith program pages list CAD 125); not confirmed for MIB",
+        "tuition_per_year": 59508,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "12-month program, Sept 2026 start, international: tuition CAD 55,323 + program fee CAD 2,574; total CAD 59,507.82",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application deadline: rolling, no dates",
+          "application_fee: conflicting Smith statements",
+          "english: MIB page lists no scores; Smith general minimums shown",
+          "tuition: 2026 intake figure"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Smith Master of Entrepreneurship and Innovation (MEI)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "May 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": true,
+        "notes": "PGWP-eligible per program page. Optional online eligibility assessment.",
+        "rounds": [
+          {
+            "name": "Rolling review",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications for May 2027 class reviewed as received; classes fill quickly"
+          }
+        ],
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Undergraduate degree in any field with good standing plus evidence of innovation or entrepreneurship involvement; no work experience needed (corporate innovation stream: 2+ years). WES course-by-course evaluation required for degrees from outside North America.",
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Minimum 24 in speaking and writing (Smith general requirement)",
+        "duolingo": null,
+        "pte": null,
+        "other": "PTE and Duolingo not listed by Smith",
+        "waiver_note": "Required if first language is not English and undergraduate study was not in English; cannot be waived otherwise. Scores from Smith general requirement.",
+        "source_url": "https://smith.queensu.ca/about/international-information.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on admissions page",
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Essay requirements not on admissions page",
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on admissions page",
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "transcripts",
+        "WES evaluation",
+        "English test score (if applicable)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not stated",
+        "source_url": "https://smith.queensu.ca/grad_studies/mei/program-details/admissions.php",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Registrar lists 'Management Innovation & Entrepreneurship (MMIE)' May 2026 international: tuition CAD 48,310 + program fee CAD 10,810 = CAD 59,153.33 total. May be this program under a calendar name; not confirmed.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Scholarship consideration mentioned without details."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "duration_months: not on admissions page",
+          "essays/recommendations: not stated",
+          "tuition: registrar line name differs (MMIE)",
+          "gmat_gre: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "MSc in Computing (Course Work pattern)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 8,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.cs.queensu.ca/graduate/msc/patterns/course-work.php",
+        "source_url": "https://www.cs.queensu.ca/graduate/msc/patterns/course-work.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "notes": "Eight half-courses across systems, theory and applications; can finish coursework in two terms. Not funded; very limited space; September entry only for this pattern. International applicants advised to contact a few relevant faculty.",
+        "rounds": [
+          {
+            "name": "September 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Completed applications; flexible for Canadian applicants only"
+          }
+        ],
+        "source_url": "https://www.cs.queensu.ca/apply/graduate.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Honours bachelor's; international applicants need minimum A (first class) standing.",
+        "source_url": "https://www.cs.queensu.ca/apply/graduate.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 88,
+        "toefl_note": "School of Graduate Studies minimums (iBT 88 with section minimums, as used across Queen's grad programs); department refers to SGS",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "CAEL CE 70",
+        "waiver_note": "",
+        "source_url": "https://smithengineering.queensu.ca/civil/graduate/meng.html",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required",
+        "source_url": "https://www.cs.queensu.ca/apply/graduate.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest",
+        "note": "",
+        "source_url": "https://www.cs.queensu.ca/apply/graduate.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "",
+        "source_url": "https://www.cs.queensu.ca/apply/graduate.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "transcripts",
+        "graduation certificates",
+        "statement of interest"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://www.cs.queensu.ca/apply/graduate.php",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Queen's SGS application fee",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not identified on registrar page (generic 'Various Master Programs' line may apply).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Course Work pattern is not funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: program line not identified",
+          "english: SGS minimums applied, not on department page",
+          "duration: about 8 months coursework, overall length not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Electrical and Computer Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 8,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "notes": "Course-based: 8 courses + seminar, or 6 courses + project; two terms (fall, winter). Internship route not offered 2026-27.",
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "January 31 for international (domestic March 1); page prints no year. International acceptances usually by end of April."
+          }
+        ],
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in engineering or closely related field; international (other countries incl. Indonesia): 75% standing.",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 88,
+        "toefl_note": "New-scale TOEFL 4.5 average with section minimums (W5, S4, R4.5, L4.5) as listed; old iBT equivalent 88",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Duolingo no component below 120; CAEL CE 70; Oxford ELLT 8; Cambridge 185",
+        "waiver_note": "",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required; do not send",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement of purpose mentioned",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "referees submit electronic references",
+        "note": "",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "academic CV",
+        "official transcripts"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://smithengineering.queensu.ca/ece/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 29963,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "General MEng international, 2-term accelerated: CAD 14,981.49 x 2 = CAD 29,962.98 (total CAD 32,555 with ancillary/UHIP)",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "No department funding; MEng students self-funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "recommendations.count: not stated",
+          "living_cost: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Mechanical and Materials Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": true,
+        "notes": "Eight courses (or seven + MECH 898 project), three semesters; no supervisor needed.",
+        "rounds": [
+          {
+            "name": "September 2027",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No hard deadline; apply before March 1 for internal award chances. Notification end of March to July."
+          }
+        ],
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in applied science or engineering with at least B- (70-72.9%, GPA 2.7).",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 88,
+        "toefl_note": "Writing 24, speaking 22, reading 22, listening 20 (or paper 550)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not used",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement or CV mentioned on department page",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "referees (requested after fee paid)",
+        "note": "",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "transcripts"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://smithengineering.queensu.ca/mme/graduate/meng",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 29963,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "General MEng international 3-term: CAD 9,987.66 x 3 = CAD 29,962.98 (total CAD 32,588)",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Self-funded; occasional TA positions (~CAD 3,000) not guaranteed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "deadline: no hard deadline",
+          "living_cost: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), 16-month",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://phs.queensu.ca/node/538",
+        "source_url": "https://phs.queensu.ca/node/538"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "notes": "An Accelerated MPH for experienced professionals (2 years health work) also exists.",
+        "rounds": [
+          {
+            "name": "September 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "January 31 (year not printed); one intake per year. Department's MSc page confirms Jan 31, 2027 firm for international."
+          }
+        ],
+        "source_url": "https://phs.queensu.ca/node/538",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Honours BA/BSc (or applied science/law degree, or MD) with minimum 75% average, plus a for-credit statistics, math or data analysis course at 75%+.",
+        "source_url": "https://phs.queensu.ca/node/538",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "New-scale TOEFL 4.5 average with section minimums (SGS list on department page)",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "CAEL CE 70; Oxford ELLT 8; Cambridge 185",
+        "waiver_note": "",
+        "source_url": "https://phs.queensu.ca/node/484",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required for MPH",
+        "source_url": "https://phs.queensu.ca/node/538",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Interest, 4,000 characters, plus supplemental questions in the online application",
+        "note": "",
+        "source_url": "https://phs.queensu.ca/node/538",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "",
+        "source_url": "https://phs.queensu.ca/node/538",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "official transcripts",
+        "statement of interest"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://phs.queensu.ca/node/538",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 25415,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International MPH: CAD 11,295.66 x 3 terms = CAD 33,886.98 (total CAD 36,512 with fees/UHIP); a 16-month program spans more terms, so total may be higher Stored here as a yearly figure: the program total of CAD 33,887 spread over 16 months.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "english: taken from department's SGS list on a sister program page",
+          "living_cost: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-queens-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Queen's University",
+        "country": "Canada",
+        "city": "Kingston",
+        "control": "public",
+        "website": "https://www.queensu.ca",
+        "international_page_url": "https://www.queensu.ca/admission/applying/admission-requirements/indonesia"
+      },
+      "program": {
+        "name": "Master of Urban and Regional Planning (MPL)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.queensu.ca/geographyandplanning/surp/",
+        "source_url": "https://www.queensu.ca/geographyandplanning/surp/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "notes": "Two-year accredited planning program.",
+        "rounds": [
+          {
+            "name": "September 2027 (international advised)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-31",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants advised to apply by January 31 (no year printed)"
+          },
+          {
+            "name": "September 2027 (awards deadline)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "March 1 with awards consideration; later applications rolling if spots remain"
+          }
+        ],
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's/honours with minimum B+; A- in final two years preferred. Social sciences, humanities, engineering, architecture or sciences.",
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "At least 25 in each section",
+        "duolingo": null,
+        "pte": 65,
+        "other": "CAEL CE 70; TOEFL paper 600",
+        "waiver_note": "Scores valid two years",
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned",
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of interest on your interest in urban and regional planning and how you would address your topic",
+        "note": "",
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic (professional accepted if out of university 4+ years)",
+        "note": "",
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "official transcripts",
+        "statement of interest"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview",
+        "source_url": "https://www.queensu.ca/geographyandplanning/planning/future-students/admissions",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 120,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; CAD 500 acceptance deposit",
+        "tuition_per_year": 35770,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Urban and Regional Planning international, per year: CAD 11,923.44 x 3 terms (total CAD 38,396 with fees)",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.queensu.ca/registrar/tuition-fees/graduate",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Internal, external and professional awards listed without amounts."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: not captured"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "school": "HEC Montréal",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-hec-montreal-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "HEC Montréal",
+        "country": "Canada",
+        "city": "Montréal",
+        "control": "public",
+        "website": "https://www.hec.ca",
+        "international_page_url": "https://www.hec.ca/en/programs/language-requirements/index.html"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027 (September)",
+          "Winter 2028 (January)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://hec.ca/programmes/baccalaureats/baa/admission/",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall term (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Standing deadline; Winter term 1 June. No summer admission."
+          }
+        ],
+        "rolling": false,
+        "notes": "HEC Montréal's only bachelor's is the BBA (BAA), 90 credits.",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "CEGEP-style preparatory year with maths",
+          "60 ECTS university year with 12/20 average incl. maths",
+          "30-credit university year with 2.7/4.3 incl. calculus, linear algebra and a third maths course",
+          "IB Diploma (with one of the same options)"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Holders of a foreign secondary diploma (applies to Indonesian SMA) need a preparatory year or a year of university with specified maths courses.",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No English test needed to apply; bilingual path students take an online English test before term.",
+        "duolingo": null,
+        "pte": null,
+        "other": "French at intermediate-advanced level is required for every BBA path (schooling, a recognised French test, or language courses).",
+        "waiver_note": "",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "tests": {
+        "sat_act": "not_considered",
+        "gmat_gre": "not_applicable",
+        "note": "No SAT/ACT mentioned.",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay mentioned.",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned.",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "other_documents": [
+        "secondary and university transcripts",
+        "diplomas",
+        "proof of French",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "About CAD 102,500 for the full 90-credit BBA at the international rate (approximate, indexed yearly).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://hec.ca/programmes/baccalaureats/baa/admission/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business (BBA)",
+          "note": "French required on all paths; bilingual path adds English; trilingual mention adds Spanish."
+        }
+      ],
+      "notes": "Not an option for students without French.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.application_fee: BBA fee not confirmed",
+          "costs.tuition_per_year: only approximate full-programme total published",
+          "funding: BBA scholarships not found",
+          "recommendations/documents: checklist not readable"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-hec-montreal-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "HEC Montréal",
+        "country": "Canada",
+        "city": "Montréal",
+        "control": "public",
+        "website": "https://www.hec.ca",
+        "international_page_url": "https://www.hec.ca/en/programs/language-requirements/index.html"
+      },
+      "program": {
+        "name": "MBA (1-year full-time, English)",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hec.ca/en/programs/mba/index.html",
+        "source_url": "https://www.hec.ca/en/programs/mba/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Reply 4-6 weeks after deadline."
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants should apply by Round 3."
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Too late for most study permits."
+          }
+        ],
+        "rolling": false,
+        "notes": "Round dates are standing dates on the MBA page (year not printed); mapped to September 2027 intake.",
+        "source_url": "https://www.hec.ca/en/programs/mba/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate degree of at least 90 credits or equivalent, plus at least 3 years of full-time work experience (internships excluded).",
+        "source_url": "https://www.hec.ca/en/programs/mba/index.html"
+      },
+      "english": {
+        "ielts_overall": 5.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "'Intermediate-advanced' level: TOEFL iBT 72-94 (tests before 21 Jan 2026) or 4-4.5 on the new scale; IELTS Academic 5.5-6.5. Lowest figure in band shown.",
+        "duolingo": null,
+        "pte": 50,
+        "other": "Cambridge FCE or LinguaSkill 160-179; TOEIC L&R 601+ and S&W 150+",
+        "waiver_note": "Exempt with high school entirely in English or 60 university credits completed in English at an English-language university. Results valid 2 years.",
+        "source_url": "https://www.hec.ca/programmes/exigences-linguistiques/tests_anglais.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "Official GMAT, GRE or TAGE MAGE results required.",
+        "source_url": "https://www.hec.ca/en/programs/online-admission/mba/step-1/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Where would you like to take your career after completing an MBA at HEC Montréal?",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "If you have applied before, explain how your application has changed since your last application.",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "Letter of intent (500 words) plus 4 pre-recorded Kira Talent video questions",
+        "note": "Kira link sent within a week of applying.",
+        "source_url": "https://www.hec.ca/en/programs/online-admission/mba/step-1/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one on professional skills, ideally a supervisor",
+        "note": "Submitted on the Registrar's Office form.",
+        "source_url": "https://www.hec.ca/en/programs/online-admission/mba/step-1/"
+      },
+      "other_documents": [
+        "official undergraduate transcript",
+        "copy of diploma",
+        "CV",
+        "GMAT/GRE/TAGE MAGE score",
+        "proof of English",
+        "certified translations if needed"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira Talent video essays; committee may ask for an individual meeting.",
+        "source_url": "https://www.hec.ca/en/programs/online-admission/mba/step-1/"
+      },
+      "costs": {
+        "application_fee": 346.23,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International rate; non-refundable.",
+        "tuition_per_year": 65889.16,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Full 54-credit programme at the international rate (tuition CAD 60,916.86 + fees CAD 4,972.30); excludes mandatory health insurance. 2027-28 rates not yet published.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.hec.ca/sites/default/files/2026-09/tuition-fees-1-year-mba.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MBA international admission scholarship",
+            "amount_text": "CAD 15,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/programs/mba/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Admitted international applicants paying the international rate get CAD 15,000 automatically."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Full-time one-year MBA offered in English or French in downtown Montréal; includes summer term.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition: 2027-28 rates not published",
+          "outcomes: class profile and employment not found on page read",
+          "costs.living_cost_per_year: not found",
+          "application.rounds: year not printed on round dates"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-hec-montreal-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "HEC Montréal",
+        "country": "Canada",
+        "city": "Montréal",
+        "control": "public",
+        "website": "https://www.hec.ca",
+        "international_page_url": "https://www.hec.ca/en/programs/language-requirements/index.html"
+      },
+      "program": {
+        "name": "MSc Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027 (September)",
+          "Winter 2028 (January)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hec.ca/en/programs/masters/master-finance/index.html",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-finance/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for applicants needing a study permit."
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "No summer admission. Standing deadlines as stated on the programme page; year not printed.",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-finance/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised degree giving access to a master's (180 ECTS) in management or related field with average at least 12/20 or comparable (Canadian scale: 3.0/4.3).",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-finance/index.html"
+      },
+      "english": {
+        "ielts_overall": 5.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "'Intermediate-advanced' level: TOEFL iBT 72-94 (tests before 21 Jan 2026) or 4-4.5 on the new scale; IELTS Academic 5.5-6.5. Lowest figure in band shown.",
+        "duolingo": null,
+        "pte": 50,
+        "other": "Cambridge FCE or LinguaSkill 160-179; TOEIC L&R 601+ and S&W 150+",
+        "waiver_note": "Exempt with high school entirely in English or 60 university credits completed in English at an English-language university. Results valid 2 years.",
+        "source_url": "https://www.hec.ca/programmes/exigences-linguistiques/tests_anglais.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT, GRE or TAGE MAGE required for applicants educated abroad unless they have 45 Canadian undergraduate or 30 Canadian graduate credits.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Cover letter, max 1 page, answering: choice of program, career goals, fields of interest, and (optional) work experience",
+        "note": "",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "preferably professors, otherwise people from your work environment",
+        "note": "At least two.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "other_documents": [
+        "official transcripts",
+        "university diplomas",
+        "proof of English",
+        "cover letter",
+        "passport",
+        "CV"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "costs": {
+        "application_fee": 346.23,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable.",
+        "tuition_per_year": 29212,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total for the 45-credit MSc (supervised project) at the international rate: tuition CAD 35,790.30 plus institutional fees CAD 3,159.16; programme takes 16-24 months. Excludes mandatory health insurance. Stored here as a yearly figure: the program total of CAD 38,949 spread over 16 months.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.hec.ca/sites/default/files/2026-09/tuition-fees-msc-supervised-project.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Entrance scholarships (MSc)",
+            "amount_text": "CAD 2,000 to 10,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+          },
+          {
+            "name": "Differential tuition exemption (international)",
+            "amount_text": "Exemption from international differential fee (limited; some by country quota)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/students/tuition-fees/exemptions-international/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Research council awards (SSHRC/NSERC/FRQ) generally need Canadian status; MITACS internships CAD 15,000."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Courses listed in English with French equivalents; PGWP-eligible. Eligible supervised-project students can get FRM exam scholarships (GARP partnership).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not found",
+          "eligibility_indonesia: no Indonesia-specific GPA equivalence published",
+          "english: exact score within 'intermediate-advanced' band set per program not stated; lowest band value recorded",
+          "application.rounds: deadline year not printed (standing dates)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-hec-montreal-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "HEC Montréal",
+        "country": "Canada",
+        "city": "Montréal",
+        "control": "public",
+        "website": "https://www.hec.ca",
+        "international_page_url": "https://www.hec.ca/en/programs/language-requirements/index.html"
+      },
+      "program": {
+        "name": "MSc International Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027 (September)",
+          "Winter 2028 (January)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for applicants needing a study permit."
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "No summer admission. Standing deadlines as stated on the programme page; year not printed.",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Recognised degree giving access to a master's (180 ECTS) in business or related field with average at least 12/20 or comparable (Canadian scale: 3.0/4.3).",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+      },
+      "english": {
+        "ielts_overall": 5.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "'Intermediate-advanced' level: TOEFL iBT 72-94 (tests before 21 Jan 2026) or 4-4.5 on the new scale; IELTS Academic 5.5-6.5. Lowest figure in band shown.",
+        "duolingo": null,
+        "pte": 50,
+        "other": "Cambridge FCE or LinguaSkill 160-179; TOEIC L&R 601+ and S&W 150+",
+        "waiver_note": "Exempt with high school entirely in English or 60 university credits completed in English at an English-language university. Results valid 2 years.",
+        "source_url": "https://www.hec.ca/programmes/exigences-linguistiques/tests_anglais.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Optional but strongly recommended for applicants who studied abroad.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Cover letter, max 1 page, answering: choice of program, career goals, fields of interest, and (optional) work experience",
+        "note": "",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "preferably professors, otherwise people from your work environment",
+        "note": "At least two.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "other_documents": [
+        "official transcripts",
+        "university diplomas",
+        "proof of English",
+        "cover letter",
+        "passport",
+        "CV"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "costs": {
+        "application_fee": 346.23,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable.",
+        "tuition_per_year": 29212,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total for the 45-credit MSc (supervised project) at the international rate: tuition CAD 35,790.30 plus institutional fees CAD 3,159.16; programme takes 16-24 months. Excludes mandatory health insurance. Stored here as a yearly figure: the program total of CAD 38,949 spread over 16 months.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.hec.ca/sites/default/files/2026-09/tuition-fees-msc-supervised-project.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Entrance scholarships (MSc)",
+            "amount_text": "CAD 2,000 to 10,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+          },
+          {
+            "name": "Differential tuition exemption (international)",
+            "amount_text": "Exemption from international differential fee (limited; some by country quota)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/students/tuition-fees/exemptions-international/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Research council awards (SSHRC/NSERC/FRQ) generally need Canadian status; MITACS internships CAD 15,000."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Graduate roles listed: business development coordinator, international affairs advisor (no figures).",
+          "source_url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Courses listed in English with French equivalents; PGWP-eligible.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not found",
+          "eligibility_indonesia: no Indonesia-specific GPA equivalence published",
+          "english: exact score within 'intermediate-advanced' band set per program not stated; lowest band value recorded",
+          "application.rounds: deadline year not printed (standing dates)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-hec-montreal-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "HEC Montréal",
+        "country": "Canada",
+        "city": "Montréal",
+        "control": "public",
+        "website": "https://www.hec.ca",
+        "international_page_url": "https://www.hec.ca/en/programs/language-requirements/index.html"
+      },
+      "program": {
+        "name": "MSc Data Science and Business Analytics",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027 (September)",
+          "Winter 2028 (January)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hec.ca/en/programs/masters/master-data-science-business-analytics/index.html",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-data-science-business-analytics/index.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Deadline for applicants needing a study permit."
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "No summer admission. Standing deadlines as stated on the programme page; year not printed.",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-data-science-business-analytics/index.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree of at least 90 credits (Canadian) or equivalent in business or related field; engineering, computer science, maths, statistics, finance prioritised. GPA 3.0/4.3 or 12/20.",
+        "source_url": "https://www.hec.ca/en/programs/masters/master-data-science-business-analytics/index.html"
+      },
+      "english": {
+        "ielts_overall": 5.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 72,
+        "toefl_note": "'Intermediate-advanced' level: TOEFL iBT 72-94 (tests before 21 Jan 2026) or 4-4.5 on the new scale; IELTS Academic 5.5-6.5. Lowest figure in band shown.",
+        "duolingo": null,
+        "pte": 50,
+        "other": "Cambridge FCE or LinguaSkill 160-179; TOEIC L&R 601+ and S&W 150+",
+        "waiver_note": "Exempt with high school entirely in English or 60 university credits completed in English at an English-language university. Results valid 2 years.",
+        "source_url": "https://www.hec.ca/programmes/exigences-linguistiques/tests_anglais.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Optional but strongly recommended for applicants who studied abroad.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Cover letter, max 1 page, answering: choice of program, career goals, fields of interest, and (optional) work experience",
+        "note": "",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "preferably professors, otherwise people from your work environment",
+        "note": "At least two.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "other_documents": [
+        "official transcripts",
+        "university diplomas",
+        "proof of English",
+        "cover letter",
+        "passport",
+        "CV"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.hec.ca/en/programs/masters-degrees/admission-application/index.html"
+      },
+      "costs": {
+        "application_fee": 346.23,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable.",
+        "tuition_per_year": 29212,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total for the 45-credit MSc (supervised project) at the international rate: tuition CAD 35,790.30 plus institutional fees CAD 3,159.16; programme takes 16-24 months. Excludes mandatory health insurance. Stored here as a yearly figure: the program total of CAD 38,949 spread over 16 months.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.hec.ca/sites/default/files/2026-09/tuition-fees-msc-supervised-project.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Entrance scholarships (MSc)",
+            "amount_text": "CAD 2,000 to 10,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/programs/masters/master-international-business/index.html"
+          },
+          {
+            "name": "Differential tuition exemption (international)",
+            "amount_text": "Exemption from international differential fee (limited; some by country quota)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hec.ca/en/students/tuition-fees/exemptions-international/index.html"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Research council awards (SSHRC/NSERC/FRQ) generally need Canadian status; MITACS internships CAD 15,000."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Placement rate 'nearly 100%' (programme page); roles: business analyst, BI analyst.",
+          "source_url": "https://www.hec.ca/en/programs/masters/master-data-science-business-analytics/index.html"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Courses listed in English with French equivalents; PGWP-eligible.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not found",
+          "eligibility_indonesia: no Indonesia-specific GPA equivalence published",
+          "english: exact score within 'intermediate-advanced' band set per program not stated; lowest band value recorded",
+          "application.rounds: deadline year not printed (standing dates)"
+        ]
+      }
+    }
+  ]
+}

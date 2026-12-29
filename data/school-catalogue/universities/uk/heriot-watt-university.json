@@ -1,0 +1,1206 @@
+{
+  "school": "Heriot-Watt University",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-heriot-watt-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hw.ac.uk/study/how-to-apply",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "application": {
+        "platforms": [
+          "UCAS",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "UCAS main deadline for 2027 entry; international applicants may apply later if places remain, or use Heriot-Watt's own form."
+          }
+        ],
+        "rolling": false,
+        "notes": "UCAS institution code H24. Scottish honours degrees are normally 4 years.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "Foundation year (e.g. Engineering with Foundation at Edinburgh, or foundation at Dubai/Malaysia campuses)",
+          "A-levels",
+          "IB Diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia page: STTB/SMA holders need a foundation course in Year 1. Page appears older and names Dubai and Malaysia campuses.",
+        "source_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 (R18 L17 S20 W21) for tests before 21 Jan 2026; new format 4 overall, writing 4.5.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Actuarial and Translating programmes need IELTS 6.5",
+        "waiver_note": "Waived for UKVI majority-English nationals or A-level English C / IB English SL4/HL4 within 5 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total",
+        "note": "UCAS prompts.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic via UCAS reference",
+        "note": "",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": null,
+        "tuition_note": "International fees vary by programme (see each programme's fees tab). Example: BSc Engineering with Foundation £20,880 per year on UCAS (year not stated). Overseas self-funders pay an advance fee instalment.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.hw.ac.uk/study/fees-and-funding/tuition-fees/undergraduate-tuition-fees"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Engineering",
+          "note": "Engineering with Foundation (A-level DEE-CD incl. Maths or a science) is a route for students without full entry grades."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition_per_year: no single international UG fee published",
+          "eligibility_indonesia: Indonesia page is old; Edinburgh foundation route for SMA holders not confirmed",
+          "costs.application_fee: UCAS fee not checked",
+          "costs.living_cost_per_year: not found",
+          "application.rounds: international late deadline not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://hw.ac.uk/study/postgraduate/finance",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Minimum 2:2 or equivalent in Economics, Accountancy, Finance or Business; unrelated degrees accepted with evidence of numerical ability. Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5. Non-STEM programmes need IELTS writing 6.0 (PTE writing 63, Duolingo writing 115).",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 22528,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027/January 2028 intake; January 2027 intake £21,872. January start runs 16 months.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://hw.ac.uk/study/postgraduate/finance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "essays/recommendations: requirements not stated on programme page",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc International Business Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://hw.ac.uk/study/postgraduate/international-business-management",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Minimum 2:2 or equivalent in any subject, with evidence of essay writing and critical thinking. Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5. Non-STEM programmes need IELTS writing 6.0 (PTE writing 63, Duolingo writing 115).",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 25704,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027/January 2028 intake; January 2027 intake £24,952.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "essays/recommendations: requirements not stated on programme page",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://hw.ac.uk/study/postgraduate/data-science",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Second-class honours or equivalent with substantial computer science and programming; others may take the 2-year version (September only). Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 27080,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027/January 2028 intake; January 2027 intake £26,296.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://hw.ac.uk/study/postgraduate/data-science"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate Scholarship for Academic Excellence in MSc Data Science",
+            "amount_text": "£2,000 tuition reduction",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-scholarship-for-academic-excellence-in-msc-data-science"
+          },
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "essays/recommendations: requirements not stated on programme page",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Minimum 2:2 or equivalent with evidence of computing/programming, design or creative digital skills; work or project experience considered. Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "other_documents": [
+        "CV",
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 27080,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027/January 2028 intake; January 2027 intake £26,296.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://hw.ac.uk/study/postgraduate/artificial-intelligence"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "essays/recommendations: requirements not stated on programme page",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc Civil Engineering and Construction Management",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Minimum 2:2 or equivalent with knowledge of water, structures, geotechnics or materials and some numeracy; industry experience considered. Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 27080,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027/January 2028 intake; January 2027 intake £26,296.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/civil-engineering-construction-management"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited route to Chartered Engineer status (body not named on page).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "essays/recommendations: requirements not stated on programme page",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc Advanced Structural Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Minimum 2:2 in a related subject such as structural engineering; professional institution membership considered. Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 27080,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027 intake.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.hw.ac.uk/study/postgraduate/advanced-structural-engineering"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "September start only. Accredited route to Chartered Engineer status.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "essays/recommendations: requirements not stated on programme page",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-heriot-watt-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Heriot-Watt University",
+        "country": "United Kingdom",
+        "city": "Edinburgh",
+        "control": "public",
+        "website": "https://www.hw.ac.uk",
+        "international_page_url": "https://www.hw.ac.uk/study/international/uk/indonesia.htm"
+      },
+      "program": {
+        "name": "MSc Construction Project Management",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://hw.ac.uk/study/postgraduate/construction-project-management",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admission",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No deadline on programme page; September and January intakes (next intake January 2027)."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply with Heriot-Watt's online postgraduate application form.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Minimum 2:2 or equivalent in a relevant or non-relevant subject, with essay-writing evidence and a personal statement showing interest. Indonesia page: most master's need a good first degree in a relevant subject (no GPA given).",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 79,
+        "toefl_note": "79 overall (R18 L17 S20 W21) for tests before 21 Jan 2026; new-format tests: 4 overall, none below 4, writing 4.5.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Cambridge C1 Advanced 169-175; Oxford ELLT 6; LanguageCert SELT 65",
+        "waiver_note": "Waived for degrees from UKVI majority-English countries; English-taught undergraduate degree with a confirming letter may be accepted in some cases. Tests valid 2 years.",
+        "source_url": "https://www.hw.ac.uk/study/how-to-apply/entry-requirements/english-language-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement showing interest in the subject",
+        "note": "Mentioned in entry requirements; length not stated.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated on programme page.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "other_documents": [
+        "degree certificate",
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 25704,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee for September 2027/January 2028 intake; January 2027 intake £24,952.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://hw.ac.uk/study/postgraduate/construction-project-management"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Merit Scholarship",
+            "amount_text": "Partial first-year fee reduction; amount varies by region",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries/international-merit-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "University says over £6 million in fee and stipend scholarships; 20% alumni discount."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "University-wide: almost 90% in employment or further study (Graduate Outcomes 2024).",
+          "source_url": "https://hw.ac.uk/study/postgraduate/international-business-management"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Accredited by CIOB and RICS.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published on programme page",
+          "application_fee: not stated",
+          "recommendations: not stated; personal statement length not stated",
+          "costs.living_cost_per_year: no university estimate found",
+          "eligibility_indonesia: no S1 GPA equivalence published",
+          "outcomes: programme-level outcomes not published"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2147 @@
+{
+  "school": "Loughborough University",
+  "country": "United Kingdom",
+  "records": [
+    {
+      "record_id": "uk-loughborough-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 36,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/undergraduate/",
+        "source_url": "https://www.lboro.ac.uk/study/undergraduate/courses/international-business/"
+      },
+      "application": {
+        "platforms": [
+          "UCAS"
+        ],
+        "rounds": [
+          {
+            "name": "UCAS equal consideration date",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-13",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Main deadline for most courses for 2027 entry. Oxford/Cambridge and most medicine/dentistry/vet courses close 15 October."
+          },
+          {
+            "name": "UCAS final deadline (late applications, subject to places)",
+            "type": "other",
+            "binding": false,
+            "deadline": "2027-09-23",
+            "deadline_time": "18:00",
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last date UCAS accepts 2027 entry applications; universities may already be full."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via UCAS. Many courses have a 4-year option with a placement year (charged at 20% of fee). Foundation applicants apply via ONCAMPUS Loughborough.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "no",
+        "foundation_required": "yes",
+        "accepted_alternatives": [
+          "Foundation Year (ONCAMPUS Loughborough International Foundation Programme, or another approved foundation)",
+          "A-levels",
+          "IB Diploma"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "SMA/MA Ijazah holders must complete a suitable Foundation Year; A-level or IB holders considered for direct entry.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "No admissions tests listed for typical courses.",
+        "source_url": "https://www.lboro.ac.uk/study/undergraduate/courses/international-business/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to study this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "How have your qualifications and studies helped you to prepare for this course or subject?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What else have you done to prepare outside of education, and why are these experiences useful?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "UCAS personal statement: 3 questions, 4,000 characters total including spaces, minimum 350 characters per answer; one statement for all 5 choices",
+        "note": "Prompts set by UCAS, apply to all UK universities",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (school) via UCAS reference",
+        "note": "UCAS requires one reference.",
+        "source_url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test certificate",
+        "passport"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Selected on UCAS application; interview only in exceptional cases.",
+        "source_url": "https://www.lboro.ac.uk/study/undergraduate/courses/international-business/"
+      },
+      "costs": {
+        "application_fee": 34.5,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "UCAS 2027 fee, up to 5 choices.",
+        "tuition_per_year": 25950,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International fee for BSc International Business (Band 1a). Bands for 2027 entry: £25,500 to £35,000 per year; BEng Civil Engineering £31,500. Fees likely to rise in later years.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month for living costs excluding rent (page updated Aug 2026); no annual figure given.",
+        "source_url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/fees/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "International Excellence Scholarship (UG, September 2027)",
+            "amount_text": "Up to £3,000 per year, up to £9,000 total",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/undergraduate/fees-funding/scholarships/international-excellence-scholarships/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Automatic for self-funded international students with Loughborough as firm choice (or OnCampus Loughborough offer) and grades met first sitting, typically AAA (A*AA for some engineering/sport courses)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Business",
+          "note": "BSc International Business: AAB / IB 35 (6,6,5 HL); no required subjects."
+        },
+        {
+          "faculty": "Engineering",
+          "note": "BEng Civil Engineering: ABB incl. Maths / IB 34 incl. HL Maths; £31,500/yr."
+        }
+      ],
+      "notes": "Indonesian SMA graduates enter via a foundation year, typically ONCAMPUS Loughborough.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "living_cost_per_year: only weekly/monthly figure excluding rent published",
+          "ONCAMPUS foundation entry grades for SMA not captured",
+          "outcomes: not published centrally"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Management",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/management/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (table on Indonesia page). 2:2 (55%); designed for non-business graduates but business graduates considered.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/management/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 27000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, September 2027 entry.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/management/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Loughborough Business School. MSc International Business Management (£27,000, Jan or Sep start, 2:2 any subject) is an alternative.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no figures on course page",
+          "english: course page refers to general standard level; higher level for this department not confirmed",
+          "living_cost_per_year: no annual figure"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/data-science/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/data-science/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (table on Indonesia page). 2:2 in any discipline except computer science (CS graduates directed to other MSc programmes).",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/data-science/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 31750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, September 2027 entry.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/data-science/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Conversion-style programme. CS graduates should look at MSc Artificial Intelligence and Data Analytics or MSc Artificial Intelligence.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no figures on course page",
+          "english: course page refers to general standard level; higher level for this department not confirmed",
+          "living_cost_per_year: no annual figure"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/civil-engineering/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/civil-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (table on Indonesia page). 2:1 in a subject closely related to civil engineering; professional institution membership may be considered.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/civil-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 27000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, September 2027 entry.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/civil-engineering/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Employers listed include Arup, AECOM, Network Rail.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no figures on course page",
+          "english: course page refers to general standard level; higher level for this department not confirmed",
+          "living_cost_per_year: no annual figure"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-health/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-health/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (table on Indonesia page). 2:2 (55%) in social science, health/exercise science, medicine, nursing, biomedicine or related; relevant experience considered otherwise.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-health/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 25750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee, September 2027 entry.",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-health/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Course page lists the Excellence Scholarship, but the scholarship page excludes Sport, Exercise and Health Sciences programmes; confirm eligibility.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "outcomes: no figures on course page",
+          "english: course page refers to general standard level; higher level for this department not confirmed",
+          "living_cost_per_year: no annual figure",
+          "funding: Excellence Scholarship eligibility conflicts between course page and scholarship terms"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "The Loughborough Full-Time MBA",
+        "duration_months": 12,
+        "start_terms": [
+          "September 2027"
+        ],
+        "program_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "accessed": "2026-12-28",
+        "degree_type": "mba",
+        "field_group": "business",
+        "format": "full-time",
+        "stem_designated": null
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No MBA deadline found on programme or campaign pages"
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply online via the Loughborough portal. Optional 2-year route with a 45-52 week internship.",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/campaigns/apply-2027/loughborough-business-school/mba-lbs/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "At least 3 years' management/professional experience plus a 2:2 honours degree or equivalent (or approved chartered institute membership / Diploma in Management Studies). MBA page Indonesia table: S1 from accredited university, 2:2 = GPA 2.8, 2:1 = 3.0, First = 3.2.",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/full-time-mba/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "Before 21 Jan 2026: 88, min 21 each; from 21 Jan 2026: 4.5 overall, W/L 4.5, S/R 4.0",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE min 61 each; Duolingo S110 W115 R110 L105",
+        "waiver_note": "University standard PGT requirement; MBA page does not name a band and schools may ask more, so check offer letter",
+        "source_url": "https://lboro.ac.uk/study/apply/english-language-requirements/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not listed in MBA entry requirements",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "accessed": "2026-12-28",
+        "sat_act": "not_applicable"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not described on readable MBA pages",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not described on readable MBA pages",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts and degree certificate",
+        "English test"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not described on readable MBA pages",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee (Loughborough PG, per existing catalogue record)",
+        "tuition_per_year": 34000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International (same as UK), per academic year; 1-year programme",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance GBP 145/week or GBP 630/month excluding rent (from existing record)",
+        "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MBA Progress with Purpose Scholarship",
+            "amount_text": "50% of tuition fees",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/mba-scholarship"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Applied automatically; self-funded applicants with 2:2 (or equivalent) and 3+ years' managerial experience; not combinable with other awards."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Page lists example roles and employers (Graduate Outcomes 2018-2021 grads); no rate or salary",
+          "source_url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Loughborough Business School (triple accredited), Loughborough campus.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: no deadline published",
+          "essays: personal statement requirement not found",
+          "recommendations: not found",
+          "interview: not found",
+          "english: university standard used, MBA-specific band not shown",
+          "outcomes: no class profile or employment figures"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/finance/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/finance/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 (55%) honours or equivalent; quantitative subject helpful but not essential (pre-course reading for non-quantitative applicants); no prior finance study needed.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/finance/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 27000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/finance/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "CFA Program scholarships",
+            "amount_text": "Small number, awarded on merit from semester-one assessments",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/finance/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Triple-accredited school (AACSB, EQUIS, AMBA); CFA Institute University Affiliation Program.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Business Analytics with Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 (55%) honours, preferably in a quantitative subject (engineering, maths, physics, psychology, economics, business); others considered case by case with strong quantitative ability.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE may be requested to verify numeracy.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 27000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/"
+          },
+          {
+            "name": "Loughborough Business School Scholarship",
+            "amount_text": "Up to GBP 3,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/business-analytics-artificial-intelligence/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/computer-science/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/computer-science/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 honours in any subject (conversion-style); recent computer science graduates are steered to other MSc options; non-standard backgrounds assessed case by case.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/computer-science/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 31750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/computer-science/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/computer-science/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/artificial-intelligence/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/artificial-intelligence/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 honours in a computer-related subject (computer science, computer engineering, IT, information security, software engineering) including programming modules.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/artificial-intelligence/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 31750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/artificial-intelligence/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/artificial-intelligence/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Construction Project Management",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/construction-project-management/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/construction-project-management/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 (55%) honours or equivalent in a built-environment subject; professional institution membership may be considered instead of a degree.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/construction-project-management/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 27000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/construction-project-management/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/construction-project-management/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "CIOB accredited.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "Loughborough",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Electrical and Electronic Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/electrical-electronic-engineering/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/electrical-electronic-engineering/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). Honours degree typically 2:2 or above, ideally in engineering or a physical science; non-standard applicants with significant relevant work experience considered.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/electrical-electronic-engineering/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 31750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/electrical-electronic-engineering/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/electrical-electronic-engineering/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Not yet IET accredited; university will seek accreditation (designed to AHEP4).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc International Relations (Loughborough University London)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "January 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/international-relations/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/international-relations/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 honours (50% in final year) or equivalent in any subject.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/international-relations/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 27000,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page (September 2027 entry); January 2027 entry: GBP 21,300 incl. GBP 5,000 London 10th Anniversary Award",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/international-relations/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition (awards cannot be combined)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/international-relations/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Taught at Loughborough University London (Queen Elizabeth Olympic Park). Intakes January 2027 (full-time) and September 2027.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-loughborough-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Loughborough University",
+        "country": "United Kingdom",
+        "city": "London",
+        "control": "public",
+        "website": "https://www.lboro.ac.uk",
+        "international_page_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/"
+      },
+      "program": {
+        "name": "MSc Public Policy (Loughborough University London)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "January 2027",
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-policy/",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-policy/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (September 2027)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-08-23",
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "New applications with all documents (incl. ATAS if needed). Offer acceptance by 30 Aug 2027; CAS deposit by 23 Aug 2027. Popular programmes may close earlier."
+          }
+        ],
+        "rolling": true,
+        "notes": "No application fee.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "S1 from accredited university: GPA 3.2 = First, 3.0 = 2:1, 2.8 = 2:2 (Loughborough Indonesia page). 2:2 honours (50% in final year) or equivalent in any subject.",
+        "source_url": "https://www.lboro.ac.uk/international/country/indonesia/applicationinformation/entryrequirements/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 88,
+        "toefl_note": "88 with 21 in each section (tests before 21 Jan 2026); new format 4.5 overall (W/L 4.5, S/R 4.0)",
+        "duolingo": 120,
+        "pte": 65,
+        "other": "PTE needs 61 in each; Duolingo S110 W115 R110 L105; Cambridge CAE grade C/180, CPE C/200; LanguageCert, Oxford ELLT, Trinity ISE III also listed",
+        "waiver_note": "Waived for degrees from listed majority-English countries or UK study; medium-of-instruction letters not accepted. Some departments ask for higher levels.",
+        "source_url": "https://www.lboro.ac.uk/study/apply/english-language-requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-policy/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement about 500 words: why this programme, modules of interest, skills and experience, career plans, any gaps",
+        "note": "",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "academic (current or most recent institution)",
+        "note": "Some programmes also ask for a professional reference.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "other_documents": [
+        "transcripts (certified)",
+        "degree certificate",
+        "English test certificate"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned in application guidance.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/apply/taught-applications/how-start-application/"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "No application fee.",
+        "tuition_per_year": 25750,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee from course page (September 2027 entry); January 2027 entry: GBP 20,000 incl. GBP 5,000 London 10th Anniversary Award",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "University guidance: £145/week or £630/month excluding rent.",
+        "source_url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-policy/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Excellence Scholarship",
+            "amount_text": "Up to GBP 6,000 off tuition (awards cannot be combined)",
+            "international_eligible": true,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/public-policy/"
+          },
+          {
+            "name": "Postgraduate Excellence Scholarship",
+            "amount_text": "£6,000 off tuition for international students",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lboro.ac.uk/study/postgraduate/fees-funding/masters-funding/excellence-scholarship/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Excellence Scholarship is automatic for self-funded students with a first-class degree or equivalent (Indonesian GPA 3.2 per Indonesia page); excludes Sport, Exercise and Health Sciences programmes and MBAs. Alumni discount up to £3,000 for Loughborough graduates."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Taught at Loughborough University London (Queen Elizabeth Olympic Park). Intakes January 2027 (full-time) and September 2027.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: course page truncated; university-wide PG requirement used (inherited)",
+          "personal statement/references: taken from university-wide guidance (inherited)",
+          "living_cost: not retrieved",
+          "application deadline: none published"
+        ]
+      }
+    }
+  ]
+}

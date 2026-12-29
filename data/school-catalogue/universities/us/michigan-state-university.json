@@ -1,0 +1,2109 @@
+{
+  "school": "Michigan State University",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-michigan-state-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://admissions.msu.edu/apply/international",
+        "source_url": "https://admissions.msu.edu/apply/international/apply-now"
+      },
+      "application": {
+        "platforms": [
+          "Common App",
+          "Coalition",
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-01-15",
+            "applies_to_international": true,
+            "note": "Applying by Nov 1 guarantees a Non-resident Scholarship decision by Jan 15; international scholarship priority date"
+          },
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-31",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications after Feb 1 reviewed on rolling basis while space remains"
+          }
+        ],
+        "rolling": true,
+        "notes": "Confirm by May 1 with enrollment deposit. Submit only one application (MSU app, Common App or Coalition/Scoir). Calendar years inferred from Fall 2027 label; page lists dates without years.",
+        "source_url": "https://admissions.msu.edu/apply/first-year/dates-and-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia: submit certified SMA/STTB transcripts for grades 10-12 (10-11 plus 12 if available while still in school). No minimum grades published; review is competitive/holistic.",
+        "source_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Tests before 21 Jan 2026: 79 with no subscore below 17. Tests on/after 21 Jan 2026 (1-6 scale): 4 overall, no section below 4 except speaking 3.5. Provisional admission: TOEFL 60-78, IELTS 6.0, Duolingo 95-105.",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "PTE 53 with subscores 48+; SAT ERW 510+ (composite 1110+); ACT English 18+ (composite 23+); AP English Lang 4+; IB English 5+; A-level/IGCSE English B or higher",
+        "waiver_note": "Waived for 3 consecutive years of US high school (GPA 3.0+) or 28+ credits at a US college with 3.0+ GPA.",
+        "source_url": "https://admissions.msu.edu/apply/international/language-requirements"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": "not_applicable",
+        "note": "SAT/ACT optional. Fall 2026 first-year middle 50%: GPA 3.5-4.0, ACT 25-31, SAT 1100-1320.",
+        "source_url": "https://admissions.msu.edu/apply/international/apply-now"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Choose one of seven prompts (2026 list): a meaningful interest or talent; a challenge, setback or failure; questioning a belief; an act that surprised you with gratitude; an accomplishment that sparked growth; a topic that makes you lose track of time; topic of your choice. (Paraphrased; see source for exact wording.)",
+            "word_limit": 650,
+            "required": true
+          }
+        ],
+        "personal_statement": "One essay, 250-650 words, from MSU's list of seven prompts (Common App personal essay if applying via Common App)",
+        "note": "Prompts paraphrased, exact text on source page. Essay also helps scholarship consideration.",
+        "source_url": "https://admissions.msu.edu/apply/international/apply-now"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "",
+        "note": "MSU asks applicants NOT to send recommendation letters.",
+        "source_url": "https://admissions.msu.edu/apply/international/apply-now"
+      },
+      "other_documents": [
+        "transcripts (grades 10-12, certified, with English translation)",
+        "English test scores",
+        "passport",
+        "affidavit of support and bank statement (after admission)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not part of the process per application checklist.",
+        "source_url": "https://admissions.msu.edu/apply/international/apply-now"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "No fee waiver mentioned for international applicants",
+        "tuition_per_year": 45040,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International first-year tuition; plus $1,966 fees and taxes. Total estimated cost $73,100.",
+        "living_cost_per_year": 26094,
+        "living_currency": "USD",
+        "living_source_note": "University estimate: food & housing $14,146, books $1,420, personal $3,930, medical $3,998, travel $2,600",
+        "source_url": "https://admissions.msu.edu/cost-aid"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSU Non-resident Scholarship",
+            "amount_text": "$3,000 to $18,000 per year (President's $18k, Provost's $15k, Dean's $12k, 1855 $9k, Beaumont Tower $5k, Global Community Scholars $3k)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-11-01",
+            "url": "https://admissions.msu.edu/cost-aid/scholarships/international"
+          },
+          {
+            "name": "Honors College Excellence Scholarship",
+            "amount_text": "$13,000 per year for 8 semesters (Honors College invitees)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://admissions.msu.edu/cost-aid/scholarships/international"
+          },
+          {
+            "name": "Professorial Assistantship",
+            "amount_text": "About $3,500 per year research position (select Honors invitees)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://admissions.msu.edu/cost-aid/scholarships/international"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit scholarships automatic on admission; apply by Nov 1 for guaranteed decision by Jan 15. Need-based aid for internationals not offered per scholarship page (only merit listed)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Fall 2026 middle 50%: HS GPA 3.5-4.0, ACT 25-31, SAT 1100-1320",
+          "source_url": "https://admissions.msu.edu/apply/international/admission-criteria"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "Honors College",
+          "note": "Invitation-based; includes extra scholarships for internationals"
+        }
+      ],
+      "notes": "Rolling admission; decisions typically 8-12 weeks after file complete.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "high",
+        "gaps": [
+          "essays.items: prompts paraphrased, verbatim text not captured",
+          "outcomes.employment: not published on admissions pages",
+          "need_based_aid_for_international: inferred 'no' from merit-only scholarship page",
+          "undergrad_faculty_notes: per-major requirements not checked"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "M.S. in Finance",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027 (June orientation)"
+        ],
+        "stem_designated": true,
+        "program_url": "https://broad.msu.edu/masters/finance/",
+        "source_url": "https://broad.msu.edu/masters/finance/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-02-21",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-20",
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications accepted anytime, dates are deadlines for complete files. Year not printed on page; assumed 2027 entry. Orientation first week of June.",
+        "source_url": "https://broad.msu.edu/masters/finance/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a 4-year US bachelor's from a recognized institution (Indonesian 4-year S1 fits). Committee emphasizes 2+ years of work experience.",
+        "source_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Program minimum TOEFL iBT 100 (paper 600). Below 103 iBT must take English placement test on arrival. Provisional admission possible with lower/no scores.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://broad.msu.edu/masters/finance/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT 600 or GRE 310 minimum, scores under 5 years old; waiver can be requested at application.",
+        "source_url": "https://broad.msu.edu/masters/finance/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of objectives (no length published)",
+        "note": "",
+        "source_url": "https://broad.msu.edu/masters/finance/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "Ideally at least one from a faculty member",
+        "source_url": "https://broad.msu.edu/masters/finance/admissions"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "diploma",
+        "English test scores",
+        "GMAT/GRE scores",
+        "affidavit of support",
+        "bank statement",
+        "laptop required"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interviews by invitation only",
+        "source_url": "https://broad.msu.edu/masters/finance/faq"
+      },
+      "costs": {
+        "application_fee": 50,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 51000,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program tuition (flat), international/out-of-state rate",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Tuition & aid page could not be loaded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Small cohorts; 98% graduate within three semesters (no size published)",
+          "source_url": "https://broad.msu.edu/masters/finance/"
+        },
+        "employment": {
+          "note": "No placement rate published; page cites national salary ranges only",
+          "source_url": "https://broad.msu.edu/masters/finance/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-designated (OPT up to 36 months). Covers 70%+ of CFA Body of Knowledge. Business analytics MS at Broad is online-only, so MS Finance chosen.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed on page",
+          "english.duolingo/pte: not listed by program",
+          "funding.scholarships: tuition & aid page failed to load",
+          "costs.living_cost_per_year: not published for grad program"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "M.S. in Computer Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority (fellowship consideration)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-31",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall closing",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Later applications may be reviewed without full consideration"
+          },
+          {
+            "name": "Spring 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-09-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Spring 2027 deadline has passed; next spring deadline Sept 15, 2027"
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall offers with funding by early April.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a 4-year US bachelor's; GPA generally 3.2/4.0 or higher.",
+        "source_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "Tests before 21 Jan 2026: 80 overall, R/L/S 19+, W 22+. Tests on/after 21 Jan 2026 (new 1-6 scale): 4.5 overall, R/S 4+, L/W 4.5+. Provisional admission possible with lower scores.",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "PTE 53 with R/L/S 51+, W 59+; MSUELT, MELAB, CELP also accepted",
+        "waiver_note": "Automatic waiver for 4-year bachelor's mostly in person in US/English-speaking country. Programs may set higher minimums.",
+        "source_url": "https://grad.msu.edu/english-language-competency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE highly recommended, not required; recent admits median Q164/V153/AW3.0.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement and personal statement (MSU Graduate School format)",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic (at least two college faculty preferred)",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "degree certificate",
+        "English test scores",
+        "affidavit of support",
+        "bank statement",
+        "published papers (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 shown on MSU Graduate School international application payment screen; waivers arranged through the program.",
+        "tuition_per_year": 34596,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: College of Engineering international rate $1,922 per credit x 18 credits (9 per semester); not a published annual figure. Plus small semester fees.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Teaching/research assistantships and fellowships",
+            "amount_text": "Varies; all applicants automatically considered",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-31",
+            "url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Funding is merit/assistantship based."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Admitted median GRE Q164/V153",
+          "source_url": "https://engineering.msu.edu/academics/majors-degrees/computer-science-ms"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Thesis and non-thesis options; up to 9 transfer credits.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated on page",
+          "costs.tuition_per_year: computed from per-credit rate",
+          "costs.living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "M.S. in Civil Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (with funding consideration)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-31",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions early March; funding acceptance by April 15."
+          },
+          {
+            "name": "Spring (with funding consideration)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-09-30",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For Spring 2028 start"
+          }
+        ],
+        "rolling": false,
+        "notes": "Deferral up to one year allowed.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "B.S. in civil/environmental engineering or related field with GPA 3.0/4.0 or equivalent.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "80 overall with 19 per section and 22 writing",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "Grad School: PTE 53, Duolingo 110",
+        "waiver_note": "Generally waived with a US degree or from English-instruction universities",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; if submitted, minimum Q160/V150/AW3.0.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (plus academic statement per College of Engineering)",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "diploma",
+        "English test scores",
+        "affidavit of support",
+        "bank statement"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 34596,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: Engineering international rate $1,922/credit x 18 credits/year; not a published annual figure. Fee $75 international ($65 domestic).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Research assistantships",
+            "amount_text": "Varies; considered with on-time application",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-31",
+            "url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-ms"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Thesis or project option. Also offered online.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "program.stem_designated: not stated",
+          "costs.tuition_per_year: computed",
+          "costs.living_cost_per_year: not found",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://polisci.msu.edu/mpp/",
+        "source_url": "https://polisci.msu.edu/mpp/application/faqs.html"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (funding)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling review Mar-Jun; internationals advised to submit by March 15"
+          }
+        ],
+        "rolling": true,
+        "notes": "Portal opens Aug 15. Fall entry only.",
+        "source_url": "https://polisci.msu.edu/mpp/application/timeline.html"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Equivalent of a 4-year US bachelor's; admitted average undergrad GPA 3.5.",
+        "source_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "R/L/S 19+, W 22+",
+        "duolingo": 110,
+        "pte": 53,
+        "other": null,
+        "waiver_note": "Waived for US/English-speaking-country bachelor's or AAU master's",
+        "source_url": "https://grad.msu.edu/english-language-competency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required; optional.",
+        "source_url": "https://polisci.msu.edu/mpp/application/admissions.html"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Supplemental question on your quantitative or qualitative research experience (paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Supplemental question on why MSU (paraphrased)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Personal statement, max 2 single-spaced pages",
+        "note": "Writing sample optional",
+        "source_url": "https://polisci.msu.edu/mpp/application/admissions.html"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://polisci.msu.edu/mpp/application/admissions.html"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "English test scores",
+        "writing sample (optional)",
+        "affidavit of support",
+        "bank statement"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "",
+        "source_url": "https://polisci.msu.edu/mpp/application/admissions.html"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 shown on MSU Graduate School international application payment screen; waivers arranged through the program.",
+        "tuition_per_year": 38110,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: core graduate international rate $1,814.75 per credit (Fall 2026/Spring 2027) x 21 credits per year (42-credit program over 2 years). About $76,220 total. Not a published annual figure.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MPP graduate assistantships / IPPSR fellowships",
+            "amount_text": "Stipend, tuition waiver for 9 credits/semester, health insurance (limited)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://polisci.msu.edu/mpp/application/funding-opps.html"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "15-25 students per cohort; several international students each year; average admitted GPA 3.5",
+          "source_url": "https://polisci.msu.edu/mpp/application/faqs.html"
+        },
+        "employment": {
+          "note": "94% employed within six months",
+          "source_url": "https://polisci.msu.edu/mpp/application/faqs.html"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "42 credits incl. internship; evening classes.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.living_cost_per_year: not found",
+          "application.rounds: year not printed, assumed 2027",
+          "costs.tuition_per_year: computed from per-credit rate, assumes 21 credits/year"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://admissions.msu.edu/apply/international/transcript-requirements"
+      },
+      "program": {
+        "name": "Full-Time MBA (incl. STEM MBA option), Eli Broad College of Business",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://broad.msu.edu/masters/mba/",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Fall 2027 applications open; batch rounds whose dates appear only in a graphic (not readable). Decisions typically 30-60 days after a complete application and interview. Apply early: seats shrink each round. English scores must be in the file by the round deadline.",
+        "source_url": "https://broad.msu.edu/masters/mba/faq/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year bachelor's (or three-year bachelor's plus master's). Upload scans of original transcripts and English translations; official sealed documents from the registrar or Ministry after admission; third-party evaluations not accepted.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/international",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 for tests before 2026-01-21; 4.5 on the new scale after. Institutional TOEFL not accepted.",
+        "duolingo": 110,
+        "pte": 70,
+        "other": "Scores below minimums might not be accepted",
+        "waiver_note": "Must be requested (Essay B). Applicants schooled in English can request a waiver, which requires an evaluative interview if shortlisted; other routes cover US degrees and 3+ years US work.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/international",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional, no minimum; recommended if under two years of work experience (with GPA 3.4+). At-home GRE not accepted.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "[Paraphrase] Essay A: your short-term career goals and how the program will help you reach them.",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "[Paraphrase] Essay B: how your personal and professional experiences connect to your candidacy (also used to request an English waiver).",
+            "word_limit": 350,
+            "required": false
+          },
+          {
+            "prompt": "[Paraphrase] Video essay: one practice question, then one recorded question with two minutes to respond.",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Essay A (500 words) plus video essay",
+        "note": "Prompts paraphrased.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional",
+        "note": "One required, two recommended; supervisors preferred.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Resume (1 page)",
+        "Scanned transcripts with translations",
+        "Video essay",
+        "English test score",
+        "Statement of financial proof (within 14 days of admission)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Evaluative, about 30 minutes, Microsoft Teams or on campus, September-June.",
+        "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived only for US citizens and PRs.",
+        "tuition_per_year": 58276,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Same for out-of-state and international; $58,813 with fees and $150 international fee. Total one-year cost for internationals $90,427; multiply by two for program.",
+        "living_cost_per_year": 27616,
+        "living_currency": "USD",
+        "living_source_note": "School 2026-27 international budget: room and board $19,688, personal $3,930, books $1,998, travel $2,000. Health insurance $3,998 extra (budget total $31,614).",
+        "source_url": "https://broad.msu.edu/masters/mba/tuition/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merit fellowships",
+            "amount_text": "$4,000-$32,000 per year for two years; about 90% of students receive one",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://broad.msu.edu/masters/mba/tuition/"
+          },
+          {
+            "name": "Graduate assistantships (quarter-time)",
+            "amount_text": "About $38,000/year value for international students (partial tuition waiver, stipend, health coverage)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://broad.msu.edu/masters/mba/tuition/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "All applicants automatically considered. No nationality restriction stated for merit fellowships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Class of 2027 GMAT avg 604 (median 615), GRE avg 316; average work experience about 4 years; selectivity 12% (Fall 2025). Class size and % international not on pages read.",
+          "source_url": "https://broad.msu.edu/masters/mba/admissions/",
+          "accessed": "2026-12-28"
+        },
+        "employment": {
+          "note": "Class of 2024: average salary $120,000, average signing bonus $20,500. Class of 2026 mean starting compensation $135K as published.",
+          "source_url": "https://broad.msu.edu/masters/mba/",
+          "accessed": "2026-12-28"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM MBA is a track within the Full-Time MBA (quantitative electives), giving 3 years OPT.",
+      "status": {
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: round dates only shown in an image, not readable",
+          "essays.items: prompts paraphrased",
+          "outcomes.class_profile: class size and % international not read"
+        ],
+        "last_verified": "2026-12-28"
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "M.S. in Accounting (MSA), Eli Broad College of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027 (August)",
+          "Summer 2027 (May)",
+          "Spring 2028 (January)"
+        ],
+        "stem_designated": true,
+        "program_url": "https://broad.msu.edu/masters/accounting/",
+        "source_url": "https://broad.msu.edu/masters/accounting/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1 (summer/fall, scholarship consideration)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; assumed 2027 entry"
+          },
+          {
+            "name": "Round 2 (summer/fall, space permitting)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          },
+          {
+            "name": "Spring entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-10-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For spring (January) start; year not printed"
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling admissions, start in fall, spring or summer as space permits. Summer start advised for those who still need prerequisites.",
+        "source_url": "https://broad.msu.edu/masters/accounting/admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor in accounting, or a bachelor including intermediate financial accounting and probability/statistics; cumulative GPA 3.0+ and 3.0+ in upper-level accounting. Non-accounting majors may be admitted but must take accounting major courses. MSU requires the equivalent of a 4-year US bachelor (Indonesian S1 fits).",
+        "source_url": "https://broad.msu.edu/masters/accounting/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Program page states TOEFL iBT total of 5 (new 1-6 scale) with no section below 4; superscores not accepted. Old 0-120 equivalent not given.",
+        "duolingo": 110,
+        "pte": null,
+        "other": null,
+        "waiver_note": "MSU Graduate School automatic waiver for a 4-year bachelor mostly in person in the US or an English-speaking country.",
+        "source_url": "https://broad.msu.edu/masters/accounting/admissions",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "Not required for applicants meeting academic qualifications (e.g. GPA 3.0+); if required, GMAT 550+ or strong GRE.",
+        "source_url": "https://broad.msu.edu/masters/accounting/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Educational and professional goals (essay 1 of 2)",
+            "word_limit": 750,
+            "required": true
+          },
+          {
+            "prompt": "Educational and professional goals (essay 2 of 2)",
+            "word_limit": 750,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two written essays (350-750 words each) plus a two-minute video essay",
+        "note": "Exact essay prompts appear in the application",
+        "source_url": "https://broad.msu.edu/masters/accounting/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic",
+        "note": "One from a faculty member in your major",
+        "source_url": "https://broad.msu.edu/masters/accounting/admissions"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "degree certificate",
+        "English test scores",
+        "video essay",
+        "affidavit of support and bank statement (I-20)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned on admissions page",
+        "source_url": "https://broad.msu.edu/masters/accounting/admissions"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "MSU Graduate School international application fee (USD 75) as recorded in the existing catalogue; program page lists USD 75 only for the iMSA route",
+        "tuition_per_year": 61942,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: MS Accounting international rate USD 2,064.75 per credit x 30 credits (whole program, typically 12 months). Plus semester fees.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Broad MS Accounting scholarships",
+            "amount_text": "Varies",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://broad.msu.edu/masters/accounting/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Applications received by January 15 are considered for scholarships"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "No class profile published",
+          "source_url": "https://broad.msu.edu/masters/accounting/"
+        },
+        "employment": {
+          "note": "About 75% first-time CPA exam pass rate; no placement percentage or salary published",
+          "source_url": "https://broad.msu.edu/masters/accounting/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-designated (OPT up to 36 months). Meets the 150-credit CPA requirement. 30 credits.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed on page",
+          "english.toefl_ibt: only new-scale score (5.0) given",
+          "essays: exact prompts not published outside application",
+          "costs.tuition_per_year: computed from per-credit rate",
+          "costs.living_cost_per_year: not published",
+          "costs.application_fee: regular MSA fee amount not stated on program page"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "M.S. in Marketing Research & Analytics (MSMRA), Eli Broad College of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027 (late August, full-time in person)"
+        ],
+        "stem_designated": true,
+        "program_url": "https://broad.msu.edu/masters/marketing-research/",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 full-time in person",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications accepted through April 1, 2027"
+          }
+        ],
+        "rolling": true,
+        "notes": "Full-time in-person track (12 months, fall start) is the visa-eligible option; online tracks also exist but are not eligible for F-1.",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "International applicants need a 4-year bachelor (or 3-year bachelor plus 2-year master). GMAT/GRE waived only for US bachelor holders with GPA 3.5 (page also says 3.4).",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "Program defers to MSU Graduate School minimums: TOEFL iBT 80 (R/L/S 19+, W 22+) for tests before 21 Jan 2026; new scale 4.5 overall.",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "MSUELT, MELAB, CELP accepted",
+        "waiver_note": "No English test needed with a US bachelor; MSU automatic waivers apply.",
+        "source_url": "https://grad.msu.edu/english-language-competency",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT or GRE required for international applicants (waiver only for US bachelor with high GPA). GMAT code QH0-5P-00, GRE code 1465.",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement of purpose describing career goals, max two double-spaced pages; personal statement not requested",
+        "note": "",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "academic or professional",
+        "note": "System asks for three, but page says none are required; at least one recommender must complete the MSMRA recommendation form if submitted. Waivers by email.",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores",
+        "GMAT/GRE scores",
+        "affidavit of support and bank statement (I-20)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on admissions page",
+        "source_url": "https://broad.msu.edu/masters/marketing-research/admissions"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "MSU international graduate application fee (USD 75) as recorded in existing catalogue; program page says fee is charged by MSU and not waived",
+        "tuition_per_year": 39500,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Flat USD 39,500 for the entire program (international rate), per MSU Controller 2026-27",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Program states no program funding is available; hourly student worker roles possible."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-certified. Also offered online (not visa-eligible).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: program-specific minimums not stated, MSU Graduate School minimums used",
+          "recommendations: count ambiguous (requested vs required)",
+          "interview: not mentioned",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "M.S. in Data Science (MSDS), Colleges of Engineering and Natural Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://msds.msu.edu",
+        "source_url": "https://msds.msu.edu"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Rolling, space available",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications Jan 16 to Mar 15, 2027 reviewed as space allows"
+          }
+        ],
+        "rolling": true,
+        "notes": "Fall entry only; spring admission generally not offered. Apply via MSU graduate application.",
+        "source_url": "https://msds.msu.edu/how-to-apply.aspx",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "No minimum GPA or prerequisites published on the program page. MSU requires the equivalent of a 4-year US bachelor; Indonesian S1 fits. A technical background survey is required after applying.",
+        "source_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "Program defers to MSU Graduate School minimums: TOEFL iBT 80 (R/L/S 19+, W 22+) for tests before 21 Jan 2026; new scale 4.5 overall.",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "MSUELT, MELAB, CELP accepted",
+        "waiver_note": "Not needed if you attended a university in an English-speaking country",
+        "source_url": "https://grad.msu.edu/english-language-competency",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required; may be submitted",
+        "source_url": "https://msds.msu.edu/how-to-apply.aspx"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One 2-page letter of motivation on interest in data science and career goals (can combine academic and personal statements)",
+        "note": "",
+        "source_url": "https://msds.msu.edu/how-to-apply.aspx"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "At least three letters, sent directly by recommenders",
+        "source_url": "https://msds.msu.edu/how-to-apply.aspx"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts",
+        "English test scores",
+        "technical background survey",
+        "affidavit of support and bank statement (I-20)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Optional phone/Zoom interview at committee discretion",
+        "source_url": "https://msds.msu.edu/how-to-apply.aspx"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "MSU international graduate application fee as recorded in existing catalogue; not stated on program page",
+        "tuition_per_year": 19500,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Flat program fee USD 39,000 for all students, usually paid USD 9,750 per semester over 4 semesters; per-year figure is half the program fee",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://msds.msu.edu/tuition.aspx",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "No program funding information published"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Joint program of CMSE, CSE and Statistics departments.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.stem_designated: not stated",
+          "program.duration_months: inferred from 4-semester payment schedule",
+          "english: program uses MSU Graduate School minimums",
+          "costs.living_cost_per_year: not published",
+          "funding: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "M.S. in Mechanical Engineering, College of Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; Dec 15 deadline for fall (assumed Dec 15, 2026 for Fall 2027)"
+          },
+          {
+            "name": "Spring 2028",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-09-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; spring admits rarely funded"
+          }
+        ],
+        "rolling": false,
+        "notes": "Plan A (thesis) or Plan B (coursework or coursework plus project). Financial aid considered for all applications received by deadlines.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "B.S. in Mechanical Engineering, Engineering Mechanics or closely related field. No minimum GPA listed; competitive funded applicants are top 10% with GPA 3.5+/4.0. MSU requires equivalent of 4-year US bachelor (Indonesian S1 fits).",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "Department lists no score; MSU Graduate School minimums: TOEFL iBT 80 (R/L/S 19+, W 22+) before 21 Jan 2026; new scale 4.5. Department TOEFL code 68.",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "MSUELT, MELAB, CELP accepted",
+        "waiver_note": "MSU automatic waiver for a 4-year bachelor mostly in person in an English-speaking country",
+        "source_url": "https://grad.msu.edu/english-language-competency",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on program page",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement and academic statement, each up to 2 pages single-spaced; academic statement must name intended specialization",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores",
+        "affidavit of support/financial proof"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "USD 75 international (USD 65 domestic); not waived",
+        "tuition_per_year": 34596,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: College of Engineering international rate USD 1,922 per credit x 18 credits (9 per semester); not a published annual figure. Plus semester fees.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Teaching/research assistantships",
+            "amount_text": "Varies; all on-time applicants considered",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-15",
+            "url": "https://engineering.msu.edu/academics/majors-degrees/mechanical-engineering-ms"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Assistantships are merit based; spring admits rarely funded"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Also offered online (not visa-eligible).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "english: department uses MSU Graduate School minimums",
+          "costs.tuition_per_year: computed from per-credit rate",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "M.S. in Electrical and Computer Engineering, College of Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 full consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-30",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page says Dec 30 of preceding fall; later files reviewed without full consideration"
+          },
+          {
+            "name": "Spring 2028",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-09-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Sept 15 of preceding fall; year not printed"
+          }
+        ],
+        "rolling": false,
+        "notes": "Admission depends on available support (TA, RA, fellowship or government scholarship such as LPDP); international students usually hold an RA or government scholarship.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "4-year bachelor in electrical engineering or closely related field; GPA usually 3.5+, below 3.2 generally not considered; international admits typically top 10% from highly ranked schools.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL iBT 80 with 19 per section and 22 Writing (department page)",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "Duolingo/PTE per MSU Graduate School minimums",
+        "waiver_note": "MSU automatic waiver for 4-year bachelor mostly in person in an English-speaking country",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE required for international applicants; Quant generally above 159; Verbal below 146 or AW below 3.0 generally not accepted.",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic statement and personal statement (MSU Graduate School format)",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic (at least two from college faculty preferred)",
+        "note": "",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "GRE scores",
+        "English test scores",
+        "affidavit of support and English bank statement (self-funded)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Amount not on program page; MSU Engineering international fee USD 75 (stated on ME program page)",
+        "tuition_per_year": 34596,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: College of Engineering international rate USD 1,922 per credit x 18 credits (9 per semester); not a published annual figure. Plus semester fees.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Research/teaching assistantships and fellowships",
+            "amount_text": "Varies; admission tied to available support",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-30",
+            "url": "https://engineering.msu.edu/academics/majors-degrees/electrical-and-computer-engineering-ms"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Department says admission requires available funding (assistantship, fellowship or scholarship). Self-funded applicants must show funds."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Also offered online (not visa-eligible). Duolingo/PTE values from MSU Graduate School minimums.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "costs.application_fee: not on program page",
+          "costs.tuition_per_year: computed from per-credit rate",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "M.A. in Student Affairs Administration (Higher, Adult, and Lifelong Education), College of Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-01-31",
+            "applies_to_international": true,
+            "note": "11:59 PM ET; year not printed (assumed Dec 1, 2026 for Fall 2027)"
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall entry only. Decisions emailed by January.",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Transcripts showing GPA 3.0 or higher. MSU requires equivalent of a 4-year US bachelor (Indonesian S1 fits).",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "MSU Graduate School minimums: TOEFL iBT 80 (R/L/S 19+, W 22+) for tests before 21 Jan 2026; new scale 4.5 overall.",
+        "duolingo": 110,
+        "pte": 53,
+        "other": "MSUELT, MELAB, CELP accepted",
+        "waiver_note": "MSU automatic waiver for a 4-year bachelor mostly in person in an English-speaking country",
+        "source_url": "https://grad.msu.edu/english-language-competency",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required and not reviewed",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What experiences led to your interest in pursuing a career in student affairs? (first of three questions answered in one statement)",
+            "word_limit": 1000,
+            "required": true
+          }
+        ],
+        "personal_statement": "One applicant statement, 750-1,000 words, answering three questions; not read past 1,000 words",
+        "note": "Only the first of the three questions was captured verbatim",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "At least one academic (faculty member)",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores",
+        "affidavit of support and bank statement (I-20)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Interview not required",
+        "source_url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Amount not on program page; MSU international graduate fee USD 75 per existing catalogue. Program cannot waive; Graduate School may offer waivers.",
+        "tuition_per_year": 33260,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: College of Education MA rate USD 1,847.75 per credit x 18 credits (9 per semester); not a published annual figure.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Graduate assistantships (HALE)",
+            "amount_text": "Not detailed on page",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://education.msu.edu/ead/hale/masters-student-affairs/apply"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Program links to assistantship and scholarship pages without details"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Decision date entered as end of January (page says decisions by January).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "program.duration_months: not stated",
+          "program.format: on-campus implied, not stated",
+          "essays: only first of three questions captured",
+          "costs.tuition_per_year: computed from per-credit rate",
+          "costs.living_cost_per_year: not published",
+          "funding: details not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-michigan-state-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Michigan State University",
+        "country": "United States",
+        "city": "East Lansing",
+        "control": "public",
+        "website": "https://msu.edu",
+        "international_page_url": "https://grad.msu.edu/admissions/apply/international-applicants/required-documentation-checklist"
+      },
+      "program": {
+        "name": "Master of Urban and Regional Planning (MURP), School of Planning, Design and Construction",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://canr.msu.edu/spdc/programs/urban_and_regional_planning/urp_graduate_degree",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; Feb 1 for fall"
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Minimum undergraduate GPA 3.0/4.0. Provisional admission possible with lower English scores (may lengthen program). MSU requires equivalent of 4-year US bachelor (Indonesian S1 fits).",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL 80 with R/L/S 19+, W 22+. Provisional: TOEFL 70, IELTS 6.0 or MSUELT 72.",
+        "duolingo": null,
+        "pte": null,
+        "other": "MSUELT accepted (provisional 72)",
+        "waiver_note": "",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (interest in program) and academic statement/statement of purpose (plans, research interests, career goals)",
+        "note": "",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "At least one academic",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts with English translations",
+        "degree certificate",
+        "English test scores",
+        "financial affidavit",
+        "design portfolio (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned",
+        "source_url": "https://www.canr.msu.edu/resources/admissions-to-master-s-program-in-planning-design-and-construction"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Amount not on page; MSU international graduate fee USD 75 per existing catalogue",
+        "tuition_per_year": 32666,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Computed: core/professional international rate USD 1,814.75 per credit x 18 credits (9 per semester); not a published annual figure.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://controller.msu.edu/student-accounts/tuition-rates-by-semester/international-graduate-fall-spring",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Funding not mentioned on admissions page"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "program.duration_months: not stated",
+          "english.duolingo/pte: not listed",
+          "costs.application_fee: not stated on page",
+          "costs.tuition_per_year: computed from per-credit rate",
+          "costs.living_cost_per_year: not published",
+          "funding: not published",
+          "outcomes: not published"
+        ]
+      }
+    }
+  ]
+}

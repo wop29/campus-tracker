@@ -1,0 +1,2029 @@
+{
+  "school": "McGill University",
+  "country": "Canada",
+  "records": [
+    {
+      "record_id": "ca-mcgill-university-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/undergraduate-admissions",
+        "source_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Major Entrance Scholarship application",
+            "type": "priority",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists Jan 21 for the Major Entrance Scholarship (year not stated)"
+          },
+          {
+            "name": "Application deadline (international high school)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Date listed without year on page; matches Fall 2027 cycle. Supporting documents due March 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Upload transcripts (incl. final-year interim results) to McGill Applicant Portal. Step-by-step guide page still showed the Fall 2026 cycle when checked.",
+        "source_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "yes",
+        "foundation_required": "no",
+        "accepted_alternatives": [
+          "IB Diploma",
+          "A-levels",
+          "US high school"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Indonesia listed credential: STTB SMA (Upper Secondary Certificate of Completion). Minimum equivalent of a B+ average; most programs require more. Emphasis on last two years and prerequisite subjects.",
+        "source_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "New 1-6 scale (tests from 21 Jan 2026): 4.5 for most faculties incl. Arts, Science, Engineering (R4.5 L4.5 W4.5 S4.0); 5.0 for Management and B.Ed TESL; 4.0 Music. Old-scale minimum not shown.",
+        "duolingo": 125,
+        "pte": 65,
+        "other": "Duolingo 130 for B.Com and B.Ed TESL; Cambridge C1 grade B or C2 grade C",
+        "waiver_note": "Exempt after 4 consecutive years of school in a country where English is the primary language, IB English A (Group 1) 5+, A-level English C+, or IGCSE English B/5+",
+        "source_url": "https://mcgill.ca/undergraduate-admissions/apply/english-proficiency"
+      },
+      "tests": {
+        "sat_act": null,
+        "gmat_gre": "not_applicable",
+        "note": "Not stated for non-US curricula on pages checked",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No general essay mentioned; optional extenuating-circumstances statement. Some programs require extra documents.",
+        "source_url": "https://www.mcgill.ca/undergraduate-admissions/apply/complete-application/step-step-guide"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned for general admission",
+        "source_url": null
+      },
+      "other_documents": [
+        "high school transcript (incl. final-year interim results)",
+        "English test if not exempt"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned; Music requires audition",
+        "source_url": "https://www.mcgill.ca/undergraduate-admissions/apply/complete-application/step-step-guide"
+      },
+      "costs": {
+        "application_fee": 140.16,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; credit card",
+        "tuition_per_year": 56000.1,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Arts (BA), new international students 2026-27, estimate; total with fees $59,546.32. Engineering tuition $65,167.50; Management $74,678.31 (stated basis differs). Science figure on the same sheet ($31,836.60) looks inconsistent; verify.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_ugrad_degree_students_admitted_2026-27_0.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "McGill Major Entrance Scholarship",
+            "amount_text": "Not stated on pages checked",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://mcgill.ca/applying/requirements/international/other"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Deadline dates on the requirements page have no year; they align with the Fall 2027 cycle but confirm on the applicant portal.",
+      "status": {
+        "last_verified": "2026-12-22",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: dates listed without year",
+          "tests.sat_act: not stated",
+          "costs.living_cost_per_year: not found",
+          "funding: Major Entrance Scholarship amount not captured",
+          "costs.tuition_per_year: 2027-28 not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-business",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "Master of Management in Analytics (MMA), Desautels (in-person)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/desautels/programs/mma/admissions",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "First deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed"
+          },
+          {
+            "name": "Final deadline for international applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions usually 6-8 weeks after deadline"
+          }
+        ],
+        "rolling": false,
+        "notes": "In-person applicants select the 2026-2027 application cycle in the portal. CAD 5,000 non-refundable deposit on acceptance.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/requirements"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "McGill graduate equivalency lists a 4-year Sarjana Strata 1 (S1) as meeting master's entry. MMA wants a strong quantitative background; no GPA minimum stated on MMA page.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/equivalency"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "120-point scale, min 20 per section; new 6-point scale: 4.5 overall. Test-centre results only (MMA page). MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Exempt with a degree from Canada/US or a recognized institution where English is the language of instruction, or 4+ years in an English-speaking country (McGill grad policy; MMA page notes exemption for English-medium degrees).",
+        "source_url": "https://www.mcgill.ca/gradapplicants/apply/prepare/requirements/proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Career objectives (paraphrased; exact wording not captured)",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "Two strengths (paraphrased)",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "Two knowledge or skill gaps (paraphrased)",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "An experience with data, analytics or technology (paraphrased)",
+            "word_limit": 200,
+            "required": true
+          }
+        ],
+        "personal_statement": "Single PDF personal statement with four short answers",
+        "note": "Prompts summarized, not verbatim",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/requirements"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/requirements"
+      },
+      "other_documents": [
+        "CV (1 page max)",
+        "unofficial transcripts",
+        "Excel list of quantitative and technology courses",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Remote; technical (quant/coding), project example and behavioural questions",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/requirements"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 79020,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total program tuition for the Summer 2027 in-person entering class (international rate; CAD 32,490 waiver applies only to Canadians/PRs). Merit entrance scholarships considered automatically.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MMA entrance scholarships",
+            "amount_text": "Varies",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Requirements page start-term table still says Summer 2026 although deadlines are for Summer 2027 intake.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated on page",
+          "essays: prompts paraphrased, not verbatim",
+          "english.ielts_min_band: no per-band minimum published (IELTS 6.5 overall)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-cs_data_ai",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.Sc. Computer Science (Non-Thesis), 45 credits",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://cs.mcgill.ca/graduate/masters/mscnonthesis/",
+        "source_url": "https://cs.mcgill.ca/graduate/masters/mscnonthesis/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists 'opens Sept 15, deadline Dec 15' without a year; for Fall 2027 this means 2026-12-15 (already passed). Applications reviewed January to March. Deadlines may change without notice."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall intake only. Accepted international students pay a CAD 1,000 deposit (credited to tuition). Deferral up to 1 year on request.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/computer-science-msc-non-thesis",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's equivalent to a McGill degree, CGPA at least 3.2/4.0 (slightly lower considered with strong CS/Math record). Needs at least a strong CS minor: core courses equivalent to COMP 206, 250, 251, 273, 302, four advanced CS courses, and MATH 222, 223, 240. No qualifying program for those lacking background.",
+        "source_url": "https://cs.mcgill.ca/graduate/future/mscadmission/",
+        "accessed": "2026-12-22"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL iBT 100 with at least 20 per section (new 6-point scale: 5.0 overall, 4.5 R/L/W, 4.0 S). McGill code 0935.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Exempt if mother tongue is English or degree from a recognised Canadian/US institution or a foreign institution taught in English.",
+        "source_url": "https://cs.mcgill.ca/graduate/future/applying/",
+        "accessed": "2026-12-22"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional for applicants with a non-Canadian undergraduate degree.",
+        "source_url": "https://cs.mcgill.ca/graduate/future/applying/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Your most significant software project",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Your most instructive accomplishment",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Your motivation for the program",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Your preferred path (course-based, industrial internship, or research project), with reasons",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Four short questions in the application portal instead of a statement of purpose",
+        "note": "Prompts as summarised on the department page; exact portal wording and limits not published.",
+        "source_url": "https://cs.mcgill.ca/graduate/future/applying/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "referees (academic or professional not specified)",
+        "note": "Uploaded directly by referees; must be dated and no more than 12 months old.",
+        "source_url": "https://cs.mcgill.ca/graduate/future/applying/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts (unofficial at application; official after offer)",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "No interview mentioned.",
+        "source_url": "https://cs.mcgill.ca/graduate/future/applying/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "Non-refundable; covers a second program at no extra cost (Summer/Fall 2027).",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international graduate fee schedule for master's non-thesis/qualifying programs, based on 30 credits (estimated total with fees and insurance CAD 36,057.95). This MSc is 45 credits, so total program tuition is higher. No program-specific rate published; 2027-28 rate not yet published.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Department mentions paid internships and TA positions; no entrance scholarships listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Course-based option exists alongside internship and research-project paths. Minimum 3 semesters, maximum 3 years; internationals must carry 12 credits per term. Fall 2027 deadline has likely passed; next realistic entry is Fall 2028.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.deadline: year not printed on page (inferred 2026-12-15 for Fall 2027)",
+          "essays: exact wording and word limits not published",
+          "funding: no entrance scholarships listed",
+          "costs.living_cost_per_year: not read",
+          "outcomes: not published",
+          "costs.tuition_per_year: 2026-27 general rate per 30 credits; 2027-28 and program-specific figure not published"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.Eng. Civil Engineering (non-thesis)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-meng-non-thesis",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-meng-non-thesis"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall intake (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives Jan 1 without a year; applications open Sept 15"
+          },
+          {
+            "name": "Winter intake (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives Aug 1 without a year; applications open Feb 15"
+          }
+        ],
+        "rolling": false,
+        "notes": "Program-specific documents listed on department site (not read).",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/civil-engineering-meng-non-thesis"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "McGill graduate equivalency lists a 4-year Sarjana Strata 1 (S1) for master's entry. Program minimum CGPA 3.0/4.0, or 3.2/4.0 over the last two years.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/equivalency"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 94,
+        "toefl_note": "Minimum 20 in each of the four components.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Civil Engineering department minimums (Academic IELTS / TOEFL iBT); other tests per McGill graduate proficiency page (not read).",
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required but highly recommended (department page).",
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Department's list of required documents (online application, 2 reference letters, transcripts, English proof, CV) does not include a statement of purpose.",
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://www.mcgill.ca/civil/grad/admissions"
+      },
+      "other_documents": [
+        "transcripts",
+        "CV",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international non-thesis/qualifying rate per 30 credits (total with fees CAD 36,057.95). M.Eng. is 45 credits so total is higher; plus CAD 256.58 computing lab fee for M.Eng. non-thesis (Canadian fee page).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "45 credits, course-based with optional small project; department roadmap spreads it over about two academic years.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "costs.tuition_per_year: general non-thesis rate, program applicability unconfirmed",
+          "tests: GRE status taken from department page covering all master's programs",
+          "essays: no statement of purpose listed by department (not required)",
+          "application.rounds: Jan 1 deadline printed without year; taken as 2027-01-01 for Fall 2027"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-policy_education_health",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP), Max Bell School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/maxbellschool",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "International deadline (2027-28 intake)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Files reviewed in batches; earlier complete files decided sooner"
+          }
+        ],
+        "rolling": true,
+        "notes": "Applications opened 2026-09-15.",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "McGill graduate equivalency lists a 4-year Sarjana Strata 1 (S1) for master's entry. Minimum CGPA 3.0/4.0 or 3.2 in last two years (3.6+ recommended); 2-3 years work experience preferred.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/equivalency"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Each section at least 20; McGill code 0935",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo not accepted",
+        "waiver_note": "McGill exemption conditions apply",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, 1,000 words: why your background suits the MPP and how it helps your goals",
+        "note": "",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "ideally one academic and one professional",
+        "note": "",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "other_documents": [
+        "unofficial transcripts (with translation if not English)",
+        "CV",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Remote interview after preliminary review",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-program-overview/admissions-guide"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 47700,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total MPP tuition, same for international and domestic: Fall 16,960 + Winter 15,370 + Summer 15,370 (CAD 48,990.14 with ancillary fees). International health/dental insurance CAD 1,488.52 extra. Page shows 2026-27 figures; 2027-28 not yet published.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/maxbellschool/programs/mpp-overview/tuition-scholarships"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "McCall MacBain Scholarships (Master's and Professional Programs)",
+            "amount_text": "Full graduate scholarship",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.mcgill.ca/maxbellschool/programs/mpp-overview/tuition-scholarships"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Page mentions a limited number of unnamed scholarships for international students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated on admissions page",
+          "costs.tuition_per_year: 2026-27 figures; 2027-28 not published",
+          "funding.scholarships: McCall MacBain international eligibility not confirmed on page"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-mba",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "McGill MBA (full-time), Desautels Faculty of Management",
+        "degree_type": "mba",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/desautels/programs/mba/admissions",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "First deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision usually within 4 weeks of a complete file; within 2 weeks after interview"
+          },
+          {
+            "name": "Second deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision usually within 4 weeks of a complete file; within 2 weeks after interview"
+          },
+          {
+            "name": "Final international deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last deadline for international applicants"
+          },
+          {
+            "name": "Final domestic deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": "Canadian citizens and permanent residents only"
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall-term admission only (Fall 2027 cohort open).",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Undergraduate degree plus at least 2 years relevant full-time work after the degree; Indonesian S1 equivalence not stated on MBA page.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 100,
+        "toefl_note": "At least 20 in each section; at-home tests not accepted",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required with a degree from a recognised English-medium university",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT (incl. Focus) or GRE required; no waivers.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you intend on pursuing an MBA at this point in your life? (continues: describe your mid-term and long-term post-MBA career vision and how the Desautels MBA will add value)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "What qualities would you look for in an MBA classmate when working on a team project (continues: how will your background and leadership skills enhance others' experience)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Describe a difficult decision you made and the process that you went through to make it.",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "Three essays, 500 words each, uploaded as one PDF on separate pages",
+        "note": "Only the opening words of essays 1 and 2 could be captured verbatim; the rest is paraphrased in brackets. Check the full wording on the admissions page.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional",
+        "note": "From people who directly evaluated your work; McGill emails referees",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "other_documents": [
+        "transcripts (unofficial to apply)",
+        "degree certificate",
+        "CV",
+        "essays PDF",
+        "GMAT/GRE score",
+        "English test score"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "After preliminary file review; usually by video call for international applicants",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba/admissions"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Fall 2027 entering class tuition listed as CAD 108,500 (Canadians/PRs get a CAD 23,000 waiver, so this is the full/international figure; page does not say whether total program or per year, assumed program total). International study trip CAD 3,000 extra.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mba-programs/mba/admissions/tuition"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Desautels MBA scholarships and awards",
+            "amount_text": "Not stated; the up-to-50% merit scholarship listed is for Canadians/PRs",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://www.mcgill.ca/desautels/programs/mba-programs/mba/admissions/tuition"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "Cohort 30-55; over 60% international (page meta) from 15-30+ countries; average GMAT 655; average 5 years work experience; average age 29.",
+          "source_url": "https://www.mcgill.ca/desautels/programs/mba/our-community/class"
+        },
+        "employment": {
+          "note": "Class of 2025: 83% placed within 6 months; mean base salary CAD 105,511 (3-year average 2023-25); mean signing bonus CAD 21,114; top industries financial services 33%, tech 17%, consulting 13%.",
+          "source_url": "https://www.mcgill.ca/desautels/programs/mba/career/employment-stats"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated on admissions page",
+          "essays.items: essays 1-2 only partly verbatim",
+          "costs.tuition: CAD 108,500 not labelled per year or total",
+          "eligibility_indonesia: Indonesian S1 equivalence not stated",
+          "costs.living_cost_per_year: not given",
+          "funding: international scholarship amounts not given"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "Master of Management in Finance (MMF), Desautels, Montreal full-time",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "June 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/desautels/programs/mmf",
+        "source_url": "https://www.mcgill.ca/desautels/programs/masters",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "First deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Final deadline for international applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Summer (June) intake only; 12 or 16 months. Rolling admissions; scholarships awarded in order of application. CAD 5,000 non-refundable deposit on acceptance.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/montreal/admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree with quantitative and qualitative skills; McGill minimum GPA 3.0/4.0. Three-year international bachelor's degrees eligible subject to equivalency review.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/finance-mmf"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "120-point scale, min 20 per section; new 6-point scale: 4.5 overall. Test-centre results only (MMA page). MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Required if English is not your first language and your degree is not from an English-speaking country; test-centre results only.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/montreal/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT or GRE required unless degree from a Canadian university (GMAT code 58H-MN-66, GRE 0935).",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/montreal/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No essay or statement listed on the admissions page.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/montreal/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "people who evaluated your performance and potential",
+        "note": "Referees upload directly.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/montreal/admissions"
+      },
+      "other_documents": [
+        "CV (1 page max)",
+        "transcripts (all years)",
+        "GMAT/GRE scores",
+        "English test (test-centre only)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "After preliminary file review; usually virtual for internationals.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/montreal/admissions"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 72524,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Total program tuition for Summer 2027 entering class (international pays full amount; waiver only for Canadians/PRs). Optional international study trip CAD 3,000 extra.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/desautels/programs/mmf/tuition-and-financial-aid",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MMF entrance scholarships",
+            "amount_text": "Amount not published; awarded on a rolling basis with the offer",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mcgill.ca/desautels/programs/mmf/tuition-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "english: program score minimums not stated on MMF page (general McGill minimums in base)",
+          "duration: 12 or 16 months; 12 used"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "Master of Management in Retailing (MMR), Desautels",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "First deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed."
+          },
+          {
+            "name": "Second deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final deadline for international applicants",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": true,
+        "notes": "Fall 2027 intake only; processed as received. Pre-experience; accelerated option available. CAD 5,000 non-refundable deposit.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Recent graduates with a BA, BCom, Economics, Engineering or Science degree and proven quantitative skills; three-year international degrees eligible. No work experience needed (retail experience preferred).",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "120-point scale, min 20 per section; new 6-point scale: 4.5 overall. Test-centre results only (MMA page). MyBest not accepted.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Required if English is not your mother tongue and degree not from an English-speaking country; English-taught degrees from recognized institutions may be exempt. Test-centre results only.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "Required unless you hold a degree from a Canadian or US university (GMAT 58H-LH-04, GRE 0935).",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement or essays listed on admissions page.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "referees with institutional or company email",
+        "note": "Uses MMR recommendation form.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+      },
+      "other_documents": [
+        "CV (1 page max)",
+        "transcripts (certified translations if not English)",
+        "GMAT/GRE scores",
+        "English test (test-centre only)"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Online, after preliminary file review.",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 60761,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Program tuition for Fall 2027 entry (international pays full amount).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions/tuition-and-financial-aid",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MMR international entrance scholarship",
+            "amount_text": "CAD 5,000 for international students; outstanding candidates may get more (up to 30% of tuition)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions/tuition-and-financial-aid"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "english: score minimums not stated on MMR page (general McGill minimums in base)"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.Eng. Electrical Engineering (Non-Thesis), Applied Artificial Intelligence, 45 credits",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/ece/node/219590",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/electrical-engineering-meng-applied-artificial-intelligence",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (all applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed as of 2026-12-28."
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Department says most admits are for September; January admission much less likely."
+          }
+        ],
+        "rolling": false,
+        "notes": "45 credits (14 required, 18-24 complementary, 7-13 elective); three full-time terms minimum, can finish in 1.5 years. Does not confer the Engineer professional title in Canada. Launched Fall 2025.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/electrical-engineering-meng-applied-artificial-intelligence",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's in Electrical, Computer or Software Engineering or closely related field; CGPA 3.0/4.0 or 3.2/4.0 in last two years. Other engineering/science backgrounds may need a qualifying year.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "McGill graduate minimum: 86 with at least 20 per section (department may set higher; not confirmed).",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Exempt if mother tongue is English or degree from a recognized institution where English is the language of instruction.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/apply/prepare/requirements/proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "M.Eng. applicants submit an Area of Interest and Profile Form; statement not mentioned.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated in course catalogue.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "other_documents": [
+        "Area of Interest and Profile Form",
+        "transcripts",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None mentioned.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international non-thesis rate per 30 credits (total with fees CAD 36,057.95). Program is 45 credits, so total tuition about CAD 49,249 before fees (computed).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "recommendations: count not stated",
+          "english: department minimums not confirmed (McGill general minimums used)",
+          "Fall 2027 deadline (Dec 15, 2026) already passed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.Eng. Electrical Engineering (Non-Thesis), 45 credits",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/ece/graduate/programinfo/master-engineering-non-thesis-course-based-option",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/electrical-engineering-meng-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (all applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed as of 2026-12-28."
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-08-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Department says most admits are for September; January admission much less likely."
+          }
+        ],
+        "rolling": false,
+        "notes": "45 credits (at least 29 in ECE); three full-time terms minimum, can finish in 1.5 years.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/electrical-engineering-meng-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's in Electrical, Computer or Software Engineering or closely related field; CGPA 3.0/4.0 or 3.2/4.0 in last two years. Other engineering/science backgrounds may need a qualifying year.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "McGill graduate minimum: 86 with at least 20 per section (department may set higher; not confirmed).",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Exempt if mother tongue is English or degree from a recognized institution where English is the language of instruction.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/apply/prepare/requirements/proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "M.Eng. applicants submit an Area of Interest and Profile Form; statement not mentioned.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not stated in course catalogue.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "other_documents": [
+        "Area of Interest and Profile Form",
+        "transcripts",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None mentioned.",
+        "source_url": "https://coursecatalogue.mcgill.ca/en/graduate/engineering/electrical-computer-engineering/"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international non-thesis rate per 30 credits (total with fees CAD 36,057.95). Program is 45 credits, so total tuition about CAD 49,249 before fees (computed).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "recommendations: count not stated",
+          "english: department minimums not confirmed (McGill general minimums used)",
+          "Fall 2027 deadline (Dec 15, 2026) already passed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.Eng. Mechanical Engineering (Non-Thesis)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed as of 2026-12-28."
+          },
+          {
+            "name": "Winter 2028 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications open Feb 15."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines may change; check the application portal. Program-specific documents on department site (not read).",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Eligible bachelor's degree with minimum GPA 3.3/4.0.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 86,
+        "toefl_note": "McGill graduate minimum: 86 with at least 20 per section (department may set higher; not confirmed).",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Exempt if mother tongue is English or degree from a recognized institution where English is the language of instruction.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/apply/prepare/requirements/proficiency"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not listed on program page.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on program page.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None mentioned.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/mechanical-engineering-meng-non-thesis"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international non-thesis rate per 30 credits (total with fees CAD 36,057.95); program credit total not confirmed.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "duration and credits: not read",
+          "documents/recommendations/statement: department page not read",
+          "english: department minimums not confirmed",
+          "Fall 2027 deadline already passed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.Sc. Public Health (Non-Thesis), MScPH, 60 credits",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph",
+        "source_url": "https://mcgill.ca/gradapplicants/program/public-health-msc-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (all applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Passed as of 2026-12-28. Department advised submitting by Nov 1 so referees have time; incomplete files not considered."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall only. 60-credit professional master's (duration of about 2 years inferred from credit load; not stated on page read).",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's in a related area (sciences, health, engineering, social sciences, health professions); CGPA 3.0/4.0 or 3.2 in last two years; B+ or better in at least two university calculus/maths/statistics courses.",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 iBT for tests before Jan 2026; 5 overall on new 6-point scale from Jan 2026.",
+        "duolingo": null,
+        "pte": null,
+        "other": "Duolingo and PTE not accepted for McGill graduate admission",
+        "waiver_note": "Required only in certain cases (McGill exemption rules).",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; Quantitative score at 80th percentile can strengthen applications without strong quantitative training.",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement, max 2 pages",
+        "note": "",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "one academic and one who worked with you in the past 3 years",
+        "note": "Institutional or corporate email addresses required.",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying"
+      },
+      "other_documents": [
+        "CV",
+        "Quantitative Training Document with course syllabi",
+        "transcripts from all institutions",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://www.mcgill.ca/epi-biostat-occh/academic-programs/grad/mscph/applying"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international non-thesis rate per 30 credits (total with fees CAD 36,057.95); 60 credits is about two years at this rate (computed).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "duration: inferred from 60 credits",
+          "Fall 2027 deadline already passed"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-mcgill-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "McGill University",
+        "country": "Canada",
+        "city": "Montreal",
+        "control": "public",
+        "website": "https://www.mcgill.ca",
+        "international_page_url": "https://mcgill.ca/applying/requirements/international/other"
+      },
+      "program": {
+        "name": "M.A. Second Language Education (Non-Thesis)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mcgill.ca/dise/grad/l2/non-thesis",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (international)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-01",
+            "deadline_time": null,
+            "timezone": "America/Toronto",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; applications open Sept 15. Deadlines may change; check the portal."
+          }
+        ],
+        "rolling": false,
+        "notes": "Entirely coursework; aimed at practitioners (e.g. language teachers). Department of Integrated Studies in Education. Fall only.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Eligible bachelor's degree with minimum GPA 3.0/4.0 (McGill equivalency lists 4-year Indonesian S1 for master's entry).",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 92,
+        "toefl_note": "Writing at least 22.",
+        "duolingo": null,
+        "pte": null,
+        "other": "IELTS writing at least 7.0. Duolingo and PTE not accepted for McGill graduate admission.",
+        "waiver_note": "McGill exemption rules apply.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Program documents not listed on pages read.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not listed on pages read.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test results"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "None mentioned.",
+        "source_url": "https://www.mcgill.ca/gradapplicants/program/second-language-education-ma-non-thesis"
+      },
+      "costs": {
+        "application_fee": 143.82,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 32832.6,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McGill 2026-27 international non-thesis rate per 30 credits (total with fees CAD 36,057.95); program credit total not confirmed.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_grad_g1-non-thesis_qualifying_admitted_for_2026-27_0.pdf",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "outcomes: not collected",
+          "living_cost_per_year: not collected",
+          "duration and credits: not stated on pages read",
+          "documents/statement/recommendations: not listed",
+          "full-time availability for international students not confirmed"
+        ]
+      }
+    }
+  ]
+}
