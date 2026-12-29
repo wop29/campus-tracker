@@ -10,6 +10,7 @@ Newest first. Each weekly check adds one entry: what changed, which records, and
 - **432 existing master's records rechecked** for missing deadlines, English minimums, essays, recommendations, fees, tuition and Indonesian degree acceptance. Values were filled where published; where a field does not apply (most Australian master's need no essays or references) the gap note now says so.
 - **Totals:** 1,903 records from 166 universities. New records: 194 high, 849 medium, 169 low confidence.
 - **Not loaded twice:** 15 new programs that the hand-curated business-school rows already list (e.g. MIT MFin, Kellogg MiM, HKUST MSc BA) are kept for weekly checks but skipped by `build.mjs` (`CURATED_ALSO` in `lib.mjs`).
+- **Independent check:** 12 random new records, 72 fields compared with the official pages. 2 were wrong (Ivey MBA tuition used the wrong intake column; Bond stored a whole-course fee as a yearly fee) and are fixed. The Bond finding led to a sweep: 29 records that stored a multi-year program total as `tuition_per_year` now hold the yearly share, with the total kept in the note.
 - **Migration:** `044_school_data_masters_mba_2026_12_29_part1.sql` to `part14.sql`.
 
 ### Before students rely on these
