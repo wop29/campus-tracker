@@ -2637,6 +2637,1086 @@
      "living_cost_per_year: only monthly ranges published"
     ]
    }
+  },
+  {
+   "record_id": "uk-aston-university-ug",
+   "level": "undergraduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "Undergraduate admission (first-year, international)",
+    "degree_type": "bachelor",
+    "field_group": "general",
+    "duration_months": 48,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/international-business-and-management-bsc",
+    "source_url": "https://www.ucas.com/explore/courses/012abc79-7697-1d9e-88c4-7e1eaa7ebe94/course?studyYear=2027"
+   },
+   "application": {
+    "platforms": [
+     "UCAS"
+    ],
+    "rounds": [
+     {
+      "name": "UCAS equal consideration deadline",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-01-13",
+      "deadline_time": "18:00",
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Later applications possible but a place is not guaranteed."
+     }
+    ],
+    "rolling": false,
+    "notes": "Institution code A80. Many Aston degrees are 4 years with a placement year. Course starts 14 September 2027.",
+    "source_url": "https://www.ucas.com/explore/courses/012abc79-7697-1d9e-88c4-7e1eaa7ebe94/course?studyYear=2027"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": "no",
+    "foundation_required": "yes",
+    "accepted_alternatives": [
+     "A-levels",
+     "IB Diploma",
+     "International foundation course"
+    ],
+    "indonesian_bachelor_accepted": null,
+    "academic_requirement_note": "STTB SMA holders must complete a recognised international foundation course; foundation entry needs an average of 8/10. Example: BSc International Business and Management asks A-level BBB or IB 31 (5,5,5 HL).",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": 93,
+    "toefl_note": "Business School UG level shown. Engineering and Law & Social Sciences: IELTS 6.0, TOEFL 78, PTE 64, Duolingo 110; Medicine 7.0 all bands.",
+    "duolingo": 120,
+    "pte": 67,
+    "other": "",
+    "waiver_note": "GCSE or IB English may replace IELTS.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_considered",
+    "gmat_gre": "not_applicable",
+    "note": "Not used for UK entry.",
+    "source_url": null
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "UCAS personal statement (3 questions, 4,000 characters)",
+    "note": "Standard UCAS application.",
+    "source_url": "https://www.aston.ac.uk/undergraduate/your-application/how-apply-your-step-step-guide"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "academic",
+    "note": "Standard UCAS reference.",
+    "source_url": null
+   },
+   "other_documents": [
+    "transcripts",
+    "predicted grades",
+    "English test certificate",
+    "passport"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not stated for general admission; some health courses interview.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "UCAS fee applies.",
+    "tuition_per_year": 23500,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee for BSc International Business and Management (example); varies by course.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.ucas.com/explore/courses/012abc79-7697-1d9e-88c4-7e1eaa7ebe94/course?studyYear=2027"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "International Community Scholarship (UG, Sept 2027)",
+      "amount_text": "£9,000 spread over the degree",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+      "amount_text": "£10,000 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [
+    {
+     "faculty": "Medicine",
+     "note": "IELTS 7.0 in all bands."
+    },
+    {
+     "faculty": "Engineering",
+     "note": "IELTS 6.0 (TOEFL 78)."
+    }
+   ],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: UCAS fee not recorded",
+     "tuition: varies by course; one example used",
+     "living_cost_per_year: not found",
+     "interview: not stated",
+     "funding: 2027 deadlines not published"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-aston-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "MBA (Full-time)",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027",
+    "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No deadline on course page; a separate deadlines page exists (not read)."
+     }
+    ],
+    "rolling": true,
+    "notes": "Decisions aimed within ten working days.",
+    "source_url": "https://www.aston.ac.uk/postgraduate/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "UK 2:2 or equivalent; Indonesia page asks at least GPA 3.0 / B+ for the MBA, plus at least 3 years' relevant post-graduation professional or managerial experience by the start.",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": 93,
+    "toefl_note": "MBA uses Business School level (IELTS 6.5). Overall 6.0 with no more than two bands at 5.5 may be accepted with a compulsory in-sessional English module; no general minimum band stated.",
+    "duolingo": 120,
+    "pte": 67,
+    "other": "Cambridge CAE/CPE accepted (scores not read)",
+    "waiver_note": "Exempt: nationals of listed majority English-speaking countries with a degree; degrees taught in those countries within 5 years; PG applicants with 1+ year UK study and 2:2 within 5 years.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GMAT not mentioned on course page.",
+    "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Course page does not mention a personal statement or essays.",
+    "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic and professional",
+    "note": "Preferably one academic and one employer; two professional references accepted with substantial experience.",
+    "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+   },
+   "other_documents": [
+    "official transcript (in English)",
+    "CV",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "required",
+    "note": "Successful applicants attend an online interview.",
+    "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "",
+    "tuition_per_year": 31500,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee, September 2027 start; may rise up to 6% a year.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "MBA Scholarship",
+      "amount_text": "Gold £12,500 or Silver £6,500",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Ferguson Scholarship",
+      "amount_text": "Up to £28,500 (full tuition plus £6,000 living)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date. Ferguson listed under September 2027 PG; course eligibility not confirmed."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "No figures; employers include Accenture, Barclays, Deloitte, HSBC, JP Morgan, National Grid.",
+     "source_url": "https://www.aston.ac.uk/study/courses/mba-full-time-mba/september-2027"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: not published",
+     "living_cost_per_year: no university estimate found",
+     "application.rounds: deadlines page not read",
+     "essays: not stated",
+     "outcomes: not published"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-aston-university-grad-business",
+   "level": "graduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "Business Analytics MSc",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "January 2027",
+     "April 2027",
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc",
+    "source_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No deadline on course page; may close early when full."
+     }
+    ],
+    "rolling": true,
+    "notes": "Decisions aimed within ten working days. Optional 22-month professional practice route on many MSc courses.",
+    "source_url": "https://www.aston.ac.uk/postgraduate/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "UK 2:2 or equivalent with quantitative modules (maths, statistics, economics, finance or computing) at 60%+. Indonesia page: minimum overall GPA 3.0 from a recognised Indonesian university (varies by course).",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": 93,
+    "toefl_note": "Overall 6.0 with no more than two bands at 5.5 may be accepted with a compulsory in-sessional English module; no general minimum band stated.",
+    "duolingo": 120,
+    "pte": 67,
+    "other": "Cambridge CAE/CPE accepted (scores not read)",
+    "waiver_note": "Exempt: nationals of listed majority English-speaking countries with a degree; degrees taught in those countries within 5 years; PG applicants with 1+ year UK study and 2:2 within 5 years.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Course page lists application form, transcript and reference only.",
+    "source_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "professional (academic if recent graduate)",
+    "note": "One professional reference; current students or graduates within 2-3 years give an academic reference.",
+    "source_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc"
+   },
+   "other_documents": [
+    "application form",
+    "official transcript",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "",
+    "tuition_per_year": 25500,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee per year; may rise up to 6% a year.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.aston.ac.uk/study/courses/business-analytics-msc"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "International Community Scholarship (Sept 2027)",
+      "amount_text": "£5,500 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+      "amount_text": "£10,000 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Guaranteed internship; IoA accredited.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: not published",
+     "living_cost_per_year: no university estimate found",
+     "application.rounds: deadlines page not read",
+     "outcomes: no rates published"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-aston-university-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "Data Science MSc",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "January 2027",
+     "April 2027",
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/data-science-msc",
+    "source_url": "https://www.aston.ac.uk/study/courses/data-science-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No deadline on course page; may close early when full."
+     }
+    ],
+    "rolling": true,
+    "notes": "Decisions aimed within ten working days. Optional 22-month professional practice route on many MSc courses.",
+    "source_url": "https://www.aston.ac.uk/postgraduate/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "2:2 or equivalent in maths, statistics, computer science or engineering; others need maths/programming grades of 60%+. Indonesia page: minimum overall GPA 3.0 from a recognised Indonesian university (varies by course).",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 78,
+    "toefl_note": "Assumed Engineering and Physical Sciences level (6.0); course page only links to the general requirements. Engineering and Physical Sciences level; no general minimum band stated.",
+    "duolingo": 110,
+    "pte": 64,
+    "other": "Cambridge CAE/CPE accepted (scores not read)",
+    "waiver_note": "Exempt: nationals of listed majority English-speaking countries with a degree; degrees taught in those countries within 5 years; PG applicants with 1+ year UK study and 2:2 within 5 years.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/data-science-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Course page lists application form, transcript and reference only.",
+    "source_url": "https://www.aston.ac.uk/study/courses/data-science-msc"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "professional (academic if recent graduate)",
+    "note": "One professional reference; current students or graduates within 2-3 years give an academic reference.",
+    "source_url": "https://www.aston.ac.uk/study/courses/data-science-msc"
+   },
+   "other_documents": [
+    "application form",
+    "official transcript",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/data-science-msc"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "",
+    "tuition_per_year": 24800,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee per year; may rise up to 6% a year.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.aston.ac.uk/study/courses/data-science-msc"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "International Community Scholarship (Sept 2027)",
+      "amount_text": "£5,500 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+      "amount_text": "£10,000 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: not published",
+     "living_cost_per_year: no university estimate found",
+     "application.rounds: deadlines page not read",
+     "english: college level assumed from general page"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-aston-university-grad-engineering",
+   "level": "graduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "Civil Infrastructure Engineering MSc",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "January 2027",
+     "April 2027",
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc",
+    "source_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No deadline on course page; may close early when full."
+     }
+    ],
+    "rolling": true,
+    "notes": "Decisions aimed within ten working days. Optional 22-month professional practice route on many MSc courses.",
+    "source_url": "https://www.aston.ac.uk/postgraduate/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "UK 2:2 or equivalent in engineering, science or technology; extensive relevant experience considered. Indonesia page: minimum overall GPA 3.0 from a recognised Indonesian university (varies by course).",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 78,
+    "toefl_note": "Engineering and Physical Sciences level (6.0). Engineering and Physical Sciences level; no general minimum band stated.",
+    "duolingo": 110,
+    "pte": 64,
+    "other": "Cambridge CAE/CPE accepted (scores not read)",
+    "waiver_note": "Exempt: nationals of listed majority English-speaking countries with a degree; degrees taught in those countries within 5 years; PG applicants with 1+ year UK study and 2:2 within 5 years.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Course page lists application form, transcript and reference only.",
+    "source_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "professional (academic if recent graduate)",
+    "note": "One professional reference; current students or graduates within 2-3 years give an academic reference.",
+    "source_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc"
+   },
+   "other_documents": [
+    "application form",
+    "official transcript",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "",
+    "tuition_per_year": 24800,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee per year; may rise up to 6% a year.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.aston.ac.uk/study/courses/civil-infrastructure-engineering-msc"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "International Community Scholarship (Sept 2027)",
+      "amount_text": "£5,500 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+      "amount_text": "£10,000 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "JBM accredited (ICE, IStructE, CIHT, IHE, PWI); re-accreditation expected before September 2027. Guaranteed internship.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: not published",
+     "living_cost_per_year: no university estimate found",
+     "application.rounds: deadlines page not read",
+     "english: college level from general page"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-aston-university-grad-engineering-2",
+   "level": "graduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "Engineering Management MSc",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "January 2027",
+     "April 2027",
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc",
+    "source_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No deadline on course page; may close early when full."
+     }
+    ],
+    "rolling": true,
+    "notes": "Decisions aimed within ten working days. Optional 22-month professional practice route on many MSc courses.",
+    "source_url": "https://www.aston.ac.uk/postgraduate/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "UK 2:2 or equivalent with quantitative content (engineering/science) or evidence of quantitative ability. Indonesia page: minimum overall GPA 3.0 from a recognised Indonesian university (varies by course).",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": 93,
+    "toefl_note": "General page lists Engineering Systems and Management at IELTS 6.5 (other engineering 6.0); assumed to apply. Overall 6.0 with no more than two bands at 5.5 may be accepted with a compulsory in-sessional English module; no general minimum band stated.",
+    "duolingo": 120,
+    "pte": 67,
+    "other": "Cambridge CAE/CPE accepted (scores not read)",
+    "waiver_note": "Exempt: nationals of listed majority English-speaking countries with a degree; degrees taught in those countries within 5 years; PG applicants with 1+ year UK study and 2:2 within 5 years.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Course page lists application form, transcript and reference only.",
+    "source_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "professional (academic if recent graduate)",
+    "note": "One professional reference; current students or graduates within 2-3 years give an academic reference.",
+    "source_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc"
+   },
+   "other_documents": [
+    "application form",
+    "official transcript",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "",
+    "tuition_per_year": 24800,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee per year; may rise up to 6% a year.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.aston.ac.uk/study/courses/engineering-management-msc"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "International Community Scholarship (Sept 2027)",
+      "amount_text": "£5,500 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+      "amount_text": "£10,000 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "CMI accredited. Employers include Arup, Tesla, AECOM.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: not published",
+     "living_cost_per_year: no university estimate found",
+     "application.rounds: deadlines page not read",
+     "english: level (6.0 vs 6.5) not stated on course page"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-aston-university-grad-policy_education_health",
+   "level": "graduate",
+   "school": {
+    "name": "Aston University",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "control": "public",
+    "website": "https://www.aston.ac.uk",
+    "international_page_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "program": {
+    "name": "Public Health MPH",
+    "degree_type": "master",
+    "field_group": "policy_education_health",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.aston.ac.uk/study/courses/public-health-mph",
+    "source_url": "https://www.aston.ac.uk/study/courses/public-health-mph"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "No deadline on course page; may close early when full."
+     }
+    ],
+    "rolling": true,
+    "notes": "Decisions aimed within ten working days. Optional 22-month professional practice route on many MSc courses.",
+    "source_url": "https://www.aston.ac.uk/postgraduate/how-to-apply"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "2:2 or equivalent; evidence of maths ability (GCSE Maths B/5 or maths module); work experience preferred. Indonesia page: minimum overall GPA 3.0 from a recognised Indonesian university (varies by course).",
+    "source_url": "https://www.aston.ac.uk/international-students/international-requirements-and-applications/find-your-country-information/applying-from-indonesia"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": null,
+    "toefl_ibt": 93,
+    "toefl_note": "Health and Life Sciences PG level (6.5). Overall 6.0 with no more than two bands at 5.5 may be accepted with a compulsory in-sessional English module; no general minimum band stated.",
+    "duolingo": 120,
+    "pte": 67,
+    "other": "Cambridge CAE/CPE accepted (scores not read)",
+    "waiver_note": "Exempt: nationals of listed majority English-speaking countries with a degree; degrees taught in those countries within 5 years; PG applicants with 1+ year UK study and 2:2 within 5 years.",
+    "source_url": "https://www.aston.ac.uk/international/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/public-health-mph"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Course page lists application form, transcript and reference only.",
+    "source_url": "https://www.aston.ac.uk/study/courses/public-health-mph"
+   },
+   "recommendations": {
+    "count": 1,
+    "from": "professional (academic if recent graduate)",
+    "note": "One professional reference; current students or graduates within 2-3 years give an academic reference.",
+    "source_url": "https://www.aston.ac.uk/study/courses/public-health-mph"
+   },
+   "other_documents": [
+    "application form",
+    "official transcript",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.aston.ac.uk/study/courses/public-health-mph"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "",
+    "tuition_per_year": 24800,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International fee per year; may rise up to 6% a year.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "No university estimate found.",
+    "source_url": "https://www.aston.ac.uk/study/courses/public-health-mph"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "International Community Scholarship (Sept 2027)",
+      "amount_text": "£5,500 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     },
+     {
+      "name": "Sir Adrian Cadbury Chancellor's Scholarship",
+      "amount_text": "£10,000 tuition discount",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.aston.ac.uk/international-students/international-fees-and-funding/international-scholarships"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Indonesian students eligible for Aston international scholarships; awards cannot be combined (highest one applies). Community Scholarship linked to paying the deposit by a set date."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Aligned with Faculty of Public Health and APHEA European core competencies.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "application_fee: not published",
+     "living_cost_per_year: no university estimate found",
+     "application.rounds: deadlines page not read",
+     "english: college level from general page"
+    ]
+   }
   }
  ],
  "skipped": []
