@@ -167,6 +167,7 @@ export function toRow(r, ref) {
     cost: costOf(r), fee_waiver: sourced(s(r.costs?.fee_waiver_note), r.costs?.source_url), scholarships: scholarshipsOf(r),
     lpdp: ug ? null : lpdpFor(ref, r.school.name, r.school.country),
     application_system: (r.application?.platforms ?? []).join(', ') || null,
+    apply_url: s(r.application?.apply_url),
     aid_policy: sourced(join2(AID[r.funding?.need_based_aid_for_international], s(r.funding?.note)), null),
     outcomes: r.outcomes ?? null,
     // Never shown to students (lib/programs.ts does not read internal_notes): kept for the weekly check.

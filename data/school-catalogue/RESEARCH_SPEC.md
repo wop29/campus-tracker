@@ -57,6 +57,7 @@ One JSON object per **program record**. For each university in your batch produc
        "decision_date": "2027-03-31", "applies_to_international": true, "note": ""}
     ],
     "rolling": false,
+    "apply_url": "https://...",                        // the official page where the application form starts (portal login or form); null if not found
     "notes": "",
     "source_url": "https://..."
   },
