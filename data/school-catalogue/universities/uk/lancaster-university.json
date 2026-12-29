@@ -1401,6 +1401,873 @@
           "program.start_terms: start month not stated on course page"
         ]
       }
+    },
+    {
+      "record_id": "uk-lancaster-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Lancaster University",
+        "country": "United Kingdom",
+        "city": "Lancaster",
+        "control": "public",
+        "website": "https://www.lancaster.ac.uk",
+        "international_page_url": "https://www.lancaster.ac.uk/study/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MSc Artificial Intelligence",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (month not stated on course page)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/artificial-intelligence-msc/2027/",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/artificial-intelligence-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No university-wide deadline published on the pages read; Lancaster Environment Centre advises overseas applicants to apply ideally before April."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Lancaster's postgraduate application portal. Deadline and fee sections on the central 'Applying for postgraduate study' page did not render; confirm. A £250 deposit on acceptance is stated on the Lancaster Environment Centre how-to-apply page (department-level).",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2:2 Hons degree (UK or equivalent) in any discipline, with some programming experience and exposure to statistics or mathematical modelling. Indonesia-specific equivalence not readable on official page; INTO Lancaster offers a pre-master's pathway.",
+        "source_url": "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-qualifications/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other English qualifications considered (see PG English requirements page); pre-sessional courses available.",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/artificial-intelligence-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/artificial-intelligence-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (length not specified)",
+        "note": "Personal statement listed on Lancaster Environment Centre how-to-apply page; course page does not list documents.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "LEC how-to-apply page asks for two references; not confirmed for this department.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "certified English translations",
+        "English test results",
+        "personal statement",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/artificial-intelligence-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the 2027-entry course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No university estimate found",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/artificial-intelligence-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate International Regional Scholarship",
+            "amount_text": "£10,000 tuition fee reduction; Indonesia is an eligible country; needs 1st/2:1-equivalent undergraduate average; full-time on-campus taught master's",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/"
+          },
+          {
+            "name": "Postgraduate International Early Acceptance Scholarship",
+            "amount_text": "£2,000 tuition fee reduction if offer accepted by 23:59 BST 7 April 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-07",
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
+          },
+          {
+            "name": "LPDP partnership (Indonesia)",
+            "amount_text": "Scheme under review; Lancaster expects to publish updated criteria in late January (2027)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/lpdp-scholarships/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Regional scholarship page says it cannot be combined with other Lancaster scholarships except Alumni Loyalty, but the Early Acceptance page says it can be combined with the Regional scholarship; confirm with Lancaster."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements read from the 2027-entry course page.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no published deadline on pages read",
+          "costs.application_fee: not shown on pages read",
+          "recommendations: count not published on readable pages",
+          "essays: personal statement requirements not itemised",
+          "english: TOEFL/PTE/Duolingo equivalents not visible",
+          "living_cost: no university estimate found",
+          "program.start_terms: start month not stated on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-lancaster-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Lancaster University",
+        "country": "United Kingdom",
+        "city": "Lancaster",
+        "control": "public",
+        "website": "https://www.lancaster.ac.uk",
+        "international_page_url": "https://www.lancaster.ac.uk/study/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MSc Cyber Security",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (month not stated on course page)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/cyber-security-msc/2027/",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/cyber-security-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No university-wide deadline published on the pages read; Lancaster Environment Centre advises overseas applicants to apply ideally before April."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Lancaster's postgraduate application portal. Deadline and fee sections on the central 'Applying for postgraduate study' page did not render; confirm. A £250 deposit on acceptance is stated on the Lancaster Environment Centre how-to-apply page (department-level).",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2:2 Hons degree (UK or equivalent) in computer science, maths, statistics, engineering or physics, with foundational programming, networking and operating-systems knowledge; equivalent professional experience considered. NCSC-certified and BCS-accredited. Indonesia-specific equivalence not readable on official page; INTO Lancaster offers a pre-master's pathway.",
+        "source_url": "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-qualifications/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other English qualifications considered (see PG English requirements page); pre-sessional courses available.",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/cyber-security-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/cyber-security-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (length not specified)",
+        "note": "Personal statement listed on Lancaster Environment Centre how-to-apply page; course page does not list documents.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "LEC how-to-apply page asks for two references; not confirmed for this department.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "certified English translations",
+        "English test results",
+        "personal statement",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/cyber-security-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the 2027-entry course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No university estimate found",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/cyber-security-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate International Regional Scholarship",
+            "amount_text": "£10,000 tuition fee reduction; Indonesia is an eligible country; needs 1st/2:1-equivalent undergraduate average; full-time on-campus taught master's",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/"
+          },
+          {
+            "name": "Postgraduate International Early Acceptance Scholarship",
+            "amount_text": "£2,000 tuition fee reduction if offer accepted by 23:59 BST 7 April 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-07",
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
+          },
+          {
+            "name": "LPDP partnership (Indonesia)",
+            "amount_text": "Scheme under review; Lancaster expects to publish updated criteria in late January (2027)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/lpdp-scholarships/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Regional scholarship page says it cannot be combined with other Lancaster scholarships except Alumni Loyalty, but the Early Acceptance page says it can be combined with the Regional scholarship; confirm with Lancaster."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements read from the 2027-entry course page.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no published deadline on pages read",
+          "costs.application_fee: not shown on pages read",
+          "recommendations: count not published on readable pages",
+          "essays: personal statement requirements not itemised",
+          "english: TOEFL/PTE/Duolingo equivalents not visible",
+          "living_cost: no university estimate found",
+          "program.start_terms: start month not stated on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-lancaster-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Lancaster University",
+        "country": "United Kingdom",
+        "city": "Lancaster",
+        "control": "public",
+        "website": "https://www.lancaster.ac.uk",
+        "international_page_url": "https://www.lancaster.ac.uk/study/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MSc Advanced Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (month not stated on course page)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/advanced-mechanical-engineering-msc/2027/",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/advanced-mechanical-engineering-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No university-wide deadline published on the pages read; Lancaster Environment Centre advises overseas applicants to apply ideally before April."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Lancaster's postgraduate application portal. Deadline and fee sections on the central 'Applying for postgraduate study' page did not render; confirm. A £250 deposit on acceptance is stated on the Lancaster Environment Centre how-to-apply page (department-level).",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2:2 Hons degree (UK or equivalent) in mechanical engineering, a related discipline or physics; non-standard applicants with significant relevant experience considered. IET/IMechE accredited for Further Learning towards CEng. Indonesia-specific equivalence not readable on official page; INTO Lancaster offers a pre-master's pathway.",
+        "source_url": "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-qualifications/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other English qualifications considered (see PG English requirements page); pre-sessional courses available.",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/advanced-mechanical-engineering-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/advanced-mechanical-engineering-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (length not specified)",
+        "note": "Personal statement listed on Lancaster Environment Centre how-to-apply page; course page does not list documents.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "LEC how-to-apply page asks for two references; not confirmed for this department.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "certified English translations",
+        "English test results",
+        "personal statement",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/advanced-mechanical-engineering-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 30900,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the 2027-entry course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No university estimate found",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/advanced-mechanical-engineering-msc/2027/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate International Regional Scholarship",
+            "amount_text": "£10,000 tuition fee reduction; Indonesia is an eligible country; needs 1st/2:1-equivalent undergraduate average; full-time on-campus taught master's",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/"
+          },
+          {
+            "name": "Postgraduate International Early Acceptance Scholarship",
+            "amount_text": "£2,000 tuition fee reduction if offer accepted by 23:59 BST 7 April 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-07",
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
+          },
+          {
+            "name": "LPDP partnership (Indonesia)",
+            "amount_text": "Scheme under review; Lancaster expects to publish updated criteria in late January (2027)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/lpdp-scholarships/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Regional scholarship page says it cannot be combined with other Lancaster scholarships except Alumni Loyalty, but the Early Acceptance page says it can be combined with the Regional scholarship; confirm with Lancaster."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements read from the 2027-entry course page.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no published deadline on pages read",
+          "costs.application_fee: not shown on pages read",
+          "recommendations: count not published on readable pages",
+          "essays: personal statement requirements not itemised",
+          "english: TOEFL/PTE/Duolingo equivalents not visible",
+          "living_cost: no university estimate found",
+          "program.start_terms: start month not stated on course page"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-lancaster-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Lancaster University",
+        "country": "United Kingdom",
+        "city": "Lancaster",
+        "control": "public",
+        "website": "https://www.lancaster.ac.uk",
+        "international_page_url": "https://www.lancaster.ac.uk/study/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MA Applied Linguistics and TESOL",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (month not stated on course page)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/applied-linguistics-and-tesol-ma/2027/",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/applied-linguistics-and-tesol-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No university-wide deadline published on the pages read; Lancaster Environment Centre advises overseas applicants to apply ideally before April."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Lancaster's postgraduate application portal. Deadline and fee sections on the central 'Applying for postgraduate study' page did not render; confirm. A £250 deposit on acceptance is stated on the Lancaster Environment Centre how-to-apply page (department-level).",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2:2 Hons degree (UK or equivalent) normally in a related subject; other degrees and/or extensive relevant experience considered. IELTS needs 6.5 in reading and writing and 6.0 in listening and speaking. Indonesia-specific equivalence not readable on official page; INTO Lancaster offers a pre-master's pathway.",
+        "source_url": "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-qualifications/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other English qualifications considered (see PG English requirements page); pre-sessional courses available.",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/applied-linguistics-and-tesol-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/applied-linguistics-and-tesol-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (length not specified)",
+        "note": "Personal statement listed on Lancaster Environment Centre how-to-apply page; course page does not list documents.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "LEC how-to-apply page asks for two references; not confirmed for this department.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "certified English translations",
+        "English test results",
+        "personal statement",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/applied-linguistics-and-tesol-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 26100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the 2027-entry course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No university estimate found",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/applied-linguistics-and-tesol-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate International Regional Scholarship",
+            "amount_text": "£10,000 tuition fee reduction; Indonesia is an eligible country; needs 1st/2:1-equivalent undergraduate average; full-time on-campus taught master's",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/"
+          },
+          {
+            "name": "Postgraduate International Early Acceptance Scholarship",
+            "amount_text": "£2,000 tuition fee reduction if offer accepted by 23:59 BST 7 April 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-07",
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
+          },
+          {
+            "name": "LPDP partnership (Indonesia)",
+            "amount_text": "Scheme under review; Lancaster expects to publish updated criteria in late January (2027)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/lpdp-scholarships/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Regional scholarship page says it cannot be combined with other Lancaster scholarships except Alumni Loyalty, but the Early Acceptance page says it can be combined with the Regional scholarship; confirm with Lancaster."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements read from the 2027-entry course page.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no published deadline on pages read",
+          "costs.application_fee: not shown on pages read",
+          "recommendations: count not published on readable pages",
+          "essays: personal statement requirements not itemised",
+          "english: TOEFL/PTE/Duolingo equivalents not visible",
+          "living_cost: no university estimate found",
+          "program.start_terms: start month not stated on course page",
+          "english.ielts_min_band: 6.0 is the lowest band; reading and writing need 6.5"
+        ]
+      }
+    },
+    {
+      "record_id": "uk-lancaster-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Lancaster University",
+        "country": "United Kingdom",
+        "city": "Lancaster",
+        "control": "public",
+        "website": "https://www.lancaster.ac.uk",
+        "international_page_url": "https://www.lancaster.ac.uk/study/international-students/indonesia/"
+      },
+      "program": {
+        "name": "MA Defence and Security",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (month not stated on course page)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/defence-and-security-ma/2027/",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/defence-and-security-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling admissions",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "Europe/London",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No university-wide deadline published on the pages read; Lancaster Environment Centre advises overseas applicants to apply ideally before April."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via Lancaster's postgraduate application portal. Deadline and fee sections on the central 'Applying for postgraduate study' page did not render; confirm. A £250 deposit on acceptance is stated on the Lancaster Environment Centre how-to-apply page (department-level).",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
+        "accessed": "2026-12-22"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "2:2 Honours degree (UK or equivalent) in a related subject such as history, politics, international relations, law or security studies; other degrees or relevant professional experience considered. Indonesia-specific equivalence not readable on official page; INTO Lancaster offers a pre-master's pathway.",
+        "source_url": "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-qualifications/",
+        "accessed": "2026-12-29"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Other English qualifications considered (see PG English requirements page); pre-sessional courses available.",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/defence-and-security-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GMAT/GRE mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/defence-and-security-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement (length not specified)",
+        "note": "Personal statement listed on Lancaster Environment Centre how-to-apply page; course page does not list documents.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "LEC how-to-apply page asks for two references; not confirmed for this department.",
+        "source_url": "https://www.lancaster.ac.uk/lec/graduate-school/taught-masters/how-to-apply/",
+        "accessed": "2026-12-22"
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "certified English translations",
+        "English test results",
+        "personal statement",
+        "passport"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on course page",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/defence-and-security-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "GBP",
+        "fee_waiver_note": "",
+        "tuition_per_year": 26100,
+        "tuition_currency": "GBP",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time fee shown on the 2027-entry course page",
+        "living_cost_per_year": null,
+        "living_currency": "GBP",
+        "living_source_note": "No university estimate found",
+        "source_url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/defence-and-security-ma/2027/",
+        "accessed": "2026-12-29"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Postgraduate International Regional Scholarship",
+            "amount_text": "£10,000 tuition fee reduction; Indonesia is an eligible country; needs 1st/2:1-equivalent undergraduate average; full-time on-campus taught master's",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/"
+          },
+          {
+            "name": "Postgraduate International Early Acceptance Scholarship",
+            "amount_text": "£2,000 tuition fee reduction if offer accepted by 23:59 BST 7 April 2027",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-04-07",
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
+          },
+          {
+            "name": "LPDP partnership (Indonesia)",
+            "amount_text": "Scheme under review; Lancaster expects to publish updated criteria in late January (2027)",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/lpdp-scholarships/index.php"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Regional scholarship page says it cannot be combined with other Lancaster scholarships except Alumni Loyalty, but the Early Acceptance page says it can be combined with the Regional scholarship; confirm with Lancaster."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Fee and requirements read from the 2027-entry course page.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds.deadline: no published deadline on pages read",
+          "costs.application_fee: not shown on pages read",
+          "recommendations: count not published on readable pages",
+          "essays: personal statement requirements not itemised",
+          "english: TOEFL/PTE/Duolingo equivalents not visible",
+          "living_cost: no university estimate found",
+          "program.start_terms: start month not stated on course page",
+          "program choice: Lancaster's MA International Relations page for 2027 could not be read (server error); Defence and Security MA used as the closest international-relations option"
+        ]
+      }
     }
   ]
 }
