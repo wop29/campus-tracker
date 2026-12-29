@@ -1,4 +1,6 @@
 'use client';
+import { applyLink } from '@/lib/apply-link';
+import { ApplyButton } from '@/components/apply-button';
 import { T } from '@/components/t';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -376,6 +378,7 @@ function ProgramRow({ p, home, today, picked, started, me, country, onPick }: { 
           {(fit || chips.length > 0) && <div className="flex flex-wrap gap-1.5">{fit && <span title={`${fit.basis}. A rough guide from the class profile, not a prediction.`}><Pill tone={fit.tag === 'reach' ? 'orange' : fit.tag === 'safe' ? 'green' : 'blue'}>{fit.text}</Pill></span>}{chips.map((c) => <Pill key={c.key} tone={c.tone}>{c.text}</Pill>)}</div>}
           {p.noVisa && <p className="flex items-start gap-1.5 text-xs font-bold text-warning-ink"><AlertTriangle size={14} className="mt-px shrink-0" aria-hidden /> <T>{"No student visa: this program does not sponsor a student visa, so check before you apply from Indonesia."}</T></p>}
           {v && <p className="text-xs text-secondary"><b className="text-ink">Visa:</b> {v.visa} <b className="text-ink"><T>{"After study:"}</T></b> {v.work} <T>{"Last reviewed"}</T>{" "}{VISA_REVIEWED}.{v.link && <> <a href={v.link} target="_blank" rel="noopener noreferrer" className="font-bold text-accent hover:underline">{v.linkLabel}</a></>}</p>}
+          {(() => { const a = applyLink({ apply_url: p.program.apply_url, application_system: p.program.application_system, deadlines_url: p.program.deadlines?.source_url, program_url: p.program.program_url }); return a ? <ApplyButton link={a} /> : null; })()}
           {p.program.program_url && <a href={p.program.program_url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1 text-sm font-bold text-accent hover:underline"><T>{"Official page"}</T>{" "}<ExternalLink size={12} aria-hidden /><span className="sr-only"><T>{"(opens in a new tab)"}</T></span></a>}
         </div>
       )}

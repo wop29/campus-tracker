@@ -1,4 +1,5 @@
 'use client';
+import { ApplyButton } from '@/components/apply-button';
 import { T } from '@/components/t';
 import { PokeMochi } from '@/components/mochi';
 import { progressLine, tickCheer } from '@/lib/pep';
@@ -289,6 +290,7 @@ function PrepareView({ v, reload, onSubmitted, onPickRound }: { v: AppView; relo
       <DocsReady v={v} />
       <div className={cn(panel, 'flex flex-wrap items-center justify-between gap-4 px-5 py-4')}>
         <p className="text-[15px] text-secondary">{finishText(p)}</p>
+        {v.apply && <ApplyButton link={v.apply} big />}
         <Button className="min-h-12 px-6 text-base font-black" disabled={busy} onClick={() => (p.mandatoryOpen.length ? setConfirm(true) : void submit())}><T>{"I have submitted my application"}</T></Button>
       </div>
       <Modal open={confirm} onClose={() => setConfirm(false)} title="Some items are not ticked off yet">

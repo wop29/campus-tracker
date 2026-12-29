@@ -13,7 +13,7 @@ export type EnglishReq = {
 export type EssayPrompt = { prompt: string; limit: string | null; required: boolean; /** True when the text is the school's own wording; otherwise a complete summary. */ official?: boolean; /** How to answer: choose-one rules, format, what the school stresses. */ instructions?: string | null };
 export type Essays = { items: EssayPrompt[]; source_url: string | null };
 export type ProgramData = {
-  school: string; program_name: string; degree_type: DegreeType; format: string | null; duration: string | null; intake: string | null; program_url: string | null;
+  school: string; program_name: string; degree_type: DegreeType; format: string | null; duration: string | null; intake: string | null; program_url: string | null; apply_url: string | null;
   deadlines: Sourced | null; application_fee: Sourced | null; tests: Sourced | null; english: EnglishReq | null; essays: Essays | null;
   video_assessment: Sourced | null; interview: Sourced | null; recommendations: Sourced | null; other_requirements: Sourced | null; notes: string | null;
 };
@@ -242,7 +242,7 @@ export function parseProgram(row: ProgramRow | null | undefined): Program | null
     school, program_name,
     degree_type: parseDegreeType(row.degree_type ?? d.degree_type),
     format: txt(row.format) ?? txt(d.format), duration: txt(row.duration) ?? txt(d.duration), intake: txt(row.intake) ?? txt(d.intake),
-    program_url: safeUrl(row.program_url) ?? safeUrl(d.program_url),
+    program_url: safeUrl(row.program_url) ?? safeUrl(d.program_url), apply_url: safeUrl(d.apply_url),
     deadlines: sourced(d.deadlines), application_fee: sourced(d.application_fee), tests: sourced(d.tests), english: english(d.english),
     essays: essays(d.essays), video_assessment: sourced(d.video_assessment), interview: sourced(d.interview),
     recommendations: sourced(d.recommendations), other_requirements: sourced(d.other_requirements), notes: txt(d.notes),

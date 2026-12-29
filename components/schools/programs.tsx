@@ -1,4 +1,6 @@
 'use client';
+import { applyLink } from '@/lib/apply-link';
+import { ApplyButton } from '@/components/apply-button';
 import { T } from '@/components/t';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -262,6 +264,7 @@ function ProgramCard({ p, schoolId, schoolName, startedId, scores, fallbackIntak
             {startedId
               ? <Link href={`/applications?a=${startedId}`} className="inline-flex items-center gap-1.5 rounded-2xl border-2 border-b-4 border-fun-blue-dark bg-fun-blue px-4 py-2.5 text-sm font-bold text-on-fun"><T>{"Open your application"}</T></Link>
               : <Button onClick={() => setStarting(true)}><Rocket size={15} aria-hidden /> <T>{"Start this application"}</T></Button>}
+            {(() => { const a = applyLink({ apply_url: p.apply_url, application_system: p.application_system, deadlines_url: p.deadlines?.source_url, program_url: p.program_url }); return a ? <ApplyButton link={a} /> : null; })()}
             {p.program_url && <Source url={p.program_url} label="Program page" official={official} />}
             <p className="w-full text-xs text-secondary">{startedId ? 'You already started an application for this program.' : `Starting adds this checklist${essays ? ` and ${essays} essay prompt${essays === 1 ? '' : 's'}` : ''} to a new application, so you can tick things off as you go.`}</p>
           </div>
