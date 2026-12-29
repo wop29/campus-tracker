@@ -3717,7 +3717,1067 @@
      "english: college level from general page"
     ]
    }
+  },
+  {
+   "record_id": "uk-cranfield-university-grad-mba",
+   "level": "graduate",
+   "school": {
+    "name": "Cranfield University",
+    "country": "United Kingdom",
+    "city": "Cranfield",
+    "control": "public",
+    "website": "https://www.cranfield.ac.uk",
+    "international_page_url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+   },
+   "program": {
+    "name": "Full-time MBA",
+    "degree_type": "mba",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.cranfield.ac.uk/som/ftmba",
+    "source_url": "https://www.cranfield.ac.uk/som/ftmba"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Places are limited; apply early. Key dates page could not be read."
+     }
+    ],
+    "rolling": true,
+    "notes": "Programme starts 27 September 2027. Apply online; track the application in the Applicant Portal.",
+    "source_url": "https://www.cranfield.ac.uk/som/ftmba"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "UK first or second class honours or equivalent international qualification, plus at least 3 years' post-qualification work experience. Strong professional record may substitute for a degree. Under 3 years' experience: Management MSc suggested.",
+    "source_url": "https://www.ucas.com/explore/courses/1f9ceb69-d428-45b8-8c00-83b4af00ebae/mba?studyYear=2027"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 92,
+    "toefl_note": "MBA-specific English level not read. 92 with R18 L17 S20 W17. From the university admissions handbook (v2.7, Sept 2023); schools may set higher levels. Current English page could not be read.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE 59 in each skill; scores must be under 2 years old at registration",
+    "waiver_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/-/media/files/corporate_documents/admissions-handbook.ashx"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "waivable",
+    "note": "UCAS listing says entry exams are accepted via several routes and applicants can discuss options with the MBA team (older brochures named GMAT, GRE or Cranfield's own admissions test).",
+    "source_url": "https://www.ucas.com/explore/courses/1f9ceb69-d428-45b8-8c00-83b4af00ebae/mba?studyYear=2027"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement up to 500 words: academic history, relevant experience, why this course at Cranfield",
+    "note": "MBA-specific essays not read; general taught guide shown.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two references only where the course requires them; contact details or a signed reference dated within 2 years.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "other_documents": [
+    "degree certificates",
+    "transcripts",
+    "CV",
+    "English test results"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not read.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned; nationals of Bangladesh, Ghana, India, Nigeria, Pakistan pay £49 for qualification checks.",
+    "tuition_per_year": 49500,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Overseas full-time fee for 2026-27 (latest readable); a non-refundable deposit applies for self-funded students. Programme fee.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2026"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "MBA scholarships page exists but could not be read; the School of Management merit scholarship excludes MBA applicants."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Cranfield's website blocked automated reading for most pages during research; several fields come from UCAS 2027 listings and the 2026-27 fee table. Re-check before relying on them.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "tuition: only 2026-27 fee table readable (2027-28 page unreachable)",
+     "english: from 2023 admissions handbook, current page unreachable",
+     "application_fee: not published",
+     "living_cost_per_year: not read",
+     "outcomes: not published",
+     "essays: MBA essays not read",
+     "interview: not read",
+     "funding: MBA scholarships page unreadable",
+     "tests: exact test rules not read",
+     "application.rounds: key dates unreadable"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-cranfield-university-grad-business",
+   "level": "graduate",
+   "school": {
+    "name": "Cranfield University",
+    "country": "United Kingdom",
+    "city": "Cranfield",
+    "control": "public",
+    "website": "https://www.cranfield.ac.uk",
+    "international_page_url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+   },
+   "program": {
+    "name": "Management MSc",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.cranfield.ac.uk/som/mscmim",
+    "source_url": "https://www.ucas.com/explore/courses/a0a5d6a1-c78a-9000-c2fd-d9dc83e4baaa/course"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Course deadline not readable; 2026 cycle visa deadline for School of Management was 13 July 2026."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply online via the course page.",
+    "source_url": "https://www.ucas.com/explore/courses/a0a5d6a1-c78a-9000-c2fd-d9dc83e4baaa/course"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "UK first or second class honours or equivalent international qualification. Applicants with 3+ years' experience are steered to the MBA.",
+    "source_url": "https://www.ucas.com/explore/courses/a0a5d6a1-c78a-9000-c2fd-d9dc83e4baaa/course"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 92,
+    "toefl_note": "92 with R18 L17 S20 W17. From the university admissions handbook (v2.7, Sept 2023); schools may set higher levels. Current English page could not be read.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE 59 in each skill; scores must be under 2 years old at registration",
+    "waiver_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/-/media/files/corporate_documents/admissions-handbook.ashx"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.ucas.com/explore/courses/a0a5d6a1-c78a-9000-c2fd-d9dc83e4baaa/course"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement up to 500 words: academic history, relevant experience, why this course at Cranfield",
+    "note": "From the general taught application guide.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two references only where the course requires them; contact details or a signed reference dated within 2 years.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "other_documents": [
+    "degree certificates",
+    "transcripts (interim if studying)",
+    "English test certificate",
+    "certified translations",
+    "personal statement",
+    "passport"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not read.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned; nationals of Bangladesh, Ghana, India, Nigeria, Pakistan pay £49 for qualification checks.",
+    "tuition_per_year": 35950,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Overseas full-time fee for 2026-27 (latest readable); a non-refundable deposit applies for self-funded students. ",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2026"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Cranfield Excellence Merit Scholarship (School of Management)",
+      "amount_text": "£10,000 for overseas fee payers",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/som/funding/cranfield-excellence-merit-scholarships"
+     },
+     {
+      "name": "Indonesia-UK DIKTI Scholarship Programme",
+      "amount_text": "Mainly PhD (tuition, accommodation, salary); some master's may be funded",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Only one Cranfield scholarship can be held."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Cranfield's website blocked automated reading for most pages during research; several fields come from UCAS 2027 listings and the 2026-27 fee table. Re-check before relying on them. Merit scholarship needs a first-class degree or equivalent, or an existing master's; listed for October 2027 / January 2028 intakes.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "tuition: only 2026-27 fee table readable (2027-28 page unreachable)",
+     "english: from 2023 admissions handbook, current page unreachable",
+     "application_fee: not published",
+     "living_cost_per_year: not read",
+     "outcomes: not published",
+     "application.rounds: 2027 deadline not read"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-cranfield-university-grad-business-2",
+   "level": "graduate",
+   "school": {
+    "name": "Cranfield University",
+    "country": "United Kingdom",
+    "city": "Cranfield",
+    "control": "public",
+    "website": "https://www.cranfield.ac.uk",
+    "international_page_url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+   },
+   "program": {
+    "name": "Logistics and Supply Chain Management MSc",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.cranfield.ac.uk/SOM/Masters-Courses/Logistics-and-Supply-Chain-Management",
+    "source_url": "https://www.cranfield.ac.uk/SOM/Masters-Courses/Logistics-and-Supply-Chain-Management"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Visa applicants deadline (2026 cycle)",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-07-13",
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "2026 entry date; 2027 date not yet read. Nationals of Bangladesh, Ghana, India, Nigeria, Pakistan: 29 June 2026."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply online via the course page.",
+    "source_url": "https://www.cranfield.ac.uk/SOM/Masters-Courses/Logistics-and-Supply-Chain-Management"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "UK 2:2 honours minimum or equivalent (university-wide rule on Indonesia page); course-specific entry not read.",
+    "source_url": "https://www.cranfield.ac.uk/SOM/Masters-Courses/Logistics-and-Supply-Chain-Management"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 92,
+    "toefl_note": "92 with R18 L17 S20 W17. From the university admissions handbook (v2.7, Sept 2023); schools may set higher levels. Current English page could not be read.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE 59 in each skill; scores must be under 2 years old at registration",
+    "waiver_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/-/media/files/corporate_documents/admissions-handbook.ashx"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.cranfield.ac.uk/SOM/Masters-Courses/Logistics-and-Supply-Chain-Management"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement up to 500 words: academic history, relevant experience, why this course at Cranfield",
+    "note": "From the general taught application guide.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two references only where the course requires them; contact details or a signed reference dated within 2 years.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "other_documents": [
+    "degree certificates",
+    "transcripts (interim if studying)",
+    "English test certificate",
+    "certified translations",
+    "personal statement",
+    "passport"
+   ],
+   "interview": {
+    "type": "by_invitation",
+    "note": "Course director may interview; overseas applicants by phone or video.",
+    "source_url": "https://www.cranfield.ac.uk/SOM/Masters-Courses/Logistics-and-Supply-Chain-Management"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned; nationals of Bangladesh, Ghana, India, Nigeria, Pakistan pay £49 for qualification checks.",
+    "tuition_per_year": 32000,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Overseas full-time fee for 2026-27 (latest readable); a non-refundable deposit applies for self-funded students. ",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2026"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Cranfield Excellence Merit Scholarship (School of Management)",
+      "amount_text": "£10,000 for overseas fee payers",
+      "international_eligible": true,
+      "auto_considered": true,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/som/funding/cranfield-excellence-merit-scholarships"
+     },
+     {
+      "name": "Indonesia-UK DIKTI Scholarship Programme",
+      "amount_text": "Mainly PhD (tuition, accommodation, salary); some master's may be funded",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Only one Cranfield scholarship can be held."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Cranfield's website blocked automated reading for most pages during research; several fields come from UCAS 2027 listings and the 2026-27 fee table. Re-check before relying on them. Stored course page shows 2026 cycle: start 28 Sept 2026; visa applicants deadline 13 July 2026 (29 June for some nationalities).",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "tuition: only 2026-27 fee table readable (2027-28 page unreachable)",
+     "english: from 2023 admissions handbook, current page unreachable",
+     "application_fee: not published",
+     "living_cost_per_year: not read",
+     "outcomes: not published",
+     "eligibility: course entry requirements not read",
+     "dates: 2027 start date assumed September"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-cranfield-university-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "Cranfield University",
+    "country": "United Kingdom",
+    "city": "Cranfield",
+    "control": "public",
+    "website": "https://www.cranfield.ac.uk",
+    "international_page_url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+   },
+   "program": {
+    "name": "Applied Artificial Intelligence MSc",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "October 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.cranfield.ac.uk/courses/taught/applied-artificial-intelligence",
+    "source_url": "https://www.ucas.com/explore/courses/4bf705e6-741e-483b-b78a-f1f67e5f3b13/applied-artificial-intelligence-msc"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Course deadline not readable; 2026 cycle visa deadline for School of Management was 13 July 2026."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply online via the course page.",
+    "source_url": "https://www.ucas.com/explore/courses/4bf705e6-741e-483b-b78a-f1f67e5f3b13/applied-artificial-intelligence-msc"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "UK first or second class honours or equivalent; preferred subjects aerospace, mechanical, electrical/electronic or mechatronic engineering, maths, computer science, software engineering or IT.",
+    "source_url": "https://www.ucas.com/explore/courses/4bf705e6-741e-483b-b78a-f1f67e5f3b13/applied-artificial-intelligence-msc"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 92,
+    "toefl_note": "92 with R18 L17 S20 W17. From the university admissions handbook (v2.7, Sept 2023); schools may set higher levels. Current English page could not be read.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE 59 in each skill; scores must be under 2 years old at registration",
+    "waiver_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/-/media/files/corporate_documents/admissions-handbook.ashx"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.ucas.com/explore/courses/4bf705e6-741e-483b-b78a-f1f67e5f3b13/applied-artificial-intelligence-msc"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement up to 500 words: academic history, relevant experience, why this course at Cranfield",
+    "note": "From the general taught application guide.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two references only where the course requires them; contact details or a signed reference dated within 2 years.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "other_documents": [
+    "degree certificates",
+    "transcripts (interim if studying)",
+    "English test certificate",
+    "certified translations",
+    "personal statement",
+    "passport"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not read.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned; nationals of Bangladesh, Ghana, India, Nigeria, Pakistan pay £49 for qualification checks.",
+    "tuition_per_year": 29025,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Overseas full-time fee for 2026-27 (latest readable); a non-refundable deposit applies for self-funded students. ",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2026"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Indonesia-UK DIKTI Scholarship Programme",
+      "amount_text": "Mainly PhD (tuition, accommodation, salary); some master's may be funded",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Only one Cranfield scholarship can be held."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Cranfield's website blocked automated reading for most pages during research; several fields come from UCAS 2027 listings and the 2026-27 fee table. Re-check before relying on them. Starts in October (year not shown). Employers include Airbus, BAE Systems, Rolls-Royce.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "tuition: only 2026-27 fee table readable (2027-28 page unreachable)",
+     "english: from 2023 admissions handbook, current page unreachable",
+     "application_fee: not published",
+     "living_cost_per_year: not read",
+     "outcomes: not published",
+     "dates: October 2027 start inferred from October intake"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-cranfield-university-grad-engineering",
+   "level": "graduate",
+   "school": {
+    "name": "Cranfield University",
+    "country": "United Kingdom",
+    "city": "Cranfield",
+    "control": "public",
+    "website": "https://www.cranfield.ac.uk",
+    "international_page_url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+   },
+   "program": {
+    "name": "Thermal Power and Propulsion MSc",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "October 2027",
+     "March 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.cranfield.ac.uk/thermalpower",
+    "source_url": "https://www.cranfield.ac.uk/thermalpower"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Course deadline not readable; 2026 cycle visa deadline for School of Management was 13 July 2026."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply online via the course page.",
+    "source_url": "https://www.cranfield.ac.uk/thermalpower"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "For engineering, maths, physics or applied science graduates; university minimum 2:2 or equivalent. CEng-accredited first degree needed for full CEng route.",
+    "source_url": "https://www.cranfield.ac.uk/thermalpower"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 92,
+    "toefl_note": "92 with R18 L17 S20 W17. From the university admissions handbook (v2.7, Sept 2023); schools may set higher levels. Current English page could not be read.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE 59 in each skill; scores must be under 2 years old at registration",
+    "waiver_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/-/media/files/corporate_documents/admissions-handbook.ashx"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.cranfield.ac.uk/thermalpower"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement up to 500 words: academic history, relevant experience, why this course at Cranfield",
+    "note": "From the general taught application guide.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two references only where the course requires them; contact details or a signed reference dated within 2 years.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "other_documents": [
+    "degree certificates",
+    "transcripts (interim if studying)",
+    "English test certificate",
+    "certified translations",
+    "personal statement",
+    "passport"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "Not read.",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned; nationals of Bangladesh, Ghana, India, Nigeria, Pakistan pay £49 for qualification checks.",
+    "tuition_per_year": 33045,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Overseas full-time fee for 2026-27 (latest readable); a non-refundable deposit applies for self-funded students. ",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2026"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Indonesia-UK DIKTI Scholarship Programme",
+      "amount_text": "Mainly PhD (tuition, accommodation, salary); some master's may be funded",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Only one Cranfield scholarship can be held."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Cranfield's website blocked automated reading for most pages during research; several fields come from UCAS 2027 listings and the 2026-27 fee table. Re-check before relying on them. Five options (aerospace propulsion, gas turbine technology, marine, power/propulsion/environment, rotating machinery). Employers include Rolls-Royce, Airbus, Siemens Energy, GE.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "tuition: only 2026-27 fee table readable (2027-28 page unreachable)",
+     "english: from 2023 admissions handbook, current page unreachable",
+     "application_fee: not published",
+     "living_cost_per_year: not read",
+     "outcomes: not published",
+     "eligibility: course entry grade not read",
+     "dates: intake year not shown on page"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-cranfield-university-grad-engineering-2",
+   "level": "graduate",
+   "school": {
+    "name": "Cranfield University",
+    "country": "United Kingdom",
+    "city": "Cranfield",
+    "control": "public",
+    "website": "https://www.cranfield.ac.uk",
+    "international_page_url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+   },
+   "program": {
+    "name": "Aerospace Vehicle Design MSc",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "October 2027",
+     "March 2028"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.cranfield.ac.uk/courses/taught/aerospace-vehicle-design",
+    "source_url": "https://www.cranfield.ac.uk/courses/taught/aerospace-vehicle-design"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Course deadline not readable; 2026 cycle visa deadline for School of Management was 13 July 2026."
+     }
+    ],
+    "rolling": true,
+    "notes": "Apply online via the course page.",
+    "source_url": "https://www.cranfield.ac.uk/courses/taught/aerospace-vehicle-design"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "First or second class UK honours or equivalent in engineering; Pre-Masters option for those below.",
+    "source_url": "https://www.cranfield.ac.uk/courses/taught/aerospace-vehicle-design"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 5.5,
+    "toefl_ibt": 92,
+    "toefl_note": "92 with R18 L17 S20 W17. From the university admissions handbook (v2.7, Sept 2023); schools may set higher levels. Current English page could not be read.",
+    "duolingo": null,
+    "pte": 65,
+    "other": "PTE 59 in each skill; scores must be under 2 years old at registration",
+    "waiver_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/-/media/files/corporate_documents/admissions-handbook.ashx"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not mentioned.",
+    "source_url": "https://www.cranfield.ac.uk/courses/taught/aerospace-vehicle-design"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement up to 500 words: academic history, relevant experience, why this course at Cranfield",
+    "note": "From the general taught application guide.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "recommendations": {
+    "count": 2,
+    "from": "academic or professional",
+    "note": "Two references only where the course requires them; contact details or a signed reference dated within 2 years.",
+    "source_url": "https://www.cranfield.ac.uk/applications"
+   },
+   "other_documents": [
+    "degree certificates",
+    "transcripts (interim if studying)",
+    "English test certificate",
+    "certified translations",
+    "personal statement",
+    "passport"
+   ],
+   "interview": {
+    "type": "by_invitation",
+    "note": "Overseas applicants may be interviewed by telephone (older course page).",
+    "source_url": "https://www.cranfield.ac.uk/courses/taught/aerospace-vehicle-design"
+   },
+   "costs": {
+    "application_fee": null,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee mentioned; nationals of Bangladesh, Ghana, India, Nigeria, Pakistan pay £49 for qualification checks.",
+    "tuition_per_year": 33045,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Overseas full-time fee for 2026-27 (latest readable); a non-refundable deposit applies for self-funded students. ",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Not read.",
+    "source_url": "https://www.cranfield.ac.uk/study/taught-degrees/fees-and-funding/taught-tuition-fees-2026"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Indonesia-UK DIKTI Scholarship Programme",
+      "amount_text": "Mainly PhD (tuition, accommodation, salary); some master's may be funded",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.cranfield.ac.uk/international/a-to-z-of-countries/indonesia"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Only one Cranfield scholarship can be held."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Cranfield's website blocked automated reading for most pages during research; several fields come from UCAS 2027 listings and the 2026-27 fee table. Re-check before relying on them. Stored course page is old (fees shown for 2019-20); fee used is 2026-27 table. Employers include BAE Systems, Airbus, Dassault, Rolls-Royce.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "low",
+    "gaps": [
+     "tuition: only 2026-27 fee table readable (2027-28 page unreachable)",
+     "english: from 2023 admissions handbook, current page unreachable",
+     "application_fee: not published",
+     "living_cost_per_year: not read",
+     "outcomes: not published",
+     "dates: intake year not shown on page"
+    ]
+   }
+  },
+  {
+   "record_id": "uk-city-st-georges-university-of-london-grad-business-3",
+   "level": "graduate",
+   "school": {
+    "name": "City St George's, University of London",
+    "country": "United Kingdom",
+    "city": "London",
+    "control": "public",
+    "website": "https://www.citystgeorges.ac.uk",
+    "international_page_url": "https://www.citystgeorges.ac.uk/study/international/my-country"
+   },
+   "program": {
+    "name": "Business Analytics MSc (Bayes Business School)",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 12,
+    "format": "full-time",
+    "start_terms": [
+     "September 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Rolling admission",
+      "type": "rolling",
+      "binding": false,
+      "deadline": null,
+      "deadline_time": null,
+      "timezone": "Europe/London",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Courses close when full (some by early May). Student visa applicants: applications close mid-July; conditional offer holders upload documents by 1 August."
+     }
+    ],
+    "rolling": true,
+    "notes": "Induction from 20 September 2027. Decision normally within 6 weeks of a complete application.",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/apply/application-guide"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "yes",
+    "academic_requirement_note": "UK 2:1 or equivalent (Bayes Indonesia guide: S1 A-accredited GPA 3.0/4.0; B-accredited 3.7). Quantitative degrees preferred; humanities and sciences welcome with strong numeracy. No work experience needed.",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 90,
+    "toefl_note": "Course needs Band 2 (IELTS 6.5, 6.0 each). Band 2: 90 with S22 R20 L19 W19; new 1-6 scale 4.5 overall, 4 each",
+    "duolingo": null,
+    "pte": 62,
+    "other": "Cambridge C1/C2 176 (169 each); LanguageCert Academic 70 (65 each)",
+    "waiver_note": "Exempt if national of, or degree completed in, a majority English-speaking country (UKVI list). Indonesian degrees do not qualify.",
+    "source_url": "https://www.citystgeorges.ac.uk/prospective-students/apply/entry-requirements/english-language-requirements"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "GMAT not required but may be requested by the admissions panel.",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Personal statement (required for a decision)",
+    "note": "No set prompts or length published.",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/apply/application-guide"
+   },
+   "recommendations": {
+    "count": null,
+    "from": "academic or professional",
+    "note": "References may be needed; number not stated.",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/apply/application-guide"
+   },
+   "other_documents": [
+    "CV",
+    "transcripts",
+    "grading system of institution",
+    "final-year module list (if studying)",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "No interview mentioned; optional in-person appointment is not an interview.",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+   },
+   "costs": {
+    "application_fee": 0,
+    "fee_currency": "GBP",
+    "fee_waiver_note": "No application fee for any Bayes MSc.",
+    "tuition_per_year": 28000,
+    "tuition_currency": "GBP",
+    "tuition_academic_year": "2027-28",
+    "tuition_note": "International total fee, 2027 entry; £2,000 deposit within one month of offer.",
+    "living_cost_per_year": null,
+    "living_currency": "GBP",
+    "living_source_note": "Bayes guide gives monthly ranges only: halls £950-£1,400, utilities £120-£220, travel £65-£130, food £170-£350, entertainment £110-£220 (no yearly total).",
+    "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "MSc Dean's Scholarship",
+      "amount_text": "Up to 20% off tuition",
+      "international_eligible": true,
+      "auto_considered": null,
+      "deadline": "2027-04-30",
+      "url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+     },
+     {
+      "name": "Bayes Global Community Scholarship",
+      "amount_text": "Up to 25% off (eligible countries/regions)",
+      "international_eligible": true,
+      "auto_considered": null,
+      "deadline": "2027-04-30",
+      "url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+     },
+     {
+      "name": "Bayes 60th Birthday Scholarship",
+      "amount_text": "25% off (limited)",
+      "international_eligible": true,
+      "auto_considered": null,
+      "deadline": null,
+      "url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "Need an offer first; 20% alumni discount."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": "Sample employers: Amazon, KPMG, Deloitte, Bloomberg, NatWest; figures in separate MSc Employment Report.",
+     "source_url": "https://www.bayes.citystgeorges.ac.uk/study/masters/courses/business-analytics"
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Term 1 starts 4 October 2027 after induction from 20 September.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "high",
+    "gaps": [
+     "recommendations.count: not stated",
+     "outcomes: employment figures not read",
+     "living_cost_per_year: only monthly ranges published"
+    ]
+   }
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "school": "Cranfield University",
+   "reason": "Postgraduate only: no undergraduate record (per task note). No policy/education/health taught master's written: none suitable found, and the site blocked reading most pages."
+  }
+ ]
 }

@@ -218,40 +218,51 @@
             "name": "Round 1",
             "type": "priority",
             "binding": false,
-            "deadline": null,
-            "deadline_time": null,
+            "deadline": "2026-10-14",
+            "deadline_time": "23:59",
             "timezone": "America/New_York",
-            "decision_date": null,
+            "decision_date": "2026-12-10",
             "applies_to_international": true,
-            "note": "2025-26 cycle date was 2025-10-08 (decision 2025-12-04); 2027-entry dates not yet published"
+            "note": "Deposit due 2027-01-13. Passed"
           },
           {
             "name": "Round 2",
             "type": "regular",
             "binding": false,
-            "deadline": null,
-            "deadline_time": null,
+            "deadline": "2027-01-13",
+            "deadline_time": "23:59",
             "timezone": "America/New_York",
-            "decision_date": null,
+            "decision_date": "2027-03-25",
             "applies_to_international": true,
-            "note": "Final round for international applicants and for full scholarship consideration. 2025-26 cycle date was 2026-01-14 (decision 2026-03-19)"
+            "note": "Final round for graduates of international institutions and for full scholarship consideration. Deposit due 2027-04-15"
           },
           {
             "name": "Round 3",
             "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-10",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "decision_date": "2027-04-22",
+            "applies_to_international": false,
+            "note": "Not for graduates of international institutions. Deposit due 2027-05-12"
+          },
+          {
+            "name": "Rolling",
+            "type": "rolling",
             "binding": false,
             "deadline": null,
             "deadline_time": null,
             "timezone": "America/New_York",
             "decision_date": null,
             "applies_to_international": false,
-            "note": "Not open to international graduates per 2025-26 page. 2025-26 cycle date was 2026-03-11 (decision 2026-04-23)"
+            "note": "Through June 2027 while seats remain; decision within 10 business days"
           }
         ],
         "rolling": false,
-        "notes": "Applications open August 1 for a July start the following year. Only the 2025-26 cycle (July 2026 start) dates were published when checked; expect similar Oct/Jan rounds for July 2027.",
-        "source_url": "https://business.emory.edu/msba/admissions/application",
-        "accessed": "2026-12-22"
+        "notes": "Applications open August 1 for a July 2027 start. Deadlines 11:59 PM ET.",
+        "source_url": "https://goizueta.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "indonesian_bachelor_accepted": "with_conditions",
@@ -265,14 +276,14 @@
       "english": {
         "ielts_overall": 7.0,
         "ielts_min_band": null,
-        "toefl_ibt": 100,
-        "toefl_note": "Official scores must arrive by the round deadline",
-        "duolingo": null,
+        "toefl_ibt": null,
+        "toefl_note": "Recommended minimums (not cutoffs): TOEFL iBT 5.0 (new scale), IELTS 7.0, PTE 68, Duolingo 120; school may ask for more proof",
+        "duolingo": 120,
         "pte": 68,
         "other": null,
-        "waiver_note": "Not required if undergrad was taught in English and you work where business is conducted in English; waiver also for 3+ years of US undergrad study or US grad degree plus 2 years' work. Duolingo not listed.",
-        "source_url": "https://business.emory.edu/msba/admissions/application",
-        "accessed": "2026-12-22"
+        "waiver_note": "Not required if undergrad was taught in English and you work where business is conducted in English; waiver also for 3+ years of US undergrad study or US grad degree plus 2 years' work.",
+        "source_url": "https://goizueta.emory.edu/msba/admissions/application",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "gmat_gre": "waivable",
@@ -380,14 +391,12 @@
       "undergrad_faculty_notes": [],
       "notes": "Goizueta tuition page shows mandatory fees totaling much more than the tuition schedule's program fees; confirm with school.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "application.rounds: 2027-entry deadlines not yet published (2025-26 dates noted)",
-          "essays: third essay prompt options not captured; prompts are 2025-26",
-          "english.duolingo: not listed",
           "english.ielts_min_band: not published",
-          "outcomes: class profile and employment stats not found"
+          "outcomes: class profile and employment stats not found",
+          "essays: prompts on record are from 2025-26; not rechecked"
         ]
       }
     },

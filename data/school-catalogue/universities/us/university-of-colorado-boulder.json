@@ -1,0 +1,173 @@
+{
+  "school": "University of Colorado Boulder",
+  "country": "United States",
+  "records": [
+    {
+      "record_id": "us-university-of-colorado-boulder-ug",
+      "level": "undergraduate",
+      "school": {
+        "name": "University of Colorado Boulder",
+        "country": "United States",
+        "city": "Boulder, CO",
+        "control": "public",
+        "website": "https://www.colorado.edu",
+        "international_page_url": "https://www.colorado.edu/admissions/process/international/apply"
+      },
+      "program": {
+        "name": "Undergraduate admission (first-year, international)",
+        "degree_type": "bachelor",
+        "field_group": "general",
+        "duration_months": 48,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.colorado.edu/admissions/process/international/apply",
+        "source_url": "https://www.colorado.edu/admissions/process/international/apply"
+      },
+      "application": {
+        "platforms": [
+          "Common App"
+        ],
+        "rounds": [
+          {
+            "name": "Early Action",
+            "type": "early_action",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Denver",
+            "decision_date": "2027-02-01",
+            "applies_to_international": true,
+            "note": "Decision by Feb 1 for applications complete by Nov 15. Year inferred."
+          },
+          {
+            "name": "Regular Decision",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Denver",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": "Complete by Jan 15 (with English proof) for automatic merit scholarship review."
+          }
+        ],
+        "rolling": false,
+        "notes": "No Early Decision. Spring deadline Oct 1. College of Music needs separate application and audition.",
+        "source_url": "https://colorado.edu/admissions/first-year/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": "unknown",
+        "foundation_required": "unknown",
+        "accepted_alternatives": [
+          "A-Levels",
+          "IGCSE/GCSE",
+          "IB"
+        ],
+        "indonesian_bachelor_accepted": null,
+        "academic_requirement_note": "Official records with original stamps (or sent electronically by school); certified literal English translations (notarized not accepted). Indonesia not addressed specifically.",
+        "source_url": "https://colorado.edu/admissions/process/international/faqs"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "80 for tests before Jan 2026; 4.0 on the new scale.",
+        "duolingo": 115,
+        "pte": 58,
+        "other": "Cambridge C1/C2 180; IB English A 6 SL/5 HL; SAT EBRW 580; ACT English 23; AP English 4.",
+        "waiver_note": "Two years of full-time secondary study in a listed English-speaking country. Conditional admission possible via the Pathway to CU program.",
+        "source_url": "https://colorado.edu/admissions/process/international/plan/english-proficiency"
+      },
+      "tests": {
+        "sat_act": "optional",
+        "gmat_gre": null,
+        "note": "Not required; may self-report.",
+        "source_url": "https://colorado.edu/admissions/first-year/apply"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Short answer: what you hope to study and why (must differ from Common App essay). (summarized)",
+            "word_limit": 250,
+            "required": true
+          }
+        ],
+        "personal_statement": "Common App personal essay (250-650 words)",
+        "note": "",
+        "source_url": "https://colorado.edu/admissions/first-year/apply"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "not specified (submitted by recommender)",
+        "note": "",
+        "source_url": "https://colorado.edu/admissions/first-year/apply"
+      },
+      "other_documents": [
+        "transcripts (official on enrolment)",
+        "national exam certificates from issuing body",
+        "English test scores",
+        "proof of full financial support before I-20"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://colorado.edu/admissions/first-year/apply"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "International fee $70 (domestic $65).",
+        "tuition_per_year": 46058,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident tuition and fees, full-time new student; varies by college. $232 new student fee extra.",
+        "living_cost_per_year": 25726,
+        "living_currency": "USD",
+        "living_source_note": "University COA on campus: housing and food $20,682, books $1,200, personal $1,782, transport $2,062.",
+        "source_url": "https://www.colorado.edu/financialaid/cost/example-aid"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Chancellor's Achievement Scholarship / Presidential Scholarship",
+            "amount_text": "Chancellor's cited as $6,250 for the first year",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-15",
+            "url": "https://colorado.edu/admissions/process/international/faqs"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Federal aid only for US citizens; no direct loans."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "",
+          "source_url": null
+        },
+        "employment": {
+          "note": "",
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [
+        {
+          "faculty": "College of Music",
+          "note": "Separate application, reference letter and audition."
+        }
+      ],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "Ijazah SMA acceptance: not addressed",
+          "deadline years inferred from 'Fall 2027' application page"
+        ]
+      }
+    }
+  ]
+}

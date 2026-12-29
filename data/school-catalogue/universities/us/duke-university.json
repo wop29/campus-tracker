@@ -582,20 +582,22 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Undergraduate degree in civil engineering or a closely related STEM field. Non-English transcripts need professional translation.",
-        "source_url": "https://cee.duke.edu/academics/masters/meng/civil/"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "US bachelor's or equivalent; non-US degree must be from an institution accredited by its country's education authority. Undergraduate degree in civil engineering or closely related STEM field. Non-English transcripts need professional translation",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "No minimum score published for MEng; Duolingo English Test preferred.",
+        "toefl_note": "No minimum score for Pratt MEng. Duolingo English Test preferred; TOEFL/IELTS also accepted, but admitted students without a waiver must take the DET before the term (placement, possible free English courses)",
         "duolingo": null,
         "pte": null,
         "other": null,
-        "waiver_note": "Waivers by citizenship (e.g., India, Canada, UK, Australia) or English-medium instruction criteria.",
-        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+        "waiver_note": "Waived for citizens of listed countries (e.g. Singapore, India, UK, Australia, Canada), native English speakers, or 3+ full years of English-taught study in a country where English is official",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -684,14 +686,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Includes a required industry internship; concentrations: Computational Engineering, Geo-Systems, Systems Engineering & Optimization.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: no minimum scores published",
           "application decision dates not published",
           "essays: prompts paraphrased",
           "funding.scholarships: international eligibility not stated",
-          "stem_designated: inferred from engineering field; confirm on I-20"
+          "stem_designated: inferred from engineering field; confirm on I-20",
+          "english: no minimum score for MEng (official Pratt requirements page)",
+          "eligibility_indonesia: general rule for nationally accredited foreign institutions; no Indonesia-specific statement"
         ]
       }
     },
