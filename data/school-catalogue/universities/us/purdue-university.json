@@ -941,6 +941,684 @@
           "essays.items: exact prompts not published"
         ]
       }
+    },
+    {
+      "record_id": "us-purdue-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MS in Finance (residential), Mitch Daniels School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027",
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early deadline",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Best for financial aid consideration. Page gives month/day only."
+          },
+          {
+            "name": "International deadline (fall start)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Summer start international deadline January 15. Year inferred."
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling decisions. Aid after the early deadline not guaranteed.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; GMAT/GRE waived with cumulative GPA 3.0 or higher.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": null,
+        "toefl_note": "Page lists TOEFL iBT 4.5 overall and in each section (new 1-6 scale); old-scale equivalent not stated.",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for a bachelor's or higher within the past 36 months from an English-instruction school in an English-native country. Scores max 24 months old.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "Not required with GPA 3.0+; encouraged for scholarships. GRE code 1631.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Academic Statement of Purpose (four prompts: career goals; scholarly interests; preparation for graduate study; fit with program and faculty)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Personal History Statement (two prompts: persistence and resourcefulness; contributing to a diverse academic community)",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "Purdue Graduate School statements, up to 500 words each",
+        "note": "Optional statement to address academic record concerns.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "faculty preferred; ideally one from direct supervisor",
+        "note": "Online only.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Committee decides if an interview is needed.",
+        "source_url": "https://business.purdue.edu/masters/ms-finance/admissions/home.php"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for US permanent residents, Purdue students, military; not international.",
+        "tuition_per_year": 50400,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International total program estimate: 36 credits x $1,400. Plus $500 international fee each semester.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/professional-masters-program-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Applicants by the early deadline are considered for aid."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months: not stated on accessible page",
+          "stem_designated: not confirmed",
+          "toefl_ibt: only new-scale score published",
+          "living_cost_per_year: not found",
+          "scholarship details: not readable"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MS in Global Supply Chain Management (residential), Mitch Daniels School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://business.purdue.edu/masters/global-supply-chain-management/",
+        "source_url": "https://business.purdue.edu/masters/global-supply-chain-management/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": null,
+        "notes": "Application page could not be read.",
+        "source_url": null
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's or equivalent (Purdue Graduate School). Program-specific GPA rule not readable.",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": null
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not readable.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Purdue Graduate School statement of purpose and personal history statement (standard)",
+        "note": "Program-specific details not readable.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 international graduate fee (Daniels MS Finance page).",
+        "tuition_per_year": 48660,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International total program estimate: 30 credits x $1,622. Plus $500 international fee each semester.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/professional-masters-program-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "85% employed within 6 months of graduation (school-reported).",
+          "source_url": "https://business.purdue.edu/masters/global-supply-chain-management/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits; 12, 18 or 24 months; optional co-op of 1-3 terms.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application deadlines, English, tests, essays, recommendations: application page and checklist PDF blocked",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MS in Electrical and Computer Engineering (MSECE, residential Professional Master's Program)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://engineering.purdue.edu/ECE/Academics/implementation-track",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (fall)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": "2027-05-15",
+            "applies_to_international": true,
+            "note": "Most funding goes to Dec 1 applicants. Year inferred."
+          },
+          {
+            "name": "Final (fall)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": "2027-07-15",
+            "applies_to_international": true,
+            "note": "Spring entry deadline September 1. Year inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "Most residential MSECE students are admitted to the Professional Master's Program; project and thesis tracks limited by space.",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "International admits are typically in the top 5% of their class; US admits average GPA 3.60+.",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "ECE writing minimum: TOEFL writing 22 (tests before Jan 21, 2026) or 4.5 (new scale); IELTS writing 6.0. Overall minimums follow the Graduate School.",
+        "duolingo": null,
+        "pte": null,
+        "other": "IELTS writing band 6.0 minimum",
+        "waiver_note": "Waivers for some degree holders from English-speaking countries within 36 months.",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; may help applicants with lower GPAs or from less familiar schools.",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Purdue Graduate School statement of purpose and personal history statement",
+        "note": "",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic",
+        "note": "Count not stated on ECE page.",
+        "source_url": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 international graduate application fee (Purdue engineering pages).",
+        "tuition_per_year": 30318,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International rate for Computer Science & Engineering differential, $15,159 per semester incl. $200 international fee, x2. Confirm ECE PMP rate.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Fellowships and assistantships offered to top fall applicants; RAs more likely for PhD."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credit hours (Implementation Track).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months: not stated",
+          "english: overall minimums not on ECE page",
+          "recommendations.count: not stated",
+          "tuition: ECE rate inferred from engineering differential",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "Professional Master's in Mechanical Engineering (MSME, course-based, on campus)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://engineering.purdue.edu/ME/Graduate/OnCampus",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall, course-based professional master's",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-30",
+            "deadline_time": null,
+            "timezone": "America/Indiana/Indianapolis",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Research programs/fellowships Dec 1; spring entry Sept 15. Year inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "No summer admission. Incomplete applications not reviewed.",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Recommended minimum GPA 3.2/4.0.",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 80,
+        "toefl_note": "Page lists TOEFL iBT total 80 with sections Writing 4.0, Speaking 3.5, Listening 3.5, Reading 4.0; sectional scores differ for tests on or after Jan 21, 2026. IELTS sections: W 5.5, S 6.0, L 6.0, R 6.5.",
+        "duolingo": 115,
+        "pte": null,
+        "other": "TOEFL Essentials 8 each section",
+        "waiver_note": "May be waived after transcript review. Scores under two years old; MyBest not accepted.",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; encouraged for applicants from less-known schools. Code 1631.",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Academic Statement of Purpose and Personal History Statement",
+        "note": "",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://engineering.purdue.edu/ME/Graduate/Prospective/ApplicationRequirementsOnCampus"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers via Graduate School.",
+        "tuition_per_year": 31428,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Professional master's Mechanical Engineering: $15,214 per semester ($30,428/yr) plus $500 international fee each semester.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/professional-masters-program-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Professional (non-thesis) master's students are self-funded."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months: not stated",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-purdue-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Purdue University",
+        "country": "United States",
+        "city": "West Lafayette, Indiana",
+        "control": "public",
+        "website": "https://www.purdue.edu",
+        "international_page_url": "https://admissions.purdue.edu/become-student/international/"
+      },
+      "program": {
+        "name": "MSEd in Learning Design and Technology (residential), College of Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027",
+          "January 2027",
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://education.purdue.edu/program/learning-design-and-technology-msed/",
+        "source_url": "https://education.purdue.edu/program/learning-design-and-technology-msed/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": null,
+        "notes": "Deadlines section did not load on program page.",
+        "source_url": "https://education.purdue.edu/program/learning-design-and-technology-msed/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's or equivalent (Purdue Graduate School). Program GPA rule not readable.",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": null
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not stated.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Purdue Graduate School statement of purpose and personal history statement (standard)",
+        "note": "Program-specific details not readable.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "resume",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 international Purdue graduate application fee.",
+        "tuition_per_year": 29194,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "General graduate international rate $14,597 per semester (incl. $200 international fee) x2; assumes no program differential.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Graduate fellowships and assistantships page linked."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "33 credits; up to 9 transfer credits. Online version also exists; this record is the residential one.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "deadlines, English, tests, essays, recommendations: not on readable pages",
+          "duration_months: not stated",
+          "tuition: general graduate rate assumed",
+          "living_cost_per_year: not found"
+        ]
+      }
     }
   ]
 }

@@ -390,11 +390,11 @@
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
+        "count": 0,
         "from": null,
-        "note": "Recommendation letters not mentioned on application page.",
+        "note": "Not required: the Olin on-campus specialized master's application lists resume, 500-word personal statement, 100-word career essay, unofficial transcripts, English scores (international), optional GMAT/GRE and optional 250-word essay; no letters of recommendation.",
         "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "One-page resume",
@@ -441,11 +441,11 @@
       "undergrad_faculty_notes": [],
       "notes": "Five finance master's degrees offered; this record uses the on-campus MS in Finance (three tracks). Full-time, daytime, not aimed at working professionals.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
+          "recommendations: not required (not listed among required components on official apply page)",
           "duration_months: page gives semesters (2 or 3) not months",
-          "recommendations: not mentioned on application page",
           "interview: not mentioned",
           "living cost: not on Olin page",
           "scholarships: no named merit awards published",
@@ -517,10 +517,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Transcripts from all institutions with English translation; credential evaluation optional but encouraged for non-US degrees. No minimum GPA published for admission.",
-        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's degree from an accredited institution before starting (most engineering master's need a STEM degree). No equivalency rule for foreign or 3-year degrees published; a 4-year Indonesian S1 from an accredited university fits. Credential evaluation optional but encouraged (NACES member, course-by-course). Questions: engineeringgradadmissions@wustl.edu.",
+        "source_url": "https://bulletin.wustl.edu/grad/engineering/masters/policies/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -616,12 +616,12 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
+          "eligibility_indonesia: no foreign-degree equivalency rule published",
           "deadlines: year not printed on deadlines page (assumed 2026-27 cycle)",
           "duration_months: only 30 units stated",
-          "indonesian_bachelor_accepted: not stated",
           "outcomes not collected",
           "tuition: 2027-28 not published",
           "stem_designated: not stated on program page"
@@ -690,10 +690,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Transcripts from all institutions with English translation; credential evaluation optional but encouraged for non-US degrees. No minimum GPA published for admission.",
-        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's degree from an accredited institution before starting; most engineering master's need a STEM degree. No equivalency rule for foreign or 3-year degrees published; a 4-year Indonesian S1 from an accredited university fits. Credential evaluation optional but encouraged (NACES member).",
+        "source_url": "https://bulletin.wustl.edu/grad/engineering/masters/policies/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -789,15 +789,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
+          "eligibility_indonesia: no foreign-degree equivalency rule published",
           "deadlines: year not printed on deadlines page (assumed 2026-27 cycle)",
           "duration_months: only 30 units stated",
-          "indonesian_bachelor_accepted: not stated",
           "outcomes not collected",
           "tuition: 2027-28 not published",
-          "stem_designated: not stated on bulletin page"
+          "stem_designated: not stated"
         ]
       }
     },
@@ -1181,6 +1181,1371 @@
           "outcomes.class_profile: Student Snapshot page not read",
           "program.stem_designated: STEM option exists but details not read",
           "essays: personal statement prompt paraphrased; required vs optional conflicts between pages"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "MS in Business Analytics (MSBA), Olin Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://olin.washu.edu/programs/specialized-masters/ms-in-business-analytics/",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-08",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2026-11-12",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-02-18",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-05-13",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Rolling (after Round 4)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications after Apr 15, 2027 reviewed on a rolling basis before program start."
+          }
+        ],
+        "rolling": true,
+        "notes": "Same rounds for all on-campus Olin specialized master's (MS Finance, MS Business Analytics, MAcc, MS Supply Chain).",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Degree comparable to a US four-year bachelor's by enrolment. Prerequisite: Statistics. WES evaluation not required.",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "5.0 overall on new TOEFL scale, or 90 on old scale. Code 6929.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "GATEWAY English 495",
+        "waiver_note": "Waiver only under Provost exemption list (Indonesia not an exempt country); request in portal. Expired scores not accepted.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional but recommended for most candidates.",
+        "sat_act": "not_applicable",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Please describe what your ideal career will be immediately following graduation from business school.",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement: how your life experiences shaped your decision to apply to graduate school and how WashU Olin will help you reach your long-term professional and personal goals (paraphrased).",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay: any additional information not covered elsewhere that would help the committee assess your candidacy (paraphrased).",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "500-word personal statement (uploaded file)",
+        "note": "Career essay quoted verbatim; other two prompts paraphrased, check wording on page.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "",
+        "note": "Recommendation letters not mentioned on application page.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "One-page resume",
+        "Unofficial transcripts (official after admission) with English translation",
+        "Degree proof / diploma at enrolment"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on application page.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_waiver_note": "No application fee for on-campus specialized master's.",
+        "tuition_per_year": 101799,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program tuition $101,799 ($33,933 per semester x 3) for 2026-27 entrants; fees $1,350 per semester extra.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/ms-in-business-analytics/cost-aid-scholarships.php",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.stem_designated: not stated on pages read",
+          "costs.living_cost_per_year: not listed",
+          "recommendations: not mentioned",
+          "funding: international scholarship eligibility not stated",
+          "costs: Fall 2027 tuition not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "Master of Accounting (MACC), Olin Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://olin.washu.edu/programs/specialized-masters/master-of-accounting/",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-08",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2026-11-12",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-02-18",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-25",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": "23:59",
+            "timezone": "America/Chicago",
+            "decision_date": "2027-05-13",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Rolling (after Round 4)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications after Apr 15, 2027 reviewed on a rolling basis before program start."
+          }
+        ],
+        "rolling": true,
+        "notes": "Same rounds for all on-campus Olin specialized master's (MS Finance, MS Business Analytics, MAcc, MS Supply Chain).",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Degree comparable to a US four-year bachelor's by enrolment. Prerequisite: Introduction to Financial Accounting. WES evaluation not required.",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "5.0 overall on new TOEFL scale, or 90 on old scale. Code 6929.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "GATEWAY English 495",
+        "waiver_note": "Waiver only under Provost exemption list (Indonesia not an exempt country); request in portal. Expired scores not accepted.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GMAT/GRE optional but recommended for most candidates.",
+        "sat_act": "not_applicable",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Please describe what your ideal career will be immediately following graduation from business school.",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "Personal statement: how your life experiences shaped your decision to apply to graduate school and how WashU Olin will help you reach your long-term professional and personal goals (paraphrased).",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay: any additional information not covered elsewhere that would help the committee assess your candidacy (paraphrased).",
+            "word_limit": 250,
+            "required": false
+          }
+        ],
+        "personal_statement": "500-word personal statement (uploaded file)",
+        "note": "Career essay quoted verbatim; other two prompts paraphrased, check wording on page.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "",
+        "note": "Recommendation letters not mentioned on application page.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "One-page resume",
+        "Unofficial transcripts (official after admission) with English translation",
+        "Degree proof / diploma at enrolment"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned on application page.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/on-campus-smp-apply.php",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_waiver_note": "No application fee for on-campus specialized master's.",
+        "tuition_per_year": 58280,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$29,140 per semester (Fall 2026 start); 2 or 3 semesters (about $58,280 or $87,420 tuition, computed). Fees $1,350 per semester.",
+        "source_url": "https://olin.washu.edu/programs/specialized-masters/master-of-accounting/cost-aid-scholarships.php",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Two or three semesters.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.stem_designated: not stated",
+          "costs.living_cost_per_year: not listed",
+          "recommendations: not mentioned",
+          "funding: international scholarship eligibility not stated",
+          "costs: Fall 2027 tuition not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "MS in Artificial Intelligence Engineering (new, McKelvey Computer Science & Engineering)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.washu.edu/news/2026/New-masters-in-artificial-intelligence-engineering-offered-at-WashU.html",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html"
+      },
+      "application": {
+        "rounds": [
+          {
+            "name": "Early decision",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-31",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Jan 31; complete application incl. fee by deadline."
+          },
+          {
+            "name": "Full-time master's deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Mar 31; reply by May 1."
+          }
+        ],
+        "notes": "General McKelvey full-time master's dates (page does not state year; assumed Fall 2027 cycle). Applications open Sept 1.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/deadlines.html",
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "For students with sufficient computing background (specific prerequisites not read). 30 credits: 18 core, 12 elective.",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 5.0 (new scale) or 90 (old scale); IELTS Academic 6.5; Duolingo 125. Valid through deadline.",
+        "duolingo": 125,
+        "other": "GATEWAY English 495",
+        "waiver_note": "Some applicants exempt (Provost list; Indonesia not exempt).",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "ielts_min_band": null,
+        "pte": null,
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GRE optional for full-time master's (code 6929).",
+        "sat_act": "not_applicable",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "personal_statement": "Statement of purpose, 1-2 pages: experience, interests, long-term goals, why this program",
+        "items": [],
+        "note": "",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three for full-time programs.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts with professional English translation",
+        "statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_waiver_note": "Waived for current WashU students/employees and info-session attendees.",
+        "tuition_per_year": 69190,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McKelvey full-time flat rate $34,595 per semester; fees $730/yr; health insurance $2,923. 30 units total.",
+        "living_cost_per_year": 29200,
+        "living_source_note": "McKelvey 2026-27 estimate (housing, food, books, transport, personal)",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/funding_your_grad_degree.html",
+        "accessed": "2026-12-22",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "living_currency": "USD"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "New program, first intake Fall 2027; applications opened Sept 1, 2026. Program page could not be read; deadlines and costs are McKelvey-wide.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "program page (cse.washu.edu) could not be read",
+          "program.duration_months: not stated",
+          "program.format: not stated in announcement",
+          "program.stem_designated: not stated",
+          "application.rounds: program-specific deadline not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "MS in Engineering Data Analytics and Statistics (MSDAS), Electrical & Systems Engineering",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bulletin.wustl.edu/grad/engineering/degrees/ese-engineering-data-analytics-statistics-msdas/",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html"
+      },
+      "application": {
+        "rounds": [
+          {
+            "name": "Early decision",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-31",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Jan 31; complete application incl. fee by deadline."
+          },
+          {
+            "name": "Full-time master's deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Mar 31; reply by May 1."
+          }
+        ],
+        "notes": "General McKelvey full-time master's dates (page does not state year; assumed Fall 2027 cycle). Applications open Sept 1.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/deadlines.html",
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Prerequisites not published on bulletin page; 30 units with course-only option available.",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 5.0 (new scale) or 90 (old scale); IELTS Academic 6.5; Duolingo 125. Valid through deadline.",
+        "duolingo": 125,
+        "other": "GATEWAY English 495",
+        "waiver_note": "Some applicants exempt (Provost list; Indonesia not exempt).",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "ielts_min_band": null,
+        "pte": null,
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GRE optional for full-time master's (code 6929).",
+        "sat_act": "not_applicable",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "personal_statement": "Statement of purpose, 1-2 pages: experience, interests, long-term goals, why this program",
+        "items": [],
+        "note": "",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three for full-time programs.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts with professional English translation",
+        "statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_waiver_note": "Waived for current WashU students/employees and info-session attendees.",
+        "tuition_per_year": 69190,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McKelvey full-time flat rate $34,595 per semester; fees $730/yr; health insurance $2,923. 30 units total.",
+        "living_cost_per_year": 29200,
+        "living_source_note": "McKelvey 2026-27 estimate (housing, food, books, transport, personal)",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/funding_your_grad_degree.html",
+        "accessed": "2026-12-22",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "living_currency": "USD"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Course option (no thesis) or thesis/project option; 30 units.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "eligibility: prerequisites not read",
+          "program.stem_designated: not stated",
+          "application.rounds: program-specific deadline not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "MS in Electrical Engineering (MSEE), Electrical & Systems Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bulletin.wustl.edu/grad/engineering/degrees/ese-electrical-engineering-msee/",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html"
+      },
+      "application": {
+        "rounds": [
+          {
+            "name": "Early decision",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-31",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Jan 31."
+          },
+          {
+            "name": "Full-time master's deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Mar 31; reply by May 1."
+          }
+        ],
+        "notes": "General McKelvey full-time master's dates (page does not state year; assumed Fall 2027 cycle).",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/deadlines.html",
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's in engineering or STEM. Suggested: calculus/differential equations, probability and statistics, matrix algebra, signals and systems, circuits, electronics, digital logic, electromagnetics.",
+        "source_url": "https://ese.washu.edu/academics/graduate-programs/masters-and-certificates/index.html",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 5.0 (new scale) or 90 (old scale); IELTS Academic 6.5; Duolingo 125. Valid through deadline.",
+        "duolingo": 125,
+        "other": "GATEWAY English 495",
+        "waiver_note": "Some applicants exempt (Provost list; Indonesia not exempt).",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "ielts_min_band": null,
+        "pte": null,
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GRE optional for full-time master's (code 6929).",
+        "sat_act": "not_applicable",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "personal_statement": "Statement of purpose, 1-2 pages: experience, interests, long-term goals, why this program",
+        "items": [],
+        "note": "",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three for full-time programs.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts with professional English translation",
+        "statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_waiver_note": "Waived for current WashU students/employees and info-session attendees.",
+        "tuition_per_year": 69190,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McKelvey full-time flat rate $34,595 per semester; fees $730/yr; health insurance $2,923.",
+        "living_cost_per_year": 29200,
+        "living_source_note": "McKelvey 2026-27 estimate",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/funding_your_grad_degree.html",
+        "accessed": "2026-12-22",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "living_currency": "USD"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "ESE says no financial aid for MS students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "At least 30 credits; course-only option or thesis/project option (24 + 6). 3.0 GPA to graduate.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "application.rounds: program-specific deadline not confirmed",
+          "ESE program page could not be read"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Robotics and Intelligent Systems, Electrical & Systems Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bulletin.wustl.edu/grad/engineering/degrees/ese-robotics-meng/",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html"
+      },
+      "application": {
+        "rounds": [
+          {
+            "name": "Early decision",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-31",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Jan 31."
+          },
+          {
+            "name": "Full-time master's deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decision by Mar 31; reply by May 1."
+          }
+        ],
+        "notes": "General McKelvey full-time master's dates (page does not state year; assumed Fall 2027 cycle).",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/deadlines.html",
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's in engineering or STEM; suggested math, probability, linear algebra, signals and systems background (department-wide).",
+        "source_url": "https://ese.washu.edu/academics/graduate-programs/masters-and-certificates/index.html",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 5.0 (new scale) or 90 (old scale); IELTS Academic 6.5; Duolingo 125. Valid through deadline.",
+        "duolingo": 125,
+        "other": "GATEWAY English 495",
+        "waiver_note": "Some applicants exempt (Provost list; Indonesia not exempt).",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "ielts_min_band": null,
+        "pte": null,
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "optional",
+        "note": "GRE optional for full-time master's (code 6929).",
+        "sat_act": "not_applicable",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "personal_statement": "Statement of purpose, 1-2 pages: experience, interests, long-term goals, why this program",
+        "items": [],
+        "note": "",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Three for full-time programs.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts with professional English translation",
+        "statement of purpose",
+        "English test"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_waiver_note": "Waived for current WashU students/employees and info-session attendees.",
+        "tuition_per_year": 69190,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "McKelvey full-time flat rate $34,595 per semester; fees $730/yr; health insurance $2,923.",
+        "living_cost_per_year": 29200,
+        "living_source_note": "McKelvey 2026-27 estimate",
+        "source_url": "https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/funding_your_grad_degree.html",
+        "accessed": "2026-12-22",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "living_currency": "USD"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "ESE says no financial aid for MS students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "At least 30 credits (department-wide master's rules). Program-specific details not read.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "program page could not be read; program-specific requirements unknown",
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "application.rounds: program-specific deadline not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "Master of Social Work (MSW), Brown School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://brownschool.washu.edu/academics/master-of-social-work/",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/apply-to-msw"
+      },
+      "application": {
+        "rounds": [
+          {
+            "name": "Early Review",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "First consideration for admission and scholarship; decisions by Feb 1."
+          },
+          {
+            "name": "Priority / final for international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for international applicants; decisions 4-8 weeks after completion."
+          },
+          {
+            "name": "Final (domestic only)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "notes": "Timeline page does not state year; assumed Fall 2027. International financial documents due to OISS by May 15. $200 deposit to accept.",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/admissions-timeline/",
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree equivalent to a US bachelor's; non-US degrees need NACES course-by-course evaluation (The Evaluation Company recommended).",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/international-applicants/",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 5.0 (new scale) or 4.5 with 90 (old scale); IELTS Academic 6.5; DET 125. Super-scores (MyBest) not accepted.",
+        "duolingo": 125,
+        "other": "GATEWAY English 495",
+        "waiver_note": "",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/international-applicants/",
+        "ielts_min_band": null,
+        "pte": null,
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "sat_act": "not_applicable",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/apply-to-msw",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "personal_statement": "Personal statement, two single-spaced pages: why an MSW, leadership experience, career goals and commitment to social change, why the Brown School.",
+        "items": [],
+        "note": "",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/apply-to-msw",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional or academic",
+        "note": "",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/apply-to-msw",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "NACES course-by-course evaluation",
+        "English test",
+        "Scholarship Consideration Form (optional)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Brief asynchronous Kira Talent video interview after submitting.",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/apply-to-msw",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "tuition_per_year": null,
+        "tuition_note": "Tuition not stated on pages read. International financial documentation for 2026-27: $78,857 (tuition, fees, insurance, living).",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/international-applicants/",
+        "application_fee": 50,
+        "fee_waiver_note": "Fee waivers not available to international applicants.",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Brown School partial-tuition scholarship",
+            "amount_text": "partial tuition",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-01",
+            "url": "https://brownschool.washu.edu/admissions-aid/international-applicants/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Submit Scholarship Consideration Form in application; no full funding/assistantships for master's students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months: not stated on pages read",
+          "costs.tuition_per_year: not stated",
+          "application.rounds: timeline page gives no year",
+          "program.stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-washington-university-in-st-louis-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Washington University in St. Louis",
+        "country": "United States",
+        "city": "St. Louis",
+        "control": "private",
+        "website": "https://washu.edu",
+        "international_page_url": "https://oiss.washu.edu/english-proficiency-requirements/"
+      },
+      "program": {
+        "name": "Master of Social Policy (MSP), Brown School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://brownschool.wustl.edu/?p=3945",
+        "source_url": "https://brownschool.wustl.edu/?p=3945"
+      },
+      "application": {
+        "rounds": [
+          {
+            "name": "Early Review",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "First consideration for admission and scholarship; decisions by Feb 1."
+          },
+          {
+            "name": "Priority / final for international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline for international applicants; decisions 4-8 weeks after completion."
+          },
+          {
+            "name": "Final (domestic only)",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-06-01",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "notes": "Timeline page does not state year; assumed Fall 2027. International financial documents due to OISS by May 15. $200 deposit to accept. MSP uses modified rolling admission; MSP-specific dates not listed on apply page.",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/admissions-timeline/",
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rolling": false,
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Degree equivalent to a US bachelor's; non-US degrees need NACES course-by-course evaluation (The Evaluation Company recommended). Bachelor's from regionally accredited institution or equivalent.",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/international-applicants/",
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL iBT 5.0 (new scale) or 4.5 with 90 (old scale); IELTS Academic 6.5; DET 125. Super-scores (MyBest) not accepted.",
+        "duolingo": 125,
+        "other": "GATEWAY English 495",
+        "waiver_note": "",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/international-applicants/",
+        "ielts_min_band": null,
+        "pte": null,
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "gmat_gre": null,
+        "note": "GRE not mentioned.",
+        "sat_act": "not_applicable",
+        "source_url": "https://brownschool.wustl.edu/?p=3945",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "personal_statement": "Personal statement, 1-2 single-spaced pages: why the MSP, social welfare policy or advocacy experience, career goals, why the Brown School.",
+        "items": [],
+        "note": "",
+        "source_url": "https://brownschool.wustl.edu/?p=3945",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional and/or academic",
+        "note": "",
+        "source_url": "https://brownschool.wustl.edu/?p=3945",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "NACES course-by-course evaluation",
+        "English test",
+        "Scholarship Consideration Form (optional)"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Brief Kira Talent video interview after submitting.",
+        "source_url": "https://brownschool.wustl.edu/?p=3945",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "tuition_per_year": null,
+        "tuition_note": "Tuition not stated on pages read. International financial documentation for 2026-27: $78,857 (tuition, fees, insurance, living).",
+        "source_url": "https://brownschool.washu.edu/admissions-aid/international-applicants/",
+        "application_fee": 50,
+        "fee_waiver_note": "Hardship waivers case by case; automatic waivers for specific US groups.",
+        "fee_currency": "USD",
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Brown School partial-tuition scholarship",
+            "amount_text": "partial tuition",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-01",
+            "url": "https://brownschool.washu.edu/admissions-aid/international-applicants/"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Submit Scholarship Consideration Form in application; no full funding/assistantships for master's students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "One-year program.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "tests.gmat_gre: not mentioned",
+          "costs.tuition_per_year: not stated",
+          "application.rounds: MSP-specific dates not stated (Brown School master's timeline used)",
+          "program.stem_designated: not stated"
         ]
       }
     }

@@ -300,9 +300,9 @@
         "duolingo": null,
         "pte": null,
         "other": null,
-        "waiver_note": "TOEFL, IELTS or PTE required if undergraduate study was wholly or partly in another language, unless you later completed a graduate program taught exclusively in English. Minimum not published.",
+        "waiver_note": "TOEFL, IELTS or PTE required if any undergraduate courses (other than foreign-language classes) were taught in a language other than English, unless you later completed a graduate program taught entirely in English. GSB publishes no minimum score (rechecked 2026-12-28).",
         "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -330,11 +330,11 @@
         "accessed": "2026-12-22"
       },
       "recommendations": {
-        "count": null,
-        "from": "professional (people who can speak to how you lead, collaborate and grow)",
-        "note": "Number not stated on the page read.",
-        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/application-essentials",
-        "accessed": "2026-12-22"
+        "count": 2,
+        "from": "professional: current direct supervisor (or next best alternative) plus one other person who has supervised you",
+        "note": "Second letter can come from professional, community or extracurricular experience. Submitted online by the deadline of your round.",
+        "source_url": "https://www.gsb.stanford.edu/programs/mba/admission/application/letters-recommendation",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "CV",
@@ -387,14 +387,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "high",
         "gaps": [
-          "recommendations.count: not stated on page read",
           "interview: details not captured",
-          "english: minimum scores not published",
           "funding: GSB fellowship eligibility for internationals not confirmed",
-          "outcomes: not retrieved"
+          "outcomes: not retrieved",
+          "english: no minimum score published (none set)"
         ]
       }
     },
@@ -449,10 +448,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Admitted students typically have GPA of at least 3.7/4.0.",
-        "source_url": "https://www.cs.stanford.edu/admissions/masters-admissions-frequently-asked-questions",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Must hold a US bachelor's or its international equivalent from a college or university of recognized standing (WES equivalency tool suggested if unsure); a four-year S1 meets this. Admitted students typically have GPA 3.7/4.0+.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/eligibility",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -539,13 +538,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "high",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated by CS dept (engineering MS typically 3-5 quarters)",
           "program.stem_designated: not stated",
           "application.deadline_time: not published",
-          "outcomes: not published"
+          "outcomes: not published",
+          "eligibility_indonesia: Stanford rule is general (no country list)"
         ]
       }
     },
@@ -600,10 +600,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://cee.stanford.edu/academics-admissions/graduate-admissions/how-apply",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Must hold a US bachelor's or its international equivalent from a college or university of recognized standing (WES equivalency tool suggested if unsure); a four-year S1 meets this.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/eligibility",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -690,13 +690,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: 3-5 quarters, varies",
-          "eligibility: Indonesian degree equivalence not stated",
           "funding: MS funding not described",
-          "english: CEE page rules stated for 2026 entry"
+          "english: CEE page rules stated for 2026 entry",
+          "eligibility_indonesia: Stanford rule is general (no country list)"
         ]
       }
     },
@@ -731,30 +731,30 @@
         ],
         "rounds": [
           {
-            "name": "Autumn 2027 application",
+            "name": "Master's (Autumn 2027 entry)",
             "type": "regular",
             "binding": false,
-            "deadline": null,
+            "deadline": "2027-01-07",
             "deadline_time": null,
             "timezone": "America/Los_Angeles",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Program page mentions a January 8 deadline without a year; not confirmed for 2027 entry."
+            "note": "GSE master's deadline for 2027 entry (GSE apply page)."
           }
         ],
         "rolling": false,
         "notes": "Four quarters (Autumn-Summer). Program requirements page appears partly outdated (lists 2020-21 tuition); verify all items with GSE admissions.",
-        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
-        "accessed": "2026-12-22"
+        "source_url": "https://ed.stanford.edu/admissions/apply",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": null,
-        "source_url": "https://ed.stanford.edu/admissions/application-reqs/gce-ieapa",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Stanford requires a US bachelor's or its international equivalent from a college or university of recognized standing; a four-year S1 meets this.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/eligibility",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": null,
@@ -803,15 +803,15 @@
         "application_fee": 125,
         "fee_currency": "USD",
         "fee_waiver_note": "Three fee waiver types available.",
-        "tuition_per_year": null,
+        "tuition_per_year": 69699,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "GSE master's rate not listed on Stanford 2026-27 tuition page. For reference, general graduate rate is $21,815/quarter; program runs 4 quarters.",
+        "tuition_note": "GCE/IEPA program total 2026-27: $69,699 (plan A, 48 units) or $66,318 (plan B); $21,815 per quarter for 11-18 units. Program runs 4 quarters (about 12 months).",
         "living_cost_per_year": 39465,
         "living_currency": "USD",
         "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
-        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html",
-        "accessed": "2026-12-22"
+        "source_url": "https://ed.stanford.edu/admissions/financing/masters",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -825,7 +825,7 @@
           }
         ],
         "need_based_aid_for_international": "unknown",
-        "note": "Knight-Hennessy deadline Oct 6, 2026, 1 pm Pacific (listed on Stanford CS deadlines page); separate application. Award details not verified on KH site."
+        "note": "International students are not eligible for US federal loans; all applicants are automatically considered for GSE Dean's fellowships; Knight-Hennessy (separate application) and private loans (often need US co-signer) are other options."
       },
       "outcomes": {
         "class_profile": {
@@ -840,15 +840,1170 @@
       "undergrad_faculty_notes": [],
       "notes": "Requirements page looks outdated; treat as low confidence until verified.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "application.deadline: Jan 8 mentioned without year; 2027 date not confirmed",
           "tests.gmat_gre: not stated",
           "english: TOEFL-only on GSE page vs IELTS accepted Stanford-wide",
-          "costs.tuition_per_year: GSE rate not confirmed",
-          "funding: master's aid not described",
-          "program page partly outdated"
+          "program page partly outdated",
+          "costs.tuition_per_year: program total for the 12-month program (plan A); plan B is $66,318"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Electrical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 18,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://ee-www.stanford.edu/admissions/ms",
+        "source_url": "https://ee-www.stanford.edu/admissions/ms"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Autumn start only."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline for autumn 2027 has passed (checked 2026-12-28). Terminal non-thesis MS, 45 units.",
+        "source_url": "https://ee-www.stanford.edu/admissions/ms"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "For external full-time applicants; Stanford students use coterm route.",
+        "source_url": "https://ee-www.stanford.edu/admissions/ms"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "EE minimum TOEFL 90 / IELTS 7; 109 / 8 or higher exempts from English Placement Test.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://ee.stanford.edu/admissions/required-materials"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://ee.stanford.edu/admissions/required-materials"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, max 2 pages single-spaced",
+        "note": "",
+        "source_url": "https://ee.stanford.edu/admissions/required-materials"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic preferred",
+        "note": "Exactly three; no Interfolio.",
+        "source_url": "https://ee.stanford.edu/admissions/required-materials"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Stanford graduate application fee; waivers mostly for US applicants.",
+        "tuition_per_year": 69717,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate Engineering rate $23,239/quarter x 3 quarters (2026-27). Many MS students take 4-5 quarters.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding for up to 100 graduate students a year",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-10-06",
+            "url": "https://ee-www.stanford.edu/admissions/ms"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Knight-Hennessy requires a separate application."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Full-time students typically take 1.5 to 2 years.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "indonesian_bachelor_accepted: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions",
+        "source_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "All materials due by deadline."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline for autumn 2027 has passed (checked 2026-12-28). Not open to applicants who already hold or are enrolled in an ME (or closely related) master's.",
+        "source_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "BS in engineering, physics or comparable science.",
+        "source_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Stanford graduate minimum TOEFL 90 (old scale) / IELTS 7; ME requires TOEFL taken within 18 months of the deadline.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/test-scores"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not accepted; do not submit.",
+        "source_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "MS Supplementary Information form (four short prompts)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose, max 2 pages single-spaced (goals, development, plans)",
+        "note": "",
+        "source_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic (two preferred)",
+        "note": "No Interfolio.",
+        "source_url": "https://me.stanford.edu/academics-admissions/graduate-programs/masters-program/masters-admissions"
+      },
+      "other_documents": [
+        "resume/CV",
+        "unofficial transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Stanford graduate application fee; waivers mostly for US applicants.",
+        "tuition_per_year": 69717,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate Engineering rate $23,239/quarter x 3 quarters (2026-27). Many MS students take 4-5 quarters.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "limited",
+        "note": "Admission usually includes no funding; RA/TA rare for incoming MS students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "duration_months: not stated",
+          "indonesian_bachelor_accepted: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Statistics & Data Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://statistics.stanford.edu/admissions/prospective-graduate-students",
+        "source_url": "https://statistics.stanford.edu/admissions/prospective-graduate-students"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Decisions typically late March."
+          }
+        ],
+        "rolling": false,
+        "notes": "Same deadline applies to the MS in Statistics.",
+        "source_url": "https://statistics.stanford.edu/admissions/prospective-graduate-students"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "US bachelor's or international equivalent from a recognized institution (check with WES).",
+        "source_url": "https://statistics.stanford.edu/msadmissions/external-candidates"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Stanford graduate minimum: 90 (tests before 2026-01-21) or 4.5 on new scale; programs may set higher.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/test-scores"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE General Test required.",
+        "source_url": "https://statistics.stanford.edu/admissions/prospective-graduate-students"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (Stanford graduate application)",
+        "note": "Department page gives no length.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Stanford graduate application standard of three letters; not confirmed on department page.",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "GRE scores",
+        "English test scores",
+        "CV"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Stanford graduate application fee; waivers mostly for US applicants.",
+        "tuition_per_year": 65445,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate general rate $21,815/quarter x 3 quarters (2026-27).",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
+        "source_url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "Department offers no financial aid for MS students."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "MS runs 5 to 6 quarters. Autumn admission only; no MS financial aid or assistantships.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: university minimum used, page not re-read this session",
+          "recommendations.count: university standard assumed",
+          "duration_months: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Computational and Mathematical Engineering (ICME)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://icme.stanford.edu/academics-admission/icme-master-science",
+        "source_url": "https://icme.stanford.edu/academics-admission/icme-graduate-program-application"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-29",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling decisions after the deadline; final decisions first week of April 2027."
+          }
+        ],
+        "rolling": false,
+        "notes": "Tracks include data science and machine learning focused options.",
+        "source_url": "https://icme.stanford.edu/academics-admission/icme-application-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Course Preparation section: list three most advanced courses per subject (three in mathematics) with textbooks, topics and grades.",
+        "source_url": "https://icme.stanford.edu/academics-admission/icme-graduate-program-application"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Stanford graduate minimum: 90 (tests before 2026-01-21) or 4.5 on new scale; programs may set higher.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://gradadmissions.stanford.edu/apply/test-scores"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "ICME does not accept or consider GRE scores.",
+        "source_url": "https://icme.stanford.edu/academics-admission/icme-graduate-program-application"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Enriching the Learning Community statement",
+            "word_limit": 500,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose, recommended max 1,000 words",
+        "note": "",
+        "source_url": "https://icme.stanford.edu/academics-admission/icme-graduate-program-application"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one university professor strongly recommended",
+        "note": "Optional fourth as backup; letters accepted up to one week after deadline.",
+        "source_url": "https://icme.stanford.edu/academics-admission/icme-graduate-program-application"
+      },
+      "other_documents": [
+        "transcripts",
+        "CV",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Stanford graduate application fee; waivers mostly for US applicants.",
+        "tuition_per_year": 69717,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate Engineering rate $23,239/quarter x 3 quarters (2026-27). Many MS students take 4-5 quarters.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "duration_months: not stated",
+          "english: university minimum used",
+          "indonesian_bachelor_accepted: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MS in Management Science and Engineering (MS&E)",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Autumn 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": "23:59",
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Final deadline; decisions mid-March."
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadline for autumn 2027 has passed (checked 2026-12-28). School of Engineering program covering analytics, operations, finance and decision science.",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Need equivalent of a US bachelor's from a regionally accredited institution; engineering or quantitative degree with multivariable calculus, linear algebra and intro programming.",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "MS&E minimum TOEFL 100 or IELTS 7.5; test must be taken by the deadline.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE required, taken by the deadline; hardship exemption request by Nov 29.",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Optional abstract (up to two pages)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Statement of purpose, max 2 pages single-spaced",
+        "note": "",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Due within one week after deadline.",
+        "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission"
+      },
+      "other_documents": [
+        "CV/resume",
+        "scanned transcripts",
+        "GRE scores",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$125 nonrefundable; waivers via Graduate Fee Waivers page.",
+        "tuition_per_year": 69717,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Graduate Engineering rate $23,239/quarter x 3 quarters (2026-27). Many MS students take 4-5 quarters.",
+        "living_cost_per_year": 39465,
+        "living_currency": "USD",
+        "living_source_note": "Stanford 2026-27 single grad budget (3 quarters), excluding health fee and insurance",
+        "source_url": "https://financialaid.stanford.edu/grad/budget/index.html"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": "2025: admit rate 7.75%; average TOEFL 108, GRE V159/Q167/AW3.9, GPA 3.89.",
+          "source_url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission-statistics"
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "duration_months: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MSx (MS in Management for Experienced Leaders), Stanford GSB",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.gsb.stanford.edu/programs/msx",
+        "source_url": "https://gsb.stanford.edu/programs/msx/admission/deadlines"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-08",
+            "deadline_time": "16:00",
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2026-12-09",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-06",
+            "deadline_time": "16:00",
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-11",
+            "deadline_time": "16:00",
+            "timezone": "America/Los_Angeles",
+            "decision_date": "2027-04-01",
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "2026-27 application cycle. Joint MBA/MSx applicants must use Round 2. One-year program for experienced leaders (tuition covers four quarters, Summer to Spring).",
+        "source_url": "https://gsb.stanford.edu/programs/msx/admission/deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Aimed at experienced, mid-career leaders; no minimum years stated on pages read.",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "100 for tests before Jan 21, 2026; page lists 5 for later tests (new scale). PTE online not accepted.",
+        "duolingo": null,
+        "pte": 68,
+        "other": null,
+        "waiver_note": "Not required only if all degree classes were taught exclusively in English; citizenship or work experience does not exempt.",
+        "source_url": "https://www.gsb.stanford.edu/programs/msx/admission/application-requirements/test-scores/english-proficiency-tests"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GMAT, GRE or EA required; no waivers, no minimum.",
+        "source_url": "https://www.gsb.stanford.edu/programs/msx/admission/application-requirements/test-scores/gmat-gre-executive-assessment"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What matters most to you, and why?",
+            "word_limit": 650,
+            "required": true
+          },
+          {
+            "prompt": "How do you plan to support and enhance the experience of your classmates and the learning community at Stanford GSB?",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "How will the Stanford MSx Program, along with your experiences, skills, and network, help you achieve your career goals?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional short answers (up to three, 1,200 characters each)",
+            "word_limit": 200,
+            "required": false
+          }
+        ],
+        "personal_statement": null,
+        "note": "Joint MBA/MSx applicants add a 350-word Why Stanford essay.",
+        "source_url": "https://www.gsb.stanford.edu/programs/msx/admission/application-requirements/essays"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "current direct supervisor plus another supervisor",
+        "note": "",
+        "source_url": "https://www.gsb.stanford.edu/programs/msx/admission/application-requirements/letters-recommendation"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "test scores"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interview section exists; details not read.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 275,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Nonrefundable.",
+        "tuition_per_year": 154828,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "MSx annual tuition covering four quarters (Summer to Spring).",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Mid-career one-year master's (not an MBA).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_academic_year: 2026-27 rate; 2027-28 not yet published",
+          "work experience requirement: not stated on pages read",
+          "interview: details not read",
+          "living_cost_per_year: not found for MSx"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MA in Learning, Design and Technology (LDT), Graduate School of Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ed.stanford.edu/admissions/application-reqs/programs",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "2027-28 entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "GSE MA/MS deadline."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened mid-September 2026.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Stanford central eligibility rules apply.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "GSE minimum TOEFL iBT 100 (before Jan 21, 2026) or 5 (new scale), or IELTS Academic 7.5.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required for 2027-28; optional scores accepted (code 4704).",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, recommended max 1,000 words",
+        "note": "Write clearly and in your own words. No writing sample required.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one university professor",
+        "note": "Online only.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers via Stanford central office or GSE rounds (final round Dec 11 to Jan 5).",
+        "tuition_per_year": 73953,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program tuition, 45 units (Plan A; Plan B $66,318), 2026-27 rates.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://ed.stanford.edu/admissions/financing/masters"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "GSE Dean's fellowships",
+            "amount_text": "Varies",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://ed.stanford.edu/admissions/financing/masters"
+          },
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://ed.stanford.edu/admissions/financing/masters"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "International students must show funding for the full program; not eligible for federal loans."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "12-month program (Autumn to Summer).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "living_cost_per_year: not read for GSE",
+          "program_url: program-specific page not verified; requirements page used"
+        ]
+      }
+    },
+    {
+      "record_id": "us-stanford-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Stanford University",
+        "country": "United States",
+        "city": "Stanford, CA",
+        "control": "private",
+        "website": "https://www.stanford.edu",
+        "international_page_url": "https://admission.stanford.edu/apply/international/index.html"
+      },
+      "program": {
+        "name": "MA in Policy, Organization, and Leadership Studies (POLS), Graduate School of Education",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ed.stanford.edu/admissions/application-reqs/programs",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "2027-28 entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-07",
+            "deadline_time": null,
+            "timezone": "America/Los_Angeles",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "GSE MA/MS deadline."
+          }
+        ],
+        "rolling": false,
+        "notes": "Applications opened mid-September 2026.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Stanford central eligibility rules apply.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "english": {
+        "ielts_overall": 7.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "GSE minimum TOEFL iBT 100 (before Jan 21, 2026) or 5 (new scale), or IELTS Academic 7.5.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Not required if first language is English, degree from an all-English-instruction university, or 2+ consecutive years of full-time English-language work/study in past 10 years.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE not required for 2027-28; optional scores accepted (code 4704).",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, recommended max 1,000 words",
+        "note": "Writing sample required: no more than 10 typewritten pages.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one university professor",
+        "note": "Online only.",
+        "source_url": "https://ed.stanford.edu/admissions/application-reqs/programs"
+      },
+      "other_documents": [
+        "CV/resume",
+        "transcripts",
+        "writing sample",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers via Stanford central office or GSE rounds (final round Dec 11 to Jan 5).",
+        "tuition_per_year": 65445,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Total program tuition, 45 units, 2026-27 rates.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://ed.stanford.edu/admissions/financing/masters"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "GSE Dean's fellowships",
+            "amount_text": "Varies",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://ed.stanford.edu/admissions/financing/masters"
+          },
+          {
+            "name": "Knight-Hennessy Scholars",
+            "amount_text": "Full funding",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://ed.stanford.edu/admissions/financing/masters"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "International students must show funding for the full program; not eligible for federal loans."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "One-year MA in education policy and leadership.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "duration_months: assumed one year from 45-unit total; not stated directly",
+          "living_cost_per_year: not read for GSE",
+          "program_url: program-specific page not verified; requirements page used"
         ]
       }
     }

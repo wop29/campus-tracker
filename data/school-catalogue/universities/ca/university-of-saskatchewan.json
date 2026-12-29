@@ -628,6 +628,763 @@
           "eligibility_indonesia: Indonesian S1 accepted under the general four-year-degree rule; no Indonesia-specific degree statement"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-saskatchewan-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Saskatchewan",
+        "country": "Canada",
+        "city": "Saskatoon",
+        "control": "public",
+        "website": "https://www.usask.ca",
+        "international_page_url": "https://admissions.usask.ca/requirements/international.php"
+      },
+      "program": {
+        "name": "Master of Professional Accounting (MPAcc), Edwards",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.usask.ca/programs/accounting.php",
+        "source_url": "https://grad.usask.ca/programs/accounting.php",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "May 2028 start (all applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-30",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Documents due the same day. CPAWSB transcript assessment can take 12-14 weeks."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.usask.ca/programs/accounting.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "At least 70% in the last two years (60 credit units) of a four-year degree; prerequisite courses for the CPA Knowledge Assessment Exemption; preference for 4+ months articling or similar experience. Non-Canadian degrees need a CPAWSB Transcript Assessment. USask needs a four-year degree or equivalent from a recognized institution; grade conversion guide lists Indonesia at 3/4 minimum equivalent standing.",
+        "source_url": "https://grad.usask.ca/admissions/grade-conversions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "USask default graduate minimum: 86 with 19 in each area. Program page gives no specific scores.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Duolingo min 100 each area; PTE min 59 each; CAEL 70 (60 each).",
+        "waiver_note": "Proof may be required for international applicants or non-native speakers; tests valid 24 months.",
+        "source_url": "https://grad.usask.ca/admissions/admission-requirements.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/accounting.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement; MPAcc Supplementary Application Form required.",
+        "source_url": "https://grad.usask.ca/programs/accounting.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Two academic, third academic or professional.",
+        "source_url": "https://grad.usask.ca/programs/accounting.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "transcripts with grading key",
+        "CV (1-2 pages)",
+        "MPAcc supplementary application form",
+        "CPAWSB transcript assessment",
+        "English test score (if required)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 145,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International fee, non-refundable.",
+        "tuition_per_year": 67500,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International total program tuition (CAD 30,000 domestic); student fees CAD 46.75 per term extra. Listed as total, year not labelled.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://grad.usask.ca/programs/accounting.php",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Taught over two summer terms (about 2 years elapsed), built around the CPA pathway; students usually work in accounting between terms.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: program minimums not stated (USask defaults shown)",
+          "GMAT: not mentioned",
+          "interview: not mentioned"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-saskatchewan-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Saskatchewan",
+        "country": "Canada",
+        "city": "Saskatoon",
+        "control": "public",
+        "website": "https://www.usask.ca",
+        "international_page_url": "https://admissions.usask.ca/requirements/international.php"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Electrical and Computer Engineering (project-based)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "source_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Winter 2028 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-31",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Spring 2028 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-30",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year honours degree in a relevant discipline with at least 70% in the last two years (60 credit units). A supervisor is required; apply after one has expressed interest. USask needs a four-year degree or equivalent from a recognized institution; grade conversion guide lists Indonesia at 3/4 minimum equivalent standing.",
+        "source_url": "https://grad.usask.ca/admissions/grade-conversions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "USask default graduate minimum: 86 with 19 in each area. Program page gives no specific scores.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Duolingo min 100 each area; PTE min 59 each; CAEL 70 (60 each).",
+        "waiver_note": "Proof may be required for international applicants or non-native speakers; tests valid 24 months.",
+        "source_url": "https://grad.usask.ca/admissions/admission-requirements.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement/CV not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Two academic, third academic or professional.",
+        "source_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "English test score (if required)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 145,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International fee, non-refundable.",
+        "tuition_per_year": 18162,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "International CAD 6,054 per term x 3 terms (computed); student fees extra (CAD 617 Fall 2026, 855 Winter 2027).",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://grad.usask.ca/programs/electrical-computer-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Project-based MEng, about 2 years. Supervisor needed before admission.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "statement/CV: not mentioned",
+          "english: program minimums not stated",
+          "interview: not mentioned",
+          "funding: none stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-saskatchewan-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of Saskatchewan",
+        "country": "Canada",
+        "city": "Saskatoon",
+        "control": "public",
+        "website": "https://www.usask.ca",
+        "international_page_url": "https://admissions.usask.ca/requirements/international.php"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Mechanical Engineering (project-based)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "source_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-31",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Winter 2028 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-31",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Spring 2028 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-11-30",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "At least 70% in the last two years (60 credit units). A faculty member must agree to supervise before admission. USask needs a four-year degree or equivalent from a recognized institution; grade conversion guide lists Indonesia at 3/4 minimum equivalent standing.",
+        "source_url": "https://grad.usask.ca/admissions/grade-conversions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "USask default graduate minimum: 86 with 19 in each area. Program page gives no specific scores.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Duolingo min 100 each area; PTE min 59 each; CAEL 70 (60 each).",
+        "waiver_note": "Proof may be required for international applicants or non-native speakers; tests valid 24 months.",
+        "source_url": "https://grad.usask.ca/admissions/admission-requirements.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement or letter of intent on research interests",
+        "note": "",
+        "source_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Two academic, third academic or professional.",
+        "source_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "CV/resume",
+        "letter of intent",
+        "English test score (if required)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 145,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International fee, non-refundable.",
+        "tuition_per_year": 18162,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International CAD 6,054 per term x 3 terms (computed); rate period not labelled; student fees extra.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://grad.usask.ca/programs/mechanical-engineering.php",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "MEng students are not eligible for financial support."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Project-based MEng, about 2 years. Supervisor needed before admission.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: program minimums not stated",
+          "interview: not mentioned"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-saskatchewan-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Saskatchewan",
+        "country": "Canada",
+        "city": "Saskatoon",
+        "control": "public",
+        "website": "https://www.usask.ca",
+        "international_page_url": "https://admissions.usask.ca/requirements/international.php"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP), Johnson Shoyama Graduate School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.usask.ca/programs/public-policy.php",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 (all applicants)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "11:59 pm CST; incomplete applications roll to the next deadline. Page gives date without year."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "At least 75% cumulative weighted average in the last two years (60 credit units). USask needs a four-year degree or equivalent from a recognized institution; grade conversion guide lists Indonesia at 3/4 minimum equivalent standing.",
+        "source_url": "https://grad.usask.ca/admissions/grade-conversions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": null,
+        "toefl_note": "New TOEFL scale: 4.5 overall, 4.0 each area.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "If required; tests valid 24 months.",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Letter of intent up to 750 words answering five prompts, plus a generative AI disclosure",
+        "note": "",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Two academic, one academic or professional.",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "CV/resume",
+        "letter of intent",
+        "English test score (if required)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 145,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International fee, non-refundable.",
+        "tuition_per_year": 15942,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International CAD 5,314 per term x 3 terms (computed); student fees extra.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://grad.usask.ca/programs/public-policy.php",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Two-year MPP, single fall intake.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "GRE: not mentioned",
+          "interview: not mentioned",
+          "scholarships: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-saskatchewan-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of Saskatchewan",
+        "country": "Canada",
+        "city": "Saskatoon",
+        "control": "public",
+        "website": "https://www.usask.ca",
+        "international_page_url": "https://admissions.usask.ca/requirements/international.php"
+      },
+      "program": {
+        "name": "Master of Education (MEd), Educational Administration (course-based)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "source_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "accessed": "2026-12-28"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/Regina",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "International applicants can start only in fall. Page gives date without year."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "At least 70% in the last two years (about 60 credit units). No teaching experience requirement stated. USask needs a four-year degree or equivalent from a recognized institution; grade conversion guide lists Indonesia at 3/4 minimum equivalent standing.",
+        "source_url": "https://grad.usask.ca/admissions/grade-conversions.php",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 86,
+        "toefl_note": "USask default graduate minimum: 86 with 19 in each area. Program page gives no specific scores.",
+        "duolingo": 120,
+        "pte": 63,
+        "other": "Duolingo min 100 each area; PTE min 59 each; CAEL 70 (60 each).",
+        "waiver_note": "Proof may be required for international applicants or non-native speakers; tests valid 24 months.",
+        "source_url": "https://grad.usask.ca/admissions/admission-requirements.php",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Letter of intent, 1-2 pages (interest, background, career goals, tentative completion timeline)",
+        "note": "",
+        "source_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not mentioned on program page.",
+        "source_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "transcripts",
+        "CV/resume",
+        "letter of intent",
+        "English test score (if required)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null,
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": 145,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International fee, non-refundable.",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "International CAD 712.10 per credit unit (CAD 2,136.30 per 3-credit class); program credit total not read, so no annual figure.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "",
+        "source_url": "https://grad.usask.ca/programs/educational-administration.php",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "In-person classes; full-time option available; about 2 years.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "references: not mentioned",
+          "tuition: total not computed",
+          "english: program minimums not stated"
+        ]
+      }
     }
   ]
 }

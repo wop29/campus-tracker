@@ -182,6 +182,157 @@
           "outcomes: not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-california-institute-of-technology-grad-engineering",
+      "level": "graduate",
+      "school": {
+        "name": "California Institute of Technology",
+        "country": "United States",
+        "city": "Pasadena",
+        "control": "private",
+        "website": "https://www.caltech.edu",
+        "international_page_url": "https://gradoffice.caltech.edu/admissions"
+      },
+      "program": {
+        "name": "MS in Aeronautics (GALCIT, Graduate Aerospace Laboratories)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://aerospace.caltech.edu/academics/grad/grad_an",
+        "source_url": "https://aerospace.caltech.edu/academics/grad/grad_an"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Application deadline",
+            "deadline": "2026-12-15",
+            "timezone": "America/Los_Angeles",
+            "note": "Annual Dec 15 deadline (passed for Fall 2027).",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Admission only for the September start. Fellowship decisions generally by March 15, reply by April 15.",
+        "source_url": "https://aerospace.caltech.edu/academics/admissions",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's equivalent to Caltech's; transcripts, letters and English proof required.",
+        "source_url": "https://aerospace.caltech.edu/academics/grad/grad_an",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL required for non-native English speakers; no minimum listed on the department page.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "",
+        "source_url": "https://aerospace.caltech.edu/academics/admissions",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://aerospace.caltech.edu/academics/admissions",
+        "accessed": "2026-12-28"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not read (Graduate Office checklist not readable).",
+        "source_url": "https://aerospace.caltech.edu/academics/admissions",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Letters required; count not read.",
+        "source_url": "https://aerospace.caltech.edu/academics/grad/grad_an",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "Transcripts",
+        "Letters of recommendation",
+        "TOEFL score"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": "https://aerospace.caltech.edu/academics/admissions",
+        "accessed": "2026-12-28"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not read.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://aerospace.caltech.edu/academics/admissions",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "GALCIT first-year fellowships",
+            "amount_text": "Full tuition plus living stipend for one academic year",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://aerospace.caltech.edu/academics/admissions"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Several fellowships, mainly for entering master's students with potential for doctoral study; tick the aid box on the application. Some admits get no aid."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "One-year coursework MS (min. 135 units, no thesis). The program is focused on PhD-level research and gives priority to applicants planning a PhD; finishing the MS does not guarantee PhD continuation. Specializations include aerospace autonomy, fluids/propulsion, solids/materials and space engineering.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "costs: application fee and tuition not read",
+          "english: minimum scores not listed",
+          "essays and recommendations count: Graduate Office checklist not readable",
+          "program.duration_months: page says one year (Fall, Winter, Spring terms); months not stated",
+          "program.stem_designated: not stated"
+        ]
+      }
     }
   ]
 }

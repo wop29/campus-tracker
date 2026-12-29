@@ -846,6 +846,1222 @@
           "outcomes: not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-duke-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master of Management Studies (MMS): Foundations of Business, Fuqua School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "Summer/Fall 2027 (start month not printed)"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-10-07",
+            "decision_date": "2026-12-09",
+            "note": "Interview decisions Nov 9, 2026; deposit Jan 29, 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-01-13",
+            "deadline_time": "23:59",
+            "decision_date": "2027-03-09",
+            "note": "Last round for applicants needing a new F-1 visa (Indonesians applying from abroad); deposit Apr 9, 2027",
+            "type": "regular",
+            "binding": false,
+            "timezone": "America/New_York",
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-04",
+            "decision_date": "2027-04-23",
+            "applies_to_international": false,
+            "note": "Only international applicants already on US student visas",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York"
+          },
+          {
+            "name": "Round 4",
+            "deadline": "2027-04-13",
+            "decision_date": "2027-05-21",
+            "applies_to_international": false,
+            "note": "Not suitable for applicants needing a visa",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York"
+          }
+        ],
+        "rolling": false,
+        "notes": "Early-career business master's for non-business graduates; not open to MBA holders; those with 2+ years' full-time work should check eligibility with admissions. Official transcripts due June 25 with degree conferred.",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/admissions-facts-dates"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Accredited bachelor's (three-year degrees accepted); transcripts must be in English and certified.",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 95,
+        "toefl_note": "TOEFL iBT new scale 5 (5.5+ preferred); 'TOEFL Exam' 95 (105+ preferred). IELTS 7.5+ preferred. Scores max 2 years old.",
+        "duolingo": 125,
+        "pte": null,
+        "other": "Duolingo preferred (135+ preferred); submitting Duolingo earns a full application fee waiver for non-US applicants",
+        "waiver_note": "Waiver for exceptional proficiency can be requested after starting the application.",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT, GRE, SAT or ACT required; waiver possible with GPA 3.4+/4.0 and quantitative coursework (request 2+ weeks before deadline).",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Three short-answer questions (prompts in application)",
+            "word_limit": 100,
+            "required": true
+          },
+          {
+            "prompt": "25 Random Things About Yourself: a numbered list of 1-25 items, max two pages",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What strengths, perspectives or experiences will you bring to classmates, what do you hope to learn, and how will these interactions shape your growth (paraphrased)",
+            "word_limit": 350,
+            "required": true
+          },
+          {
+            "prompt": "Optional essay (e.g. work gaps, non-professional recommender)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": null,
+        "note": "Short answers max 500 characters each. Essay 2 prompt summarized, not verbatim.",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": "professional preferred (academic accepted, explain in optional essay)",
+        "note": "Only one allowed.",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "other_documents": [
+        "one-page resume",
+        "unofficial transcripts (English, certified)",
+        "diploma if transcript lacks degree date"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "By invitation, mostly video, 30-45 minutes; interviewer sees only your resume.",
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "costs": {
+        "application_fee": 125,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$75 discount via events or Fuqua endorsement; full waiver for non-US applicants who submit Duolingo, citizens of UN least-developed countries, reapplicants and others.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition + Costs page could not be read.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/application-instructions"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: Tuition + Costs page not readable",
+          "costs.living_cost_per_year: not captured",
+          "program.start_terms: start month not stated",
+          "funding: not captured",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-duke-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master in Interdisciplinary Data Science (MIDS)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://datascience.duke.edu/admissions/",
+        "source_url": "https://datascience.duke.edu/admissions/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "deadline": "2027-01-28",
+            "decision_date": "2027-03-31",
+            "note": "Interviews mostly mid-to-late March; all decisions by March 31",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Two-year on-campus program. Apply through the Duke Graduate School application.",
+        "source_url": "https://gradschool.duke.edu/admissions/application-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No prerequisites or minimum GPA stated on requirements page.",
+        "source_url": "https://datascience.duke.edu/admissions/requirements/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Duke Graduate School minimums: 90 (tests before 2026-01-21) or 5 on the new scale. MIDS page lists no minimum.",
+        "duolingo": 125,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Graduate School waiver if 2+ years full-time study at an English-only institution in an English-primary country.",
+        "source_url": "https://gradschool.duke.edu/admissions/application-instructions/english-language-proficiency-test-scores/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://datascience.duke.edu/admissions/requirements/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "3-5 minute video about a project you have worked on (work, class or personal), pitched to a very intelligent person who knows data science but is not a data scientist",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose (no length limit given)",
+        "note": "",
+        "source_url": "https://datascience.duke.edu/admissions/requirements/"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "not specified",
+        "note": "Count not stated on MIDS page.",
+        "source_url": "https://datascience.duke.edu/admissions/requirements/"
+      },
+      "other_documents": [
+        "transcripts",
+        "resume",
+        "project video"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Interviews mostly mid-to-late March.",
+        "source_url": "https://datascience.duke.edu/admissions/"
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Duke Graduate School fee; standard waivers only for US citizens/PRs.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "MIDS tuition page could not be read.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://gradschool.duke.edu/admissions/application-instructions/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition_per_year: tuition page not readable",
+          "recommendations.count: not stated",
+          "english: program-specific minimum not stated (Graduate School minimums used)",
+          "program.stem_designated: not confirmed",
+          "funding: not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "us-duke-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master of Engineering in Artificial Intelligence for Product Innovation (AIPI), Pratt (campus)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Summer 2027 (accelerated)",
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://masters.pratt.duke.edu/aipi/",
+        "source_url": "https://masters.pratt.duke.edu/aipi/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-11-03",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-01-19",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-17",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Campus AIPI runs summer-fall-spring-summer (accelerated, 12 months) or adds a second fall (16 months). 30 credits.",
+        "source_url": "https://masters.pratt.duke.edu/apply/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No formal CS prerequisites; most students have engineering, math or CS backgrounds. Non-CS students must take an online Python/data science bootcamp (AIPI 503) before starting.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No minimum score. Duolingo English Test preferred; TOEFL/IELTS accepted, but enrolled students without a waiver must take the DET (own cost) before term; DET scores for placement due June 15.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for citizens of listed countries, native speakers, or 6 semesters of English-only instruction in an English-speaking country. Indonesia not listed.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional for 2027 applicants; scores must come directly from ETS.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What unique activity or past experience sets you apart from other applicants to the AIPI program (good grades do not count)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Your motivation for the program and how it fits your career plans (paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "If you could apply AI to build anything to solve a significant problem in the world, what would you build (paraphrased)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Program short-answer questions, max 1,500 characters each",
+        "note": "Plus recorded video introduction (30 s prep, up to 3 min). Prompts partly paraphrased.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic; industry optional",
+        "note": "",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "video introduction"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded video introduction required.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Pratt application fee (per existing Duke MEng record); waivers for limited groups.",
+        "tuition_per_year": 82064,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Accelerated 12-month track total tuition: 2 semesters at $35,680 plus summer $10,704. Standard/extended 16-month track $90,984-$99,904.",
+        "living_cost_per_year": 25628,
+        "living_currency": "USD",
+        "living_source_note": "Pratt academic-year estimate (housing, food, transport, personal, books); health insurance extra",
+        "source_url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Duke Mission Scholarships",
+            "amount_text": "varies",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No AIPI-specific scholarship listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": "Class of 2025: 96% placement, average starting salary $124,562",
+          "source_url": "https://masters.pratt.duke.edu/aipi/"
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: campus AIPI assumed to follow campus MEng deadlines (deadlines page lists AIPI separately only for online)",
+          "program.stem_designated: not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-duke-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master of Engineering Management (MEM), Pratt (campus)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://masters.pratt.duke.edu/apply/requirements/",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-11-03",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-01-19",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-17",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 campus deadlines (same for all applicants). Decision dates not published.",
+        "source_url": "https://masters.pratt.duke.edu/apply/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "STEM or STEM-adjacent degree (or substantial STEM coursework / technical work experience). Calculus I-III or Statistics plus more math, and 2+ courses in engineering, CS, math or physics. Work experience not required (many have 1-2 years).",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No minimum score. Duolingo English Test preferred; TOEFL/IELTS accepted, but enrolled students without a waiver must take the DET (own cost) before term; DET scores for placement due June 15.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for citizens of listed countries, native speakers, or 6 semesters of English-only instruction in an English-speaking country. Indonesia not listed.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional for 2027 applicants; scores must come directly from ETS.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Imagine yourself five years after graduating: describe your most significant career and organizational impact (paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Pick one of the program's Five Principles of Professionalism and share a personal story showing it, and how you will build on it (paraphrased)",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Tell us about a time when you challenged yourself to go beyond expectations, and what you learned about growth and resilience",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Program short-answer questions, max 1,500 characters each",
+        "note": "Plus recorded video introduction (30 s prep, up to 3 min). Prompts partly paraphrased.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic; industry optional",
+        "note": "",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "video introduction"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded video introduction required.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Pratt application fee (per existing Duke MEng record); waivers for limited groups.",
+        "tuition_per_year": 72450,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$36,225 per semester; page total $72,450 for the eight required courses.",
+        "living_cost_per_year": 25628,
+        "living_currency": "USD",
+        "living_source_note": "Pratt academic-year estimate (housing, food, transport, personal, books); health insurance extra",
+        "source_url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Wilkinson & Garda Fellowship",
+            "amount_text": "USD 10,000 (two awards)",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+          },
+          {
+            "name": "Duke Mission Scholarships",
+            "amount_text": "varies",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "program.duration_months: length not stated on fetched pages (two-semester tuition shown)",
+          "program.stem_designated: not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-duke-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng) in Electrical and Computer Engineering, Pratt (campus)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 16,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://masters.pratt.duke.edu/apply/requirements/",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-11-03",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-01-19",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-17",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall 2027 campus deadlines (same for all applicants). Decision dates not published.",
+        "source_url": "https://masters.pratt.duke.edu/apply/deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No ECE-specific prerequisites captured; no minimum GPA published.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "No minimum score. Duolingo English Test preferred; TOEFL/IELTS accepted, but enrolled students without a waiver must take the DET (own cost) before term; DET scores for placement due June 15.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived for citizens of listed countries, native speakers, or 6 semesters of English-only instruction in an English-speaking country. Indonesia not listed.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional for 2027 applicants; scores must come directly from ETS.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What have you done in the past that makes you well suited to the Duke ECE MEng program?",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "What drew you to the program and what you expect to do with what you learn (paraphrased)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Program short-answer questions, max 1,500 characters each",
+        "note": "Plus recorded video introduction (30 s prep, up to 3 min). Prompts partly paraphrased.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic; industry optional",
+        "note": "",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "video introduction"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Recorded video introduction required.",
+        "source_url": "https://masters.pratt.duke.edu/apply/requirements/"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Pratt application fee (per existing Duke MEng record); waivers for limited groups.",
+        "tuition_per_year": 71360,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$35,680 per semester; 30 credits over three semesters totals $107,040 (internship carries no tuition).",
+        "living_cost_per_year": 25628,
+        "living_currency": "USD",
+        "living_source_note": "Pratt academic-year estimate (housing, food, transport, personal, books); health insurance extra",
+        "source_url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Duke Mission Scholarships",
+            "amount_text": "varies",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "No ECE-specific scholarship listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "eligibility_indonesia: ECE prerequisites not captured",
+          "program.stem_designated: not confirmed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-duke-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master of International Development Policy (MIDP), Sanford School of Public Policy",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sanford.duke.edu/academics/masters-programs/master-international-development-policy/",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 priority",
+            "type": "priority",
+            "deadline": "2027-01-05",
+            "note": "Best scholarship consideration; year inferred",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Fall 2027 final",
+            "type": "rolling",
+            "deadline": "2027-06-05",
+            "note": "Subject to availability",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Spring 2028 priority",
+            "type": "priority",
+            "deadline": "2027-10-05",
+            "note": "About 5 students start in spring; year inferred",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": true,
+        "notes": "Rolling admissions, decisions in 3-6 weeks. Mid-career program: at least 5 years of full-time professional work (recent cohorts average about 9). Traditional 2-year (48 credits) or accelerated 12-18 month (30 credits, needs a year of relevant graduate coursework; apply to that pathway).",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's plus 5+ years of full-time professional work with increasing responsibility; development experience preferred.",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Preferred minimums. Page lists '4' for TOEFL taken on/after Jan 1, 2026 (new scale).",
+        "duolingo": 115,
+        "pte": 64,
+        "other": null,
+        "waiver_note": "Required only for non-native speakers; waiver available.",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required; optional scores to code 5156.",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What does development means to you? (video, max 2 minutes)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose, 500-750 words (commitment to development and goals in the program)",
+        "note": "",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one who knows your current work (e.g. supervisor)",
+        "note": "",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "other_documents": [
+        "resume showing 5+ years of work",
+        "unofficial transcripts",
+        "video answer"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 80,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waiver available.",
+        "tuition_per_year": 63746,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Plus fees. Estimated total cost (assuming 4% rise in 2027): about $130,041 traditional 2-year; $96,893 accelerated 18-month; $78,173 accelerated 12-month.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "Visa proof-of-funds minimum 2026-27: $85,922 for tuition, books and living (individual)",
+        "source_url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Sanford MIDP merit scholarships",
+            "amount_text": "not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2027-01-05",
+            "url": "https://sanford.duke.edu/academics/masters-programs/midp/faq/"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit-based; apply by priority deadline for maximum consideration. External options: Fulbright, Rotary Peace Fellowship, employer sponsorship."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Good fit for LPDP-type mid-career applicants; F-1 needs first-year funding shown, J-1 full program.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: years not printed",
+          "english: new-scale TOEFL figure may be a typo on page",
+          "costs.living_cost_per_year: only visa proof-of-funds total given",
+          "main MIDP requirements pages returned empty; FAQ used"
+        ]
+      }
+    },
+    {
+      "record_id": "us-duke-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Duke University",
+        "country": "United States",
+        "city": "Durham",
+        "control": "private",
+        "website": "https://www.duke.edu",
+        "international_page_url": "https://admissions.duke.edu/apply/"
+      },
+      "program": {
+        "name": "Master of Science in Global Health (MSGH), Duke Global Health Institute",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 21,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://globalhealth.duke.edu/master-science-global-health",
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "deadline": "2027-01-08",
+            "note": "Best for scholarship consideration",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Guaranteed review",
+            "deadline": "2027-02-26",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Space-available",
+            "type": "rolling",
+            "deadline": "2027-06-01",
+            "note": "Reviewed as space allows",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Three to four terms with summer field research between years. Apply through Duke Graduate School application.",
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Evidence of preparation in quantitative methods, research or academic writing; no minimum GPA stated.",
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Program page lists TOEFL/IELTS/Duolingo without minimums; Duke Graduate School minimums shown (90, or 5 on new scale).",
+        "duolingo": 125,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Graduate School waiver if 2+ years full-time study in English in an English-primary country.",
+        "source_url": "https://gradschool.duke.edu/admissions/application-instructions/english-language-proficiency-test-scores/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE and MCAT optional this cycle.",
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (Duke Graduate School format)",
+        "note": "",
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic",
+        "note": "",
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "other_documents": [
+        "transcripts from all post-secondary institutions",
+        "resume"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 105,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate School fee waivers only for eligible US citizens/PRs.",
+        "tuition_per_year": 69880,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "$34,940 per term (2026-27); fourth semester tuition-free for students in good standing.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://globalhealth.duke.edu/master-science-global-health"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSGH merit scholarships",
+            "amount_text": "many awards cover more than half of tuition",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": "2027-01-08",
+            "url": "https://globalhealth.duke.edu/master-science-global-health"
+          },
+          {
+            "name": "Guaranteed first-year paid research assistantship",
+            "amount_text": "paid RA",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://globalhealth.duke.edu/master-science-global-health"
+          },
+          {
+            "name": "Field research funding",
+            "amount_text": "up to USD 9,000",
+            "international_eligible": null,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://globalhealth.duke.edu/master-science-global-health"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": "Tuition-free fourth semester; guaranteed professional development funding."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: program minimums not stated (Graduate School minimums used)",
+          "costs.living_cost_per_year: not captured",
+          "admissions page blocked; overview page used",
+          "outcomes: not collected"
+        ]
+      }
     }
   ]
 }

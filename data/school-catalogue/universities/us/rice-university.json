@@ -694,9 +694,9 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not specified on programme page.",
+        "note": "No statement of purpose listed on the CEE professional master's page or the engineering professional master's admissions page (which lists application, 3 letters, transcripts, English scores); checked 2026-12-28.",
         "source_url": "https://cee.rice.edu/professional-masters-program/admissions-requirements",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": 3,
@@ -756,7 +756,8 @@
           "application fee not confirmed for this programme",
           "duration and STEM not stated",
           "living cost not collected",
-          "essays/statement: not stated on CEE professional master's page; recheck blocked by fetch limit on 2026-12-28"
+          "essays/statement: no statement requirement listed on CEE PM or EPMP admissions pages; may appear only in the application portal",
+          "eligibility_indonesia: Rice catalog rule (catalog year not shown); 3- vs 4-year not addressed"
         ]
       }
     },
@@ -885,15 +886,15 @@
         "application_fee": 85,
         "fee_currency": "USD",
         "fee_waiver_note": "",
-        "tuition_per_year": null,
+        "tuition_per_year": 45000,
         "tuition_currency": "USD",
-        "tuition_academic_year": null,
-        "tuition_note": null,
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "MGA tuition listed in Rice's 2026-27 catalog preview as $22,500 and $45,000 (semester and annual columns, not explicitly labeled). 36-credit program.",
         "living_cost_per_year": null,
         "living_currency": "USD",
         "living_source_note": null,
-        "source_url": "https://mga.rice.edu/apply",
-        "accessed": "2026-12-22"
+        "source_url": "https://rice-preview.courseleaf.com/graduate-students/student-services-organizations/tuition-fees-expenses/",
+        "accessed": "2026-12-29"
       },
       "funding": {
         "scholarships": [],
@@ -915,13 +916,703 @@
       "undergrad_faculty_notes": [],
       "notes": "Typically completed in two years.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
-          "costs.tuition_per_year: not collected",
           "english: MGA-specific minimums not stated; Rice graduate standard used",
           "funding not collected",
-          "early decision binding status unclear"
+          "early decision binding status unclear",
+          "costs.tuition_per_year: from Rice catalog preview (2026-27); column labels not explicit"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rice-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rice University",
+        "country": "United States",
+        "city": "Houston",
+        "control": "private",
+        "website": "https://www.rice.edu",
+        "international_page_url": "https://admission.rice.edu/apply/first-year-international-applicants"
+      },
+      "program": {
+        "name": "Master of Data Science (MDS, in-person)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/data-science/data-science-mds/",
+        "source_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/data-science/data-science-mds/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-30",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year inferred; no spring entry."
+          }
+        ],
+        "rolling": false,
+        "notes": "31-35 credit hours incl. capstone (DSCI 535). An online MDS also exists; this is the in-person one.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate GPA of at least 3.0 (B) expected (Rice Engineering professional master's).",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Rice Engineering professional master's standard",
+        "duolingo": 115,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium university.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE generally not required (page refers to 2025 admissions); programs may recommend it. Code 6609.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not stated on accessible pages.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Submitted online.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test scores",
+        "resume"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Rice graduate fee as shown on Rice CS graduate page; not confirmed for this program.",
+        "tuition_per_year": 61440,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Bursar Professional Masters in Engineering rate USD 30,720 per semester x2; plus fees and health insurance.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadlines from Rice Engineering admissions page with no year; page text refers to 2025 admissions",
+          "essays: statement requirements not stated",
+          "duration_months: not stated",
+          "application_fee: from Rice CS page",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rice-university-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Rice University",
+        "country": "United States",
+        "city": "Houston",
+        "control": "private",
+        "website": "https://www.rice.edu",
+        "international_page_url": "https://admission.rice.edu/apply/first-year-international-applicants"
+      },
+      "program": {
+        "name": "Master of Artificial Intelligence (new, launching Fall 2027)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://news.rice.edu/news/2026/rice-launch-master-artificial-intelligence-program-fall-2027",
+        "source_url": "https://news.rice.edu/news/2026/rice-launch-master-artificial-intelligence-program-fall-2027"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "New on-campus non-thesis professional degree: 30 credit hours over three semesters with a required internship; aimed at students with a computer science background. Applications opened fall 2026; deadline not found.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate GPA of at least 3.0 (B) expected (Rice Engineering professional master's).",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Rice Engineering professional master's standard",
+        "duolingo": 115,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium university.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE generally not required (page refers to 2025 admissions); programs may recommend it. Code 6609.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not stated on accessible pages.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Submitted online.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test scores",
+        "resume"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Rice graduate fee as shown on Rice CS graduate page; not confirmed for this program.",
+        "tuition_per_year": 61440,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Bursar Professional Masters in Engineering rate USD 30,720 per semester x2; plus fees and health insurance. Rate assumed for this new program.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: deadline not published on accessible pages",
+          "program page not found (only news release)",
+          "english/tests/recommendations: Rice Engineering professional master's standard assumed, not confirmed for this new program",
+          "tuition: Professional Masters in Engineering rate assumed"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rice-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rice University",
+        "country": "United States",
+        "city": "Houston",
+        "control": "private",
+        "website": "https://www.rice.edu",
+        "international_page_url": "https://admission.rice.edu/apply/first-year-international-applicants"
+      },
+      "program": {
+        "name": "Master of Electrical and Computer Engineering (MECE)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/electrical-computer-engineering/electrical-computer-engineering-mece/",
+        "source_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/electrical-computer-engineering/electrical-computer-engineering-mece/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Late deadline January 15. Year inferred; no spring entry."
+          }
+        ],
+        "rolling": false,
+        "notes": "Non-thesis professional master's.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate GPA of at least 3.0 (B) expected (Rice Engineering professional master's).",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Rice Engineering professional master's standard",
+        "duolingo": 115,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium university.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE generally not required (page refers to 2025 admissions); programs may recommend it. Code 6609.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not stated on accessible pages.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Submitted online.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test scores",
+        "resume"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Rice graduate fee as shown on Rice CS graduate page; not confirmed for this program.",
+        "tuition_per_year": 61440,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Bursar Professional Masters in Engineering rate USD 30,720 per semester x2; plus fees and health insurance.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadlines from Rice Engineering admissions page with no year; page text refers to 2025 admissions",
+          "essays: statement requirements not stated",
+          "duration_months: not stated (full- or part-time allowed)",
+          "application_fee: from Rice CS page",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rice-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Rice University",
+        "country": "United States",
+        "city": "Houston",
+        "control": "private",
+        "website": "https://www.rice.edu",
+        "international_page_url": "https://admission.rice.edu/apply/first-year-international-applicants"
+      },
+      "program": {
+        "name": "Master of Mechanical Engineering (MME)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/mechanical-engineering/mechanical-engineering-mme/",
+        "source_url": "https://ga.rice.edu/programs-study/departments-programs/engineering/mechanical-engineering/mechanical-engineering-mme/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page lists December 15 or January 15. Spring entry October 15. Years inferred."
+          }
+        ],
+        "rolling": false,
+        "notes": "Non-thesis professional master's: 30 credit hours (at least 10 courses), BS/BA in engineering or related field; prerequisites may be required.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate GPA of at least 3.0 (B) expected (Rice Engineering professional master's).",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "Rice Engineering professional master's standard",
+        "duolingo": 115,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium university.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE generally not required (page refers to 2025 admissions); programs may recommend it. Code 6609.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Statement requirements not stated on accessible pages.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Submitted online.",
+        "source_url": "https://epmp.rice.edu/admissions"
+      },
+      "other_documents": [
+        "transcripts",
+        "English test scores",
+        "resume"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Rice graduate fee as shown on Rice CS graduate page; not confirmed for this program.",
+        "tuition_per_year": 61440,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Bursar Professional Masters in Engineering rate USD 30,720 per semester x2; plus fees and health insurance.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://bursar.rice.edu/tuition_fee_rates/graduate-programs/engineering"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: deadlines from Rice Engineering admissions page with no year; page text refers to 2025 admissions",
+          "essays: statement requirements not stated",
+          "duration_months: not stated (full- or part-time allowed)",
+          "application_fee: from Rice CS page",
+          "living_cost_per_year: not found"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rice-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rice University",
+        "country": "United States",
+        "city": "Houston",
+        "control": "private",
+        "website": "https://www.rice.edu",
+        "international_page_url": "https://admission.rice.edu/apply/first-year-international-applicants"
+      },
+      "program": {
+        "name": "Master of Accounting (MAcc), Rice Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-09",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-08",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-09",
+            "deadline_time": null,
+            "timezone": "America/Chicago",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Class of 2028: August 2027 to May 2028.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Non-US transcripts need a third-party credential evaluation. Introductory financial accounting course required before applying.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Page lists TOEFL iBT 4.5 (new 1-6 scale); old-scale figure not stated.",
+        "duolingo": 115,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required if bachelor's was not from an English-speaking institution.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Optional; strong score may help merit scholarships.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Statement of Purpose: career goals at 1, 5 and 10 years and why Rice",
+            "word_limit": 750,
+            "required": true
+          },
+          {
+            "prompt": "Optional scholarship essay: what background or skills set you apart",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Statement of purpose up to 750 words",
+        "note": "Prompts summarized.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professional; at least one professor of a quantitative class preferred",
+        "note": "No friends or relatives.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "other_documents": [
+        "one-page resume",
+        "transcripts",
+        "credential evaluation",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Zoom interview by invitation.",
+        "source_url": "https://business.rice.edu/our-programs/master-accounting/macc-admissions"
+      },
+      "costs": {
+        "application_fee": 100,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived only for Rice, Austin College and Southwestern undergrads/alumni.",
+        "tuition_per_year": 65100,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "USD 32,550 per semester; plus about USD 773/yr in fees and health insurance.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://bursar.rice.edu/business-masters-accounting"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit scholarships exist (optional scholarship essay)."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Rice's main non-MBA business master's.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "stem_designated: not stated",
+          "class_profile/employment: not read",
+          "toefl_ibt: only new-scale score published",
+          "duration_months: inferred from August 2027 to May 2028"
         ]
       }
     }

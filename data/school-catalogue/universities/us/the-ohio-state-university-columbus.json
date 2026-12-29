@@ -699,9 +699,9 @@
         "source_url": null
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 70,
         "fee_currency": "USD",
-        "fee_waiver_note": "SOPHAS fee plus Ohio State supplemental fee ($60 domestic; international amount not stated).",
+        "fee_waiver_note": "Ohio State graduate application or supplemental application fee: $70 international ($60 US), nonrefundable (Graduate & Professional Admissions). MPH applicants who apply via SOPHAS also pay the SOPHAS fee ($155 first program, $65 each additional, per SOPHAS help center).",
         "tuition_per_year": 50046,
         "tuition_currency": "USD",
         "tuition_academic_year": "2026-27",
@@ -709,7 +709,8 @@
         "living_cost_per_year": 21632,
         "living_currency": "USD",
         "living_source_note": "University international graduate budget, 9 months.",
-        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf"
+        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -729,13 +730,13 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "deadlines: years not shown on page",
-          "application_fee: SOPHAS and international supplemental fee not stated",
           "duration/credits: not found",
-          "tuition: general graduate budget used"
+          "tuition: general graduate budget used",
+          "costs.application_fee: $70 is the Ohio State supplemental fee; SOPHAS fee is extra; College of Public Health pages do not state fees"
         ]
       }
     },
@@ -943,6 +944,1160 @@
         "gaps": [
           "english: Fisher-specific minimums not published; Graduate School minimums used",
           "costs.tuition: 2027-28 rate not yet published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "Master of Accounting (MAcc), Fisher College of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027 (classes begin 2027-08-24)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority 1 (merit aid)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-11",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Priority 2 (merit aid)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-19",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "International final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-28",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Autumn entry only. Domestic recommended final July 19, 2027.",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's equivalent to a US four-year degree (three-year degrees generally not accepted); any major. Five accounting prerequisites; Principles of Financial and Managerial Accounting must be done before review.",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Graduate School minimum: TOEFL 79 (4.0 on updated TOEFL from Jan 2026); many programs require more. PTE not listed.",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if citizen of / degree from a listed English-speaking country (Indonesia not listed); English-taught courses alone do not qualify.",
+        "source_url": "https://gpadmissions.osu.edu/intl/additional-requirements-to-apply.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GMAT or GRE optional; valid 5 years.",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Goals essay",
+            "word_limit": 750,
+            "required": true
+          },
+          {
+            "prompt": "Optional supplemental essay",
+            "word_limit": 500,
+            "required": false
+          },
+          {
+            "prompt": "Essay on accounting and related coursework (non-accounting majors only)",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "Goals essay (recommended max 750 words)",
+        "note": "Full prompt wording not captured",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "references; one ideally professional",
+        "note": "Two references required; letters optional",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Required Kira recorded video interview, about 20-30 minutes, one attempt",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/applying-fisher"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$60 domestic / $70 international.",
+        "tuition_per_year": 64242,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-resident/international tuition and fees for the 31-credit one-year program.",
+        "living_cost_per_year": 25610,
+        "living_currency": "USD",
+        "living_source_note": "Program estimate 9 months: housing/food/misc $19,986, books $1,516, health insurance $4,108.",
+        "source_url": "https://fisher.osu.edu/graduate/macc/admissions/tuition-funding"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MAcc merit scholarship",
+            "amount_text": "$3,000 to $15,000",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-11",
+            "url": "https://fisher.osu.edu/graduate/macc/admissions/tuition-funding"
+          },
+          {
+            "name": "Graduate assistantship",
+            "amount_text": "50% tuition waiver plus monthly stipend (~10 hrs/week)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://fisher.osu.edu/graduate/macc/admissions/tuition-funding"
+          },
+          {
+            "name": "Deloitte Foundation Scholarship",
+            "amount_text": "Limited full tuition",
+            "international_eligible": null,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://fisher.osu.edu/graduate/macc/admissions/tuition-funding"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Merit awards via priority deadlines. Prodigy and MPOWER loans listed for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "31 credit hours, one year. STEM page exists but not read.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "english: program uses Graduate School minimums (program page links elsewhere)",
+          "stem_designated: not confirmed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "Master of Human Resource Management (MHRM, full-time), Fisher College of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority 1 (merit aid)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-11",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Priority 2 (merit aid)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-19",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "International final",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-28",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Full-time entry in autumn only (spring entry is for domestic part-time). Domestic recommended final July 19, 2027.",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's from an accredited institution; three-year degrees generally not equivalent. Any major.",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Graduate School minimum: TOEFL 79 (4.0 on updated TOEFL from Jan 2026); many programs require more. PTE not listed.",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if citizen of / degree from a listed English-speaking country (Indonesia not listed); English-taught courses alone do not qualify.",
+        "source_url": "https://gpadmissions.osu.edu/intl/additional-requirements-to-apply.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Optional; waiver request is granted by answering YES. Valid 5 years.",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Your short- and long-term goals and how the MHRM will help you reach them",
+            "word_limit": 750,
+            "required": true
+          },
+          {
+            "prompt": "Optional supplemental essay",
+            "word_limit": 500,
+            "required": false
+          }
+        ],
+        "personal_statement": "Goals essay (recommended max 750 words)",
+        "note": "Limits are recommendations",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "references; one ideally professional",
+        "note": "Two references required; letters optional",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Required Kira recorded video interview, about 20-30 minutes",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/applying-fisher"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$60 domestic / $70 international.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-resident/international tuition and fees: $55,137 total for 3 semesters full-time (39 credits).",
+        "living_cost_per_year": 25610,
+        "living_currency": "USD",
+        "living_source_note": "Program estimate 9 months: housing/food/misc $19,986, books $1,516, health insurance $4,108.",
+        "source_url": "https://fisher.osu.edu/graduate/mhrm/admissions/tuition-funding"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Fisher MHRM merit scholarship",
+            "amount_text": "Not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-11",
+            "url": "https://fisher.osu.edu/graduate/mhrm/admissions/tuition-funding"
+          },
+          {
+            "name": "Graduate assistantship",
+            "amount_text": "50% tuition waiver plus monthly stipend (~10 hrs/week)",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": null,
+            "url": "https://fisher.osu.edu/graduate/mhrm/admissions/tuition-funding"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Prodigy and MPOWER loans listed for internationals."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "39 credits over 3 semesters full-time. Fisher's Specialized Master in Business Analytics was not added: it is online/blended and does not accept F-1/J-1 students.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "program.duration_months: not stated (3 semesters)",
+          "english: Graduate School minimums used",
+          "stem_designated: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "Master of Applied Statistics (MAS), Department of Statistics",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://gpadmissions.osu.edu/programs/program.aspx?prog=0187",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority (full funding consideration) - Autumn 2026 cycle",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2025-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Last published cycle; Autumn 2027 dates not yet seen"
+          },
+          {
+            "name": "Final - Autumn 2026 cycle",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Space-available after Dec 15"
+          }
+        ],
+        "rolling": false,
+        "notes": "Page shows Autumn 2026 cycle; expect similar dates for 2027 but confirm.",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Four-year bachelor's, minimum GPA 3.0; multivariable calculus and linear algebra completed before starting.",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Department minimum TOEFL iBT 100 (PBT 600) or equivalent IELTS/MET; IELTS figure not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if educated mainly in the US or exempt country",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE General required (no minimum, cannot be waived).",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement: why statistics and what you plan to do with the degree",
+        "note": "",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least one academic",
+        "note": "",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "other_documents": [
+        "transcripts",
+        "GRE scores",
+        "English test scores",
+        "resume"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://stat.osu.edu/graduates/prospective-students/admission"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$60 US / $70 international; department cannot waive.",
+        "tuition_per_year": 50046,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Ohio State general graduate international budget (9 months) incl. health insurance; MAS-specific fees not confirmed.",
+        "living_cost_per_year": 21632,
+        "living_currency": "USD",
+        "living_source_note": "University international graduate budget (housing, food, books, transport, personal) for 9 months.",
+        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "no",
+        "note": "All applicants considered for funding automatically, but the page does not say which awards apply to MAS."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Professional applied statistics/data analysis master's. Ohio State's Master of Translational Data Analytics was not added because it is fully distance learning.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: only Autumn 2026 cycle published",
+          "program.duration_months/credits: not on admissions page",
+          "english.ielts: equivalent not stated",
+          "costs: general budget used",
+          "funding for MAS: unclear"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "MS in Electrical and Computer Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.ece.osu.edu/students/graduate-program/ece-graduate-application-process",
+        "source_url": "https://www.ece.osu.edu/students/graduate-program/ece-graduate-application-process"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "MS fellowship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-30",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "PhD applicants get priority for fellowships. Passed."
+          },
+          {
+            "name": "MS general admission",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Complete applications"
+          }
+        ],
+        "rolling": false,
+        "notes": "Autumn entry only (no spring/summer review). Page prints no years; references Autumn 2027 applicants.",
+        "source_url": "https://www.ece.osu.edu/students/graduate-program/ece-graduate-application-process"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Minimum cumulative GPA 3.0/4.0, 3.2 preferred; US four-year bachelor's or equivalent.",
+        "source_url": "https://ece.osu.edu/graduate-program/graduate-admissions/required-application-materials"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Department lists no minimum; Graduate School minimum TOEFL 79 / IELTS 6.5 / Duolingo 120. Official scores (TOEFL code 1592).",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if citizen of / degree from a listed English-speaking country (Indonesia not listed); English-taught courses alone do not qualify.",
+        "source_url": "https://ceg.osu.edu/cegp-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://www.ece.osu.edu/students/graduate-program/ece-graduate-application-process"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose, 1-2 pages (career goals, accomplishments, obstacles, expectations)",
+        "note": "",
+        "source_url": "https://ece.osu.edu/graduate-program/graduate-admissions/required-application-materials"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "three different sources, academic preferred",
+        "note": "",
+        "source_url": "https://ece.osu.edu/graduate-program/graduate-admissions/required-application-materials"
+      },
+      "other_documents": [
+        "resume/CV (institutions, dates, GPA, internships)",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://ece.osu.edu/graduate-program/graduate-admissions/required-application-materials"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$70 international (Graduate School); some MS fee waivers mentioned for Autumn 2027 applicants.",
+        "tuition_per_year": 51556,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Ohio State international graduate budget, Engineering, 9 months (incl. health insurance).",
+        "living_cost_per_year": 21632,
+        "living_currency": "USD",
+        "living_source_note": "University international graduate budget, 9 months.",
+        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University Fellowship (nomination)",
+            "amount_text": "Not published; most require GPA 3.6/4.0",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-11-30",
+            "url": "https://ece.osu.edu/graduate-program/graduate-admissions/required-application-materials"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "PhD applicants prioritized for fellowships."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Tuition uses Ohio State international graduate budget for Engineering.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months/credits: not stated",
+          "english: department minimum not stated",
+          "stem_designated: not confirmed",
+          "application.rounds: no year printed",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "MS in Mechanical Engineering, Experiential-Track (non-thesis)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Spring 2027",
+          "Autumn 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.mae.osu.edu/how-apply",
+        "source_url": "https://www.mae.osu.edu/how-apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fellowship consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Recommended date for a complete application"
+          },
+          {
+            "name": "Autumn 2027 (experiential track)",
+            "type": "regular",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Department lists Oct 1, 2026, Jan 15, 2027 and Mar 1, 2027 without saying which applies to which track/term"
+          }
+        ],
+        "rolling": false,
+        "notes": "Non-thesis experiential track admits in spring and autumn; thesis (research) track advised to start in autumn.",
+        "source_url": "https://www.mae.osu.edu/how-apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Undergraduate GPA of at least B (3.0/4.0); below B automatically denied unless holding a master's. Preferred degree in mechanical or related engineering.",
+        "source_url": "https://mae.osu.edu/gradcriteria"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Official English scores required; department minimum not stated. Graduate School minimum TOEFL 79 / IELTS 6.5 / Duolingo 120.",
+        "duolingo": 120,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt if citizen of / degree from a listed English-speaking country (Indonesia not listed); English-taught courses alone do not qualify.",
+        "source_url": "https://ceg.osu.edu/cegp-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on department pages read; treat as not required but confirm.",
+        "source_url": "https://mae.osu.edu/gradcriteria"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (considered in review)",
+        "note": "",
+        "source_url": "https://mae.osu.edu/gradcriteria"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Letters considered; number not stated on pages read",
+        "source_url": "https://mae.osu.edu/gradcriteria"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://mae.osu.edu/gradcriteria"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 51556,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Ohio State international graduate budget, Engineering, 9 months (incl. health insurance).",
+        "living_cost_per_year": 21632,
+        "living_currency": "USD",
+        "living_source_note": "University international graduate budget, 9 months.",
+        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University fellowship consideration",
+            "amount_text": "Not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-01",
+            "url": "https://www.mae.osu.edu/how-apply"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "MS funding beyond fellowships not described."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Track-specific requirements are on a separate experiential-track page that could not be read. Tuition uses Ohio State international graduate budget for Engineering.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: deadlines not mapped to track/term",
+          "recommendations.count: not stated",
+          "tests: GRE policy not stated",
+          "english: department minimum not stated",
+          "program.duration_months/credits: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA), John Glenn College of Public Affairs",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027",
+          "Spring 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/master-public-administration",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/master-public-administration"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fellowship priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Program page date; the checklist page says Nov 1 for international priority/funding. Apply by Nov 1 to be safe."
+          },
+          {
+            "name": "Scholarship priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "International final (Autumn 2027)",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Pages print no years. Spring international final Sept 1. Off-term starters not eligible for funding. Program and checklist pages give slightly different priority dates.",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/master-public-administration"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's equivalent to a US four-year degree; if GPA below 3.0, address it in the statement.",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/graduate-application-checklist"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Glenn College: TOEFL iBT above 100 (or equivalent) needed for consideration; IELTS accepted, equivalent not stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exemptions may apply (Graduate School list)",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/graduate-application-checklist"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required.",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/graduate-application-checklist"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement: academic and career goals, interest in Glenn College, how education and work experience qualify you (no length limit)",
+        "note": "",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/graduate-application-checklist"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "Submitted online",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/graduate-application-checklist"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://glenn.osu.edu/academic-programs/graduate-degrees/graduate-application-checklist"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "$60 domestic / $70 international; waivers for US applicants only.",
+        "tuition_per_year": 50046,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Ohio State general graduate international budget (9 months), incl. health insurance; MPA-specific fees not confirmed.",
+        "living_cost_per_year": 21632,
+        "living_currency": "USD",
+        "living_source_note": "University international graduate budget, 9 months.",
+        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University fellowships and Glenn College scholarships/assistantships",
+            "amount_text": "Not published",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-11-15",
+            "url": "https://glenn.osu.edu/academic-programs/graduate-degrees/master-public-administration"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "Apply by the priority date for fellowship/assistantship consideration."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "52 credit hours; two years full-time. MPA-DC option spends year 2 in Washington, DC.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: priority dates differ between pages; no years printed",
+          "english.ielts: equivalent not stated",
+          "costs: general budget used",
+          "outcomes: no placement data"
+        ]
+      }
+    },
+    {
+      "record_id": "us-ohio-state-university-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "The Ohio State University (Columbus)",
+        "country": "United States",
+        "city": "Columbus, Ohio",
+        "control": "public",
+        "website": "https://www.osu.edu",
+        "international_page_url": "https://undergrad.osu.edu/welcome/international"
+      },
+      "program": {
+        "name": "MA in Education: Teaching and Learning (e.g. Foreign, Second and Multilingual Language Education; STEM Education)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Autumn 2027",
+          "Spring 2027",
+          "Summer 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ehe.osu.edu/node/15479",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Funding consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Autumn 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-03-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Same for domestic and international"
+          }
+        ],
+        "rolling": false,
+        "notes": "Page prints no years. Spring deadline Sept 15; Summer March 1. Eight specializations.",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "US four-year bachelor's or equivalent (Graduate School rule). University Fellowship needs 3.6/4.0.",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 79,
+        "toefl_note": "Department checklist: TOEFL iBT 79 (PBT 550), MELAB 82",
+        "duolingo": 105,
+        "pte": null,
+        "other": "MELAB 82",
+        "waiver_note": "Exempt with a bachelor's or higher from an English-native country",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned on checklist.",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent, max 4 double-spaced pages: area of study and term, experience, goals, funding needs",
+        "note": "Fellowship candidates must say so in the first paragraph",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "at least two academic preferred",
+        "note": "",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "other_documents": [
+        "resume (max 2 pages)",
+        "official transcripts to Graduate and Professional Admissions",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://ehe.osu.edu/node/15479"
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate School international fee $70 (not stated on checklist).",
+        "tuition_per_year": 50046,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Ohio State general graduate international budget (9 months) incl. health insurance; program fees not confirmed.",
+        "living_cost_per_year": 21632,
+        "living_currency": "USD",
+        "living_source_note": "University international graduate budget, 9 months.",
+        "source_url": "https://gpadmissions.osu.edu/pdf/gbud.pdf"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "University Fellowship",
+            "amount_text": "Not published; requires GPA 3.6/4.0",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": "2026-12-01",
+            "url": "https://ehe.osu.edu/node/15479"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Department of Teaching and Learning MA; choose a specialization when applying.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.duration_months/credits: not stated",
+          "tests: GRE not mentioned",
+          "costs: general budget used",
+          "application.rounds: no years printed",
+          "outcomes: not collected"
         ]
       }
     }

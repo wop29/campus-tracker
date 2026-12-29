@@ -261,7 +261,7 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "No minimums published; admitted averages TOEFL 90+, IELTS 6.5, PTE 68, Duolingo 120 (labeled 'average').",
+        "toefl_note": "No minimums published by Rutgers Business School for MITA; admitted averages TOEFL 90+, IELTS 6.5, PTE 68, Duolingo 120 (averages, not cut-offs). Rechecked 2026-12-28.",
         "duolingo": null,
         "pte": null,
         "other": null,
@@ -333,15 +333,16 @@
       "undergrad_faculty_notes": [],
       "notes": "English scores shown are averages, not minimums.",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "low",
         "gaps": [
-          "costs.tuition_per_year: tuition page not fetched (budget)",
           "program.stem_designated: not stated",
-          "english: no official minimum, only averages",
           "application.rounds: no year printed",
           "campus (Newark vs New Brunswick) unclear",
-          "funding: not read"
+          "funding: not read",
+          "english: no official minimum for MITA, only class averages",
+          "costs.tuition_per_year: 2026-27 New Brunswick graduate tables on Rutgers finance site render empty; 2025-26 PDF columns could not be matched to schools reliably (checked 2026-12-28)",
+          "indonesian_bachelor_accepted: not addressed on RBS pages read"
         ]
       }
     },
@@ -419,18 +420,20 @@
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
         "academic_requirement_note": "B+ or higher record in CS, math or related fields; recent class mean GPA 3.62. Prerequisites: CS degree or equivalent coursework (calculus, linear algebra, data structures, algorithms, systems).",
-        "source_url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/admission-requirements/admission-to-m-s"
+        "source_url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/admission-requirements/admission-to-m-s",
+        "accessed": "2026-12-28"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "No minimum stated by department; recent class mean TOEFL 92 with speaking/listening above 21. Graduate School section minimums: W22, S23, R21, L17; IELTS 7.",
-        "duolingo": null,
+        "toefl_note": "Rutgers New Brunswick Office of Graduate Admissions section minimums: TOEFL before Jan 22, 2026 W22, S23, R21, L17; from Jan 22, 2026 W4.5, S4.5, R4, L4. No total-score minimum. CS dept: recent class mean TOEFL 92.",
+        "duolingo": 120,
         "pte": null,
         "other": null,
         "waiver_note": "Graduate School waiver for 3+ years of English-taught undergraduate study",
-        "source_url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/admission-requirements/admission-to-m-s"
+        "source_url": "https://newbrunswickgrad.rutgers.edu/sites/default/files/2026-01/OGA_Intl_Requirements_Jan2026_Updated.pdf",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -447,8 +450,9 @@
       "recommendations": {
         "count": null,
         "from": "academic",
-        "note": "'Strong letters' required; number not stated",
-        "source_url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/admission-requirements/admission-to-m-s"
+        "note": "'Strong letters of recommendation' required; number set by program and not stated on CS admission page or Rutgers graduate application guidelines (rechecked 2026-12-28).",
+        "source_url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/admission-requirements/admission-to-m-s",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "transcripts",
@@ -462,9 +466,9 @@
         "source_url": "https://www.cs.rutgers.edu/academics/graduate/m-s-program/admission-requirements/admission-to-m-s"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 70,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "$70 non-refundable Rutgers graduate application fee; waivers for McNair, Project 1000, GEM scholars and US military/GI Bill users.",
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
@@ -472,7 +476,8 @@
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "",
-        "source_url": "https://finance.rutgers.edu/student-abc/tuition-fees/new-brunswick"
+        "source_url": "https://gradstudy.rutgers.edu/apply/application-guidelines",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -492,14 +497,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "tests.gmat_gre: page may be outdated (retrieval date unknown)",
-          "recommendations.count: not stated",
-          "costs: application fee and tuition not found",
           "program.duration_months: not stated",
-          "application.rounds: no year printed"
+          "application.rounds: no year printed",
+          "recommendations.count: not stated",
+          "costs.tuition_per_year: 2026-27 New Brunswick graduate tables on Rutgers finance site render empty (checked 2026-12-28)",
+          "indonesian_bachelor_accepted: OGA international requirements sheet has no Indonesia or degree-equivalency rule"
         ]
       }
     },
@@ -577,7 +583,8 @@
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
         "academic_requirement_note": "Minimum GPA 3.0.",
-        "source_url": "https://cee.rutgers.edu/graduate-applicant-criteria"
+        "source_url": "https://cee.rutgers.edu/graduate-applicant-criteria",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -619,9 +626,9 @@
         "source_url": "https://cee.rutgers.edu/graduate-applicant-criteria"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 70,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "$70 non-refundable Rutgers graduate application fee (handled by graduate admissions); waivers for McNair, Project 1000, GEM scholars and US military/GI Bill users only.",
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
@@ -629,7 +636,8 @@
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "",
-        "source_url": "https://cee.rutgers.edu/graduate-applicant-criteria"
+        "source_url": "https://gradstudy.rutgers.edu/apply/application-guidelines",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -649,13 +657,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "costs: fee and tuition not found",
           "program.duration_months: not stated",
           "funding: not described",
-          "application.rounds: no year printed"
+          "application.rounds: no year printed",
+          "costs.tuition_per_year: 2026-27 New Brunswick graduate tables on Rutgers finance site render empty (checked 2026-12-28)",
+          "indonesian_bachelor_accepted: no degree-equivalency rule on CEE or OGA international pages"
         ]
       }
     },
@@ -744,18 +753,20 @@
         "accepted_alternatives": [],
         "indonesian_bachelor_accepted": "unknown",
         "academic_requirement_note": "Not specified on admissions page.",
-        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+        "source_url": "https://bloustein.rutgers.edu/?p=48421",
+        "accessed": "2026-12-28"
       },
       "english": {
-        "ielts_overall": null,
+        "ielts_overall": 7.0,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "TOEFL, IELTS or Duolingo accepted; program lists no minimums (Graduate School section minimums apply).",
-        "duolingo": null,
+        "toefl_note": "Bloustein lists no program minimum; Rutgers New Brunswick Office of Graduate Admissions minimums apply: TOEFL sections W22, S23, R21, L17 (before Jan 22, 2026) or W4.5, S4.5, R4, L4 (new scale); IELTS 7; Duolingo 120.",
+        "duolingo": 120,
         "pte": null,
         "other": null,
         "waiver_note": "Waived for graduates of English-only-instruction universities",
-        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+        "source_url": "https://newbrunswickgrad.rutgers.edu/sites/default/files/2026-01/OGA_Intl_Requirements_Jan2026_Updated.pdf",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -786,9 +797,9 @@
         "source_url": "https://bloustein.rutgers.edu/?p=48421"
       },
       "costs": {
-        "application_fee": null,
+        "application_fee": 70,
         "fee_currency": "USD",
-        "fee_waiver_note": "",
+        "fee_waiver_note": "$70 non-refundable Rutgers graduate application fee (Rutgers graduate application guidelines); waivers for McNair, Project 1000, GEM scholars and US military/GI Bill users.",
         "tuition_per_year": null,
         "tuition_currency": "USD",
         "tuition_academic_year": null,
@@ -796,7 +807,8 @@
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": "",
-        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+        "source_url": "https://gradstudy.rutgers.edu/apply/application-guidelines",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -825,13 +837,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "medium",
+        "last_verified": "2026-12-28",
+        "confidence": "low",
         "gaps": [
-          "english: no program minimum",
-          "costs: fee and tuition not found",
           "program.duration_months/credits: not stated",
-          "outcomes: not collected"
+          "outcomes: not collected",
+          "english: university-wide OGA minimums used; Bloustein sets none",
+          "costs.application_fee: Rutgers-wide graduate fee; not repeated on Bloustein page",
+          "costs.tuition_per_year: 2026-27 New Brunswick graduate tables render empty (checked 2026-12-28)",
+          "indonesian_bachelor_accepted: not addressed"
         ]
       }
     },
@@ -1037,6 +1051,1026 @@
           "outcomes.class_profile: not published on pages read",
           "funding: international eligibility for scholarships not stated",
           "application.rounds: years inferred except Round 2"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Quantitative Finance (MQF), Rutgers Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.business.rutgers.edu/quantitative-finance/admissions",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page gives May 15 without year. Spring international October 15."
+          },
+          {
+            "name": "Fall domestic",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Rutgers Business School has Newark and New Brunswick campuses; page does not say which campus hosts MQF.",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Committee weighs academic record, work experience, leadership and essay. International transcripts generally need no evaluation unless requested.",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/application-checklist"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL accepted; no minimum published.",
+        "duolingo": null,
+        "pte": 68,
+        "other": "Duolingo average cited as 110 (not a minimum)",
+        "waiver_note": "Waived with a US/English-speaking-country degree or 3+ years full-time US work.",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/application-checklist"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Test optional; scores can help scholarship consideration.",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/application-checklist"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "One personal essay covering: interest in quantitative finance, fit of your background, why Rutgers MQF, career goals, and preparation for the program",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "One personal essay (five prompts summarized)",
+        "note": "No word limit listed.",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/application-checklist"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Letters not required.",
+        "source_url": "https://www.business.rutgers.edu/quantitative-finance/application-checklist"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 70,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waived only for military/veterans.",
+        "tuition_per_year": 50280,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Nonresident full-time tuition USD 25,140 per semester x2; with student, technology, off-site and school fees total USD 28,054.50 per semester.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.business.rutgers.edu/masters-quantitative-finance/tuition"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "RBS graduate scholarships page linked."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months and stem_designated: not stated",
+          "campus: not stated",
+          "english: no TOEFL/IELTS minimums"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Marketing Analytics and Insights, Rutgers Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://business.rutgers.edu/masters-marketing-analytics-insights",
+        "source_url": "https://business.rutgers.edu/masters-marketing-analytics-insights"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Fall 2027 domestic",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": false,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "In-person and hybrid options; campus not named (RBS has Newark and New Brunswick).",
+        "source_url": "https://business.rutgers.edu/masters-marketing-analytics-insights"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Strong quantitative background expected. International degrees need NACES evaluation (e.g. WES, ECE, SpanTran).",
+        "source_url": "https://www.business.rutgers.edu/masters-marketing-analytics-insights/international-applicants"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL and IELTS accepted; no minimum stated.",
+        "duolingo": 125,
+        "pte": 68,
+        "other": null,
+        "waiver_note": "Exempt with a US or English-speaking-country degree.",
+        "source_url": "https://www.business.rutgers.edu/masters-marketing-analytics-insights/international-applicants"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "Recommended if GPA below 3.00 or for scholarships.",
+        "source_url": "https://www.business.rutgers.edu/masters-marketing-analytics-insights/application-checklist"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "What led you to this field and how the program supports your career goals",
+            "word_limit": null,
+            "required": true
+          },
+          {
+            "prompt": "Optional additional information",
+            "word_limit": null,
+            "required": false
+          }
+        ],
+        "personal_statement": "One required essay",
+        "note": "Prompts summarized; no word limits.",
+        "source_url": "https://www.business.rutgers.edu/masters-marketing-analytics-insights/application-checklist"
+      },
+      "recommendations": {
+        "count": 1,
+        "from": null,
+        "note": "",
+        "source_url": "https://www.business.rutgers.edu/masters-marketing-analytics-insights/application-checklist"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "NACES credential evaluation",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 0,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Fee waived for all applicants.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://www.business.rutgers.edu/masters-marketing-analytics-insights/application-checklist"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "30 credits, about one year full-time; STEM-designated (36-month OPT eligible).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "tuition_per_year: RBS tuition page could not be read",
+          "campus: not stated",
+          "english: no TOEFL/IELTS minimums"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Data Science (MSDS), Department of Statistics",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://msds-stat.rutgers.edu/",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Rolling",
+            "type": "rolling",
+            "binding": false,
+            "deadline": null,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No strict deadline; apply early, space limited."
+          }
+        ],
+        "rolling": true,
+        "notes": "Page text refers to Spring and Fall 2025 applications; 2027 cycle not confirmed.",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Prerequisite courses required; missing ones must be completed before arrival plus a placement test.",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Section minimums: Writing 22, Speaking 23, Reading 21, Listening 17 (old scale).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Only applicants required to submit scores.",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "required",
+        "note": "GRE or GMAT required; typical GRE about 153 verbal / 148 quant (MSDS admits usually well above in quant). ETS code 2790.",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "One personal statement",
+        "note": "",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://msds-stat.rutgers.edu/msds-admissions/msds-adminfo2"
+      },
+      "other_documents": [
+        "transcripts",
+        "GRE/GMAT scores",
+        "English test scores",
+        "financial documents after offer"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application: page refers to the 2025 cycle",
+          "application_fee and tuition: not on readable pages",
+          "duration_months and stem_designated: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Electrical and Computer Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://ece.rutgers.edu/admissions/graduate",
+        "source_url": "https://ece.rutgers.edu/graduate-application-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Financial aid (fall)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-03-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year inferred."
+          },
+          {
+            "name": "Fall non-US",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "US applicants May 15."
+          },
+          {
+            "name": "Spring non-US",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-10-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "For Spring 2028; financial aid Oct 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via Rutgers School of Graduate Studies.",
+        "source_url": "https://grad.rutgers.edu/node/676"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's in EE, CE or similar. No minimum GPA stated; explain weak records in personal statement.",
+        "source_url": "https://ece.rutgers.edu/graduate-application-requirements"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL or IELTS required for non-native speakers; ECE lists no minimum (Graduate School section minimums W22, S23, R21, L17; IELTS 7, per existing Rutgers record).",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://ece.rutgers.edu/graduate-application-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE no longer required.",
+        "source_url": "https://ece.rutgers.edu/graduate-application-requirements"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "",
+        "source_url": "https://ece.rutgers.edu/graduate-application-requirements"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://ece.rutgers.edu/graduate-application-requirements"
+      },
+      "other_documents": [
+        "CV",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "2026-27 NB graduate rate tables blank on finance page.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Funding for MS applicants not described."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee: not stated",
+          "tuition_per_year: 2026-27 NB graduate rates not published on finance page",
+          "duration_months: not stated",
+          "english: no department minimum"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "MS in Industrial and Systems Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://ise.rutgers.edu/master-science-degree",
+        "source_url": "https://www.ise.rutgers.edu/admissions-criteria"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall best consideration",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Page: apply by December 1 for best consideration. Year inferred; later deadlines not stated."
+          }
+        ],
+        "rolling": false,
+        "notes": "",
+        "source_url": "https://grad.rutgers.edu/node/680"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "BS/BA with GPA 3.0 or above.",
+        "source_url": "https://www.ise.rutgers.edu/admissions-criteria"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Department page lists TOEFL 557 (paper) / 220 (computer) or IELTS 7 as general international minimums; no iBT figure.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://www.ise.rutgers.edu/admissions-criteria"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Committee may suggest GRE if it would help.",
+        "source_url": "https://www.ise.rutgers.edu/admissions-criteria"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement on motivation; research-track applicants name research areas and potential advisors",
+        "note": "",
+        "source_url": "https://www.ise.rutgers.edu/admissions-criteria"
+      },
+      "recommendations": {
+        "count": null,
+        "from": "academic or professional",
+        "note": "Letters required; count not stated.",
+        "source_url": "https://www.ise.rutgers.edu/admissions-criteria"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "2026-27 NB graduate rate tables blank on finance page.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Department also offers an M.E. in Industrial Engineering.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application: only best-consideration date found",
+          "english: no iBT minimum",
+          "recommendations.count: not stated",
+          "application_fee and tuition: not found",
+          "duration_months: not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Public Health (MPH), Rutgers School of Public Health",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://sph.rutgers.edu/admissions/apply",
+        "source_url": "https://sph.rutgers.edu/admissions/applying/application-requirements/mph-and-ms"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Fall priority",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year inferred."
+          },
+          {
+            "name": "Fall regular",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-07-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "No separate international deadline listed; allow time for visa."
+          }
+        ],
+        "rolling": false,
+        "notes": "Spring start: Oct 15 priority, Dec 1 regular. Campuses: New Brunswick (Piscataway) or Newark.",
+        "source_url": "https://sph.rutgers.edu/admissions/apply"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Non-US/Canada transcripts need a course-by-course WES evaluation (SOPHAS accepts WES only). Work experience preferred.",
+        "source_url": "https://sph.rutgers.edu/admissions/applying/application-requirements/mph-and-ms"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL or IELTS required for applicants educated in non-English-speaking countries; no minimum stated.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://sph.rutgers.edu/admissions/applying/application-requirements/mph-and-ms"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://sph.rutgers.edu/admissions/applying/application-requirements/mph-and-ms"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Essay on statement of goals",
+        "note": "",
+        "source_url": "https://sph.rutgers.edu/admissions/applying/application-requirements/mph-and-ms"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "at least one faculty if undergrad within past five years",
+        "note": "",
+        "source_url": "https://sph.rutgers.edu/admissions/applying/application-requirements/mph-and-ms"
+      },
+      "other_documents": [
+        "transcripts",
+        "WES course-by-course evaluation",
+        "resume",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS fee applies; amount not read.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application_fee and tuition: not read",
+          "english: no minimums",
+          "duration_months: not stated",
+          "concentrations: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "us-rutgers-university-new-brunswick-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "Rutgers University-New Brunswick",
+        "country": "United States",
+        "city": "New Brunswick",
+        "control": "public",
+        "website": "https://newbrunswick.rutgers.edu",
+        "international_page_url": "https://admissions.rutgers.edu/apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of City and Regional Planning (MCRP), Bloustein School",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bloustein.rutgers.edu/?p=44762",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Merit funding consideration starts",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-01-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Funding first-come from January 15."
+          },
+          {
+            "name": "Fall international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-05-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Domestic July 1; spring entry November 1."
+          }
+        ],
+        "rolling": false,
+        "notes": "Page refers to fall 2027 applications.",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree; no GPA minimum stated on application page.",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "TOEFL, IELTS or Duolingo required for international applicants; no minimums listed.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE waived for spring and fall 2027 applications.",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement",
+        "note": "Prompt and length not stated.",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "School says three letters, some programs two; MCRP count not confirmed.",
+        "source_url": "https://bloustein.rutgers.edu/?p=48421"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Merit-based funding first-come from January 15."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months: not stated on page",
+          "recommendations.count: may be 2 or 3",
+          "application_fee and tuition: not stated",
+          "english: no minimums"
         ]
       }
     }

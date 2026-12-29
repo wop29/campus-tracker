@@ -662,6 +662,753 @@
           "outcomes not collected"
         ]
       }
+    },
+    {
+      "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of North Carolina at Chapel Hill",
+        "country": "United States",
+        "city": "Chapel Hill",
+        "control": "public",
+        "website": "https://www.unc.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Accounting (MAC), on campus, Kenan-Flagler Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "June 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/student-experience/international-students/",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority 3",
+            "type": "priority",
+            "deadline": "2027-03-22",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "applies_to_international": false,
+            "note": "Rolling decisions.",
+            "binding": false,
+            "decision_date": null
+          },
+          {
+            "name": "Final",
+            "deadline": "2027-04-26",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "applies_to_international": false,
+            "type": "regular",
+            "binding": false,
+            "decision_date": null,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Deadlines page says the international final deadline for the June 2027 on-campus start has already passed; internationals advised to apply by the November deadline for visa time. Next realistic entry for an Indonesian applicant is June 2028. 48 credits, 10-12 months; designed for non-accounting majors. Orientation June 14-18, 2027.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-deadlines"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "College education equivalent to a US bachelor's; any major (built for non-accounting backgrounds).",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "Program page names TOEFL (code 3474), IELTS or PTE but gives no minimum. UNC Graduate School minimums (TOEFL 90, IELTS 7.0, Duolingo 110) may not apply to Kenan-Flagler business master's; confirm.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Not required if native speaker or undergraduate degree finished in a native English-speaking country.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required; may submit (GMAT D40-HL-13, GRE 0348).",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Your background and strengths (part 1)",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "How business acumen fits your goals and why this program is the next step (part 2)",
+            "word_limit": 300,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two-part essay, 300 words each",
+        "note": "",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "recommenders complete a short online survey",
+        "note": "School contacts recommenders.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "resume or LinkedIn profile"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Virtual interview for finalists.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/application-requirements"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 63260,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-resident Class of 2027 total program tuition: $24,274.75 fall + $24,274.75 spring + $14,710.50 summer (sum calculated). Fees about $4,154 extra.",
+        "living_cost_per_year": 29420,
+        "living_currency": "USD",
+        "living_source_note": "Kenan-Flagler estimate per academic year ($3,182/month).",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/tuition-and-fees/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MAC fellowships",
+            "amount_text": "Many awards can exceed $10,000",
+            "auto_considered": true,
+            "url": "https://www.kenan-flagler.unc.edu/programs/master-of-accounting/admissions/tuition-and-fees/",
+            "international_eligible": true,
+            "deadline": null
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english minimums: not published",
+          "costs.application_fee: not stated",
+          "international deadline for 2027 already passed (date not shown)",
+          "decision dates: rolling"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of North Carolina at Chapel Hill",
+        "country": "United States",
+        "city": "Chapel Hill",
+        "control": "public",
+        "website": "https://www.unc.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Management (MSM), Kenan-Flagler Business School",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 10,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/admissions/application-deadlines/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Early",
+            "type": "priority",
+            "deadline": "2026-08-10",
+            "timezone": "America/New_York",
+            "note": "Best fellowship odds.",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true
+          },
+          {
+            "name": "Priority 1",
+            "type": "priority",
+            "deadline": "2026-11-09",
+            "timezone": "America/New_York",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Priority 2",
+            "type": "priority",
+            "deadline": "2027-02-08",
+            "timezone": "America/New_York",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Priority 3",
+            "type": "priority",
+            "deadline": "2027-03-22",
+            "timezone": "America/New_York",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "deadline": "2027-06-14",
+            "deadline_time": "23:59",
+            "timezone": "America/New_York",
+            "note": "No international-specific deadline stated; apply early for visa time.",
+            "type": "regular",
+            "binding": false,
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "10-month, full-time, in-person program in Chapel Hill for new graduates of any major; no work experience required. Orientation Aug 9, classes Aug 16, 2027. Rolling decisions.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/admissions/application-deadlines/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's from an accredited institution, any major; no minimum GPA or work experience.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/requirements-deadlines/"
+      },
+      "english": {
+        "ielts_overall": null,
+        "ielts_min_band": null,
+        "toefl_ibt": null,
+        "toefl_note": "English requirements not stated on MSM requirements page; UNC Graduate School minimums (TOEFL 90, IELTS 7.0, Duolingo 110) may not apply; confirm with Kenan-Flagler.",
+        "duolingo": null,
+        "pte": null,
+        "other": "",
+        "waiver_note": "",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/requirements-deadlines/"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT/GRE not required; scores can help.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/requirements-deadlines/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Your background and strengths and how you would contribute in class (part 1)",
+            "word_limit": 300,
+            "required": true
+          },
+          {
+            "prompt": "How business skills fit your credentials and goals and why the MSM is your next step (part 2)",
+            "word_limit": 300,
+            "required": true
+          }
+        ],
+        "personal_statement": "Two-part essay, 300 words each",
+        "note": "",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/requirements-deadlines/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "recommenders complete a short online survey",
+        "note": "School contacts recommenders.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/requirements-deadlines/"
+      },
+      "other_documents": [
+        "unofficial transcripts",
+        "resume or LinkedIn profile"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Virtual interview for finalists.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/requirements-deadlines/"
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": 53260,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Non-resident tuition $53,260 + fees $2,164 = $55,424 for the 10-month program (2026-27). Expected to rise 3-10% per year. $500 deposit.",
+        "living_cost_per_year": 29420,
+        "living_currency": "USD",
+        "living_source_note": "Kenan-Flagler estimate: housing $13,788, food $6,702, health insurance $3,606, travel $1,488, misc $3,100, books $474, loan fee $262.",
+        "source_url": "https://www.kenan-flagler.unc.edu/programs/ms-management/tuition-and-financial-aid/"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "MSM fellowships",
+            "amount_text": "Average $3,000-$6,000",
+            "auto_considered": true,
+            "url": "https://www.kenan-flagler.unc.edu/programs/ms-management/tuition-and-financial-aid/",
+            "international_eligible": true,
+            "deadline": null
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": "No federal loans for internationals; private loans options listed."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english minimums: not published",
+          "costs.application_fee: not stated",
+          "program.stem_designated: not stated",
+          "outcomes: not published (new program)",
+          "decision dates: rolling"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of North Carolina at Chapel Hill",
+        "country": "United States",
+        "city": "Chapel Hill",
+        "control": "public",
+        "website": "https://www.unc.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Data Science (residential), School of Data Science and Society",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://catalog.unc.edu/graduate/schools-departments/data-science-society",
+        "source_url": "https://catalog.unc.edu/graduate/schools-departments/data-science-society"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "New residential MS (30 credits, three semesters, capstone or thesis). Tracks: advanced data science foundations and AI; physical, biological and health sciences (from fall 2026); social sciences and humanities; data engineering (from fall 2027). For the first (fall 2026) cycle, applications opened in early December with a Jan 15 priority and Feb 10 final deadline; Fall 2027 dates not found on an official program page.",
+        "source_url": "https://www.unc.edu/posts/2025/11/20/school-of-data-science-and-society-announces-new-professional-degree-programs/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UNC Graduate School minimum: four-year bachelor's or international equivalent, GPA 3.0 (B average). Program-specific prerequisites not found.",
+        "source_url": "https://gradschool.unc.edu/applicant_dom.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "UNC Graduate School minimums (as in existing UNC records); program may set higher.",
+        "duolingo": 110,
+        "pte": null,
+        "other": "TOEFL MyBest not accepted",
+        "waiver_note": "Exempt with degree from English-only instruction university (verification) or US degree.",
+        "source_url": "https://gradschool.unc.edu/applicant_dom.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not found.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not found.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "Not found.",
+        "source_url": null
+      },
+      "other_documents": [],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not found.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: Fall 2027 deadlines not found (2026 cycle: Jan 15 priority, Feb 10 final)",
+          "program page with admission requirements not found",
+          "tests, essays, recommendations, costs: not found",
+          "english: Graduate School minimums only"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of North Carolina at Chapel Hill",
+        "country": "United States",
+        "city": "Chapel Hill",
+        "control": "public",
+        "website": "https://www.unc.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Information Science (MSIS), School of Information and Library Science",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://sils.unc.edu/master-of-science-in-information-science-msis/",
+        "source_url": "https://sils.unc.edu/master-of-science-in-information-science-msis/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "On-campus, customizable curriculum with optional 135-hour field experience. Current deadlines not found; the Graduate School page read shows the 2021-22 pattern (Fall fellowship/merit aid mid-December, Fall final mid-April). Confirm 2027 dates with SILS.",
+        "source_url": "https://gradschool.sites.unc.edu/information-and-library-science"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "UNC Graduate School minimum: four-year bachelor's or international equivalent, GPA 3.0.",
+        "source_url": "https://gradschool.unc.edu/applicant_dom.html"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL or IELTS for international applicants, scores under 2 years old (SILS). Minimums shown are UNC Graduate School (as in existing UNC records).",
+        "duolingo": 110,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Exempt with degree from English-only instruction university (verification) or US degree.",
+        "source_url": "https://gradschool.unc.edu/applicant_dom.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required (older Graduate School program page).",
+        "source_url": "https://gradschool.sites.unc.edu/information-and-library-science"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose: interests, career goals, why SILS is the next step",
+        "note": "",
+        "source_url": "https://gradschool.sites.unc.edu/information-and-library-science"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "From older Graduate School page.",
+        "source_url": "https://gradschool.sites.unc.edu/information-and-library-science"
+      },
+      "other_documents": [
+        "transcripts"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": null,
+        "fee_currency": "USD",
+        "fee_waiver_note": "",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Not read.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: current deadlines not found (only 2021-22)",
+          "requirements from older Graduate School page",
+          "costs: tuition and fee not read",
+          "program.duration_months, credits: not read",
+          "funding: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "us-university-of-north-carolina-at-chapel-hill-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of North Carolina at Chapel Hill",
+        "country": "United States",
+        "city": "Chapel Hill",
+        "control": "public",
+        "website": "https://www.unc.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA), on campus, School of Government",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Priority",
+            "type": "priority",
+            "deadline": "2027-01-01",
+            "timezone": "America/New_York",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Final",
+            "deadline": "2027-01-12",
+            "timezone": "America/New_York",
+            "note": "No separate international deadline listed. Applications opened Aug 3, 2026.",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "45 credits, typically two years, in-person cohort classes Monday-Thursday daytime; professional work experience component.",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "International transcripts need an ECE or WES evaluation. UNC Graduate School minimum: four-year bachelor's or equivalent, GPA 3.0.",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 90,
+        "toefl_note": "TOEFL or IELTS required; MPA page defers to UNC Graduate School minimums (TOEFL 90, IELTS 7.0, Duolingo 110 as in existing UNC records).",
+        "duolingo": 110,
+        "pte": null,
+        "other": "",
+        "waiver_note": "Graduate School exemptions.",
+        "source_url": "https://gradschool.unc.edu/applicant_dom.html"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE/LSAT/GMAT optional; recommended if cumulative GPA below 3.3. Code 5816.",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Why do you want to earn an MPA from UNC-Chapel Hill?",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": "Statement of purpose, 1-2 pages (public service experiences, program fit, professional goals)",
+        "note": "",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic and professional (at least one academic if graduated within 5 years)",
+        "note": "",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "other_documents": [
+        "resume/CV",
+        "unofficial transcripts",
+        "ECE or WES evaluation"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Zoom interview after preliminary review.",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "costs": {
+        "application_fee": 95,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Graduate School waivers for select applicants.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition & Scholarships page not read.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": "",
+        "source_url": "https://mpa.unc.edu/mpa-admissions/how-to-apply/"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year: not read",
+          "funding: not read",
+          "english minimums: Graduate School only",
+          "outcomes: not read"
+        ]
+      }
     }
   ]
 }

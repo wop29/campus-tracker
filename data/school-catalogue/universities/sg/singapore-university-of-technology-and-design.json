@@ -485,9 +485,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "At least a bachelor's degree.",
-        "source_url": "https://urbanscience.sutd.edu.sg/admissions/"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "\"At least a Bachelor's degree or above\"; no country-specific or equivalency rule; Indonesia not named. Non-English documents need official translation.",
+        "source_url": "https://urbanscience.sutd.edu.sg/admissions/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -577,12 +578,585 @@
       "undergrad_faculty_notes": [],
       "notes": "Dates, fee, requirements from current page for Sept 2027 intake; tuition and scholarship names from an older AY2025 page.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "tuition: only AY2025 figure available",
           "scholarship coverage not stated",
-          "living cost not on page"
+          "living cost not on page",
+          "indonesian_bachelor_accepted: Indonesia not named; any bachelor's degree accepted"
+        ]
+      }
+    },
+    {
+      "record_id": "sg-singapore-university-of-technology-and-design-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Singapore University of Technology and Design",
+        "country": "Singapore",
+        "city": "Singapore",
+        "control": "public",
+        "website": "https://www.sutd.edu.sg",
+        "international_page_url": "https://www.sutd.edu.sg/admissions/graduate"
+      },
+      "program": {
+        "name": "Master of Science in Technology and Design (Data Science)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time (part-time available)",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 intake",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Asia/Singapore",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications reviewed in batches; applying early encouraged. Outcome by email or portal."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via SUTD Admissions System (admission.sutd.edu.sg). One intake per year (September).",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in a related field (engineering, maths, economics, statistics, computer science or other applied science); basic calculus, linear algebra, probability and statistics expected, Python/R helpful. Unrelated degrees case by case (résumé/portfolio). No minimum GPA published.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "Minimum TOEFL iBT 85; IELTS Academic minimum 6.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if undergraduate study was not taught in English. Scores valid 2 years and must not be expired at application.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed in admission criteria.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Objectives / Personal Statement, about 500 words",
+        "note": "",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": null,
+        "note": "Names, emails and institutions of two referees; page does not mention letters being uploaded.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "passport",
+        "degree certificate",
+        "transcripts",
+        "English test results",
+        "CV",
+        "certified English translations of non-English documents"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Depending on assessment, direct offer or shortlisting for interview.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 21.8,
+        "fee_currency": "SGD",
+        "fee_waiver_note": "Non-refundable, incl. GST.",
+        "tuition_per_year": 54500,
+        "tuition_currency": "SGD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time rate incl. 9% GST, 12-month programme. Acceptance fee S$5,450 (credited to tuition, non-refundable). Misc fee S$464/yr + S$10 one-time.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-data-science/financing/fees/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Fees page lists no scholarships; only a 5% tuition rebate for SUTD alumni."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: not published",
+          "outcomes: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "sg-singapore-university-of-technology-and-design-grad-cs_data_ai-3",
+      "level": "graduate",
+      "school": {
+        "name": "Singapore University of Technology and Design",
+        "country": "Singapore",
+        "city": "Singapore",
+        "control": "public",
+        "website": "https://www.sutd.edu.sg",
+        "international_page_url": "https://www.sutd.edu.sg/admissions/graduate"
+      },
+      "program": {
+        "name": "Master of Science in Technology and Design (Cybersecurity)",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time (part-time available)",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 intake",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Asia/Singapore",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications reviewed in batches; applying early encouraged. Outcome by email or portal."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via SUTD Admissions System (admission.sutd.edu.sg). One intake per year (September).",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in a technology discipline (engineering, computing, applied sciences), or a related discipline plus 2 years' ICT industry experience; proficiency in Java, C/C++ or Python. Unrelated degrees case by case. No minimum GPA published.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "Minimum TOEFL iBT 85; IELTS Academic minimum 6.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if undergraduate study was not taught in English. Scores valid 2 years and must not be expired at application.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed in admission criteria.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Objectives / Personal Statement, about 500 words",
+        "note": "",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": null,
+        "note": "Names, emails and institutions of two referees; page does not mention letters being uploaded.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "passport",
+        "degree certificate",
+        "transcripts",
+        "English test results",
+        "CV",
+        "certified English translations of non-English documents"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Depending on assessment, direct offer or shortlisting for interview.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 21.8,
+        "fee_currency": "SGD",
+        "fee_waiver_note": "Non-refundable, incl. GST.",
+        "tuition_per_year": 54500,
+        "tuition_currency": "SGD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time rate incl. 9% GST, 12-month programme. Acceptance fee S$5,450 (credited to tuition, non-refundable). Misc fee S$464/yr + S$10 one-time.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/financing/fees/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Fees page lists no scholarships; only a 5% tuition rebate for SUTD alumni."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: not published",
+          "outcomes: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "sg-singapore-university-of-technology-and-design-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Singapore University of Technology and Design",
+        "country": "Singapore",
+        "city": "Singapore",
+        "control": "public",
+        "website": "https://www.sutd.edu.sg",
+        "international_page_url": "https://www.sutd.edu.sg/admissions/graduate"
+      },
+      "program": {
+        "name": "Master of Science in Technology and Design (Advanced IC Design and Technology)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 intake",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Asia/Singapore",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications reviewed in batches; applying early encouraged. Outcome by email or portal."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via SUTD Admissions System (admission.sutd.edu.sg). One intake per year (September).",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in a related field; unrelated degrees case by case (résumé/portfolio); related work experience considered. No minimum GPA published.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "Minimum TOEFL iBT 85; IELTS Academic minimum 6.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if undergraduate study was not taught in English. Scores valid 2 years and must not be expired at application.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed in admission criteria.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Objectives / Personal Statement, about 500 words",
+        "note": "",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": null,
+        "note": "Names, emails and institutions of two referees; page does not mention letters being uploaded.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "passport",
+        "degree certificate",
+        "transcripts",
+        "English test results",
+        "CV",
+        "certified English translations of non-English documents"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Depending on assessment, direct offer or shortlisting for interview.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 21.8,
+        "fee_currency": "SGD",
+        "fee_waiver_note": "Non-refundable, incl. GST.",
+        "tuition_per_year": 54500,
+        "tuition_currency": "SGD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time rate incl. 9% GST, 12-month programme. Acceptance fee S$5,450 (credited to tuition, non-refundable). Misc fee S$464/yr + S$10 one-time.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/financing/fees/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Fees page lists no scholarships; only a 5% tuition rebate for SUTD alumni."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: not published",
+          "outcomes: not read"
+        ]
+      }
+    },
+    {
+      "record_id": "sg-singapore-university-of-technology-and-design-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Singapore University of Technology and Design",
+        "country": "Singapore",
+        "city": "Singapore",
+        "control": "public",
+        "website": "https://www.sutd.edu.sg",
+        "international_page_url": "https://www.sutd.edu.sg/admissions/graduate"
+      },
+      "program": {
+        "name": "Master of Science in Technology and Design (HealthTech Innovation)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-22"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "September 2027 intake",
+            "type": "rolling",
+            "binding": false,
+            "deadline": "2027-05-31",
+            "deadline_time": null,
+            "timezone": "Asia/Singapore",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Applications reviewed in batches; applying early encouraged. Outcome by email or portal."
+          }
+        ],
+        "rolling": true,
+        "notes": "Apply via SUTD Admissions System (admission.sutd.edu.sg). One intake per year (September).",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in a related discipline such as engineering or biomedical science; unrelated degrees case by case (résumé/portfolio); related work experience considered. No minimum GPA published.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-28"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 85,
+        "toefl_note": "Minimum TOEFL iBT 85; IELTS Academic minimum 6.0.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Required only if undergraduate study was not taught in English. Scores valid 2 years and must not be expired at application.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE/GMAT listed in admission criteria.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-22"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of Objectives / Personal Statement, about 500 words",
+        "note": "",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-28"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": null,
+        "note": "Names, emails and institutions of two referees; page does not mention letters being uploaded.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-28"
+      },
+      "other_documents": [
+        "passport",
+        "degree certificate",
+        "transcripts",
+        "English test results",
+        "CV",
+        "certified English translations of non-English documents"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Depending on assessment, direct offer or shortlisting for interview.",
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/application/",
+        "accessed": "2026-12-22"
+      },
+      "costs": {
+        "application_fee": 21.8,
+        "fee_currency": "SGD",
+        "fee_waiver_note": "Non-refundable, incl. GST.",
+        "tuition_per_year": 54500,
+        "tuition_currency": "SGD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "International full-time rate incl. 9% GST, 12-month programme. Acceptance fee S$5,450 (credited to tuition, non-refundable). Misc fee S$464/yr + S$10 one-time.",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": null,
+        "source_url": "https://www.sutd.edu.sg/programme-listing/mtd-healthtech-innovation/financing/fees/",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Fees page lists no scholarships; only a 5% tuition rebate for SUTD alumni."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "living_cost: not published",
+          "outcomes: not read"
         ]
       }
     }

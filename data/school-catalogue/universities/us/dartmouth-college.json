@@ -811,6 +811,510 @@
           "costs.application_fee: SOPHAS amount from Liaison help page; Dartmouth page confirms no supplemental fee"
         ]
       }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-cs_data_ai-2",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Health Data Science (on campus), Geisel School of Medicine / Dartmouth Health Sciences",
+        "degree_type": "master",
+        "field_group": "cs_data_ai",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (start month not published)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-health-data-science/on-campus",
+        "source_url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-health-data-science/on-campus"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-12-01",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-02-01",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-04-15",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via SOPHAS ('Dartmouth - Geisel School of Medicine Graduate Programs'). Decisions usually 4-6 weeks after a verified application. Full-time in Hanover, NH; cohort 30-40; 10-week capstone.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "BS/BA required; official WES evaluation for non-US/Canadian degrees. Calculus, programming and statistics coursework recommended.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL 100 internet-based; scores max 2 years old.",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if the non-US degree was taught in English.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional; reviewed if submitted.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose and objectives uploaded in SOPHAS (experiences, specific Dartmouth programs/faculty, contribution to community); no word limit stated",
+        "note": "",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "professors (recent grads) or employers/professors",
+        "note": "SOPHAS requires three; with only two you may list yourself as the third.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "other_documents": [
+        "resume/CV",
+        "official transcripts (to SOPHAS)",
+        "WES evaluation"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS base fee only ($155 first program per existing Dartmouth MPH record); no Dartmouth supplemental fee; limited first-come SOPHAS waivers.",
+        "tuition_per_year": 66190,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Total program tuition over 12 months; year of rate not stated.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-health-data-science/compare"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Merit scholarships",
+            "amount_text": "amount not published",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-health-data-science/compare"
+          }
+        ],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "program.start_terms: start month not published",
+          "costs.tuition_academic_year: not stated",
+          "costs.living_cost_per_year: tuition/fees page requires login",
+          "program.stem_designated: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "Master of Engineering Management (MEM), Thayer School of Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 15,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2027-01-15",
+            "decision_date": "2027-03-15",
+            "note": "Review starts Dec 1; years not printed, inferred for Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-03-01",
+            "decision_date": "2027-04-20",
+            "note": "Deposit due May 15",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "applies_to_international": true
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-03-15",
+            "note": "Space-available only",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true
+          }
+        ],
+        "rolling": false,
+        "notes": "Four academic terms plus a summer internship (about 15 months). Three one-minute video responses required in the application.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Accredited bachelor's; most students have engineering or physical science backgrounds. NACES course-by-course evaluation strongly encouraged for international transcripts.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "Recommended: 100+ for tests before 2026-01-21; for later tests 5+ with no section below 5. Self-reported scores accepted. ETS code 3360.",
+        "duolingo": 135,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a US/Canadian degree or citizenship of listed countries (e.g. UK, Australia, Singapore, Philippines); Indonesia not listed.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional (self-reported); GMAT not mentioned.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "MEM-specific essay (prompt not printed on admissions page)",
+            "word_limit": 500,
+            "required": true
+          },
+          {
+            "prompt": "Optional diversity essay (prompt not printed on admissions page)",
+            "word_limit": 500,
+            "required": false
+          }
+        ],
+        "personal_statement": "Statement of purpose (max 1,000 words)",
+        "note": "Plus three one-minute recorded video responses.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional (no family/friends)",
+        "note": "",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "other_documents": [
+        "unofficial transcripts with grading scale",
+        "course-by-course evaluation (encouraged)",
+        "CV/resume"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Three one-minute recorded video responses; no live interview mentioned.",
+        "source_url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+      },
+      "costs": {
+        "application_fee": 75,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Waivers for fellowship members, US military, Dartmouth students/alumni, some recruiting events.",
+        "tuition_per_year": 71697,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "3-term tuition; MEM is 4 terms (1-term tuition $23,899) plus summer internship. Fees $426 + $80 one-time + international student fee $375; health insurance $5,216.",
+        "living_cost_per_year": 37188,
+        "living_currency": "USD",
+        "living_source_note": "Thayer 3-term estimate: housing 16,686 + food 13,534 + books 2,550 + misc 2,100 + transportation 2,318",
+        "source_url": "https://engineering.dartmouth.edu/about/financial-aid/tuition-cost-of-attendance"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Need-based partial tuition scholarships (CSS Profile)",
+            "amount_text": "partial tuition",
+            "international_eligible": true,
+            "auto_considered": false,
+            "deadline": null,
+            "url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+          },
+          {
+            "name": "Conrades Distinguished Fellowship",
+            "amount_text": "not published",
+            "international_eligible": null,
+            "auto_considered": null,
+            "deadline": null,
+            "url": "https://engineering.dartmouth.edu/graduate-admissions/mem-admissions"
+          }
+        ],
+        "need_based_aid_for_international": "limited",
+        "note": "Teaching assistantships at $21/hour; up to $500 professional development funds."
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "high",
+        "gaps": [
+          "application.rounds: years not printed",
+          "essays: MEM essay prompt not on admissions page",
+          "program.stem_designated: not stated",
+          "outcomes: not collected"
+        ]
+      }
+    },
+    {
+      "record_id": "us-dartmouth-college-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Dartmouth College",
+        "country": "United States",
+        "city": "Hanover",
+        "control": "private",
+        "website": "https://home.dartmouth.edu",
+        "international_page_url": null
+      },
+      "program": {
+        "name": "MS in Epidemiology (on campus), Geisel School of Medicine / Dartmouth Health Sciences",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "2027 (start month not published)"
+        ],
+        "stem_designated": null,
+        "program_url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-epidemiology/program-overview",
+        "source_url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-epidemiology/program-overview"
+      },
+      "application": {
+        "platforms": [
+          "SOPHAS"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "deadline": "2026-12-01",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 2",
+            "deadline": "2027-02-01",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Round 3",
+            "deadline": "2027-04-15",
+            "type": "regular",
+            "binding": false,
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "Apply via SOPHAS. Full-time on campus in Hanover; four courses per term; cohort about 35. Decisions 4-6 weeks after a verified application.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's in any field; WES evaluation for non-US/Canadian degrees. Calculus and programming recommended; statistics recommended but not required.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/degree-programs/master-science-epidemiology-1/faq"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": null,
+        "toefl_ibt": 100,
+        "toefl_note": "TOEFL 100 internet-based; scores max 2 years old.",
+        "duolingo": 130,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Waived if the non-US degree was taught in English.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose and objectives in SOPHAS; no word limit stated",
+        "note": "",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "professors or employers",
+        "note": "SOPHAS requires three; with two you may list yourself as the third.",
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "other_documents": [
+        "resume/CV",
+        "official transcripts (to SOPHAS)",
+        "WES evaluation"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 155,
+        "fee_currency": "USD",
+        "fee_waiver_note": "SOPHAS base fee only; no Dartmouth supplemental fee.",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": null,
+        "tuition_note": "Tuition not published on program pages; tuition/fees page requires login.",
+        "living_cost_per_year": null,
+        "living_currency": "USD",
+        "living_source_note": null,
+        "source_url": "https://healthsciences.dartmouth.edu/education/admissions"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "costs.tuition_per_year: not published on public pages",
+          "program.start_terms: start month not published",
+          "funding: not published",
+          "program.stem_designated: not stated",
+          "outcomes: not collected"
+        ]
+      }
     }
   ]
 }

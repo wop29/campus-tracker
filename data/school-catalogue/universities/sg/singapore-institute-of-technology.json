@@ -186,9 +186,9 @@
           }
         ],
         "rolling": false,
-        "notes": "Apply via https://admission-postgrad.singaporetech.edu.sg/. Application fee and documents due about 1 week after the application deadline. Intake every Trimester 1 (September).",
-        "source_url": "https://www.singaporetech.edu.sg/postgraduate-programmes/master-science-mechanical-engineering",
-        "accessed": "2026-12-22"
+        "notes": "September 2027 dates not yet published. Sept 2026 cycle: apply 17 May-11 Jun 2026, interviews 13-27 Jun, offers 3-14 Jul. Fee and documents due within one week after the deadline. International students apply for a Student's Pass via SOLAR; programme is mainly part-time, so check Student Pass eligibility with SIT.",
+        "source_url": "https://www.singaporetech.edu.sg/admissions/postgraduate",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
@@ -209,7 +209,7 @@
         "other": "Cambridge C1 Advanced or C2 Proficiency accepted (score not stated)",
         "waiver_note": "Needed only if bachelor's was not taught in English; test within 2 years of application. Applicants below requirement may be invited to an SIT English test.",
         "source_url": "https://www.singaporetech.edu.sg/pg-application-guide-international-qualifications",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -220,17 +220,17 @@
       },
       "essays": {
         "items": [],
-        "personal_statement": null,
-        "note": "Programme page mentions only 'relevant supporting documents'.",
-        "source_url": "https://www.singaporetech.edu.sg/postgraduate-programmes/master-science-mechanical-engineering",
-        "accessed": "2026-12-22"
+        "personal_statement": "Personal statement (mandatory section of the online application; no prompt or length published)",
+        "note": "From SIT PG application guide (last updated 1 Nov 2024).",
+        "source_url": "https://singaporetech.edu.sg/media/pg-application-guide",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Not stated.",
-        "source_url": "https://www.singaporetech.edu.sg/postgraduate-programmes/master-science-mechanical-engineering",
-        "accessed": "2026-12-22"
+        "note": "Optional: up to three recommenders can be added; they are emailed to submit online.",
+        "source_url": "https://singaporetech.edu.sg/media/pg-application-guide",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "degree certificate",
@@ -247,16 +247,16 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "SGD",
-        "fee_waiver_note": "Fee required but amount not published on programme page.",
-        "tuition_per_year": null,
+        "fee_waiver_note": "Fee is paid with documents within one week after the admission deadline; amount not published.",
+        "tuition_per_year": 17869,
         "tuition_currency": "SGD",
         "tuition_academic_year": "2026-27",
-        "tuition_note": "Total programme fee for international students S$35,738 (60 credits at S$595.63/credit), fixed for candidature. SG citizen subsidised S$8,970; PR S$18,180. Misc fee S$77.40 per trimester for internationals.",
+        "tuition_note": "International total programme fee S$35,738 (60 credits), fixed for candidature; programme is 24 months, so ~S$17,869 per year (calculated). Misc fee S$77.40 per trimester.",
         "living_cost_per_year": null,
         "living_currency": null,
         "living_source_note": null,
         "source_url": "https://www.singaporetech.edu.sg/postgraduate-programmes/master-science-mechanical-engineering",
-        "accessed": "2026-12-22"
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [],
@@ -276,17 +276,19 @@
       "undergrad_faculty_notes": [],
       "notes": "Designed for working professionals: classes on weekday evenings at Punggol Campus; part-time 5 trimesters, full-time 2 trimesters subject to approval. SIT does not say whether Student Pass holders can enrol; check with SIT before applying from Indonesia. Sister programmes: MSc Civil Engineering (January intake; Jan 2027 applications closed 2026-09-30; accredited civil engineering degree required) and MSc Electrical and Electronic Engineering (September intake). Master of Health Sciences is only for working Singapore-registered healthcare professionals, so not included.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
           "application.rounds: 2027 dates not published (2026 cycle shown)",
           "costs.application_fee: amount not published",
-          "costs.tuition_per_year: only total programme fee published",
           "Student Pass eligibility for international students: not stated",
-          "essays/recommendations: not specified",
-          "english.duolingo/pte: not listed",
           "costs.living_cost_per_year: not published",
-          "outcomes: not published"
+          "outcomes: not published",
+          "deadlines: September 2027 window not yet published (2026 cycle shown)",
+          "application_fee: amount not published on official pages",
+          "recommendations: optional (up to 3) per PG application guide",
+          "essays: guide dated Nov 2024",
+          "tuition: per-year figure calculated from programme total"
         ]
       }
     }

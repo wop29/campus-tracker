@@ -908,6 +908,789 @@
           "application.rounds: years inferred from 'Fall 2027 cohort' statement"
         ]
       }
+    },
+    {
+      "record_id": "us-penn-state-university-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "Penn State University (University Park)",
+        "country": "United States",
+        "city": "University Park",
+        "control": "public",
+        "website": "https://www.psu.edu",
+        "international_page_url": "https://gradschool.psu.edu/graduate-admissions/how-to-apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Accounting (M.Acc.), one-year residential, Smeal College of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.smeal.psu.edu/macc/one-year-macc-program",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling review; year not printed"
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          },
+          {
+            "name": "Round 3 (international priority)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Priority deadline for international applicants; year not printed"
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          }
+        ],
+        "rolling": true,
+        "notes": "33-credit M.Acc. at University Park (Graduate Bulletin). Smeal recommends then the Graduate School takes final action.",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor degree; GPA and prerequisite requirements not captured.",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/accounting-smeal/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Penn State Graduate School minimum: TOEFL 80 with speaking 19 (before Jan 21, 2026) or 4.5 overall / 3.5 speaking (new scale). Program-specific minimums not found.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium institution in a country where English is predominant",
+        "source_url": "https://gradschool.psu.edu/admissions/prepare-to-apply",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GMAT and GRE are not required and will not be accepted (Graduate Bulletin)",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/accounting-smeal/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Timed written admissions essay completed in Kira Talent after the video interview (prompt not published)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": null,
+        "note": "Kira one-way video interview (three behavioral questions) plus timed essay, both within seven business days of applying",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "academic or professional",
+        "note": "No letters; list three professional or academic references who may be contacted",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts and degree certificates",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira Talent one-way recorded video interview, three behavioral questions",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Penn State Graduate School fee for applicants with an international degree (USD 85), as recorded in existing catalogue",
+        "tuition_per_year": 52632,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2027-28 (Fall 2027 rates)",
+        "tuition_note": "Graduate Business Non-PA rate USD 26,316 per semester x 2 (computed, as in existing catalogue); summer and Smeal fees extra",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://tuition.psu.edu/rates-effective-2027-fall-semester",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "essays: timed essay prompt not published",
+          "costs.tuition: computed from per-semester rate",
+          "costs.living_cost_per_year: not published",
+          "program pages on smeal.psu.edu could not be read (permission request not answered)",
+          "outcomes: not captured",
+          "program.duration_months: one-year per program name, not confirmed in bulletin",
+          "program.stem_designated: not stated",
+          "eligibility: GPA/prerequisites not captured"
+        ]
+      }
+    },
+    {
+      "record_id": "us-penn-state-university-grad-business-3",
+      "level": "graduate",
+      "school": {
+        "name": "Penn State University (University Park)",
+        "country": "United States",
+        "city": "University Park",
+        "control": "public",
+        "website": "https://www.psu.edu",
+        "international_page_url": "https://gradschool.psu.edu/graduate-admissions/how-to-apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Supply Chain Management (M.S.C.M.), one-year residential, Smeal College of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 9,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": true,
+        "program_url": "https://mscm.smeal.psu.edu/",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Round 1",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-10-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Rolling review; year not printed"
+          },
+          {
+            "name": "Round 2",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          },
+          {
+            "name": "Round 3 (international priority)",
+            "type": "priority",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Priority deadline for international applicants; year not printed"
+          },
+          {
+            "name": "Round 4",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed"
+          }
+        ],
+        "rolling": true,
+        "notes": "Residential 30-credit program at University Park, completable in nine months (Penn State News, 2023). Aimed at early-career candidates and quantitative graduates including STEM majors.",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Graduate Bulletin: GPA 3.0/4.0 (limited exceptions). Bulletin entry describes the World Campus version; residential specifics not captured.",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/supply-chain-management/"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Penn State Graduate School minimum: TOEFL 80 with speaking 19 (before Jan 21, 2026) or 4.5 overall / 3.5 speaking (new scale). Program-specific minimums not found.",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium institution in a country where English is predominant",
+        "source_url": "https://gradschool.psu.edu/admissions/prepare-to-apply",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "Graduate Bulletin says GMAT/GRE not required (bulletin entry for World Campus MSCM)",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/supply-chain-management/"
+      },
+      "essays": {
+        "items": [
+          {
+            "prompt": "Timed written admissions essay completed in Kira Talent after the video interview (prompt not published)",
+            "word_limit": null,
+            "required": true
+          }
+        ],
+        "personal_statement": null,
+        "note": "Kira one-way video interview (three behavioral questions) plus timed essay, both within seven business days of applying",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "recommendations": {
+        "count": 0,
+        "from": "academic or professional",
+        "note": "No letters; list three professional or academic references who may be contacted",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "other_documents": [
+        "resume",
+        "unofficial transcripts and degree certificates",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "video_assessment",
+        "note": "Kira Talent one-way recorded video interview, three behavioral questions",
+        "source_url": "https://www.smeal.psu.edu/pgp/oneyear-apply"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Penn State Graduate School fee for applicants with an international degree (USD 85), as recorded in existing catalogue",
+        "tuition_per_year": 52632,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2027-28 (Fall 2027 rates)",
+        "tuition_note": "Graduate Business Non-PA rate USD 26,316 per semester x 2 (computed, as in existing catalogue); summer and Smeal fees extra",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://tuition.psu.edu/rates-effective-2027-fall-semester",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "STEM-designated: OPT up to 36 months (Penn State News). Duration and STEM from a 2023 launch announcement.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: year not printed",
+          "essays: timed essay prompt not published",
+          "costs.tuition: computed from per-semester rate",
+          "costs.living_cost_per_year: not published",
+          "program pages on smeal.psu.edu could not be read (permission request not answered)",
+          "outcomes: not captured",
+          "program details from 2023 news release and World Campus bulletin entry; residential program page not readable",
+          "costs.tuition: residential MSCM may have its own rate"
+        ]
+      }
+    },
+    {
+      "record_id": "us-penn-state-university-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "Penn State University (University Park)",
+        "country": "United States",
+        "city": "University Park",
+        "control": "public",
+        "website": "https://www.psu.edu",
+        "international_page_url": "https://gradschool.psu.edu/graduate-admissions/how-to-apply/international-applicants"
+      },
+      "program": {
+        "name": "M.S. in Electrical Engineering, School of EECS (University Park)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bulletins.psu.edu/graduate/programs/majors/electrical-engineering",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Month/day only; later applications most likely not reviewed. Also the deadline for assistantship/fellowship consideration."
+          }
+        ],
+        "rolling": false,
+        "notes": "Fall admission only.",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor degree; minimums not stated on page.",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL iBT 80 with speaking 19 (paper 600, computer 250)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a BS or MS from listed countries incl. the US",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "optional",
+        "note": "GRE optional (code 2660)",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose (experience, technical interests, proposed field of study)",
+        "note": "",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "Non-refundable; USD 85 for applicants with an international degree (Penn State Graduate School, as recorded in existing catalogue)",
+        "tuition_per_year": 52632,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2027-28 (Fall 2027 rates)",
+        "tuition_note": "Graduate Engineering Non-PA rate USD 26,316 per semester x 2 (computed)",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://tuition.psu.edu/rates-effective-2027-fall-semester",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [
+          {
+            "name": "Teaching/research assistantships and fellowships",
+            "amount_text": "Varies",
+            "international_eligible": true,
+            "auto_considered": true,
+            "deadline": "2026-12-15",
+            "url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-EE.aspx"
+          }
+        ],
+        "need_based_aid_for_international": "no",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "MS may be thesis-based; check bulletin for non-thesis option.",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "thesis/non-thesis: not confirmed",
+          "costs.living_cost_per_year: not published",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-penn-state-university-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "Penn State University (University Park)",
+        "country": "United States",
+        "city": "University Park",
+        "control": "public",
+        "website": "https://www.psu.edu",
+        "international_page_url": "https://gradschool.psu.edu/graduate-admissions/how-to-apply/international-applicants"
+      },
+      "program": {
+        "name": "M.S. in Mechanical Engineering (resident), Department of Mechanical Engineering (University Park)",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "Fall 2027",
+          "Spring 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://bulletins.psu.edu/graduate/programs/majors/mechanical-engineering/",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": "2027-03-15",
+            "applies_to_international": true,
+            "note": "Month/day only; decisions typically by Mar 15"
+          },
+          {
+            "name": "Spring 2028",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-10-01",
+            "deadline_time": null,
+            "timezone": "America/New_York",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Few spring admits; year not printed"
+          }
+        ],
+        "rolling": false,
+        "notes": "Resident MS (online MS via World Campus is separate).",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor degree; minimums not stated on page.",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": null,
+        "toefl_ibt": 80,
+        "toefl_note": "Department gives no score; Penn State Graduate School minimum TOEFL 80 with speaking 19 (or 4.5/3.5 new scale), IELTS 6.5",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium institution in a country where English is predominant",
+        "source_url": "https://gradschool.psu.edu/admissions/prepare-to-apply",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not required (needed only for provisional admission)",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of purpose",
+        "note": "",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      },
+      "recommendations": {
+        "count": 3,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      },
+      "other_documents": [
+        "resume",
+        "transcripts",
+        "English test scores",
+        "journal papers (optional)"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://www.me.psu.edu/students/graduate/admissions.aspx"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "USD 85 for applicants with an international degree (Penn State Graduate School, as recorded in existing catalogue)",
+        "tuition_per_year": 52632,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2027-28 (Fall 2027 rates)",
+        "tuition_note": "Graduate Engineering Non-PA rate USD 26,316 per semester x 2 (computed)",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": "https://tuition.psu.edu/rates-effective-2027-fall-semester",
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": "Department links to a funding page without details"
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: year not printed",
+          "program.duration_months: not stated",
+          "program.stem_designated: not stated",
+          "english: department minimums not stated (Graduate School minimums used)",
+          "costs.living_cost_per_year: not published",
+          "funding: not detailed",
+          "outcomes: not published"
+        ]
+      }
+    },
+    {
+      "record_id": "us-penn-state-university-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "Penn State University (University Park)",
+        "country": "United States",
+        "city": "University Park",
+        "control": "public",
+        "website": "https://www.psu.edu",
+        "international_page_url": "https://gradschool.psu.edu/graduate-admissions/how-to-apply/international-applicants"
+      },
+      "program": {
+        "name": "Master of Public Policy (MPP), School of Public Policy (University Park)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [],
+        "stem_designated": null,
+        "program_url": "https://publicpolicy.psu.edu/admissions",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "Apply through the Penn State Graduate School. At least 43 credits (42 with internship waiver for experienced professionals). Deadlines not captured.",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/",
+        "accessed": "2026-12-28"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "No minimum GPA or GRE listed; admission based on academic achievement, work experience and aptitude.",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/"
+      },
+      "english": {
+        "ielts_overall": 7.0,
+        "ielts_min_band": 7.0,
+        "toefl_ibt": 80,
+        "toefl_note": "Bulletin: TOEFL speaking 19 minimum considered, 23 preferred; overall TOEFL per Graduate School minimum (80)",
+        "duolingo": null,
+        "pte": null,
+        "other": null,
+        "waiver_note": "Exempt with a degree from an English-medium institution in a country where English is predominant (Graduate School rule)",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/",
+        "accessed": "2026-12-28"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No GRE requirement listed",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Personal statement on reasons for pursuing public policy, plans and goals",
+        "note": "",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "academic or professional",
+        "note": "",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/"
+      },
+      "other_documents": [
+        "resume/CV",
+        "transcripts",
+        "English test scores"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": "https://bulletins.psu.edu/graduate/programs/majors/public-policy/"
+      },
+      "costs": {
+        "application_fee": 85,
+        "fee_currency": "USD",
+        "fee_waiver_note": "USD 85 for applicants with an international degree (Penn State Graduate School, as recorded in existing catalogue)",
+        "tuition_per_year": null,
+        "tuition_currency": "USD",
+        "tuition_academic_year": "2026-27",
+        "tuition_note": "Not captured; MPP rate category not confirmed",
+        "living_cost_per_year": null,
+        "living_currency": null,
+        "living_source_note": "",
+        "source_url": null,
+        "accessed": "2026-12-28"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: deadlines not captured",
+          "program.duration_months: not stated",
+          "program.start_terms: not stated",
+          "english.toefl_ibt: overall taken from Graduate School minimum",
+          "costs.tuition_per_year: not captured",
+          "funding: not captured",
+          "outcomes: not captured"
+        ]
+      }
     }
   ]
 }

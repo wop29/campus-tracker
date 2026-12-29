@@ -759,6 +759,637 @@
           "costs.tuition_academic_year: not stated"
         ]
       }
+    },
+    {
+      "record_id": "ca-university-of-manitoba-grad-business-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Manitoba",
+        "country": "Canada",
+        "city": "Winnipeg",
+        "control": "public",
+        "website": "https://umanitoba.ca",
+        "international_page_url": "https://www.umanitoba.ca/explore/undergraduate-admissions/requirements/international-admission-requirements"
+      },
+      "program": {
+        "name": "Master of Supply Chain Management and Logistics (MSCM), Asper School of Business",
+        "degree_type": "master",
+        "field_group": "business",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "August 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": true,
+        "notes": "One Fall (August) intake; rolling review, apply early. The page shows several unlabelled deadline tables (international Fall dates of Jan 15, Mar 1 and Dec 1 all appear), so no deadline recorded. Includes 4-month co-op or applied project; 2-4 years.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Three-year (or longer) bachelor's in any discipline; min admission GPA 3.0 on a 4.5 scale over last 60 credit hours. UManitoba degree equivalency: Indonesian S1 accepted if 144-160 credits from a recognised institution.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "Min 20 per section",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Duolingo min 110 per section",
+        "waiver_note": "",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "waivable",
+        "note": "GMAT 550+ with 60th percentile quant, or GRE converted; waived only for four-year Canadian bachelor's with 3.3 GPA (so effectively required for Indonesian applicants)",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement listed",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "professors from previous degree (names and emails)",
+        "note": "",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "other_documents": [
+        "transcripts from all institutions",
+        "GMAT/GRE score report",
+        "English test if required",
+        "FIPPA for Agents form"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 130,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International graduate application fee, non-refundable; application evaluated only after payment. Source: https://umanitoba.ca/graduate-studies/graduate-student-admissions/apply-graduate-studies",
+        "tuition_per_year": 48530,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Estimated total international program tuition (total program cost incl. fees CAD 59,146); not per year",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not found on official pages reviewed",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/supply-chain-management-and-logistics-mscm"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "application.rounds: conflicting unlabelled deadline tables",
+          "costs: figure is program total, year not stated",
+          "interview not stated"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-manitoba-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Manitoba",
+        "country": "Canada",
+        "city": "Winnipeg",
+        "control": "public",
+        "website": "https://umanitoba.ca",
+        "international_page_url": "https://www.umanitoba.ca/explore/undergraduate-admissions/requirements/international-admission-requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Electrical and Computer Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "24 credit hours of coursework (9 at 7000 level) plus advisor-approved project. Deadline tables on the page are not labelled by program, so no deadline recorded.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 accepted if 144-160 credits from a recognised institution, min 3.0/4.0 in last two years (UManitoba degree equivalencies). Program: min GPA 3.0 and acceptance by an academic advisor.",
+        "source_url": "https://www.umanitoba.ca/graduate-studies/admissions/requirements/international/degree-equivalencies"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Other tests accepted (see page).",
+        "waiver_note": "Scores within two years.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/finance-mfin"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement or CV listed",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "not specified",
+        "note": "",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng"
+      },
+      "other_documents": [
+        "transcripts from all institutions",
+        "proof of advisor agreement",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng"
+      },
+      "costs": {
+        "application_fee": 130,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International graduate application fee, non-refundable; application evaluated only after payment. Source: https://umanitoba.ca/graduate-studies/graduate-student-admissions/apply-graduate-studies",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program fee assessed in first two terms, then continuing fee; amounts not on program page. UManitoba 'all other master's' international rate 2026-27 CAD 7,186.36 per term (per existing UManitoba records); confirm.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not found on official pages reviewed",
+        "source_url": "https://www.umanitoba.ca/registrar/tuition-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Applicants must secure a faculty advisor before admission. MEng is terminal (not a route to PhD).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: unlabelled deadline tables",
+          "costs.tuition_per_year not stated",
+          "english: FGPS general minimums used"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-manitoba-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of Manitoba",
+        "country": "Canada",
+        "city": "Winnipeg",
+        "control": "public",
+        "website": "https://umanitoba.ca",
+        "international_page_url": "https://www.umanitoba.ca/explore/undergraduate-admissions/requirements/international-admission-requirements"
+      },
+      "program": {
+        "name": "Master of Engineering (MEng), Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027",
+          "January 2028",
+          "May 2028"
+        ],
+        "stem_designated": null,
+        "program_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng",
+        "source_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [],
+        "rolling": false,
+        "notes": "24 credit hours incl. 6-credit project and report. Deadline tables on the page are not labelled by program, so no deadline recorded.",
+        "source_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Indonesian S1 accepted if 144-160 credits from a recognised institution, min 3.0/4.0 in last two years (UManitoba degree equivalencies). Program: four-year bachelor's in Mechanical Engineering; confirmed advisor required.",
+        "source_url": "https://www.umanitoba.ca/graduate-studies/admissions/requirements/international/degree-equivalencies"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Other tests accepted (see page).",
+        "waiver_note": "Scores within two years.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/finance-mfin"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned",
+        "source_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "No statement or CV listed",
+        "source_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "not specified",
+        "note": "",
+        "source_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng"
+      },
+      "other_documents": [
+        "transcripts from all institutions",
+        "proof of advisor agreement",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "none",
+        "note": "Not mentioned",
+        "source_url": "https://www.umanitoba.ca/explore/programs-of-study/mechanical-engineering-msc-meng"
+      },
+      "costs": {
+        "application_fee": 130,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International graduate application fee, non-refundable; application evaluated only after payment. Source: https://umanitoba.ca/graduate-studies/graduate-student-admissions/apply-graduate-studies",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program fee assessed in first two terms, then continuing fee; amounts not on program page. UManitoba 'all other master's' international rate 2026-27 CAD 7,186.36 per term (per existing UManitoba records); confirm.",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not found on official pages reviewed",
+        "source_url": "https://www.umanitoba.ca/registrar/tuition-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "Applicants must secure a faculty advisor before admission. MEng is terminal (not a route to PhD).",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "low",
+        "gaps": [
+          "application.rounds: unlabelled deadline tables",
+          "costs.tuition_per_year not stated",
+          "english: FGPS general minimums used"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-manitoba-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "University of Manitoba",
+        "country": "Canada",
+        "city": "Winnipeg",
+        "control": "public",
+        "website": "https://umanitoba.ca",
+        "international_page_url": "https://www.umanitoba.ca/explore/undergraduate-admissions/requirements/international-admission-requirements"
+      },
+      "program": {
+        "name": "Master of Public Administration (MPA), joint University of Manitoba and University of Winnipeg",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/public-administration-mpa",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/public-administration-mpa"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall 2027 entry",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-12-15",
+            "deadline_time": null,
+            "timezone": "America/Winnipeg",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Same date for Canadian, US and international applicants; year not printed"
+          }
+        ],
+        "rolling": false,
+        "notes": "Course-based, 36 credit hours plus mandatory co-op placement and capstone major paper; no thesis. Fall entry only.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/public-administration-mpa"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year undergraduate degree; GPA 3.5 (B+) recommended to be competitive. Indonesian S1 accepted if 144-160 credits from a recognised institution (UManitoba degree equivalencies).",
+        "source_url": "https://www.umanitoba.ca/graduate-studies/admissions/requirements/international/degree-equivalencies"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Other tests accepted (see page).",
+        "waiver_note": "Scores within two years.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/finance-mfin"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "GRE not mentioned",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/public-administration-mpa"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent",
+        "note": "",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/public-administration-mpa"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "not specified",
+        "note": "Requested through the application",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/public-administration-mpa"
+      },
+      "other_documents": [
+        "writing sample or publication",
+        "statement of intent",
+        "transcripts",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "Not mentioned",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 130,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International graduate application fee, non-refundable; application evaluated only after payment. Source: https://umanitoba.ca/graduate-studies/graduate-student-admissions/apply-graduate-studies",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Two years of program tuition then continuing fees; amounts not on program page",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not found on official pages reviewed",
+        "source_url": "https://www.umanitoba.ca/registrar/tuition-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year not stated",
+          "deadline year not printed (Dec 15 2026 assumed for Fall 2027; may already be near)",
+          "english: FGPS general minimums used"
+        ]
+      }
+    },
+    {
+      "record_id": "ca-university-of-manitoba-grad-policy_education_health-3",
+      "level": "graduate",
+      "school": {
+        "name": "University of Manitoba",
+        "country": "Canada",
+        "city": "Winnipeg",
+        "control": "public",
+        "website": "https://umanitoba.ca",
+        "international_page_url": "https://www.umanitoba.ca/explore/undergraduate-admissions/requirements/international-admission-requirements"
+      },
+      "program": {
+        "name": "Master of Education (MEd), Educational Administration, Foundations and Psychology (course-based route)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": 24,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/educational-administration-foundations-and-psychology-med",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/educational-administration-foundations-and-psychology-med"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Fall (September) 2027 international",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2026-11-15",
+            "deadline_time": null,
+            "timezone": "America/Winnipeg",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Year not printed; if it applies to Fall 2027 it has passed, next is Fall 2028. Committee review March/April."
+          }
+        ],
+        "rolling": false,
+        "notes": "Course-based: 30 credit hours with a concentration chosen with an advisor (adult and post-secondary education, counselling psychology, foundations, educational administration, inclusive education). Fort Garry campus; evening/summer courses; 2+ years. Fall, Winter and Summer starts listed.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/educational-administration-foundations-and-psychology-med"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Four-year bachelor's with min GPA 3.0 in last 60 credit hours, plus two or more years of relevant work experience. Indonesian S1 accepted if 144-160 credits (UManitoba degree equivalencies).",
+        "source_url": "https://www.umanitoba.ca/graduate-studies/admissions/requirements/international/degree-equivalencies"
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 100,
+        "toefl_note": "",
+        "duolingo": 130,
+        "pte": 65,
+        "other": "Other tests accepted (see page).",
+        "waiver_note": "Scores within two years.",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/finance-mfin"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_required",
+        "note": "No test mentioned",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/educational-administration-foundations-and-psychology-med"
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": "Statement of intent, max 200 words",
+        "note": "",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/educational-administration-foundations-and-psychology-med"
+      },
+      "recommendations": {
+        "count": 2,
+        "from": "not specified",
+        "note": "Requested through the application",
+        "source_url": "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/educational-administration-foundations-and-psychology-med"
+      },
+      "other_documents": [
+        "CV",
+        "statement of intent",
+        "unofficial transcripts",
+        "English test if required"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 130,
+        "fee_currency": "CAD",
+        "fee_waiver_note": "International graduate application fee, non-refundable; application evaluated only after payment. Source: https://umanitoba.ca/graduate-studies/graduate-student-admissions/apply-graduate-studies",
+        "tuition_per_year": null,
+        "tuition_currency": "CAD",
+        "tuition_academic_year": null,
+        "tuition_note": "Program fee in first two terms then continuing fee; amounts not on page",
+        "living_cost_per_year": null,
+        "living_currency": "CAD",
+        "living_source_note": "Not found on official pages reviewed",
+        "source_url": "https://www.umanitoba.ca/registrar/tuition-fees/graduate"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "costs.tuition_per_year not stated",
+          "deadline year not printed",
+          "english: FGPS general minimums used"
+        ]
+      }
     }
   ]
 }
