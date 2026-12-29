@@ -229,9 +229,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Good bachelor's degree in any discipline; no work experience required.",
-        "source_url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-business-analytics/admissions"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Good bachelor's degree in any discipline; no work experience required. NTU coursework guide asks only for \"at least a good Bachelor degree\"; no country-specific rule, Indonesia not named.",
+        "source_url": "https://www.ntu.edu.sg/graduate/cwadmissionguide",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -338,13 +339,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "essay prompts not published",
           "GMAT/GRE policy conflict on page",
           "living cost not on page",
-          "employment stats in separate report not read"
+          "employment stats in separate report not read",
+          "indonesian_bachelor_accepted: Indonesia not named; programme accepts a recognised bachelor's degree without a country rule"
         ]
       }
     },
@@ -378,16 +380,18 @@
         ],
         "rounds": [],
         "rolling": false,
-        "notes": "Application deadline for August 2027 intake not published on programme or CCDS MSc pages; contact CCDSMScProg@ntu.edu.sg.",
-        "source_url": "https://ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence"
+        "notes": "Application deadline for August 2027 intake not published on programme page; NTU coursework admission guide leaves College of Computing dates blank. Contact CCDSMScProg@ntu.edu.sg.",
+        "source_url": "https://ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Good honours degree in CS, computer engineering or related with solid maths; or good bachelor's in these fields with solid maths plus 2 years relevant industry experience.",
-        "source_url": "https://ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Good honours degree in CS, computer engineering or related with solid maths; or good bachelor's in these fields with solid maths plus 2 years relevant industry experience. Requires a good honours degree (or good bachelor's plus 2 years industry experience); no country rule, Indonesia not named.",
+        "source_url": "https://www.ntu.edu.sg/graduate/cwadmissionguide",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -415,8 +419,9 @@
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Reference letters optional.",
-        "source_url": "https://ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence"
+        "note": "Optional: programme page lists \"Optional – GRE scores and reference letters.\"",
+        "source_url": "https://ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "CV",
@@ -478,14 +483,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Full-time candidature 12-30 months; 30 AUs.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "low",
         "gaps": [
-          "application deadline: not published",
           "interview: not stated",
-          "recommendations: optional per page, count not stated",
           "living cost: not on page",
-          "scholarship statements contradictory on page"
+          "scholarship statements contradictory on page",
+          "deadlines: August 2027 closing date not published (programme page and NTU admission guide)",
+          "recommendations: optional per programme page",
+          "indonesian_bachelor_accepted: Indonesia not named; honours-or-equivalent rule, equivalency assessed by the university"
         ]
       }
     },
@@ -527,31 +533,34 @@
             "timezone": "Asia/Singapore",
             "decision_date": null,
             "applies_to_international": true,
-            "note": "Portal opens October and closes March; exact closing date not published."
+            "note": "Application portal open October 2026 to March 2027; exact closing day not published. January intake portal opens July to August."
           }
         ],
         "rolling": false,
         "notes": "",
-        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering"
+        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering",
+        "accessed": "2026-12-28"
       },
       "eligibility_indonesia": {
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Good bachelor's degree in Engineering or related discipline; competitive selection.",
-        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Good bachelor's degree in Engineering or related discipline; competitive selection. No country rule; Indonesia not named.",
+        "source_url": "https://www.ntu.edu.sg/graduate/cwadmissionguide",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.0,
         "ielts_min_band": null,
-        "toefl_ibt": null,
-        "toefl_note": "TOEFL iBT 4.5 (new 1-6 scale, tests from 21 Jan 2026); TOEFL PBT 600 / CBT 250. Test within 2 years.",
+        "toefl_ibt": 85,
+        "toefl_note": "TOEFL iBT 85 (old 0-120 scale) or 4.5 (new 1-6 scale, tests from 21 Jan 2026); TOEFL PBT 600 / CBT 250. Test within 2 years.",
         "duolingo": null,
         "pte": null,
         "other": null,
         "waiver_note": "Only if bachelor's was not taught in English; overseas applicants must prove English medium.",
-        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering"
+        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -562,14 +571,16 @@
       "essays": {
         "items": [],
         "personal_statement": null,
-        "note": "Not mentioned on page.",
-        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering"
+        "note": "Not required: programme page lists none; NTU coursework guide lists passport, photo, test scores, degree certificate, transcripts and resume (if applicable), with referee reports only for other named programmes.",
+        "source_url": "https://www.ntu.edu.sg/graduate/cwadmissionguide",
+        "accessed": "2026-12-28"
       },
       "recommendations": {
         "count": null,
         "from": null,
-        "note": "Not mentioned on page.",
-        "source_url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering"
+        "note": "Not required: NTU coursework admission guide mentions referee reports only for RSIS and Master of Media & Communication.",
+        "source_url": "https://www.ntu.edu.sg/graduate/cwadmissionguide",
+        "accessed": "2026-12-28"
       },
       "other_documents": [
         "degree certificate",
@@ -612,12 +623,16 @@
       "undergrad_faculty_notes": [],
       "notes": "Full-time 1-3 years; 30 AUs; dissertation track available.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "exact application closing date not published",
           "statement/recommendations/interview not stated",
-          "living cost not on page"
+          "living cost not on page",
+          "deadlines: closes March 2027, exact day not published",
+          "essays: not required (official guide)",
+          "recommendations: not required (official guide)",
+          "indonesian_bachelor_accepted: Indonesia not named; programme accepts a recognised bachelor's degree without a country rule"
         ]
       }
     },
@@ -670,9 +685,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's degree plus at least 2 years full-time work experience.",
-        "source_url": "https://ntu.edu.sg/hass/admissions/graduate-programmes/programmes-listing/detail/master-of-public-administration-(english)"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Bachelor's degree plus at least 2 years full-time work experience. Requirement is \"a bachelor's degree\" plus 2+ years full-time work; overseas credentials need verification reports; Indonesia not named.",
+        "source_url": "https://ntu.edu.sg/hass/admissions/graduate-programmes/programmes-listing/detail/master-of-public-administration-(english)",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 6.5,
@@ -718,7 +734,7 @@
       "costs": {
         "application_fee": null,
         "fee_currency": "SGD",
-        "fee_waiver_note": "Fee mentioned but amount not stated",
+        "fee_waiver_note": "Programme page requires \"completion of application fee payment\" but gives no amount; NTU guide says a non-refundable fee is charged per coursework application.",
         "tuition_per_year": 46508.8,
         "tuition_currency": "SGD",
         "tuition_academic_year": "2027-28",
@@ -726,7 +742,8 @@
         "living_cost_per_year": null,
         "living_currency": "SGD",
         "living_source_note": null,
-        "source_url": "https://ntu.edu.sg/hass/admissions/graduate-programmes/programmes-listing/detail/master-of-public-administration-(english)"
+        "source_url": "https://ntu.edu.sg/hass/admissions/graduate-programmes/programmes-listing/detail/master-of-public-administration-(english)",
+        "accessed": "2026-12-28"
       },
       "funding": {
         "scholarships": [
@@ -763,13 +780,15 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "application_fee: amount not stated",
           "gmat_gre: not mentioned on page",
           "living cost not on page",
-          "TOEFL scale ambiguous"
+          "TOEFL scale ambiguous",
+          "application_fee: amount not published on programme page or NTU coursework guide",
+          "indonesian_bachelor_accepted: Indonesia not named; programme accepts a recognised bachelor's degree without a country rule"
         ]
       }
     },

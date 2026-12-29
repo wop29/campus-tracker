@@ -425,9 +425,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Bachelor's degree; report undergraduate GPA on 4.0 scale; unofficial transcripts at application. No Indonesia-specific statement found.",
-        "source_url": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/"
+        "indonesian_bachelor_accepted": "with_conditions",
+        "academic_requirement_note": "Bachelor's degree; for non-US degrees, the institution must be accredited by its country's education authority (e.g. ministry of education). Report undergraduate GPA on 4.0 scale; unofficial transcripts at application. No Indonesia-specific statement",
+        "source_url": "https://graduateschool.bulletins.duke.edu/policies/admissions",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -498,14 +499,15 @@
       "undergrad_faculty_notes": [],
       "notes": "Coursework-only (30 credits) or thesis/project option; concentrations in Cybersecurity and AI/ML.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated on page",
           "interview: no information",
           "funding: not researched on department page",
           "costs.tuition: CS-specific rate not confirmed; Graduate School standard master's rate used",
-          "stem_designated: inferred from CS field (DHS STEM list), confirm on I-20"
+          "stem_designated: inferred from CS field (DHS STEM list), confirm on I-20",
+          "eligibility_indonesia: general Graduate School rule for degrees from nationally accredited foreign institutions; no Indonesia-specific statement"
         ]
       }
     },

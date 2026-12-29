@@ -1651,6 +1651,430 @@
           "outcomes: not researched"
         ]
       }
+    },
+    {
+      "record_id": "hk-university-of-hong-kong-grad-engineering-2",
+      "level": "graduate",
+      "school": {
+        "name": "The University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong",
+        "control": "public",
+        "website": "https://www.hku.hk",
+        "international_page_url": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements"
+      },
+      "program": {
+        "name": "MSc(Eng) in Electrical and Electronic Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://ece.hku.hk/?p=1057",
+        "source_url": "https://ece.hku.hk/?p=1057"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Main round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": "12:00",
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Clearing round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-09",
+            "deadline_time": "12:00",
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Normally for local applicants only"
+          }
+        ],
+        "rolling": false,
+        "notes": "2027-28 intake via HKU TPG portal. Streams: General, Communications Engineering, Power Engineering. One-year normative study period full-time. Advanced standing up to 12 credits must be requested with the application.",
+        "source_url": "https://mscadmissions.engg.hku.hk/application/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree in engineering, computer science or related sciences, or equivalent.",
+        "source_url": "https://ece.hku.hk/?p=1057"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 80,
+        "toefl_note": "TOEFL 80 iBT or 550 paper",
+        "duolingo": null,
+        "pte": null,
+        "other": "Grade C or above in GCE, IGCSE or Cambridge Proficiency",
+        "waiver_note": "Only for non-English-medium qualifications from outside Hong Kong; IELTS within 2 years before 1 Sep.",
+        "source_url": "https://ece.hku.hk/?p=1057"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": 0,
+        "from": null,
+        "note": "Referee reports not needed unless requested.",
+        "source_url": null
+      },
+      "other_documents": [
+        "certified degree certificates and transcripts",
+        "English test report (if required)",
+        "CGPA/average mark calculation sheet"
+      ],
+      "interview": {
+        "type": "by_invitation",
+        "note": "Applicants may be interviewed by phone.",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 780,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "HK$780 HKU TPG application fee (HKU central figure; not stated on this page)",
+        "tuition_per_year": 395000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Proposed non-local composition fee (local HK$250,000), subject to University approval; paid in two instalments",
+        "living_cost_per_year": null,
+        "living_currency": "HKD",
+        "living_source_note": "Not published on programme page.",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "gmat_gre: not mentioned",
+          "personal statement: not mentioned",
+          "application_fee: not on programme page",
+          "scholarships: no details",
+          "living_cost_per_year: not published",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "hk-university-of-hong-kong-grad-engineering-3",
+      "level": "graduate",
+      "school": {
+        "name": "The University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong",
+        "control": "public",
+        "website": "https://www.hku.hk",
+        "international_page_url": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements"
+      },
+      "program": {
+        "name": "MSc(Eng) in Mechanical Engineering",
+        "degree_type": "master",
+        "field_group": "engineering",
+        "duration_months": 12,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-mechanical-engineering/",
+        "source_url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-mechanical-engineering/"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Main round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-01-04",
+            "deadline_time": "12:00",
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          },
+          {
+            "name": "Clearing round",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-04-09",
+            "deadline_time": "12:00",
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": ""
+          }
+        ],
+        "rolling": false,
+        "notes": "2027-28 intake via HKU TPG portal. 72 credits (8 courses plus dissertation). Part-time 2 years also offered.",
+        "source_url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-mechanical-engineering/"
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "Bachelor's degree in engineering or a related science discipline, plus HKU entrance requirements.",
+        "source_url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-mechanical-engineering/"
+      },
+      "english": {
+        "ielts_overall": 6.0,
+        "ielts_min_band": 5.5,
+        "toefl_ibt": 80,
+        "toefl_note": "HKU general TPG minimum: 80 for tests before 21 Jan 2026; 4.5 on new TOEFL scale from 21 Jan 2026",
+        "duolingo": null,
+        "pte": null,
+        "other": "Grade C or above in Overseas GCE / IGCSE English",
+        "waiver_note": "Needed if degree was taught/examined in a language other than English.",
+        "source_url": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements"
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": null,
+        "note": "Not mentioned.",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned on programme page.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test report (if needed)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 780,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "HK$780 HKU TPG application fee (HKU central figure)",
+        "tuition_per_year": 395000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Non-local fee for the one-year programme",
+        "living_cost_per_year": null,
+        "living_currency": "HKD",
+        "living_source_note": "Not published on programme page.",
+        "source_url": null
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "english: from HKU general TPG requirements",
+          "gmat_gre, personal statement, references, interview: not mentioned",
+          "scholarships: not checked",
+          "living_cost_per_year: not published",
+          "outcomes: not researched"
+        ]
+      }
+    },
+    {
+      "record_id": "hk-university-of-hong-kong-grad-policy_education_health-2",
+      "level": "graduate",
+      "school": {
+        "name": "The University of Hong Kong",
+        "country": "Hong Kong",
+        "city": "Hong Kong",
+        "control": "public",
+        "website": "https://www.hku.hk",
+        "international_page_url": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements"
+      },
+      "program": {
+        "name": "Master of Education (MEd)",
+        "degree_type": "master",
+        "field_group": "policy_education_health",
+        "duration_months": null,
+        "format": "full-time",
+        "start_terms": [
+          "September 2027"
+        ],
+        "stem_designated": null,
+        "program_url": "https://web.edu.hku.hk/programme/med/admissions",
+        "source_url": "https://web.edu.hku.hk/programme/med/admissions"
+      },
+      "application": {
+        "platforms": [
+          "Direct (own portal)"
+        ],
+        "rounds": [
+          {
+            "name": "Main deadline",
+            "type": "regular",
+            "binding": false,
+            "deadline": "2027-02-01",
+            "deadline_time": "12:00",
+            "timezone": "Asia/Hong_Kong",
+            "decision_date": null,
+            "applies_to_international": true,
+            "note": "Offers released on a rolling basis; apply early"
+          }
+        ],
+        "rolling": true,
+        "notes": "Specialisms include Curriculum and Pedagogy, Early Childhood Education, Educational Administration and Management, Higher Education, Mathematics Education, STEM Education, Chinese Language Education and others. Upload supporting PDFs by deadline or within 4 weeks of creating account, whichever is earlier.",
+        "source_url": null
+      },
+      "eligibility_indonesia": {
+        "ijazah_sma_accepted": null,
+        "foundation_required": null,
+        "accepted_alternatives": [],
+        "indonesian_bachelor_accepted": "unknown",
+        "academic_requirement_note": "HKU bachelor's degree or equivalent, plus HKU and programme-specific requirements.",
+        "source_url": null
+      },
+      "english": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "toefl_ibt": 93,
+        "toefl_note": "93 for tests before 21 Jan 2026; 4.5 on new TOEFL scale from 21 Jan 2026; TOEFL Home Edition not accepted",
+        "duolingo": null,
+        "pte": null,
+        "other": "OGCE/IGCSE grade C or above, or Cambridge CPE C1 or above",
+        "waiver_note": "Needed only if prior study was not taught/examined in English; tests within 2 years before 1 Sep 2027; IELTS Online not accepted.",
+        "source_url": null
+      },
+      "tests": {
+        "sat_act": "not_applicable",
+        "gmat_gre": "not_applicable",
+        "note": "",
+        "source_url": null
+      },
+      "essays": {
+        "items": [],
+        "personal_statement": null,
+        "note": "Not mentioned on admissions page.",
+        "source_url": null
+      },
+      "recommendations": {
+        "count": null,
+        "from": null,
+        "note": "",
+        "source_url": null
+      },
+      "other_documents": [
+        "transcripts",
+        "degree certificate",
+        "English test report (if needed)"
+      ],
+      "interview": {
+        "type": "unknown",
+        "note": "",
+        "source_url": null
+      },
+      "costs": {
+        "application_fee": 780,
+        "fee_currency": "HKD",
+        "fee_waiver_note": "HK$780",
+        "tuition_per_year": 240000,
+        "tuition_currency": "HKD",
+        "tuition_academic_year": "2027-28",
+        "tuition_note": "Full-time composition fee for the programme (HK$252,000 for IB-related specialisms, TCSL and TCLL); no local/non-local difference stated; deposit HK$120,450",
+        "living_cost_per_year": null,
+        "living_currency": "HKD",
+        "living_source_note": "Not published on programme page.",
+        "source_url": "https://web.edu.hku.hk/programme/med/tuition-and-fees"
+      },
+      "funding": {
+        "scholarships": [],
+        "need_based_aid_for_international": "unknown",
+        "note": ""
+      },
+      "outcomes": {
+        "class_profile": {
+          "note": null,
+          "source_url": null
+        },
+        "employment": {
+          "note": null,
+          "source_url": null
+        }
+      },
+      "undergrad_faculty_notes": [],
+      "notes": "",
+      "status": {
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
+        "gaps": [
+          "duration_months: full-time length not on admissions page",
+          "personal statement, references, interview: not mentioned",
+          "scholarships: not mentioned on fees page",
+          "living_cost_per_year: not published"
+        ]
+      }
     }
   ]
 }

@@ -1289,6 +1289,1012 @@
    }
   },
   {
+   "record_id": "au-university-of-sydney-grad-business-2",
+   "level": "graduate",
+   "school": {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.sydney.edu.au",
+    "international_page_url": "https://www.sydney.edu.au/study/international-students.html"
+   },
+   "program": {
+    "name": "Master of Professional Accounting and Business Performance",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.html",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 22 Feb 2027."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-29",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2 Aug 2027."
+     }
+    ],
+    "rolling": false,
+    "notes": "Central international postgraduate closing dates (application-dates page, read for sibling records); course page view shows 31 Jan / 15 Jul, likely domestic. Course is CPA/CA-accreditation oriented.",
+    "source_url": "https://www.sydney.edu.au/study/how-to-apply/application-dates.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's with a credit average (65%) or equivalent; or bachelor's with at least 50% plus a satisfactory GMAT/GMAT Focus score. Foreign qualifications assessed case by case.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.html"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": "Level for IELTS 7.0 not extracted from the concordance table.",
+    "duolingo": null,
+    "pte": null,
+    "other": "IELTS Online not accepted; see concordance table for Cambridge/LanguageCert equivalents.",
+    "waiver_note": "Waiver for recent study in English in an approved country/institution (UG: within 5 years; PG: 1 year tertiary or full degree taught in English, case by case). Duolingo not listed.",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "optional",
+    "note": "GMAT/GMAT Focus only needed if your average is below 65% (minimum 50%).",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.html"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "No CV or statement listed on the course page.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "academic transcripts and certificates",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.html"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Waived for full scholarship/sponsorship recipients (upload financial guarantee letter), current students, and with a signed waiver form from a recruitment event. One fee covers all applications within a year.",
+    "living_cost_per_year": 24505,
+    "living_currency": "AUD",
+    "living_source_note": "University's living-costs page: minimum a single international student must show (page last modified Dec 2025). This looks lower than the current Home Affairs visa figure, so treat as a floor and confirm.",
+    "tuition_per_year": 64800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative Year 1 international tuition fee (full-time load), international guide",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Sydney International Student Award (Indonesia)",
+      "amount_text": "20% of tuition fees for the course duration",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-student-award-indonesia.html"
+     },
+     {
+      "name": "Vice-Chancellor's International Scholarship",
+      "amount_text": "up to AUD 60,000 (2027 guide)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "SISA is open to Indonesian citizens in full-time coursework degrees (not MBA/EMBA) commencing 2027; apply via prompt in the admission application with a 3-part personal statement (max 200 words each)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "english: TOEFL/PTE equivalents taken from the university-wide concordance table used in sibling records",
+     "eligibility_indonesia: no Sydney page on how an Indonesian S1 maps to the required average",
+     "outcomes: not collected",
+     "essays/recommendations: not required as general documents per international how-to-apply page (read for sibling records)",
+     "application.rounds: course page shows only domestic dates; central international dates used",
+     "english: TOEFL/PTE equivalents for IELTS 7.0 level not read"
+    ]
+   }
+  },
+  {
+   "record_id": "au-university-of-sydney-grad-business-3",
+   "level": "graduate",
+   "school": {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.sydney.edu.au",
+    "international_page_url": "https://www.sydney.edu.au/study/international-students.html"
+   },
+   "program": {
+    "name": "Master of Management",
+    "degree_type": "master",
+    "field_group": "business",
+    "duration_months": 15,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 22 Feb 2027."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-29",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2 Aug 2027."
+     }
+    ],
+    "rolling": false,
+    "notes": "Central international postgraduate closing dates used; course page view shows 31 Jan / 15 Jul (likely domestic) and may close early if full. A CEMS version (1.5 years, AUD 60,800) also exists.",
+    "source_url": "https://www.sydney.edu.au/study/how-to-apply/application-dates.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's with a credit average (65%); or bachelor's with at least 50% plus a satisfactory GMAT/GMAT Focus or approved equivalent test. No work experience needed. Foreign qualifications assessed case by case.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": null,
+    "toefl_note": "Level for IELTS 7.0 not extracted from the concordance table.",
+    "duolingo": null,
+    "pte": null,
+    "other": "IELTS Online not accepted; see concordance table for Cambridge/LanguageCert equivalents.",
+    "waiver_note": "Waiver for recent study in English in an approved country/institution (UG: within 5 years; PG: 1 year tertiary or full degree taught in English, case by case). Duolingo not listed.",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "optional",
+    "note": "GMAT/GMAT Focus or equivalent only needed if your average is below 65% (minimum 50%).",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html"
+   },
+   "essays": {
+    "items": [
+     {
+      "prompt": "Statement of motivation: what you hope to achieve professionally and personally (max two pages)",
+      "word_limit": null,
+      "required": true
+     }
+    ],
+    "personal_statement": "Statement of motivation, max 2 pages",
+    "note": "Paraphrased from the course page. A short motivational video may be requested if you meet entry requirements.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "most recent academic transcript",
+    "CV/resume",
+    "statement of motivation",
+    "short motivational video (if requested)",
+    "English test results",
+    "passport"
+   ],
+   "interview": {
+    "type": "video_assessment",
+    "note": "Short motivational video requested from applicants who meet entry requirements.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Waived for full scholarship/sponsorship recipients (upload financial guarantee letter), current students, and with a signed waiver form from a recruitment event. One fee covers all applications within a year.",
+    "living_cost_per_year": 24505,
+    "living_currency": "AUD",
+    "living_source_note": "University's living-costs page: minimum a single international student must show (page last modified Dec 2025). This looks lower than the current Home Affairs visa figure, so treat as a floor and confirm.",
+    "tuition_per_year": 56800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative Year 1 international tuition fee (full-time load), international guide",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Sydney International Student Award (Indonesia)",
+      "amount_text": "20% of tuition fees for the course duration",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-student-award-indonesia.html"
+     },
+     {
+      "name": "Vice-Chancellor's International Scholarship",
+      "amount_text": "up to AUD 60,000 (2027 guide)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "SISA is open to Indonesian citizens in full-time coursework degrees (not MBA/EMBA) commencing 2027; apply via prompt in the admission application with a 3-part personal statement (max 200 words each)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "english: TOEFL/PTE equivalents taken from the university-wide concordance table used in sibling records",
+     "eligibility_indonesia: no Sydney page on how an Indonesian S1 maps to the required average",
+     "outcomes: not collected",
+     "essays/recommendations: not required as general documents per international how-to-apply page (read for sibling records)",
+     "application.rounds: course page shows only domestic dates; central international dates used",
+     "english: TOEFL/PTE equivalents for IELTS 7.0 level not read"
+    ]
+   }
+  },
+  {
+   "record_id": "au-university-of-sydney-grad-cs_data_ai-2",
+   "level": "graduate",
+   "school": {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.sydney.edu.au",
+    "international_page_url": "https://www.sydney.edu.au/study/international-students.html"
+   },
+   "program": {
+    "name": "Master of Computer Science",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 24,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 22 Feb 2027."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-29",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2 Aug 2027."
+     }
+    ],
+    "rolling": false,
+    "notes": "Admission rules from the 2027 Handbook; course page could not be fetched. Central international closing dates used. Sydney's current IT-family masters are Computer Science, Cybersecurity and Data Science (the Master of Information Technology appears only in archived handbooks).",
+    "source_url": "https://www.sydney.edu.au/study/how-to-apply/application-dates.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Standard stream: bachelor's in any discipline with a minimum average of 65. Advanced entry: cognate (CS) bachelor's with average 65, with up to 24 credit points off for a 3-year (AQF7) degree or 48 for an honours/AQF8 degree.",
+    "source_url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 85,
+    "toefl_note": "TOEFL iBT must be the standard test centre version; Home Edition not accepted. Section minimums in concordance table (not reliably extracted).",
+    "duolingo": null,
+    "pte": 64,
+    "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67 (in-person). IELTS Online not accepted. Tests valid 2 years at course start.",
+    "waiver_note": "Waiver for recent study in English in an approved country/institution (UG: within 5 years; PG: 1 year tertiary or full degree taught in English, case by case). Duolingo not listed.",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not listed in admission criteria.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not a general requirement: the international how-to-apply page lists certificates/transcripts, English evidence and ID; it says some programs may ask for a supplementary form, personal statement or portfolio, but the course page lists none for this course. (The SISA scholarship needs its own 3 x 200-word statement.)",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "Not required: referees are not mentioned on the international how-to-apply page or the course page.",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "academic transcripts and certificates",
+    "English test results",
+    "passport",
+    "CV (depending on background)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Waived for full scholarship/sponsorship recipients (upload financial guarantee letter), current students, and with a signed waiver form from a recruitment event. One fee covers all applications within a year.",
+    "living_cost_per_year": 24505,
+    "living_currency": "AUD",
+    "living_source_note": "University's living-costs page: minimum a single international student must show (page last modified Dec 2025). This looks lower than the current Home Affairs visa figure, so treat as a floor and confirm.",
+    "tuition_per_year": 60800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative Year 1 international tuition fee (full-time load), international guide",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Sydney International Student Award (Indonesia)",
+      "amount_text": "20% of tuition fees for the course duration",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-student-award-indonesia.html"
+     },
+     {
+      "name": "Vice-Chancellor's International Scholarship",
+      "amount_text": "up to AUD 60,000 (2027 guide)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "SISA is open to Indonesian citizens in full-time coursework degrees (not MBA/EMBA) commencing 2027; apply via prompt in the admission application with a 3-part personal statement (max 200 words each)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "english: TOEFL/PTE equivalents taken from the university-wide concordance table used in sibling records",
+     "eligibility_indonesia: no Sydney page on how an Indonesian S1 maps to the required average",
+     "outcomes: not collected",
+     "essays/recommendations: not required as general documents per international how-to-apply page (read for sibling records)",
+     "course page not readable on 2026-12-28; application.rounds are central international dates"
+    ]
+   }
+  },
+  {
+   "record_id": "au-university-of-sydney-grad-cs_data_ai-3",
+   "level": "graduate",
+   "school": {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.sydney.edu.au",
+    "international_page_url": "https://www.sydney.edu.au/study/international-students.html"
+   },
+   "program": {
+    "name": "Master of Cybersecurity",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": 18,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-cybersecurity.html",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 22 Feb 2027."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-29",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2 Aug 2027."
+     }
+    ],
+    "rolling": false,
+    "notes": "Admission rules from the 2027 Handbook; course page not read. Central international closing dates used.",
+    "source_url": "https://www.sydney.edu.au/study/how-to-apply/application-dates.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's (AQF7) in a cognate discipline (significant IT/computer science study, equivalent to a major or minor) with at least a credit average (65). Honours/AQF8 cognate degree may earn up to 24 credit points off.",
+    "source_url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/cybersecurity/course-resolutions.html"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 85,
+    "toefl_note": "TOEFL iBT must be the standard test centre version; Home Edition not accepted. Section minimums in concordance table (not reliably extracted).",
+    "duolingo": null,
+    "pte": 64,
+    "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67 (in-person). IELTS Online not accepted. Tests valid 2 years at course start.",
+    "waiver_note": "Waiver for recent study in English in an approved country/institution (UG: within 5 years; PG: 1 year tertiary or full degree taught in English, case by case). Duolingo not listed.",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not listed in admission criteria.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-cybersecurity.html"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not a general requirement: the international how-to-apply page lists certificates/transcripts, English evidence and ID; it says some programs may ask for a supplementary form, personal statement or portfolio, but the course page lists none for this course. (The SISA scholarship needs its own 3 x 200-word statement.)",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "Not required: referees are not mentioned on the international how-to-apply page or the course page.",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "academic transcripts and certificates",
+    "English test results",
+    "passport",
+    "CV (depending on background)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-cybersecurity.html"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Waived for full scholarship/sponsorship recipients (upload financial guarantee letter), current students, and with a signed waiver form from a recruitment event. One fee covers all applications within a year.",
+    "living_cost_per_year": 24505,
+    "living_currency": "AUD",
+    "living_source_note": "University's living-costs page: minimum a single international student must show (page last modified Dec 2025). This looks lower than the current Home Affairs visa figure, so treat as a floor and confirm.",
+    "tuition_per_year": 60800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative Year 1 international tuition fee (full-time load), international guide",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Sydney International Student Award (Indonesia)",
+      "amount_text": "20% of tuition fees for the course duration",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-student-award-indonesia.html"
+     },
+     {
+      "name": "Vice-Chancellor's International Scholarship",
+      "amount_text": "up to AUD 60,000 (2027 guide)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "SISA is open to Indonesian citizens in full-time coursework degrees (not MBA/EMBA) commencing 2027; apply via prompt in the admission application with a 3-part personal statement (max 200 words each)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "english: TOEFL/PTE equivalents taken from the university-wide concordance table used in sibling records",
+     "eligibility_indonesia: no Sydney page on how an Indonesian S1 maps to the required average",
+     "outcomes: not collected",
+     "essays/recommendations: not required as general documents per international how-to-apply page (read for sibling records)",
+     "course page not read; application.rounds are central international dates"
+    ]
+   }
+  },
+  {
+   "record_id": "au-university-of-sydney-grad-engineering-2",
+   "level": "graduate",
+   "school": {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.sydney.edu.au",
+    "international_page_url": "https://www.sydney.edu.au/study/international-students.html"
+   },
+   "program": {
+    "name": "Master of Professional Engineering (Electrical Engineering)",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 36,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-engineering-electrical-engineering.html",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 22 Feb 2027."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-29",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2 Aug 2027."
+     }
+    ],
+    "rolling": false,
+    "notes": "Central international postgraduate closing dates used; course page view shows domestic dates (31 Jan / 15 Jul). Includes 420 hours of mandatory work experience. A 2-year Accelerated version exists for engineering graduates.",
+    "source_url": "https://www.sydney.edu.au/study/how-to-apply/application-dates.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor of Engineering with a 65% average or equivalent; or a non-engineering bachelor's with 65% average plus about 48 credit points of maths, physics or computing. Non-Australian qualifications assessed case by case.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-engineering-electrical-engineering.html"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 85,
+    "toefl_note": "Course page lists TOEFL iBT 85 and PTE 64 overall.",
+    "duolingo": null,
+    "pte": 64,
+    "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67 (in-person). IELTS Online not accepted. Tests valid 2 years at course start.",
+    "waiver_note": "Waiver for recent study in English in an approved country/institution (UG: within 5 years; PG: 1 year tertiary or full degree taught in English, case by case). Duolingo not listed.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-engineering-electrical-engineering.html"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not listed in admission criteria.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-engineering-electrical-engineering.html"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not a general requirement: the international how-to-apply page lists certificates/transcripts, English evidence and ID; it says some programs may ask for a supplementary form, personal statement or portfolio, but the course page lists none for this course. (The SISA scholarship needs its own 3 x 200-word statement.)",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "Not required: referees are not mentioned on the international how-to-apply page or the course page.",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "academic transcripts and certificates",
+    "English test results",
+    "passport",
+    "CV (depending on background)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-engineering-electrical-engineering.html"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Waived for full scholarship/sponsorship recipients (upload financial guarantee letter), current students, and with a signed waiver form from a recruitment event. One fee covers all applications within a year.",
+    "living_cost_per_year": 24505,
+    "living_currency": "AUD",
+    "living_source_note": "University's living-costs page: minimum a single international student must show (page last modified Dec 2025). This looks lower than the current Home Affairs visa figure, so treat as a floor and confirm.",
+    "tuition_per_year": 60800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative Year 1 international tuition fee (full-time load), international guide",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Sydney International Student Award (Indonesia)",
+      "amount_text": "20% of tuition fees for the course duration",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-student-award-indonesia.html"
+     },
+     {
+      "name": "Vice-Chancellor's International Scholarship",
+      "amount_text": "up to AUD 60,000 (2027 guide)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "SISA is open to Indonesian citizens in full-time coursework degrees (not MBA/EMBA) commencing 2027; apply via prompt in the admission application with a 3-part personal statement (max 200 words each)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "english: TOEFL/PTE equivalents taken from the university-wide concordance table used in sibling records",
+     "eligibility_indonesia: no Sydney page on how an Indonesian S1 maps to the required average",
+     "outcomes: not collected",
+     "essays/recommendations: not required as general documents per international how-to-apply page (read for sibling records)",
+     "application.rounds: course page shows only domestic dates; central international dates used"
+    ]
+   }
+  },
+  {
+   "record_id": "au-university-of-sydney-grad-engineering-3",
+   "level": "graduate",
+   "school": {
+    "name": "University of Sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "control": "public",
+    "website": "https://www.sydney.edu.au",
+    "international_page_url": "https://www.sydney.edu.au/study/international-students.html"
+   },
+   "program": {
+    "name": "Master of Engineering",
+    "degree_type": "master",
+    "field_group": "engineering",
+    "duration_months": 18,
+    "format": "full-time",
+    "start_terms": [
+     "February 2027",
+     "August 2027"
+    ],
+    "stem_designated": null,
+    "program_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-engineering.html",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Semester 1 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2026-12-01",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 22 Feb 2027."
+     },
+     {
+      "name": "Semester 2 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-05-29",
+      "deadline_time": null,
+      "timezone": "Australia/Sydney",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Semester starts 2 Aug 2027."
+     }
+    ],
+    "rolling": false,
+    "notes": "For engineering graduates (not a conversion degree). Admission rules read from the 2026 Handbook course resolutions; course page could not be fetched. Central international closing dates used.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-engineering.html"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor of Engineering (Honours) or equivalent with a credit average; distinction-average applicants may get up to 24 credit points off (shorter course). Specialisations: Civil (Water, Geomechanical, Structures), Electrical (IoT, Power, Telecommunications, Intelligent Information), Mechanical, Biomedical, Chemical, Software, Advanced Manufacturing, Sustainability and Environmental.",
+    "source_url": "https://www.sydney.edu.au/handbooks/2026/engineering-pg/engineering/course-resolutions.html"
+   },
+   "english": {
+    "ielts_overall": 6.5,
+    "ielts_min_band": 6.0,
+    "toefl_ibt": 85,
+    "toefl_note": "TOEFL iBT must be the standard test centre version; Home Edition not accepted. Section minimums in concordance table (not reliably extracted).",
+    "duolingo": null,
+    "pte": 64,
+    "other": "Cambridge C1 Advanced 176; LanguageCert Academic 67 (in-person). IELTS Online not accepted. Tests valid 2 years at course start.",
+    "waiver_note": "Waiver for recent study in English in an approved country/institution (UG: within 5 years; PG: 1 year tertiary or full degree taught in English, case by case). Duolingo not listed.",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "not_required",
+    "note": "Not listed in admission criteria.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-engineering.html"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": null,
+    "note": "Not a general requirement: the international how-to-apply page lists certificates/transcripts, English evidence and ID; it says some programs may ask for a supplementary form, personal statement or portfolio, but the course page lists none for this course. (The SISA scholarship needs its own 3 x 200-word statement.)",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "recommendations": {
+    "count": 0,
+    "from": null,
+    "note": "Not required: referees are not mentioned on the international how-to-apply page or the course page.",
+    "source_url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "accessed": "2026-12-28"
+   },
+   "other_documents": [
+    "academic transcripts and certificates",
+    "English test results",
+    "passport",
+    "CV (depending on background)"
+   ],
+   "interview": {
+    "type": "none",
+    "note": "Not mentioned.",
+    "source_url": "https://www.sydney.edu.au/courses/courses/pc/master-of-engineering.html"
+   },
+   "costs": {
+    "application_fee": 150,
+    "fee_currency": "AUD",
+    "fee_waiver_note": "Waived for full scholarship/sponsorship recipients (upload financial guarantee letter), current students, and with a signed waiver form from a recruitment event. One fee covers all applications within a year.",
+    "living_cost_per_year": 24505,
+    "living_currency": "AUD",
+    "living_source_note": "University's living-costs page: minimum a single international student must show (page last modified Dec 2025). This looks lower than the current Home Affairs visa figure, so treat as a floor and confirm.",
+    "tuition_per_year": 60800,
+    "tuition_currency": "AUD",
+    "tuition_academic_year": "2027",
+    "tuition_note": "2027 indicative Year 1 international tuition fee (full-time load), international guide",
+    "source_url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+   },
+   "funding": {
+    "scholarships": [
+     {
+      "name": "Sydney International Student Award (Indonesia)",
+      "amount_text": "20% of tuition fees for the course duration",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/scholarships/e/sydney-international-student-award-indonesia.html"
+     },
+     {
+      "name": "Vice-Chancellor's International Scholarship",
+      "amount_text": "up to AUD 60,000 (2027 guide)",
+      "international_eligible": true,
+      "auto_considered": false,
+      "deadline": null,
+      "url": "https://www.sydney.edu.au/dam/corporate/documents/study/guides/usyd-international-guide.pdf"
+     }
+    ],
+    "need_based_aid_for_international": "no",
+    "note": "SISA is open to Indonesian citizens in full-time coursework degrees (not MBA/EMBA) commencing 2027; apply via prompt in the admission application with a 3-part personal statement (max 200 words each)."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "english: TOEFL/PTE equivalents taken from the university-wide concordance table used in sibling records",
+     "eligibility_indonesia: no Sydney page on how an Indonesian S1 maps to the required average",
+     "outcomes: not collected",
+     "essays/recommendations: not required as general documents per international how-to-apply page (read for sibling records)",
+     "eligibility: read from 2026 Handbook (2027 not checked); course page not readable",
+     "application.rounds: central international dates, not course-specific"
+    ]
+   }
+  },
+  {
    "record_id": "au-university-of-queensland-grad-business-2",
    "level": "graduate",
    "school": {

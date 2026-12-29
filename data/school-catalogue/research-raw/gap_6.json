@@ -7756,6 +7756,141 @@
      "costs.application_fee: SOPHAS amount from Liaison help page; Dartmouth page confirms no supplemental fee"
     ]
    }
+  },
+  {
+   "record_id": "us-duke-university-grad-cs_data_ai",
+   "level": "graduate",
+   "school": {
+    "name": "Duke University",
+    "country": "United States",
+    "city": "Durham",
+    "control": "private",
+    "website": "https://www.duke.edu",
+    "international_page_url": "https://admissions.duke.edu/apply/"
+   },
+   "program": {
+    "name": "MS in Computer Science",
+    "degree_type": "master",
+    "field_group": "cs_data_ai",
+    "duration_months": null,
+    "format": "full-time",
+    "start_terms": [
+     "Fall 2027"
+    ],
+    "stem_designated": true,
+    "program_url": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/",
+    "source_url": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/"
+   },
+   "application": {
+    "platforms": [
+     "Direct (own portal)"
+    ],
+    "rounds": [
+     {
+      "name": "Fall 2027",
+      "type": "regular",
+      "binding": false,
+      "deadline": "2027-02-01",
+      "deadline_time": "23:59",
+      "timezone": "America/New_York",
+      "decision_date": null,
+      "applies_to_international": true,
+      "note": "Duke Graduate School deadlines page lists 02/01/2027 at 11:59:59 pm Eastern."
+     }
+    ],
+    "rolling": false,
+    "notes": "Fall entry only.",
+    "source_url": "https://gradschool.duke.edu/admissions/application-deadlines/"
+   },
+   "eligibility_indonesia": {
+    "ijazah_sma_accepted": null,
+    "foundation_required": null,
+    "accepted_alternatives": [],
+    "indonesian_bachelor_accepted": "with_conditions",
+    "academic_requirement_note": "Bachelor's degree; for non-US degrees, the institution must be accredited by its country's education authority (e.g. ministry of education). Report undergraduate GPA on 4.0 scale; unofficial transcripts at application. No Indonesia-specific statement",
+    "source_url": "https://graduateschool.bulletins.duke.edu/policies/admissions",
+    "accessed": "2026-12-28"
+   },
+   "english": {
+    "ielts_overall": 7.0,
+    "ielts_min_band": null,
+    "toefl_ibt": 90,
+    "toefl_note": "90 for tests before 2026-01-21; 5 on the new TOEFL scale for tests on/after that date.",
+    "duolingo": 125,
+    "pte": null,
+    "other": null,
+    "waiver_note": "Waiver if 2+ years full-time study at an institution where English is the sole language of instruction in a country where English is the primary language. Admitted non-native speakers take English placement exams.",
+    "source_url": "https://gradschool.duke.edu/admissions/application-instructions/english-language-proficiency-test-scores/"
+   },
+   "tests": {
+    "sat_act": "not_applicable",
+    "gmat_gre": "required",
+    "note": "GRE General required; Subject test optional.",
+    "source_url": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/"
+   },
+   "essays": {
+    "items": [],
+    "personal_statement": "Statement of purpose",
+    "note": "No writing sample.",
+    "source_url": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/"
+   },
+   "recommendations": {
+    "count": 3,
+    "from": "academic or professional",
+    "note": "",
+    "source_url": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/"
+   },
+   "other_documents": [
+    "Resume",
+    "Unofficial transcripts (official on admission)"
+   ],
+   "interview": {
+    "type": "unknown",
+    "note": "",
+    "source_url": null
+   },
+   "costs": {
+    "application_fee": 105,
+    "fee_currency": "USD",
+    "fee_waiver_note": "Standard waiver only for US citizens/PRs; internationals may only ask the department for a limited departmental waiver.",
+    "tuition_per_year": 69880,
+    "tuition_currency": "USD",
+    "tuition_academic_year": "2026-27",
+    "tuition_note": "Graduate School master's rate $34,940/term; at least 3 semesters of full-time tuition required, then per-credit. CS rate assumed standard (no exception listed).",
+    "living_cost_per_year": 26182,
+    "living_currency": "USD",
+    "living_source_note": "Graduate School 9-month estimate (housing, food, transport, misc). Total COA for internationals $101,780.",
+    "source_url": "https://gradschool.duke.edu/financial-support/cost-attend/"
+   },
+   "funding": {
+    "scholarships": [],
+    "need_based_aid_for_international": "unknown",
+    "note": "No program-specific funding info captured."
+   },
+   "outcomes": {
+    "class_profile": {
+     "note": null,
+     "source_url": null
+    },
+    "employment": {
+     "note": null,
+     "source_url": null
+    }
+   },
+   "undergrad_faculty_notes": [],
+   "notes": "Coursework-only (30 credits) or thesis/project option; concentrations in Cybersecurity and AI/ML.",
+   "status": {
+    "last_verified": "2026-12-28",
+    "confidence": "medium",
+    "gaps": [
+     "program.duration_months: not stated on page",
+     "interview: no information",
+     "funding: not researched on department page",
+     "costs.tuition: CS-specific rate not confirmed; Graduate School standard master's rate used",
+     "stem_designated: inferred from CS field (DHS STEM list), confirm on I-20",
+     "eligibility_indonesia: general Graduate School rule for degrees from nationally accredited foreign institutions; no Indonesia-specific statement"
+    ]
+   }
   }
  ],
  "skipped": [

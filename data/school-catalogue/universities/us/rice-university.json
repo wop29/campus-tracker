@@ -314,13 +314,13 @@
         "ielts_overall": null,
         "ielts_min_band": null,
         "toefl_ibt": null,
-        "toefl_note": "",
+        "toefl_note": "TOEFL or IELTS required if your most recent degree was not taught primarily in English. No minimum scores published by Rice Business. Test must be taken on or before the deadline of the round you apply in.",
         "duolingo": null,
         "pte": null,
-        "other": null,
-        "waiver_note": "English test policy not published on admissions guide or international page.",
-        "source_url": "https://business.rice.edu/rice-mba/full-time-mba/international-students",
-        "accessed": "2026-12-22"
+        "other": "PTE and Duolingo not mentioned on the Full-Time MBA checklist",
+        "waiver_note": "Waived if you have studied or worked in an English-speaking country for a set period (checklist mentions one semester of study or one year of work).",
+        "source_url": "https://business.rice.edu/sites/default/files/uploads/documents/App_checklist_FT-MBA.pdf",
+        "accessed": "2026-12-28"
       },
       "tests": {
         "sat_act": "not_applicable",
@@ -414,14 +414,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
-          "english: TOEFL/IELTS requirement not found on admissions or international pages",
           "program.duration_months: not stated",
           "stem_designated: not stated",
           "living cost not published",
-          "outcomes not collected"
+          "outcomes not collected",
+          "english: TOEFL/IELTS required (FT MBA checklist, undated) but no minimum published; waiver period wording partly unclear"
         ]
       }
     },
@@ -499,10 +499,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "Engineering professional master's generally expect undergraduate GPA of at least 3.0 (B).",
-        "source_url": "https://epmp.rice.edu/admissions",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Rice requires a bachelor's from an international institution officially recognized by that country's Ministry of Education (or equivalent); the Office of Graduate and Postdoctoral Studies decides. An S1 from a Kemendikbud-recognized university fits. Engineering professional master's generally expect GPA 3.0+.",
+        "source_url": "https://ga.rice.edu/graduate-students/academic-policies-procedures/admission/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -591,7 +591,7 @@
       "undergrad_faculty_notes": [],
       "notes": "Non-thesis professional master's.",
       "status": {
-        "last_verified": "2026-12-22",
+        "last_verified": "2026-12-28",
         "confidence": "medium",
         "gaps": [
           "program.duration_months: not stated",
@@ -599,7 +599,8 @@
           "tuition: generic professional engineering master's rate, assumed to apply to MCS",
           "deadline conflict between CS dept page (Feb 10/May 1) and Engineering PM page (Jan 30)",
           "GPA requirement only from general engineering PM page",
-          "living cost not collected"
+          "living cost not collected",
+          "eligibility_indonesia: Rice catalog rule (catalog year not shown); 3- vs 4-year not addressed"
         ]
       }
     },
@@ -666,10 +667,10 @@
         "ijazah_sma_accepted": null,
         "foundation_required": null,
         "accepted_alternatives": [],
-        "indonesian_bachelor_accepted": "unknown",
-        "academic_requirement_note": "BS/BA in engineering or related field; Civil track needs BS in civil/mechanical with structural mechanics preparation. Engineering PM programs generally expect GPA 3.0+.",
-        "source_url": "https://cee.rice.edu/professional-masters-program/admissions-requirements",
-        "accessed": "2026-12-22"
+        "indonesian_bachelor_accepted": "yes",
+        "academic_requirement_note": "Rice requires a bachelor's from an international institution officially recognized by that country's Ministry of Education (or equivalent). BS/BA in engineering or related field; Civil track needs BS in civil/mechanical with structural mechanics preparation. GPA 3.0+ generally expected.",
+        "source_url": "https://ga.rice.edu/graduate-students/academic-policies-procedures/admission/",
+        "accessed": "2026-12-28"
       },
       "english": {
         "ielts_overall": 7.0,
@@ -748,14 +749,14 @@
       "undergrad_faculty_notes": [],
       "notes": "",
       "status": {
-        "last_verified": "2026-12-22",
-        "confidence": "low",
+        "last_verified": "2026-12-28",
+        "confidence": "medium",
         "gaps": [
           "deadlines: no year printed",
           "application fee not confirmed for this programme",
-          "essays/statement requirement not stated",
           "duration and STEM not stated",
-          "living cost not collected"
+          "living cost not collected",
+          "essays/statement: not stated on CEE professional master's page; recheck blocked by fetch limit on 2026-12-28"
         ]
       }
     },
