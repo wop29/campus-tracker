@@ -7,7 +7,7 @@
 import { writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
-import { ROOT, loadRecords, loadReference, CURATED_MBA, ISO_DAY, CYCLE_START, isObj, s, n, isParaphrased, stripMarkers, lpdpFor } from './lib.mjs';
+import { ROOT, loadRecords, loadReference, CURATED_MBA, isCurated, ISO_DAY, CYCLE_START, isObj, s, n, isParaphrased, stripMarkers, lpdpFor } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const outName = args.includes('--out') ? args[args.indexOf('--out') + 1] : null;
@@ -205,13 +205,13 @@ if (since) {
   removed = [...old.keys()].filter((id) => !now.has(id));
   console.log(`Since ${since}: ${pick.length} changed or new records, ${removed.length} removed.`);
 }
-const rows = pick.filter((r) => !CURATED_MBA.has(r.record_id)).map((r) => toRow(r, ref));
+const rows = pick.filter((r) => !isCurated(r.record_id)).map((r) => toRow(r, ref));
 const keys = new Set();
 for (const row of rows) { const k = `${row.school_name}|${row.program_name}`; if (keys.has(k)) err(row.research_key, `duplicate school+program: ${k}`); keys.add(k); }
 
 const errors = problems.filter((p) => p.level === 'error');
 const conf = recs.reduce((a, r) => ((a[r.status?.confidence ?? 'none'] = (a[r.status?.confidence ?? 'none'] ?? 0) + 1), a), {});
-console.log(`${recs.length} records from ${new Set(recs.map((r) => r.school.name)).size} universities; ${rows.length} rows to load (${CURATED_MBA.size} hand-curated MBAs skipped).`);
+console.log(`${recs.length} records from ${new Set(recs.map((r) => r.school.name)).size} universities; ${rows.length} rows to load (${recs.length - rows.length} already curated by hand, skipped).`);
 console.log(`Confidence: ${JSON.stringify(conf)}. Errors: ${errors.length}. Warnings: ${problems.length - errors.length}.`);
 for (const p of errors) console.log(`  ERROR ${p.id}: ${p.msg}`);
 if (args.includes('--verbose')) for (const p of problems.filter((x) => x.level === 'warn')) console.log(`  warn  ${p.id}: ${p.msg}`);

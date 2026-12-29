@@ -30,6 +30,28 @@ export const CURATED_MBA = new Set([
   'us-university-of-california-berkeley-grad-business', 'us-new-york-university-grad-business',
 ]);
 
+// Programs that the hand-curated business-school rows (022_program_data.sql) already list under the
+// school's own name (e.g. "MIT Sloan"). Kept here for weekly checks but not loaded, so a student
+// does not see the same program twice.
+export const CURATED_ALSO = new Set([
+  'us-university-of-chicago-grad-business-3',
+  'us-massachusetts-institute-of-technology-grad-business-2',
+  'us-massachusetts-institute-of-technology-grad-engineering-2',
+  'us-university-of-california-berkeley-grad-business-2',
+  'us-university-of-michigan-grad-business-3',
+  'us-new-york-university-grad-business-2',
+  'us-university-of-california-los-angeles-grad-business-2',
+  'us-cornell-university-grad-business-2',
+  'us-cornell-university-grad-business-3',
+  'uk-university-of-cambridge-grad-business-2',
+  'uk-university-of-cambridge-grad-policy_education_health-3',
+  'uk-university-of-oxford-grad-business-3',
+  'sg-national-university-of-singapore-grad-business-2',
+  'hk-hong-kong-university-of-science-and-technology-grad-business-2',
+  'hk-hong-kong-university-of-science-and-technology-grad-business-3',
+]);
+export const isCurated = (id) => CURATED_MBA.has(id) || CURATED_ALSO.has(id);
+
 export const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 export const CYCLE_START = '2026-07-01'; // rounds before this belong to the previous cycle and are not loaded
 export const isObj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);

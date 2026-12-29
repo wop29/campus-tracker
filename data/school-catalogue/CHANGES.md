@@ -2,6 +2,24 @@
 
 Newest first. Each weekly check adds one entry: what changed, which records, and the migration that carries it.
 
+## 2026-12-29: master's and MBA coverage
+
+- **22 new universities:** Babson (the one LPDP "Universitas Unggulan" school in scope that was missing), Notre Dame, Tufts, Boston College, UC Santa Barbara, Florida, Pittsburgh, Virginia Tech, NC State, UMass Amherst, CU Boulder, Arizona, Case Western, Brandeis, Cranfield, Strathclyde, City St George's, Aston, Queen's Belfast, Heriot-Watt, HEC Montréal and Bond. Each has an undergraduate record (except postgraduate-only Cranfield), its MBA where one exists, and up to 3 master's per field.
+- **110 new MBA records**, one for each catalogue university that runs a full-time or student-visa MBA (e.g. McCombs, Tepper, Foster, Rotman, Ivey, Sauder, AGSM, Melbourne Business School, Nanyang, HKU, Imperial, Warwick). Skipped with a reason in the research notes: ANU (closed since 2024), Deakin, QUT and Monash (online or executive only), Illinois (online only), Waterloo, St Andrews, Bristol, UCL, King's, Reading, York, Leicester, Hong Kong Baptist (Putonghua only), Tufts, UCSB.
+- **1,081 new master's records:** up to 2 more popular taught master's per field at every university, so most fields now have about 3 programs. Online-only, part-time-only, thesis-only and programs closed to international students were left out.
+- **432 existing master's records rechecked** for missing deadlines, English minimums, essays, recommendations, fees, tuition and Indonesian degree acceptance. Values were filled where published; where a field does not apply (most Australian master's need no essays or references) the gap note now says so.
+- **Totals:** 1,903 records from 166 universities. New records: 194 high, 849 medium, 169 low confidence.
+- **Not loaded twice:** 15 new programs that the hand-curated business-school rows already list (e.g. MIT MFin, Kellogg MiM, HKUST MSc BA) are kept for weekly checks but skipped by `build.mjs` (`CURATED_ALSO` in `lib.mjs`).
+- **Migration:** `044_school_data_masters_mba_2026_12_29_part1.sql` to `part14.sql`.
+
+### Before students rely on these
+
+- Most MBA essay prompts are only shown inside the application. Those records list word limits without prompt text; prompts the tools could only summarise are marked as paraphrased.
+- Many department pages print deadlines without a year; those were read as the 2026-27 cycle and noted in each record.
+- Some tuition figures are 2026-27 rates or per-credit rates multiplied out, and each record's notes say so.
+- Already closed for Fall 2027 internationals: NC State full-time MBA, UNC MAC, NUS MPH, Cambridge MPhil MLMI, and several UT Austin and Berkeley MPH rounds.
+- Low confidence mostly where a site blocks automated reading (Cranfield, Rotman, Griffith, La Trobe, Laurier, Newcastle UK, Queen's Belfast): check by hand.
+
 ## 2026-12-28: weekly check
 
 - **60 records checked** (13 Australian and 12 Canadian universities, all low confidence, picked by `plan-week.mjs --budget 60`). All 60 have `status.last_verified` 2026-12-28 and updated gaps.
